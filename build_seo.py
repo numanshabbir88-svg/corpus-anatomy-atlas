@@ -920,6 +920,63 @@ for _sec_slug, (_sec_title, _sec_desc, _sec_kw, _sec_h1) in SPA_SECTIONS.items()
         _sec_html = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{E(_sec_url)}">', _sec_html, count=1)
     write(ROOT / _sec_slug / 'index.html', _sec_html)
 
+# Generate dedicated hashless SPA chapter shells in site/<slug>/index.html
+def _chapter_title(o):
+    for cand in (f"{o['title']} · Interactive Anatomy Atlas", f"{o['title']} · Interactive Atlas", f"{o['title']} · Atlas"):
+        if 30 <= len(cand) <= 65:
+            return cand
+    return o['title'][:65].rstrip()
+
+def _chapter_desc(o):
+    base = ' '.join((o.get('blurb') or o.get('summary') or '').split())
+    tail = ' Interactive plate with labelled structures, Latin names and clinical notes.'
+    text = base + tail if len(base) < 120 else base
+    if len(text) > 160:
+        cut = text[:157].rsplit(' ', 1)[0]
+        text = cut.rstrip(' ,;:.') + '.'
+    if len(text) < 120:
+        text = (text + ' Study the anatomy, function and clinical context in the illustrated atlas.').strip()
+    return text[:160]
+
+CHAPTER_SHELLS = {}
+for _ck, _co in ORGANS.items():
+    _cslug = S(_ck)
+    _ctitle = _chapter_title(_co)
+    _cdesc = _chapter_desc(_co)
+    _csys = SYSTEMS.get(_co.get('system', ''), {}).get('name', 'human anatomy').lower()
+    _ckw = f"{_co['title'].lower()} anatomy, {_csys} anatomy, interactive anatomy atlas" + (f", {_co['latin'].lower()}" if _co.get('latin') else '')
+    _cblurb = ' '.join((_co.get('blurb') or _co.get('summary') or '').split())
+    _cshell = (
+        f'<div class="load-state wrap" role="status" aria-live="polite">'
+        f'<span class="load-symbol" aria-hidden="true">♥</span>'
+        f'<h1>{E(_co["title"])}</h1>'
+        f'<p>{E(_cblurb)}</p>'
+        f'<a href="/learn/{E(_cslug)}/">Read the {E(_co["title"])} study guide →</a>'
+        f'<small>Interactive anatomical plates load as you explore.</small></div>'
+    )
+    _cnoscript = (
+        f'<noscript><p class="wrap" style="padding:25px 16px">'
+        f'JavaScript is required for the interactive anatomy plate. '
+        f'Read the full illustrated chapter without JavaScript: '
+        f'<a href="/learn/{E(_cslug)}/">{E(_co["title"])} study guide →</a> · '
+        f'<a href="/learn/">Browse all 74 study guides</a>.</p></noscript>'
+    )
+    _chtml = html
+    _chtml = re.sub(r'<title>[^<]*</title>', f'<title>{E(_ctitle)}</title>', _chtml, count=1)
+    _chtml = re.sub(r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{E(_cdesc)}">', _chtml, count=1)
+    _chtml = re.sub(r'<meta name="keywords" content="[^"]*">', f'<meta name="keywords" content="{E(_ckw)}">', _chtml, count=1)
+    _chtml = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{E(_ctitle)}">', _chtml, count=1)
+    _chtml = re.sub(r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{E(_cdesc)}">', _chtml, count=1)
+    _chtml = re.sub(r'<link rel="preload" as="image" href="/img/medium/hero-human-face\.webp[^"]*"[^>]*>\n?', '', _chtml, count=1)
+    _chtml = re.sub(r'<section class="hero wrap" id="homeHero">.*?</section>', _cshell, _chtml, count=1, flags=re.S)
+    _chtml = re.sub(r'<div id="appBody"[^>]*></div>', '', _chtml, count=1)
+    _chtml = re.sub(r'<noscript>\s*<p\b.*?</noscript>', _cnoscript, _chtml, count=1, flags=re.S)
+    if BASE:
+        _curl = f'{BASE}/{_cslug}/'
+        _chtml = re.sub(r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{E(_curl)}">', _chtml, count=1)
+        _chtml = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{E(_curl)}">', _chtml, count=1)
+    CHAPTER_SHELLS[_cslug] = _chtml
+
 # Generate unified bot-knowledge.json for instant sitewide Corpus AI answers.
 _kb_chapters=[]; _kb_parts=[]; _kb_faqs=[]
 for _k,_o in ORGANS.items():
@@ -987,6 +1044,8 @@ shutil.copytree(BLOG_OUT,OUT/'blog')
 shutil.copytree(ROOT/'privacy-policy',OUT/'privacy-policy')
 for _sec_slug in SPA_SECTIONS:
     shutil.copytree(ROOT/_sec_slug,OUT/_sec_slug)
+for _cslug, _chtml in CHAPTER_SHELLS.items():
+    write(OUT / _cslug / 'index.html', _chtml)
 for kind in ['webp','thumb','medium']: shutil.copytree(ROOT/'img'/kind,OUT/'img'/kind)
 minify_publish_assets()
 write(OUT/'favicon.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#125e58"/><path d="M16 26C8 20 5 16 5 12c0-6 7-8 11-3 4-5 11-3 11 3 0 4-3 8-11 14Z" fill="#e47b72"/></svg>')
@@ -1106,7 +1165,7 @@ write(OUT/'_headers', (
     '/sitemap.xml\n  Cache-Control: public, max-age=3600\n\n'
     '/*.html\n  Cache-Control: public, max-age=0, must-revalidate\n'
 ))
-print(f'Built {len(ORGANS)} crawlable study pages + {len(SPA_SECTIONS)} hashless SPA routes in {OUT}.')
+print(f'Built {len(ORGANS)} crawlable study pages + {len(SPA_SECTIONS)} SPA section shells + {len(CHAPTER_SHELLS)} SPA chapter shells in {OUT}.')
 print('Canonical/sitemap:',BASE or 'pending SITE_URL on production deployment')
 print('Public contact:',CONTACT or 'pending CONTACT_EMAIL before monetization')
 print('Auto ads:',f'loader added to {adsense_pages} public HTML pages' if ADSENSE_ENABLED else 'production-only; not added to this preview/local build')
