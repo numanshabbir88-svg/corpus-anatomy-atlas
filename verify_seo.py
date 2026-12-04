@@ -106,25 +106,35 @@ def local_target(page, reference, base_href=''):
         return None
     if path.endswith('/') or target.is_dir():
         target /= 'index.html'
-    rel_parts = target.relative_to(ROOT.resolve()).parts
-    if len(rel_parts) == 2 and rel_parts[0] in VALID_SPA_CHAPTER_SLUGS and rel_parts[1] == 'index.html':
-        return ROOT / 'index.html'
     return target
 
 BLOG_COUNT = len(list((Path(__file__).resolve().parent / 'seo' / 'blogs').glob('*.json')))
 SPA_SECTION_COUNT = 9
-EXPECTED_PAGES = 79 + SPA_SECTION_COUNT + 2 + BLOG_COUNT
+SPA_CHAPTER_COUNT = len(VALID_SPA_CHAPTER_SLUGS)
+EXPECTED_PAGES = 79 + SPA_SECTION_COUNT + SPA_CHAPTER_COUNT + 2 + BLOG_COUNT
 EXPECTED_SITEMAP = 78 + SPA_SECTION_COUNT + 1 + BLOG_COUNT
 if len(PAGES) != EXPECTED_PAGES: report(f'Expected {EXPECTED_PAGES} HTML files, found {len(PAGES)}')
+missing_chapter_shells = sorted(slug for slug in VALID_SPA_CHAPTER_SLUGS if not (ROOT / slug / 'index.html').is_file())
+if missing_chapter_shells: report(f'Missing interactive chapter HTML shells ({len(missing_chapter_shells)}): {missing_chapter_shells[:10]}')
 seen_titles = set()
+seen_descriptions = set()
+seen_canonicals = set()
 related_graph = {}
 context_status_count = 0
 for page in PAGES:
+    raw_html = page.read_text(encoding='utf-8')
     parser = Page()
-    parser.feed(page.read_text(encoding='utf-8'))
+    parser.feed(raw_html)
     context_status_count += parser.context_statuses
     name = str(page.relative_to(ROOT))
     if parser.h1 != 1: report(f'{name}: {parser.h1} h1 headings')
+    if page.parent.parent == ROOT and page.parent.name in VALID_SPA_CHAPTER_SLUGS and page.name == 'index.html':
+        slug = page.parent.name
+        if 'id="homeHero"' in raw_html or 'class="load-state wrap"' not in raw_html or 'id="app"' not in raw_html:
+            report(f'{name}: malformed interactive chapter shell')
+        noscript_match = re.search(r'<noscript>\s*<p\b.*?</noscript>', raw_html, flags=re.S)
+        if not noscript_match or f'href="/learn/{slug}/"' not in noscript_match.group(0):
+            report(f'{name}: missing chapter-specific noscript fallback link to /learn/{slug}/')
     if name.startswith('learn/') and name != 'learn/index.html':
         if parser.qa_count != 5: report(f'{name}: expected 5 visible question-answer blocks, got {parser.qa_count}')
         if parser.part_count < 20: report(f'{name}: expected at least 20 documented structures')
@@ -161,7 +171,9 @@ for page in PAGES:
     if not 30 <= len(parser.title) <= 70: report(f'{name}: SEO title should be 30–70 chars, got {len(parser.title)} ({parser.title!r})')
     seen_titles.add(parser.title)
     if len(parser.description) != 1 or not parser.description[0]: report(f'{name}: missing/duplicate description')
+    elif parser.description[0] in seen_descriptions: report(f'{name}: duplicate meta description across pages')
     elif not 120 <= len(parser.description[0]) <= 160: report(f'{name}: meta description should be 120–160 chars, got {len(parser.description[0])} ({parser.description[0]!r})')
+    if parser.description and parser.description[0]: seen_descriptions.add(parser.description[0])
     for ref in parser.refs:
         target = local_target(page, ref, parser.base_href)
         if target is not None and not target.is_file(): report(f'{name}: broken local reference {ref}')
@@ -176,6 +188,8 @@ for page in PAGES:
     public_path = '/' if name == 'index.html' else '/' + name.replace('index.html','') if name.endswith('/index.html') else '/' + name
     if BASE:
         if parser.canonical != [BASE + public_path]: report(f'{name}: incorrect canonical {parser.canonical}')
+        elif parser.canonical[0] in seen_canonicals: report(f'{name}: duplicate canonical {parser.canonical[0]}')
+        else: seen_canonicals.add(parser.canonical[0])
         if any('noindex' in x for x in parser.robots): report(f'{name}: production page is noindex')
     elif 'noindex' not in ' '.join(parser.robots) or parser.canonical:
         report(f'{name}: preview should be noindex with no canonical')
@@ -199,7 +213,7 @@ if BASE:
                 if not address or not address.startswith(BASE + '/'): report(f'Sitemap URL has incorrect origin: {address}'); continue
                 path = urlparse(address).path
                 if not local_target(ROOT / 'index.html', path).is_file(): report(f'Sitemap URL has no page: {address}')
-            expected = {BASE + '/' if p.name == 'index.html' and p.parent == ROOT else BASE + '/' + str(p.relative_to(ROOT)).replace('index.html','') if p.name == 'index.html' else BASE + '/' + str(p.relative_to(ROOT)) for p in PAGES if p.name not in ('404.html', 'blog-studio.html')}
+            expected = {BASE + '/' if p.name == 'index.html' and p.parent == ROOT else BASE + '/' + str(p.relative_to(ROOT)).replace('index.html','') if p.name == 'index.html' else BASE + '/' + str(p.relative_to(ROOT)) for p in PAGES if p.name not in ('404.html', 'blog-studio.html') and not (p.parent.parent == ROOT and p.parent.name in VALID_SPA_CHAPTER_SLUGS)}
             if set(urls) != expected: report('Sitemap does not match indexable pages')
         except ET.ParseError as exc: report(f'Sitemap XML invalid: {exc}')
     if f'Sitemap: {BASE}/sitemap.xml' not in robots: report('robots.txt sitemap directive missing')
