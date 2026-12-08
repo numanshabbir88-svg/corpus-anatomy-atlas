@@ -1,5 +1,9 @@
 [build]
-  command = "python3 build_seo.py && python3 build_ai_knowledge.py && python3 verify_seo.py"
+  # sync_spa_faq.py first converges part-pins.js HUMANIZED_CHAPTERS with the
+  # curated seo/chapters/*.json FAQ (and hardens its injection loop), so the
+  # interactive chapter pages and the /learn/ study guides always show the
+  # same five Q&A per chapter.
+  command = "python3 scripts/sync_spa_faq.py && python3 build_seo.py && python3 build_ai_knowledge.py && python3 verify_seo.py"
   publish = "site"
 
 [build.environment]
@@ -27,7 +31,7 @@
     http = true
 
 # Browser hardening for the public static atlas, with the Google endpoints needed for
-# Auto ads and Privacy & Messaging CMP. Script execution is nonce/strict-dynamic managed above.
+# Auto ads, Privacy & Messaging CMP. Script execution is nonce/strict-dynamic managed above.
 [[headers]]
   for = "/*"
   [headers.values]
@@ -508,4 +512,3 @@
   from = "/*"
   to = "/index.html"
   status = 200
-
