@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="grw-t grw-d" font-family="Arial, Helvetica, sans-serif">
+<title id="grw-t">Binary fission in four stages, a forming septum, and the growth curve of a closed culture</title>
+<desc id="grw-d">Schematic, not a micrograph, and not to scale. Panel A, across the top: four stages of binary fission in a rod-shaped bacterium. Stage one, a short rod grows and begins copying its chromosome, with the replication origin labelled. Stage two, a longer rod contains two separating chromosome loops with the two replication forks labelled and the terminus region marked at the point where copying finishes. Stage three, a longer rod shows a division ring at mid-cell and a septum beginning to form there. Stage four, two separate daughter cells, each with a complete chromosome. Panel B, lower left: a cut-through view of the division site drawn as a rectangular cell in section, with the side wall as a thick outer line, the plasma membrane as a thin inner line, and a septum growing inwards from both sides as two tapering wedges of new wall that have not yet met. Labelled parts are the septal peptidoglycan, the invaginating membrane and the division ring at the leading edge. Panel C, lower right: the growth curve of a closed batch culture plotted as log viable cells against time, a flat lag phase, a steep exponential phase, a plateau at stationary phase and a final decline in the death phase, with the four phases separated by dashed vertical lines and labelled beneath the axis.</desc>
+<rect width="900" height="600" fill="#fbfaf6"/>
+<text x="24" y="28" font-size="14.5" font-weight="bold" fill="#172b29">A  Binary fission</text>
+
+<!-- Panel A stage 1 -->
+<rect x="52" y="86" width="116" height="48" rx="24" fill="#eef6f2" stroke="#c0574c" stroke-width="3.5"/>
+<path d="M92 118 C100 100 118 126 136 106" fill="none" stroke="#6b4f8a" stroke-width="2.4"/>
+<circle cx="110" cy="112" r="4.5" fill="#2f4f8f"/>
+<path d="M110 107 L110 60" stroke="#4c5a57" stroke-width="1.1" fill="none"/>
+<text x="110" y="52" font-size="11" text-anchor="middle" fill="#172b29">Replication origin</text>
+
+<!-- Panel A stage 2 -->
+<rect x="222" y="86" width="156" height="48" rx="24" fill="#eef6f2" stroke="#c0574c" stroke-width="3.5"/>
+<path d="M248 118 C258 102 274 124 288 108" fill="none" stroke="#6b4f8a" stroke-width="2.4"/>
+<path d="M314 118 C324 102 340 124 354 108" fill="none" stroke="#6b4f8a" stroke-width="2.4"/>
+<circle cx="288" cy="100" r="4.5" fill="#125e58"/>
+<circle cx="314" cy="100" r="4.5" fill="#125e58"/>
+<path d="M300 96 L300 60" stroke="#4c5a57" stroke-width="1.1" fill="none"/>
+<text x="300" y="52" font-size="11" text-anchor="middle" fill="#172b29">Replication forks</text>
+<circle cx="301" cy="128" r="4" fill="#8a6a2f"/>
+<path d="M303 131 L330 150" stroke="#4c5a57" stroke-width="1.1" fill="none"/>
+<text x="334" y="154" font-size="10.5" fill="#5b6b68">Terminus region</text>
+
+<!-- Panel A stage 3 -->
+<rect x="420" y="86" width="160" height="48" rx="24" fill="#eef6f2" stroke="#c0574c" stroke-width="3.5"/>
+<path d="M444 118 C452 102 468 124 482 108" fill="none" stroke="#6b4f8a" stroke-width="2.4"/>
+<path d="M520 118 C528 102 544 124 558 108" fill="none" stroke="#6b4f8a" stroke-width="2.4"/>
+<path d="M494 86 L500 104" stroke="#c0574c" stroke-width="4" fill="none"/>
+<path d="M506 134 L500 116" stroke="#c0574c" stroke-width="4" fill="none"/>
+<circle cx="500" cy="106" r="4.5" fill="#125e58"/>
+<circle cx="500" cy="114" r="4.5" fill="#125e58"/>
+<path d="M500 101 L500 60" stroke="#4c5a57" stroke-width="1.1" fill="none"/>
+<text x="500" y="52" font-size="11" text-anchor="middle" fill="#172b29">Division ring</text>
+
+<!-- Panel A stage 4 -->
+<rect x="606" y="86" width="76" height="48" rx="24" fill="#eef6f2" stroke="#c0574c" stroke-width="3.5"/>
+<rect x="698" y="86" width="76" height="48" rx="24" fill="#eef6f2" stroke="#c0574c" stroke-width="3.5"/>
+<path d="M624 118 C632 104 648 124 662 108" fill="none" stroke="#6b4f8a" stroke-width="2.4"/>
+<path d="M716 118 C724 104 740 124 754 108" fill="none" stroke="#6b4f8a" stroke-width="2.4"/>
+
+<g font-size="11.5" fill="#172b29">
+<text x="110" y="186" text-anchor="middle">1  Elongating cell</text>
+<text x="110" y="201" font-size="10.5" fill="#5b6b68" text-anchor="middle">copying has started</text>
+<text x="300" y="186" text-anchor="middle">2  Forks travel; copies separate</text>
+<text x="300" y="201" font-size="10.5" fill="#5b6b68" text-anchor="middle">chromosomes move apart</text>
+<text x="500" y="186" text-anchor="middle">3  Septum forms at mid-cell</text>
+<text x="500" y="201" font-size="10.5" fill="#5b6b68" text-anchor="middle">wall and membrane grow inwards</text>
+<text x="690" y="186" text-anchor="middle">4  Daughter cells</text>
+<text x="690" y="201" font-size="10.5" fill="#5b6b68" text-anchor="middle">septum split, cells separate</text>
+</g>
+
+<!-- Panel B -->
+<text x="24" y="248" font-size="14.5" font-weight="bold" fill="#172b29">B  The forming septum, in section</text>
+<rect x="50" y="300" width="240" height="120" fill="#eef6f2" stroke="#c0574c" stroke-width="7"/>
+<rect x="60" y="310" width="220" height="100" fill="none" stroke="#6b4f8a" stroke-width="3"/>
+<path d="M148 304 L162 352 L178 352 L192 304 Z" fill="#c0574c"/>
+<path d="M148 416 L162 368 L178 368 L192 416 Z" fill="#c0574c"/>
+<path d="M156 310 L168 352" stroke="#6b4f8a" stroke-width="3" fill="none"/>
+<path d="M184 310 L172 352" stroke="#6b4f8a" stroke-width="3" fill="none"/>
+<path d="M156 410 L168 368" stroke="#6b4f8a" stroke-width="3" fill="none"/>
+<path d="M184 410 L172 368" stroke="#6b4f8a" stroke-width="3" fill="none"/>
+<circle cx="170" cy="356" r="6" fill="#125e58"/>
+<circle cx="170" cy="364" r="6" fill="#125e58"/>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M190 322 L306 316"/>
+<path d="M186 396 L306 392"/>
+<path d="M178 360 L306 356"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="310" y="320">Septal peptidoglycan</text>
+<text x="310" y="360">Division ring</text>
+<text x="310" y="396">Invaginating membrane</text>
+</g>
+<text x="24" y="456" font-size="10.5" fill="#5b6b68">Wall and membrane grow inwards together; the finished</text>
+<text x="24" y="471" font-size="10.5" fill="#5b6b68">septum is then split so the two cells come apart.</text>
+
+<!-- Panel C -->
+<text x="480" y="248" font-size="14.5" font-weight="bold" fill="#172b29">C  Growth of a closed culture</text>
+<text x="500" y="292" font-size="10.5" fill="#5b6b68">log viable cells</text>
+<path d="M520 300 L520 500 L860 500" fill="none" stroke="#4c5a57" stroke-width="2"/>
+<path d="M520 470 L568 468 C604 462 614 404 660 364 C674 352 684 344 700 338 L788 332 C820 332 840 362 858 400" fill="none" stroke="#2f4f8f" stroke-width="3.5"/>
+<g stroke="#8a6a2f" stroke-width="1" stroke-dasharray="5 4" fill="none">
+<path d="M568 330 L568 500"/><path d="M700 322 L700 500"/><path d="M790 322 L790 500"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="544" y="520" text-anchor="middle">Lag</text>
+<text x="634" y="520" text-anchor="middle">Exponential</text>
+<text x="745" y="520" text-anchor="middle">Stationary</text>
+<text x="825" y="520" text-anchor="middle">Death</text>
+</g>
+<text x="690" y="542" font-size="10.5" fill="#5b6b68" text-anchor="middle">time</text>
+<text x="500" y="566" font-size="10.5" fill="#5b6b68">A closed culture only; a fed culture can stay exponential.</text>
+<text x="24" y="586" font-size="10.5" fill="#5b6b68">Schematic, not a micrograph. Not to scale; bacteria differ in how they divide.</text>
+</svg>

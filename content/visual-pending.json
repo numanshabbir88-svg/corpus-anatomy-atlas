@@ -1,0 +1,1839 @@
+{
+ "generated": "2026-12-09",
+ "note": "Visual phase is deferred to a separate session. Nothing here is a claim that an image exists. \"have\" lists assets actually on disk; \"wants_3d_render\" is the brief for the image phase. Diagrams already shipped are originals and must be preserved.",
+ "blocked_by": "Full-size generated images could not be downloaded into this workspace: the egress proxy refused www.canva.com (HTTP 403) and only a 199x150 preview is returned to the session. See VISUALS.md.",
+ "chapters": [
+  {
+   "id": "histology/introduction-to-microanatomy",
+   "route": "/histology/introduction-to-microanatomy/",
+   "title": "Introduction to Microanatomy and Tissue Organization",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\introduction-to-microanatomy\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Epithelium",
+     "Basement membrane",
+     "Connective tissue",
+     "Muscle tissue",
+     "Nervous tissue",
+     "Organ wall"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/histological-methods",
+   "route": "/histology/histological-methods/",
+   "title": "Histological Methods and Staining",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\histological-methods\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Fixation",
+     "Processing",
+     "Embedding",
+     "Sectioning",
+     "Staining",
+     "Mounting",
+     "Hematoxylin",
+     "Eosin"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/epithelial-tissue",
+   "route": "/histology/epithelial-tissue/",
+   "title": "Epithelial Tissue",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\epithelial-tissue\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Simple squamous",
+     "Simple cuboidal",
+     "Simple columnar",
+     "Pseudostratified columnar",
+     "Stratified squamous",
+     "Transitional (urothelium)",
+     "Apical surface",
+     "Junctional complex",
+     "Basement membrane"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/glands-and-glandular-epithelium",
+   "route": "/histology/glands-and-glandular-epithelium/",
+   "title": "Glands and Glandular Epithelium",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\glands-and-glandular-epithelium\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Surface epithelium",
+     "Downgrowth",
+     "Duct",
+     "Acinus",
+     "Secretory tubule",
+     "Myoepithelial cell",
+     "Endocrine cord or follicle",
+     "Fenestrated capillary",
+     "Basement membrane"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/connective-tissue-proper",
+   "route": "/histology/connective-tissue-proper/",
+   "title": "Connective Tissue Proper: Loose and Dense",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\connective-tissue-proper\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Fibroblast",
+     "Macrophage",
+     "Mast cell",
+     "Plasma cell",
+     "Collagen fibres",
+     "Elastic fibres",
+     "Ground substance",
+     "Capillary"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/adipose-tissue",
+   "route": "/histology/adipose-tissue/",
+   "title": "Adipose Tissue",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\adipose-tissue\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Unilocular adipocyte",
+     "Lipid droplet",
+     "Peripheral rim of cytoplasm",
+     "Displaced nucleus",
+     "Multilocular adipocyte",
+     "Mitochondria",
+     "Capillary",
+     "Reticular fibre network",
+     "Interlobular septum"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/cartilage",
+   "route": "/histology/cartilage/",
+   "title": "Cartilage",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\cartilage\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Chondrocyte",
+     "Lacuna",
+     "Isogenous group",
+     "Chondroblast",
+     "Territorial matrix",
+     "Interterritorial matrix",
+     "Perichondrium"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/bone-tissue",
+   "route": "/histology/bone-tissue/",
+   "title": "Bone Tissue",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\bone-tissue\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Osteon",
+     "Central canal",
+     "Concentric lamella",
+     "Osteocyte in a lacuna",
+     "Canaliculus",
+     "Perforating canal",
+     "Interstitial lamellae",
+     "Periosteum",
+     "Endosteum",
+     "Trabecula"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/blood-and-formed-elements",
+   "route": "/histology/blood-and-formed-elements/",
+   "title": "Blood and Formed Elements",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\blood-and-formed-elements\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Plasma",
+     "Buffy coat",
+     "Erythrocyte",
+     "Neutrophil",
+     "Eosinophil",
+     "Basophil",
+     "Lymphocyte",
+     "Monocyte",
+     "Platelet"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/skeletal-muscle-tissue",
+   "route": "/histology/skeletal-muscle-tissue/",
+   "title": "Skeletal Muscle Tissue",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\skeletal-muscle-tissue\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Epimysium",
+     "Perimysium",
+     "Fascicle",
+     "Endomysium",
+     "Muscle fibre",
+     "Peripheral nuclei",
+     "Sarcolemma",
+     "Myofibril",
+     "A band and I band",
+     "Z line",
+     "Satellite cell"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/cardiac-muscle-tissue",
+   "route": "/histology/cardiac-muscle-tissue/",
+   "title": "Cardiac Muscle Tissue",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\cardiac-muscle-tissue\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Cardiac muscle cell",
+     "Central nucleus",
+     "Intercalated disc",
+     "Desmosome-type junction",
+     "Gap junction",
+     "Branch",
+     "Capillary",
+     "Cross striations",
+     "Mitochondria"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/smooth-muscle-tissue",
+   "route": "/histology/smooth-muscle-tissue/",
+   "title": "Smooth Muscle Tissue",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\smooth-muscle-tissue\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Smooth muscle cell",
+     "Single central nucleus",
+     "Staggered packing",
+     "Contractile filaments",
+     "Dense body",
+     "Gap junction",
+     "Circular layer",
+     "Longitudinal layer",
+     "Nerve plexus"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/nervous-tissue-and-neurons",
+   "route": "/histology/nervous-tissue-and-neurons/",
+   "title": "Nervous Tissue and Neurons",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\nervous-tissue-and-neurons\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Dendrites",
+     "Cell body (perikaryon)",
+     "Nissl substance",
+     "Nucleus with prominent nucleolus",
+     "Axon hillock",
+     "Myelin internode",
+     "Node of Ranvier",
+     "Sheath cell nucleus",
+     "Endoneurium",
+     "Perineurium",
+     "Epineurium"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/neuroglia",
+   "route": "/histology/neuroglia/",
+   "title": "Neuroglia",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\neuroglia\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Astrocyte",
+     "Capillary",
+     "Neuron cell body",
+     "Myelin internode",
+     "Oligodendrocyte",
+     "Microglia",
+     "Ependymal cells",
+     "Schwann cell",
+     "Satellite cells"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/skin-histology",
+   "route": "/histology/skin-histology/",
+   "title": "Skin Histology",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\skin-histology\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Stratum corneum",
+     "Stratum lucidum",
+     "Stratum granulosum",
+     "Stratum spinosum",
+     "Stratum basale",
+     "Papillary dermis",
+     "Reticular dermis",
+     "Hypodermis",
+     "Hair follicle",
+     "Hair bulb",
+     "Sebaceous gland",
+     "Sweat gland coil",
+     "Sweat duct",
+     "Melanocyte",
+     "Merkel cell",
+     "Langerhans cell"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/digestive-tract-histology",
+   "route": "/histology/digestive-tract-histology/",
+   "title": "Digestive Tract Histology",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\digestive-tract-histology\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Lining epithelium",
+     "Lamina propria",
+     "Muscularis mucosae",
+     "Mucosa",
+     "Submucosa",
+     "Submucosal plexus",
+     "Inner circular muscle",
+     "Myenteric plexus",
+     "Outer longitudinal muscle",
+     "Muscularis externa",
+     "Serosa",
+     "Gastric pits and glands",
+     "Intestinal villi and crypts",
+     "Colonic crypts"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/respiratory-tract-histology",
+   "route": "/histology/respiratory-tract-histology/",
+   "title": "Respiratory Tract Histology",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\respiratory-tract-histology\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Pseudostratified ciliated epithelium",
+     "Submucosal glands",
+     "Continuous cartilage",
+     "Cartilage plates",
+     "Smooth muscle",
+     "Bronchiolar epithelium",
+     "Alveolar outpouchings",
+     "Type I cell",
+     "Type II cell",
+     "Alveolar macrophage",
+     "Septal capillary",
+     "Blood-air barrier"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "histology/lymphoid-organ-histology",
+   "route": "/histology/lymphoid-organ-histology/",
+   "title": "Lymphoid Organ Histology",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\histology\\lymphoid-organ-histology\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Capsule",
+     "Subcapsular sinus",
+     "Follicle with germinal centre",
+     "Paracortex",
+     "Medullary cords and sinuses",
+     "Afferent vessels",
+     "Efferent vessel at hilum",
+     "White pulp nodule",
+     "Central arteriole",
+     "Red pulp with sinusoids",
+     "Trabecula",
+     "Thymic cortex",
+     "Thymic medulla",
+     "Thymic corpuscle",
+     "Lobule and septa",
+     "Overlying epithelium",
+     "Dome of diffuse tissue",
+     "Interrupted muscularis mucosae"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/bacterial-cell-overview",
+   "route": "/bacteriology/bacterial-cell-overview/",
+   "title": "Bacterial Cell Overview",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\bacterial-cell-overview\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Capsule",
+     "Pili and fimbriae",
+     "Flagellum",
+     "Cell wall",
+     "Plasma membrane",
+     "Cytoplasm",
+     "Nucleoid",
+     "Ribosomes",
+     "Plasmid",
+     "Inclusion"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/bacterial-morphology-and-arrangements",
+   "route": "/bacteriology/bacterial-morphology-and-arrangements/",
+   "title": "Bacterial Morphology and Arrangements",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\bacterial-morphology-and-arrangements\\diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bact-morphology-3d",
+     "method": "procedural 3D ray-marched render (scripts/render3d.py)",
+     "ai_generated": false
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Coccus",
+     "Diplococci and streptococci",
+     "Staphylococci",
+     "Tetrads and sarcinae",
+     "Bacillus",
+     "Coccobacillus",
+     "Palisades",
+     "Vibrio",
+     "Spirillum",
+     "Spirochete"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/capsule-and-glycocalyx",
+   "route": "/bacteriology/capsule-and-glycocalyx/",
+   "title": "Capsule and Glycocalyx",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\capsule-and-glycocalyx\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Capsule",
+     "Slime layer",
+     "S-layer",
+     "Cell wall",
+     "Plasma membrane",
+     "Negative-stain halo"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/bacterial-cell-wall",
+   "route": "/bacteriology/bacterial-cell-wall/",
+   "title": "Bacterial Cell Wall and Peptidoglycan",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\bacterial-cell-wall\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "N-acetylglucosamine (G)",
+     "N-acetylmuramic acid (M)",
+     "β-1,4 glycosidic bond",
+     "Peptide stem",
+     "Cross-link",
+     "Teichoic acids",
+     "Periplasm",
+     "Outer membrane and LPS"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/bacterial-plasma-membrane",
+   "route": "/bacteriology/bacterial-plasma-membrane/",
+   "title": "Bacterial Plasma Membrane",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\bacterial-plasma-membrane\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Phospholipid bilayer",
+     "Transport protein",
+     "Respiratory chain complex",
+     "ATP synthase",
+     "Protein-export channel",
+     "Peripheral protein"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/gram-positive-cell-envelope",
+   "route": "/bacteriology/gram-positive-cell-envelope/",
+   "title": "Gram-Positive Cell Envelope",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\gram-positive-cell-envelope\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Plasma membrane",
+     "Thick peptidoglycan wall",
+     "Wall teichoic acid",
+     "Lipoteichoic acid",
+     "Surface protein",
+     "Capsule"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/gram-negative-cell-envelope",
+   "route": "/bacteriology/gram-negative-cell-envelope/",
+   "title": "Gram-Negative Cell Envelope",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\gram-negative-cell-envelope\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Lipopolysaccharide (LPS)",
+     "Outer membrane",
+     "Porin",
+     "Lipoprotein link",
+     "Thin peptidoglycan",
+     "Periplasm",
+     "Inner membrane"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/cytoplasm-and-inclusions",
+   "route": "/bacteriology/cytoplasm-and-inclusions/",
+   "title": "Bacterial Cytoplasm and Inclusions",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\cytoplasm-and-inclusions\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Plasma membrane",
+     "Cytosol",
+     "Nucleoid",
+     "Ribosomes",
+     "Carboxysome",
+     "Magnetosome chain",
+     "Polyphosphate granule",
+     "Glycogen granule",
+     "Polyhydroxybutyrate granule",
+     "Sulfur globule",
+     "Gas vesicle"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/nucleoid-and-chromosome",
+   "route": "/bacteriology/nucleoid-and-chromosome/",
+   "title": "Nucleoid and Bacterial Chromosome",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\nucleoid-and-chromosome\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Nucleoid",
+     "Origin of replication",
+     "Terminus region",
+     "Replichore arms",
+     "Replication fork",
+     "Relaxed duplex",
+     "Plectonemic supercoil",
+     "Loop domain",
+     "Bridging protein",
+     "Bending protein"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/plasmids",
+   "route": "/bacteriology/plasmids/",
+   "title": "Plasmids",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\plasmids\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Chromosome",
+     "Low-copy plasmid",
+     "High-copy plasmids",
+     "Origin of replication",
+     "Replication gene",
+     "Partition locus",
+     "Transfer region",
+     "Accessory gene cassette",
+     "Toxin-antitoxin module",
+     "Conjugative pilus",
+     "Donor cell",
+     "Recipient cell"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/ribosomes-and-protein-synthesis",
+   "route": "/bacteriology/ribosomes-and-protein-synthesis/",
+   "title": "Bacterial Ribosomes and Protein Synthesis",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\ribosomes-and-protein-synthesis\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "50S subunit",
+     "30S subunit",
+     "Messenger RNA",
+     "A site",
+     "P site",
+     "E site",
+     "Peptidyl transferase centre",
+     "Exit tunnel",
+     "Nascent polypeptide",
+     "RNA polymerase",
+     "Polysome"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/flagella-and-motility",
+   "route": "/bacteriology/flagella-and-motility/",
+   "title": "Flagella and Bacterial Motility",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\flagella-and-motility\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Filament",
+     "Hook",
+     "Rod",
+     "L ring",
+     "P ring",
+     "MS ring",
+     "C ring",
+     "Stator units",
+     "Monotrichous arrangement",
+     "Lophotrichous arrangement",
+     "Amphitrichous arrangement",
+     "Peritrichous arrangement"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/fimbriae-and-pili",
+   "route": "/bacteriology/fimbriae-and-pili/",
+   "title": "Fimbriae and Pili",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\fimbriae-and-pili\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Fimbriae",
+     "Tip adhesin",
+     "Conjugative pilus",
+     "Flagellum",
+     "Pilin subunits",
+     "Periplasmic chaperone",
+     "Outer membrane usher",
+     "Pilus rod",
+     "Host surface receptor"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/endospores",
+   "route": "/bacteriology/endospores/",
+   "title": "Endospores",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\endospores\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Core",
+     "Inner membrane",
+     "Germ cell wall",
+     "Cortex",
+     "Outer membrane",
+     "Coat",
+     "Exosporium",
+     "Mother cell",
+     "Forespore",
+     "Engulfment membranes"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/bacterial-growth-and-reproduction",
+   "route": "/bacteriology/bacterial-growth-and-reproduction/",
+   "title": "Bacterial Growth and Reproduction",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\bacterial-growth-and-reproduction\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Elongating cell",
+     "Replication origin",
+     "Replication forks",
+     "Terminus region",
+     "Division ring",
+     "Invaginating membrane",
+     "Septal peptidoglycan",
+     "Daughter cells",
+     "Lag phase",
+     "Exponential phase",
+     "Stationary phase",
+     "Death phase"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/bacterial-metabolism",
+   "route": "/bacteriology/bacterial-metabolism/",
+   "title": "Bacterial Metabolism",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\bacterial-metabolism\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Nutrients",
+     "Catabolism",
+     "Waste products",
+     "ATP",
+     "Reducing power",
+     "Precursor metabolites",
+     "Anabolism",
+     "Cell material",
+     "Reduced substrate",
+     "Fermentation",
+     "Respiration",
+     "Polyphosphate granule",
+     "Carbon storage granule"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "bacteriology/transport-and-energy-generation",
+   "route": "/bacteriology/transport-and-energy-generation/",
+   "title": "Membrane Transport and Energy Generation",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\bacteriology\\transport-and-energy-generation\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Lipid bilayer",
+     "Outside",
+     "Cytoplasm",
+     "Simple diffusion",
+     "Channel",
+     "Carrier",
+     "ATP-driven pump",
+     "Proton-driven symport",
+     "Electron transport chain",
+     "Proton gradient",
+     "ATP synthase",
+     "Flagellar motor"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/introduction-to-virus-architecture",
+   "route": "/virology/introduction-to-virus-architecture/",
+   "title": "Introduction to Virus Architecture",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\introduction-to-virus-architecture\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Genome",
+     "Capsid",
+     "Capsomere",
+     "Nucleocapsid",
+     "Matrix protein",
+     "Envelope",
+     "Spikes"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/viral-genomes",
+   "route": "/virology/viral-genomes/",
+   "title": "Viral Genomes: DNA and RNA Viruses",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\viral-genomes\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Double-stranded DNA genome",
+     "Single-stranded DNA genome",
+     "Double-stranded RNA genome",
+     "Positive-sense RNA genome",
+     "Negative-sense RNA genome",
+     "Reverse-transcribing genome",
+     "Segmented genome"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/capsid-and-capsomeres",
+   "route": "/virology/capsid-and-capsomeres/",
+   "title": "Capsid and Capsomeres",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\capsid-and-capsomeres\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Protomer",
+     "Capsomere",
+     "Penton",
+     "Hexon",
+     "Icosahedral capsid",
+     "Helical capsid",
+     "Complex capsid"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/nucleocapsid-and-matrix-proteins",
+   "route": "/virology/nucleocapsid-and-matrix-proteins/",
+   "title": "Nucleocapsid and Matrix Proteins",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\nucleocapsid-and-matrix-proteins\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Genome",
+     "Nucleoprotein",
+     "Nucleocapsid",
+     "Matrix protein layer",
+     "Envelope",
+     "Glycoprotein tail"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/viral-envelope",
+   "route": "/virology/viral-envelope/",
+   "title": "The Viral Envelope",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\viral-envelope\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Envelope",
+     "Phospholipid bilayer",
+     "Viral glycoprotein",
+     "Matrix layer",
+     "Nucleocapsid",
+     "Host membrane"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/spikes-and-glycoproteins",
+   "route": "/virology/spikes-and-glycoproteins/",
+   "title": "Surface Spikes and Viral Glycoproteins",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\spikes-and-glycoproteins\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Spike",
+     "Receptor-binding domain",
+     "Stalk",
+     "Transmembrane anchor",
+     "Cytoplasmic tail",
+     "Glycan",
+     "Fusion peptide"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/helical-symmetry",
+   "route": "/virology/helical-symmetry/",
+   "title": "Helical Symmetry",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\helical-symmetry\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Protein subunit",
+     "Genome strand",
+     "Pitch",
+     "Rise",
+     "Central channel",
+     "Flexible nucleocapsid"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/icosahedral-symmetry",
+   "route": "/virology/icosahedral-symmetry/",
+   "title": "Icosahedral Symmetry",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\icosahedral-symmetry\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Triangular face",
+     "Five-fold axis",
+     "Three-fold axis",
+     "Two-fold axis",
+     "Pentamer",
+     "Hexamer",
+     "Packed genome"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/complex-viral-architecture",
+   "route": "/virology/complex-viral-architecture/",
+   "title": "Complex Viral Architecture",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\complex-viral-architecture\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Icosahedral head",
+     "Portal vertex",
+     "Tail tube",
+     "Baseplate",
+     "Tail fibres",
+     "Surface tubules",
+     "Outer membrane",
+     "Internal membrane",
+     "Core with the genome",
+     "Lateral body",
+     "Envelope with spikes",
+     "Matrix layer",
+     "Helical nucleocapsid"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/bacteriophages",
+   "route": "/virology/bacteriophages/",
+   "title": "Bacteriophages",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\bacteriophages\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Head",
+     "Portal vertex",
+     "Collar",
+     "Tail tube",
+     "Contractile sheath",
+     "Baseplate",
+     "Tail fibres"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/attachment-and-entry",
+   "route": "/virology/attachment-and-entry/",
+   "title": "Viral Attachment and Entry",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\attachment-and-entry\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Attachment factor",
+     "Receptor",
+     "Fusion at the surface",
+     "Endosome",
+     "Capsid pore",
+     "Injected genome"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/replication-cycles",
+   "route": "/virology/replication-cycles/",
+   "title": "Viral Replication Cycles",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\replication-cycles\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Attachment",
+     "Entry",
+     "Uncoating",
+     "Gene expression",
+     "Genome replication",
+     "Assembly",
+     "Release",
+     "Genome delivered",
+     "Lytic cycle",
+     "Lysogeny",
+     "Eclipse",
+     "Latent period",
+     "Rise",
+     "Plateau"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/assembly-and-release",
+   "route": "/virology/assembly-and-release/",
+   "title": "Viral Assembly and Release",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\assembly-and-release\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Subunits",
+     "Scaffold",
+     "Closed shell",
+     "Portal",
+     "Genome",
+     "Glycoproteins",
+     "Nucleocapsid and matrix",
+     "Budding membrane",
+     "Released particle",
+     "Digested wall",
+     "Released particles"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "virology/structural-comparisons",
+   "route": "/virology/structural-comparisons/",
+   "title": "Structural Comparisons Across Virus Families",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\virology\\structural-comparisons\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Naked icosahedral particle",
+     "Enveloped icosahedral particle",
+     "Helical naked particle",
+     "Enveloped pleomorphic particle",
+     "Head-and-tail particle",
+     "Genome",
+     "Envelope",
+     "Symmetry",
+     "Relative size"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/fungal-cell-overview",
+   "route": "/mycology/fungal-cell-overview/",
+   "title": "Fungal Cell Overview",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\fungal-cell-overview\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Cell wall",
+     "Plasma membrane",
+     "Nucleus",
+     "Mitochondrion",
+     "Endoplasmic reticulum and Golgi",
+     "Vacuole",
+     "Ribosomes",
+     "Hypha and septum"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/fungal-cell-wall",
+   "route": "/mycology/fungal-cell-wall/",
+   "title": "Fungal Cell Wall",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\fungal-cell-wall\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Chitin microfibrils",
+     "Beta-1,3-glucan",
+     "Beta-1,6-glucan",
+     "Mannoproteins",
+     "Glucan synthase",
+     "Chitin synthase",
+     "Plasma membrane"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/fungal-membrane-and-ergosterol",
+   "route": "/mycology/fungal-membrane-and-ergosterol/",
+   "title": "Fungal Cell Membrane and Ergosterol",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\fungal-membrane-and-ergosterol\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Outer-leaflet head groups",
+     "Inner-leaflet head groups",
+     "Hydrophobic core",
+     "Ergosterol",
+     "Transporter",
+     "Proton pump",
+     "Efflux pump",
+     "Lanosterol",
+     "14-alpha-demethylase"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/nucleus-and-organelles",
+   "route": "/mycology/nucleus-and-organelles/",
+   "title": "Fungal Nucleus and Organelles",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\nucleus-and-organelles\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Cell wall",
+     "Plasma membrane",
+     "Nucleus",
+     "Nuclear pores",
+     "Nucleolus",
+     "Chromatin",
+     "Mitochondrion",
+     "Vacuole",
+     "Ribosomes",
+     "Microtubules",
+     "Chitosomes"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/hyphae",
+   "route": "/mycology/hyphae/",
+   "title": "Hyphae: Septate and Non-Septate",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\hyphae\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Apical extension zone",
+     "Spitzenkorper",
+     "Secretory vesicles",
+     "Mature wall",
+     "Septum",
+     "Septal pore",
+     "Woronin body",
+     "Nucleus",
+     "Branch",
+     "Vacuolated older region",
+     "Non-septate (coenocytic) hypha"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/mycelium",
+   "route": "/mycology/mycelium/",
+   "title": "Mycelium",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\mycelium\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Origin",
+     "Hyphal network",
+     "Branch point",
+     "Growing margin",
+     "Hyphal cord",
+     "Translocation",
+     "Sclerotium",
+     "Hyphal fusion (anastomosis)"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/yeasts",
+   "route": "/mycology/yeasts/",
+   "title": "Yeasts",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\yeasts\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Mother cell",
+     "Bud",
+     "Bud neck and septum",
+     "Layered cell wall",
+     "Bud scar",
+     "Birth scar",
+     "Nucleus",
+     "Vacuole",
+     "Mitochondria",
+     "Fission",
+     "Pseudohypha"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/molds",
+   "route": "/mycology/molds/",
+   "title": "Molds",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\molds\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Substrate",
+     "Submerged hyphae",
+     "Surface hyphae",
+     "Aerial hyphae",
+     "Conidiophore with conidia",
+     "Advancing margin",
+     "Sporulating centre",
+     "Intermediate zone"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/dimorphic-fungi",
+   "route": "/mycology/dimorphic-fungi/",
+   "title": "Dimorphic Fungi",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\dimorphic-fungi\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Mould form",
+     "Conidiophore with conidia",
+     "Warming arrow",
+     "Cooling arrow",
+     "Tissue form",
+     "Spherule with endospores"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/spores-and-conidia",
+   "route": "/mycology/spores-and-conidia/",
+   "title": "Fungal Spores and Conidia",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\spores-and-conidia\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Phialide",
+     "Blastic conidia",
+     "Arthroconidia",
+     "Sporangiophore and columella",
+     "Sporangium with sporangiospores",
+     "Ascus with ascospores",
+     "Basidium with sterigmata",
+     "Basidiospores",
+     "Suspensors",
+     "Zygospore"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/reproductive-structures",
+   "route": "/mycology/reproductive-structures/",
+   "title": "Fungal Reproductive Structures",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\reproductive-structures\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Sporangiophore",
+     "Sporangium",
+     "Sporangiospores",
+     "Ascus",
+     "Ascospores",
+     "Basidium",
+     "Sterigmata",
+     "Basidiospores",
+     "Zygosporangium",
+     "Suspensor hyphae",
+     "Conidiophore",
+     "Conidiogenous cells",
+     "Conidia"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/fungal-morphology",
+   "route": "/mycology/fungal-morphology/",
+   "title": "Fungal Morphology in Identification",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\fungal-morphology\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Colony obverse",
+     "Colony margin",
+     "Aerial mycelium",
+     "Colony reverse",
+     "Reverse pigment",
+     "Growth rate",
+     "Regularly septate hypha",
+     "Septum",
+     "Sparsely septate hypha",
+     "Pigmented hypha",
+     "One-celled conidium",
+     "Multiseptate conidium",
+     "Conidia in chains"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  },
+  {
+   "id": "mycology/fungal-classification",
+   "route": "/mycology/fungal-classification/",
+   "title": "Fungal Classification",
+   "have": [
+    {
+     "type": "svg_diagram",
+     "file": "content\\sections\\mycology\\fungal-classification\\diagram.svg"
+    }
+   ],
+   "wants_3d_render": {
+    "status": "pending",
+    "must_show": [
+     "Defining features of a fungus",
+     "Groups no longer classed as fungi",
+     "Teleomorph criteria",
+     "Ascus-forming fungi",
+     "Basidium-forming fungi",
+     "Zygosporangium-forming fungi",
+     "Anamorph criteria",
+     "Holomorph",
+     "Practical groupings"
+    ],
+    "caption_must_state": "original render, not a micrograph; not to scale",
+    "style_reference": "img/webp/heart.webp (existing site plates: realistic 3D, glossy, neutral background)",
+    "publish_as": "img/{webp,medium,thumb}/<name>.webp at 1200/1024/480 px wide",
+    "wire_up": "add a \"renders\" entry to the chapter front matter; build_sections.py emits the figure"
+   }
+  }
+ ]
+}

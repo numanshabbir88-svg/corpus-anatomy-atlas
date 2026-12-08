@@ -1,0 +1,80 @@
+{
+ "id": "bacteriology",
+ "slug": "bacteriology",
+ "label": "Bacteriology",
+ "order": 2,
+ "title": "Bacteriology: Bacterial Cell Structure Library",
+ "h1": "Bacteriology: Structure and Biology of the Bacterial Cell",
+ "description": "Bacteriology study library explaining bacterial cell structure, shapes, capsules, cell walls, membranes, appendages, endospores, growth and metabolism.",
+ "intro": "Bacteria are single-celled prokaryotes. This section explains each part of the bacterial cell, which parts every bacterium has and which occur only in particular groups.",
+ "chapters": [
+  {
+   "slug": "bacterial-cell-overview",
+   "title": "Bacterial Cell Overview"
+  },
+  {
+   "slug": "bacterial-morphology-and-arrangements",
+   "title": "Bacterial Morphology and Arrangements"
+  },
+  {
+   "slug": "capsule-and-glycocalyx",
+   "title": "Capsule and Glycocalyx"
+  },
+  {
+   "slug": "bacterial-cell-wall",
+   "title": "Bacterial Cell Wall and Peptidoglycan"
+  },
+  {
+   "slug": "bacterial-plasma-membrane",
+   "title": "Bacterial Plasma Membrane"
+  },
+  {
+   "slug": "gram-positive-cell-envelope",
+   "title": "Gram-Positive Cell Envelope"
+  },
+  {
+   "slug": "gram-negative-cell-envelope",
+   "title": "Gram-Negative Cell Envelope"
+  },
+  {
+   "slug": "cytoplasm-and-inclusions",
+   "title": "Bacterial Cytoplasm and Inclusions"
+  },
+  {
+   "slug": "nucleoid-and-chromosome",
+   "title": "Nucleoid and Bacterial Chromosome"
+  },
+  {
+   "slug": "plasmids",
+   "title": "Plasmids"
+  },
+  {
+   "slug": "ribosomes-and-protein-synthesis",
+   "title": "Bacterial Ribosomes and Protein Synthesis"
+  },
+  {
+   "slug": "flagella-and-motility",
+   "title": "Flagella and Bacterial Motility"
+  },
+  {
+   "slug": "fimbriae-and-pili",
+   "title": "Fimbriae and Pili"
+  },
+  {
+   "slug": "endospores",
+   "title": "Endospores"
+  },
+  {
+   "slug": "bacterial-growth-and-reproduction",
+   "title": "Bacterial Growth and Reproduction"
+  },
+  {
+   "slug": "bacterial-metabolism",
+   "title": "Bacterial Metabolism"
+  },
+  {
+   "slug": "transport-and-energy-generation",
+   "title": "Membrane Transport and Energy Generation"
+  }
+ ]
+}

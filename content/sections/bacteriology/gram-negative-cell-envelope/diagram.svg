@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="gn-t gn-d" font-family="Arial, Helvetica, sans-serif">
+<title id="gn-t">Gram-negative cell envelope in cross-section</title>
+<desc id="gn-d">Schematic, not to scale. From the outside inward: lipopolysaccharide molecules with O-antigen chains, core and lipid A in the outer leaflet of the outer membrane; phospholipids in its inner leaflet; a porin channel crossing the outer membrane; a lipoprotein linking the outer membrane to the thin peptidoglycan layer; the periplasm; and the inner (plasma) membrane above the cytoplasm.</desc>
+<rect width="900" height="520" fill="#fbfaf6"/>
+<!-- LPS O-antigen chains -->
+<g stroke="#a88a52" stroke-width="2.5" fill="none"><path d="M70 122 L70 60M120 122 L122 70M170 122 L168 56M220 122 L222 74M330 122 L330 62M380 122 L382 70M430 122 L428 58M480 122 L482 72M530 122 L528 64M580 122 L582 70"/></g>
+<!-- outer membrane -->
+<rect x="40" y="122" width="580" height="40" fill="#f6dcd7" stroke="#c0574c" stroke-width="2"/>
+<line x1="40" y1="142" x2="620" y2="142" stroke="#c0574c" stroke-width="1" stroke-dasharray="3 3"/>
+<g fill="#e5cf9c" stroke="#a88a52" stroke-width="1"><rect x="62" y="122" width="16" height="20"/><rect x="112" y="122" width="16" height="20"/><rect x="160" y="122" width="16" height="20"/><rect x="214" y="122" width="16" height="20"/><rect x="322" y="122" width="16" height="20"/><rect x="372" y="122" width="16" height="20"/><rect x="420" y="122" width="16" height="20"/><rect x="474" y="122" width="16" height="20"/><rect x="520" y="122" width="16" height="20"/><rect x="574" y="122" width="16" height="20"/></g>
+<!-- porin -->
+<rect x="262" y="116" width="44" height="52" rx="10" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/><rect x="278" y="116" width="12" height="52" fill="#fbfaf6"/>
+<!-- periplasm -->
+<rect x="40" y="162" width="580" height="160" fill="#f3f6f3"/>
+<!-- peptidoglycan thin -->
+<rect x="40" y="216" width="580" height="14" fill="#d9ebe4" stroke="#125e58" stroke-width="2"/>
+<!-- lipoprotein linking OM to PG -->
+<path d="M520 162 L520 216" stroke="#6b4f8a" stroke-width="3"/><circle cx="520" cy="158" r="5" fill="#6b4f8a"/>
+<!-- periplasmic proteins -->
+<g fill="#fde9c8" stroke="#a5782f" stroke-width="1.5"><ellipse cx="140" cy="270" rx="16" ry="10"/><ellipse cx="420" cy="190" rx="14" ry="9"/><ellipse cx="330" cy="280" rx="15" ry="9"/></g>
+<!-- inner membrane -->
+<rect x="40" y="322" width="580" height="40" fill="#f6dcd7" stroke="#c0574c" stroke-width="2"/>
+<line x1="40" y1="342" x2="620" y2="342" stroke="#c0574c" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="160" y="316" width="40" height="52" rx="10" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2"/>
+<rect x="40" y="362" width="580" height="80" fill="#eef6f2"/>
+<!-- labels -->
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M670 66 L586 66"/><path d="M670 112 L594 130"/><path d="M670 142 L622 142"/><path d="M150 196 L262 160"/><path d="M670 232 L622 224"/><path d="M670 270 L526 190"/><path d="M670 300 L622 290"/><path d="M670 342 L622 342"/><path d="M670 400 L622 400"/></g>
+<g font-size="14" fill="#172b29">
+<text x="676" y="62" fill="#8a6a2f">O-antigen chains</text><text x="676" y="78" font-size="11" fill="#5b6b68">(variable between strains)</text>
+<text x="676" y="110" fill="#8a6a2f">Core + lipid A</text><text x="676" y="126" font-size="11" fill="#5b6b68">(LPS anchor; lipid A = endotoxin)</text>
+<text x="676" y="146">Outer membrane</text>
+<text x="146" y="212" fill="#2f4f8f" text-anchor="end">Porin channel</text>
+<text x="676" y="236">Thin peptidoglycan</text>
+<text x="676" y="268" fill="#6b4f8a">Lipoprotein link</text>
+<text x="676" y="298">Periplasm</text><text x="676" y="314" font-size="11" fill="#5b6b68">(with periplasmic proteins)</text>
+<text x="676" y="346">Inner (plasma) membrane</text>
+<text x="676" y="404" fill="#5b6b68">Cytoplasm</text>
+</g>
+<text x="40" y="490" font-size="12" fill="#5b6b68">Schematic, not to scale. The outer membrane is asymmetric: LPS outside, phospholipid inside.</text>
+</svg>

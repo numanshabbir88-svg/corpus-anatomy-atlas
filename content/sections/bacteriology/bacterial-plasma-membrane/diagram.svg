@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img" aria-labelledby="pm-t pm-d" font-family="Arial, Helvetica, sans-serif">
+<title id="pm-t">Bacterial plasma membrane</title>
+<desc id="pm-d">Schematic, not to scale. A section of phospholipid bilayer with polar heads facing the outside and the cytoplasm and fatty acid tails in the core. Embedded proteins from left to right: a transport protein moving a nutrient into the cell, a respiratory chain complex pumping protons outward, an ATP synthase letting protons flow back in while making ATP from ADP and phosphate, and a protein-export channel. A peripheral protein sits on the inner surface.</desc>
+<rect width="900" height="500" fill="#fbfaf6"/>
+<rect x="0" y="60" width="900" height="110" fill="#eef3ec"/>
+<rect x="0" y="300" width="900" height="120" fill="#eef6f2"/>
+<text x="20" y="90" font-size="13" fill="#5b6b68">OUTSIDE (wall / periplasm side)</text>
+<text x="20" y="410" font-size="13" fill="#5b6b68">CYTOPLASM</text>
+<!-- bilayer -->
+<g id="lipids">
+<g fill="#f6dcd7" stroke="#c0574c" stroke-width="1.2">
+<circle cx="30" cy="190" r="9"/><circle cx="52" cy="190" r="9"/><circle cx="74" cy="190" r="9"/><circle cx="96" cy="190" r="9"/><circle cx="118" cy="190" r="9"/>
+<circle cx="250" cy="190" r="9"/><circle cx="272" cy="190" r="9"/><circle cx="294" cy="190" r="9"/>
+<circle cx="440" cy="190" r="9"/><circle cx="462" cy="190" r="9"/>
+<circle cx="610" cy="190" r="9"/><circle cx="632" cy="190" r="9"/><circle cx="654" cy="190" r="9"/>
+<circle cx="770" cy="190" r="9"/><circle cx="792" cy="190" r="9"/><circle cx="814" cy="190" r="9"/><circle cx="836" cy="190" r="9"/><circle cx="858" cy="190" r="9"/><circle cx="880" cy="190" r="9"/>
+<circle cx="30" cy="280" r="9"/><circle cx="52" cy="280" r="9"/><circle cx="74" cy="280" r="9"/><circle cx="96" cy="280" r="9"/><circle cx="118" cy="280" r="9"/>
+<circle cx="250" cy="280" r="9"/><circle cx="272" cy="280" r="9"/><circle cx="294" cy="280" r="9"/>
+<circle cx="440" cy="280" r="9"/><circle cx="462" cy="280" r="9"/>
+<circle cx="610" cy="280" r="9"/><circle cx="632" cy="280" r="9"/><circle cx="654" cy="280" r="9"/>
+<circle cx="770" cy="280" r="9"/><circle cx="792" cy="280" r="9"/><circle cx="814" cy="280" r="9"/><circle cx="836" cy="280" r="9"/><circle cx="858" cy="280" r="9"/><circle cx="880" cy="280" r="9"/>
+</g>
+<g stroke="#a88a52" stroke-width="1.6">
+<path d="M27 199v34M33 199v34M49 199v34M55 199v34M71 199v34M77 199v34M93 199v34M99 199v34M115 199v34M121 199v34M247 199v34M253 199v34M269 199v34M275 199v34M291 199v34M297 199v34M437 199v34M443 199v34M459 199v34M465 199v34M607 199v34M613 199v34M629 199v34M635 199v34M651 199v34M657 199v34M767 199v34M773 199v34M789 199v34M795 199v34M811 199v34M817 199v34M833 199v34M839 199v34M855 199v34M861 199v34M877 199v34M883 199v34"/>
+<path d="M27 237v34M33 237v34M49 237v34M55 237v34M71 237v34M77 237v34M93 237v34M99 237v34M115 237v34M121 237v34M247 237v34M253 237v34M269 237v34M275 237v34M291 237v34M297 237v34M437 237v34M443 237v34M459 237v34M465 237v34M607 237v34M613 237v34M629 237v34M635 237v34M651 237v34M657 237v34M767 237v34M773 237v34M789 237v34M795 237v34M811 237v34M817 237v34M833 237v34M839 237v34M855 237v34M861 237v34M877 237v34M883 237v34"/>
+</g>
+</g>
+<!-- transporter -->
+<rect x="140" y="170" width="90" height="130" rx="22" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/>
+<rect x="178" y="170" width="14" height="130" fill="#fbfaf6" opacity=".7"/>
+<circle cx="185" cy="140" r="8" fill="#3a8c5c"/><path d="M185 152 V320" stroke="#3a8c5c" stroke-width="2" marker-end="url(#ar)"/>
+<!-- respiratory complex -->
+<rect x="315" y="160" width="105" height="150" rx="16" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2"/>
+<path d="M368 330 V120" stroke="#b5562f" stroke-width="2.5" marker-end="url(#ar2)"/>
+<text x="378" y="128" font-size="14" font-weight="bold" fill="#b5562f">H⁺</text>
+<text x="345" y="345" font-size="12" fill="#6b4f8a">e⁻ from NADH</text>
+<!-- ATP synthase -->
+<rect x="490" y="165" width="80" height="140" rx="14" fill="#f2e3c4" stroke="#8a6a2f" stroke-width="2"/>
+<rect x="522" y="305" width="16" height="30" fill="#f2e3c4" stroke="#8a6a2f" stroke-width="2"/>
+<ellipse cx="530" cy="355" rx="38" ry="24" fill="#f2e3c4" stroke="#8a6a2f" stroke-width="2"/>
+<path d="M512 120 V300" stroke="#b5562f" stroke-width="2.5" marker-end="url(#ar2)"/>
+<text x="490" y="116" font-size="14" font-weight="bold" fill="#b5562f">H⁺</text>
+<text x="575" y="372" font-size="12" fill="#8a6a2f">ADP + Pᵢ → ATP</text>
+<!-- export channel -->
+<rect x="680" y="168" width="70" height="134" rx="12" fill="#d9ebe4" stroke="#125e58" stroke-width="2"/>
+<rect x="707" y="168" width="16" height="134" fill="#fbfaf6" opacity=".7"/>
+<path d="M715 330 C705 300 725 250 712 150" fill="none" stroke="#125e58" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#ar3)"/>
+<!-- peripheral protein -->
+<ellipse cx="270" cy="306" rx="34" ry="14" fill="#fde9c8" stroke="#a5782f" stroke-width="2"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3a8c5c"/></marker>
+<marker id="ar2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#b5562f"/></marker>
+<marker id="ar3" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#125e58"/></marker>
+</defs>
+<!-- labels -->
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M60 140 L52 181"/><path d="M60 140 L49 214"/><path d="M205 40 L215 168"/><path d="M400 40 L405 158"/><path d="M548 40 L548 163"/><path d="M800 120 L752 200"/><path d="M200 450 L262 320"/></g>
+<g font-size="13" fill="#172b29">
+<text x="10" y="120">Polar head</text><text x="10" y="135" font-size="11" fill="#5b6b68">(and fatty acid tails)</text>
+<text x="140" y="34">Transport protein</text>
+<text x="310" y="34">Respiratory chain</text>
+<text x="505" y="34">ATP synthase</text>
+<text x="760" y="114">Protein-export</text><text x="760" y="128">channel</text>
+<text x="120" y="466">Peripheral protein</text>
+</g>
+<text x="20" y="492" font-size="12" fill="#5b6b68">Schematic, not to scale. Most bacterial membranes lack sterols.</text>
+</svg>

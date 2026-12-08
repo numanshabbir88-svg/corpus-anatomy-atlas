@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="fc-t fc-d" font-family="Arial, Helvetica, sans-serif">
+<title id="fc-t">How fungi are defined and grouped</title>
+<desc id="fc-d">Original schematic chart, not a micrograph and not to scale, arranged as boxes joined by arrows. A box at the top left is labelled defining features of a fungus and lists a eukaryotic cell, a chitin-containing wall and a membrane carrying ergosterol. A box at the top right is labelled groups no longer classed as fungi and names the myxomycetes, oomycetes and hyphochytrids, noting that they use the DAP lysine pathway. An arrow leads down from the defining-features box and divides into two columns. The left column is headed teleomorph criteria, meaning sexual features, with a note that this system reflects phylogenetic relationships. Beneath it sit three small boxes labelled ascus-forming fungi, basidium-forming fungi and zygosporangium-forming fungi. The right column is headed anamorph criteria, meaning asexual features, with a note that this system does not reflect phylogenetic relationships. Beneath it a list gives four criteria: manner of conidial production, arrangement, colour and septation. A wide box below both columns is labelled holomorph and states that it is the whole fungus, the teleomorph together with its anamorphs, with arrows rising to it from each column. A final wide box at the foot is labelled practical groupings used in medical mycology and names yeasts, moulds, dimorphic fungi and dematiaceous fungi. A note records that the two upper systems can place the same fungus differently.</desc>
+<rect width="900" height="540" fill="#fbfaf6"/>
+<text x="40" y="30" font-size="15" font-weight="bold" fill="#172b29">How fungi are defined, and the two systems used to group them</text>
+<rect x="40" y="48" width="390" height="74" rx="10" fill="#dcefe4" stroke="#1f5a4e" stroke-width="2.5"/>
+<text x="56" y="70" font-size="12.5" font-weight="bold" fill="#1f5a4e">Defining features of a fungus</text>
+<text x="56" y="88" font-size="10.5" fill="#5b6b68">eukaryotic cell with a nucleus and organelles;</text>
+<text x="56" y="103" font-size="10.5" fill="#5b6b68">chitin-containing wall; membrane carrying ergosterol;</text>
+<text x="56" y="116" font-size="10.5" fill="#5b6b68">feeds by absorption</text>
+<rect x="470" y="48" width="390" height="74" rx="10" fill="#f3eeea" stroke="#8a6a2f" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="486" y="70" font-size="12.5" font-weight="bold" fill="#8a6a2f">Groups no longer classed as fungi</text>
+<text x="486" y="88" font-size="10.5" fill="#5b6b68">myxomycetes, oomycetes, hyphochytrids</text>
+<text x="486" y="105" font-size="10.5" fill="#5b6b68">removed because they use the DAP lysine pathway</text>
+<g stroke="#4c5a57" stroke-width="2.2" fill="none">
+<path d="M235 122 L235 142"/>
+<path d="M150 142 L660 142"/>
+<path d="M150 142 L150 170"/><path d="M144 162 L150 172 L156 162"/>
+<path d="M660 142 L660 170"/><path d="M654 162 L660 172 L666 162"/>
+</g>
+<rect x="40" y="174" width="390" height="62" rx="10" fill="#dfe8f6" stroke="#2f4f8f" stroke-width="2.5"/>
+<text x="56" y="196" font-size="12.5" font-weight="bold" fill="#2f4f8f">Teleomorph criteria (sexual features)</text>
+<text x="56" y="214" font-size="10.5" fill="#5b6b68">reflects phylogenetic relationships;</text>
+<text x="56" y="228" font-size="10.5" fill="#5b6b68">often not observable in a single isolate</text>
+<g fill="#eef4f8" stroke="#2f4f8f" stroke-width="2">
+<rect x="40" y="250" width="124" height="46" rx="8"/>
+<rect x="173" y="250" width="124" height="46" rx="8"/>
+<rect x="306" y="250" width="124" height="46" rx="8"/>
+</g>
+<g font-size="10.5" fill="#2f4f8f" text-anchor="middle">
+<text x="102" y="270">ascus-forming</text><text x="102" y="285">fungi</text>
+<text x="235" y="270">basidium-forming</text><text x="235" y="285">fungi</text>
+<text x="368" y="270">zygosporangium-</text><text x="368" y="285">forming fungi</text>
+</g>
+<rect x="470" y="174" width="390" height="62" rx="10" fill="#f6dcd7" stroke="#c0574c" stroke-width="2.5"/>
+<text x="486" y="196" font-size="12.5" font-weight="bold" fill="#c0574c">Anamorph criteria (asexual features)</text>
+<text x="486" y="214" font-size="10.5" fill="#5b6b68">does not reflect phylogenetic relationships;</text>
+<text x="486" y="228" font-size="10.5" fill="#5b6b68">usually the only form available in culture</text>
+<rect x="470" y="250" width="390" height="46" rx="8" fill="#fdf6f4" stroke="#c0574c" stroke-width="2"/>
+<text x="486" y="270" font-size="10.5" fill="#c0574c">manner of conidial production  &#183;  arrangement</text>
+<text x="486" y="286" font-size="10.5" fill="#c0574c">colour  &#183;  septation</text>
+<g stroke="#4c5a57" stroke-width="2.2" fill="none">
+<path d="M235 296 L235 322"/><path d="M229 314 L235 324 L241 314"/>
+<path d="M660 296 L660 322"/><path d="M654 314 L660 324 L666 314"/>
+</g>
+<rect x="40" y="326" width="820" height="62" rx="10" fill="#f1e7f4" stroke="#6b3f7a" stroke-width="2.5"/>
+<text x="56" y="350" font-size="12.5" font-weight="bold" fill="#6b3f7a">Holomorph: the whole fungus</text>
+<text x="56" y="368" font-size="10.5" fill="#5b6b68">the teleomorph together with its anamorphs; one organism, which may carry more than one name</text>
+<text x="56" y="382" font-size="10.5" fill="#5b6b68">because its sexual and asexual forms were described separately</text>
+<rect x="40" y="404" width="820" height="62" rx="10" fill="#efe6d2" stroke="#8a6a2f" stroke-width="2.5"/>
+<text x="56" y="428" font-size="12.5" font-weight="bold" fill="#8a6a2f">Practical groupings used in medical mycology</text>
+<text x="56" y="446" font-size="10.5" fill="#5b6b68">yeasts  &#183;  moulds  &#183;  dimorphic fungi  &#183;  dematiaceous (melanin-containing) fungi</text>
+<text x="56" y="460" font-size="10.5" fill="#5b6b68">chosen for usefulness at the bench, not to reflect descent</text>
+<text x="40" y="496" font-size="11" fill="#5b6b68">The two upper systems can place the same fungus differently, which is why one organism may be known by two names.</text>
+<text x="40" y="520" font-size="11" fill="#5b6b68">Schematic chart, not a micrograph and not to scale. Classification is revised as relationships between groups become clearer.</text>
+</svg>

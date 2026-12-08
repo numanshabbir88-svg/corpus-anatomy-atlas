@@ -1,0 +1,64 @@
+{
+ "id": "mycology",
+ "slug": "mycology",
+ "label": "Mycology",
+ "order": 4,
+ "title": "Mycology: Fungal Cell and Morphology Library",
+ "h1": "Mycology: Structure, Growth and Reproduction of Fungi",
+ "description": "Mycology study library on the fungal cell wall, ergosterol membranes, hyphae, mycelium, yeasts, molds, dimorphic fungi, spores, conidia and classification.",
+ "intro": "Fungi are eukaryotic organisms with chitin-containing cell walls. This section explains fungal cell organization, growth forms, reproduction and classification.",
+ "chapters": [
+  {
+   "slug": "fungal-cell-overview",
+   "title": "Fungal Cell Overview"
+  },
+  {
+   "slug": "fungal-cell-wall",
+   "title": "Fungal Cell Wall"
+  },
+  {
+   "slug": "fungal-membrane-and-ergosterol",
+   "title": "Fungal Cell Membrane and Ergosterol"
+  },
+  {
+   "slug": "nucleus-and-organelles",
+   "title": "Fungal Nucleus and Organelles"
+  },
+  {
+   "slug": "hyphae",
+   "title": "Hyphae: Septate and Non-Septate"
+  },
+  {
+   "slug": "mycelium",
+   "title": "Mycelium"
+  },
+  {
+   "slug": "yeasts",
+   "title": "Yeasts"
+  },
+  {
+   "slug": "molds",
+   "title": "Molds"
+  },
+  {
+   "slug": "dimorphic-fungi",
+   "title": "Dimorphic Fungi"
+  },
+  {
+   "slug": "spores-and-conidia",
+   "title": "Fungal Spores and Conidia"
+  },
+  {
+   "slug": "reproductive-structures",
+   "title": "Fungal Reproductive Structures"
+  },
+  {
+   "slug": "fungal-morphology",
+   "title": "Fungal Morphology in Identification"
+  },
+  {
+   "slug": "fungal-classification",
+   "title": "Fungal Classification"
+  }
+ ]
+}

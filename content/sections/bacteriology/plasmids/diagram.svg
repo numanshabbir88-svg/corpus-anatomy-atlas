@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="pls-t pls-d" font-family="Arial, Helvetica, sans-serif">
+<title id="pls-t">Plasmids in the bacterial cell, a plasmid map, and conjugative transfer</title>
+<desc id="pls-d">Schematic, not to scale. Panel A, upper left: a rod-shaped cell containing a large shaded chromosome, one large low-copy plasmid drawn as a single circle, and several small high-copy plasmids drawn as many small circles. Panel B, right: a generic plasmid drawn as a ring divided into labelled coloured arcs for the origin of replication, the replication gene, the partition locus, the transfer region, an accessory gene cassette such as antibiotic resistance, and a toxin-antitoxin module. Panel C, lower left: a donor cell and a recipient cell joined by a conjugative pilus, with an arrow showing a copy of the plasmid passing from donor to recipient while the donor keeps its own copy.</desc>
+<rect width="900" height="520" fill="#fbfaf6"/>
+<text x="24" y="30" font-size="14.5" font-weight="bold" fill="#172b29">A  Plasmids share the cytoplasm with the chromosome</text>
+<text x="500" y="30" font-size="14.5" font-weight="bold" fill="#172b29">B  Regions of a plasmid</text>
+
+<!-- Panel A -->
+<rect x="40" y="56" width="400" height="130" rx="65" fill="#eef6f2" stroke="#c0574c" stroke-width="4"/>
+<path d="M86 126 C86 92 120 76 156 84 C192 92 206 80 240 92 C274 104 272 136 252 152 C232 168 194 164 152 160 C110 156 86 148 86 126 Z" fill="#dcd2ea" stroke="#6b4f8a" stroke-width="2"/>
+<circle cx="318" cy="98" r="22" fill="none" stroke="#2f4f8f" stroke-width="4"/>
+<g fill="none" stroke="#125e58" stroke-width="3">
+<circle cx="316" cy="152" r="9"/><circle cx="344" cy="140" r="9"/><circle cx="366" cy="160" r="9"/><circle cx="390" cy="134" r="9"/><circle cx="394" cy="166" r="9"/><circle cx="356" cy="112" r="9"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M150 214 L164 164"/><path d="M300 212 L314 164"/><path d="M276 46 L300 86"/></g>
+<g font-size="12" fill="#172b29">
+<text x="106" y="228">Chromosome</text>
+<text x="246" y="228">High-copy plasmids</text>
+<text x="246" y="243" font-size="10.5" fill="#5b6b68">(many small copies)</text>
+<text x="196" y="42">Low-copy plasmid</text>
+</g>
+
+<!-- Panel B: plasmid ring with arcs -->
+<circle cx="600" cy="236" r="92" fill="none" stroke="#d8ded9" stroke-width="18"/>
+<g fill="none" stroke-width="18" stroke-linecap="butt">
+<path d="M600 144 A92 92 0 0 1 665 171" stroke="#c0574c"/>
+<path d="M665 171 A92 92 0 0 1 692 236" stroke="#8a6a2f"/>
+<path d="M692 236 A92 92 0 0 1 647 315" stroke="#2f4f8f"/>
+<path d="M647 315 A92 92 0 0 1 553 315" stroke="#125e58"/>
+<path d="M553 315 A92 92 0 0 1 508 236" stroke="#6b4f8a"/>
+<path d="M508 236 A92 92 0 0 1 600 144" stroke="#a88a52"/>
+</g>
+<text x="600" y="232" font-size="12.5" text-anchor="middle" fill="#172b29">plasmid</text>
+<text x="600" y="250" font-size="10.5" text-anchor="middle" fill="#5b6b68">(circular dsDNA)</text>
+
+<!-- Panel B labels -->
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M700 142 L668 164"/>
+<path d="M716 206 L694 222"/>
+<path d="M714 300 L664 300"/>
+<path d="M600 348 L600 330"/>
+<path d="M486 300 L534 300"/>
+<path d="M490 150 L528 180"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="704" y="138">Origin of replication</text>
+<text x="704" y="154" font-size="10.5" fill="#5b6b68">(where copying starts)</text>
+<text x="720" y="204">Replication gene</text>
+<text x="718" y="298">Transfer region</text>
+<text x="718" y="314" font-size="10.5" fill="#5b6b68">(builds the pilus)</text>
+<text x="600" y="364" text-anchor="middle">Accessory gene cassette</text>
+<text x="600" y="379" font-size="10.5" fill="#5b6b68" text-anchor="middle">e.g. antibiotic resistance</text>
+<text x="482" y="298" text-anchor="end">Partition locus</text>
+<text x="486" y="146" text-anchor="end">Toxin-antitoxin</text>
+<text x="486" y="161" font-size="10.5" fill="#5b6b68" text-anchor="end">module</text>
+</g>
+
+<!-- Panel C: conjugation -->
+<text x="24" y="296" font-size="14.5" font-weight="bold" fill="#172b29">C  Conjugative transfer</text>
+<rect x="40" y="326" width="150" height="76" rx="38" fill="#eef6f2" stroke="#c0574c" stroke-width="3.5"/>
+<rect x="286" y="326" width="150" height="76" rx="38" fill="#f3f6f3" stroke="#c0574c" stroke-width="3.5"/>
+<circle cx="112" cy="364" r="16" fill="none" stroke="#2f4f8f" stroke-width="3.5"/>
+<circle cx="358" cy="364" r="16" fill="none" stroke="#2f4f8f" stroke-width="3.5" stroke-dasharray="5 4"/>
+<line x1="190" y1="364" x2="286" y2="364" stroke="#8a6a2f" stroke-width="5"/>
+<polygon points="286,364 272,357 272,371" fill="#8a6a2f"/>
+<g font-size="12" fill="#172b29">
+<text x="115" y="420" text-anchor="middle">Donor cell</text>
+<text x="361" y="420" text-anchor="middle">Recipient cell</text>
+<text x="238" y="348" text-anchor="middle" fill="#8a6a2f">Conjugative pilus</text>
+</g>
+<text x="24" y="452" font-size="11.5" fill="#5b6b68">One strand crosses; both cells then make the complement, so the donor keeps its copy.</text>
+<text x="24" y="492" font-size="12" fill="#5b6b68">Schematic, not to scale. Plasmids are optional: many bacteria carry none, and not all plasmids can transfer themselves.</text>
+</svg>
