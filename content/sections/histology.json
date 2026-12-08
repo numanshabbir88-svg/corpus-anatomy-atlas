@@ -1,0 +1,84 @@
+{
+ "id": "histology",
+ "slug": "histology",
+ "label": "Microanatomy & Histology",
+ "order": 1,
+ "title": "Microanatomy & Histology Study Library",
+ "h1": "Microanatomy and Histology: How Tissues Are Built",
+ "description": "Microscopic anatomy library covering the four basic tissues, histological methods, glands, cartilage, bone, blood, muscle, nervous tissue and organ histology.",
+ "intro": "Histology is the study of tissues under the microscope. This section explains how cells are organized into the four basic tissues and how those tissues are assembled into organs.",
+ "chapters": [
+  {
+   "slug": "introduction-to-microanatomy",
+   "title": "Introduction to Microanatomy and Tissue Organization"
+  },
+  {
+   "slug": "histological-methods",
+   "title": "Histological Methods and Staining"
+  },
+  {
+   "slug": "epithelial-tissue",
+   "title": "Epithelial Tissue"
+  },
+  {
+   "slug": "glands-and-glandular-epithelium",
+   "title": "Glands and Glandular Epithelium"
+  },
+  {
+   "slug": "connective-tissue-proper",
+   "title": "Connective Tissue Proper: Loose and Dense"
+  },
+  {
+   "slug": "adipose-tissue",
+   "title": "Adipose Tissue"
+  },
+  {
+   "slug": "cartilage",
+   "title": "Cartilage"
+  },
+  {
+   "slug": "bone-tissue",
+   "title": "Bone Tissue"
+  },
+  {
+   "slug": "blood-and-formed-elements",
+   "title": "Blood and Formed Elements"
+  },
+  {
+   "slug": "skeletal-muscle-tissue",
+   "title": "Skeletal Muscle Tissue"
+  },
+  {
+   "slug": "cardiac-muscle-tissue",
+   "title": "Cardiac Muscle Tissue"
+  },
+  {
+   "slug": "smooth-muscle-tissue",
+   "title": "Smooth Muscle Tissue"
+  },
+  {
+   "slug": "nervous-tissue-and-neurons",
+   "title": "Nervous Tissue and Neurons"
+  },
+  {
+   "slug": "neuroglia",
+   "title": "Neuroglia"
+  },
+  {
+   "slug": "skin-histology",
+   "title": "Skin Histology"
+  },
+  {
+   "slug": "digestive-tract-histology",
+   "title": "Digestive Tract Histology"
+  },
+  {
+   "slug": "respiratory-tract-histology",
+   "title": "Respiratory Tract Histology"
+  },
+  {
+   "slug": "lymphoid-organ-histology",
+   "title": "Lymphoid Organ Histology"
+  }
+ ]
+}

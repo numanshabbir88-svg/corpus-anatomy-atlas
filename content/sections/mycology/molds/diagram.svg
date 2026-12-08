@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="mo-t mo-d" font-family="Arial, Helvetica, sans-serif">
+<title id="mo-t">A mould colony in cross-section and in plan view</title>
+<desc id="mo-d">Schematic, not to scale. Upper drawing: a block of substrate seen in section, labelled SUBSTRATE, with submerged hyphae branching down into it, a layer of surface vegetative hyphae running along the top, aerial hyphae rising into the air above, and three conidiophores standing clear of the surface, each ending in a head of small round conidia. At the right-hand edge the advancing colony margin is drawn as unbranched hyphal tips extending into fresh substrate. Lower drawing: the same colony seen from above as concentric zones, with a dark heavily sporulating centre, a paler intermediate zone and a pale outer rim marked as the advancing margin, the only zone that increases the colony radius.</desc>
+<rect width="900" height="560" fill="#fbfaf6"/>
+<text x="40" y="30" font-size="15" font-weight="bold" fill="#172b29">Mould colony: section and plan</text>
+<!-- air -->
+<rect x="50" y="48" width="560" height="182" fill="#f4f8f9"/>
+<!-- substrate -->
+<rect x="50" y="230" width="560" height="112" fill="#e3d6bd" stroke="#8a6a2f" stroke-width="2"/>
+<text x="62" y="330" font-size="12" letter-spacing="1" fill="#6b4a16">SUBSTRATE</text>
+<!-- submerged hyphae -->
+<g stroke="#2f6b5e" stroke-width="2" fill="none">
+<path d="M120 230 q-10 40 -30 56 M120 230 q14 44 40 62 M120 286 q-30 10 -46 28"/>
+<path d="M250 230 q-6 42 -28 60 M250 230 q18 40 44 56 M278 290 q22 14 30 34"/>
+<path d="M390 230 q-12 38 -34 54 M390 230 q10 46 36 64 M356 284 q-26 14 -34 36"/>
+<path d="M500 230 q-8 40 -26 58 M500 230 q16 42 40 60"/></g>
+<!-- surface hyphae -->
+<g stroke="#1f5a4e" stroke-width="3" fill="none">
+<path d="M56 226 q60 -10 120 0 t120 0 t120 0 t120 0"/>
+<path d="M56 218 q70 10 140 0 t140 0 t140 0"/></g>
+<!-- aerial hyphae -->
+<g stroke="#4f9e86" stroke-width="2" fill="none">
+<path d="M110 224 q20 -40 10 -70"/><path d="M160 224 q-24 -34 -16 -62"/><path d="M300 224 q26 -44 14 -74"/>
+<path d="M420 224 q-22 -40 -8 -70"/><path d="M520 224 q24 -36 12 -64"/><path d="M560 224 q-18 -30 -8 -56"/></g>
+<!-- conidiophores -->
+<g stroke="#8a3f36" stroke-width="3.5" fill="none"><line x1="200" y1="226" x2="200" y2="128"/><line x1="330" y1="226" x2="330" y2="112"/><line x1="462" y1="226" x2="462" y2="134"/></g>
+<g fill="#e8b7ae" stroke="#8a3f36" stroke-width="2"><circle cx="200" cy="120" r="12"/><circle cx="330" cy="104" r="12"/><circle cx="462" cy="126" r="12"/></g>
+<g fill="#b4612f">
+<circle cx="184" cy="100" r="5"/><circle cx="200" cy="94" r="5"/><circle cx="216" cy="100" r="5"/><circle cx="178" cy="114" r="5"/><circle cx="222" cy="114" r="5"/>
+<circle cx="314" cy="84" r="5"/><circle cx="330" cy="78" r="5"/><circle cx="346" cy="84" r="5"/><circle cx="308" cy="98" r="5"/><circle cx="352" cy="98" r="5"/>
+<circle cx="446" cy="106" r="5"/><circle cx="462" cy="100" r="5"/><circle cx="478" cy="106" r="5"/><circle cx="440" cy="120" r="5"/><circle cx="484" cy="120" r="5"/></g>
+<!-- advancing margin -->
+<g stroke="#1f5a4e" stroke-width="2.5" fill="none"><path d="M560 222 q30 -6 46 -14"/><path d="M566 230 q26 6 42 14"/><path d="M572 244 q22 10 34 24"/></g>
+<!-- leaders -->
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M626 104 L478 112"/><path d="M626 176 L536 170"/><path d="M626 234 L580 224"/><path d="M626 296 L420 292"/><path d="M626 346 L612 252"/></g>
+<g font-size="13" fill="#172b29">
+<text x="632" y="100" fill="#8a3f36">Conidiophore with conidia</text><text x="632" y="116" font-size="11" fill="#5b6b68">asexual spores, released into air</text>
+<text x="632" y="172" fill="#4f9e86">Aerial hyphae</text><text x="632" y="188" font-size="11" fill="#5b6b68">rise clear of the substrate</text>
+<text x="632" y="230" fill="#1f5a4e">Surface hyphae</text><text x="632" y="246" font-size="11" fill="#5b6b68">vegetative, spreading network</text>
+<text x="632" y="292" fill="#2f6b5e">Submerged hyphae</text><text x="632" y="308" font-size="11" fill="#5b6b68">secrete enzymes, absorb nutrients</text>
+<text x="632" y="342">Advancing margin</text><text x="632" y="358" font-size="11" fill="#5b6b68">unbranched tips in fresh substrate</text>
+</g>
+<!-- plan view -->
+<circle cx="170" cy="450" r="82" fill="#f1ece2" stroke="#8a6a2f" stroke-width="2"/>
+<circle cx="170" cy="450" r="58" fill="#d9ccae"/>
+<circle cx="170" cy="450" r="30" fill="#8a7a56"/>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none"><path d="M296 404 L198 436"/><path d="M296 452 L228 450"/><path d="M296 500 L250 478"/></g>
+<g font-size="13" fill="#172b29">
+<text x="302" y="400">Sporulating centre</text><text x="302" y="416" font-size="11" fill="#5b6b68">oldest part of the colony</text>
+<text x="302" y="448">Intermediate zone</text><text x="302" y="464" font-size="11" fill="#5b6b68">vegetative, no longer extending</text>
+<text x="302" y="496">Advancing colony margin</text><text x="302" y="512" font-size="11" fill="#5b6b68">the only zone that adds radius</text>
+</g>
+<text x="40" y="548" font-size="11" fill="#5b6b68">Schematic, not to scale. Zonation, colour, texture and the form of spore-bearing structures differ between species and with growth conditions.</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="nuc-t nuc-d" font-family="Arial, Helvetica, sans-serif">
+<title id="nuc-t">The bacterial nucleoid and the levels of DNA folding</title>
+<desc id="nuc-d">Schematic, not to scale. Panel A shows a rod-shaped cell containing the nucleoid as a shaded lobed region; inside it a circular chromosome is drawn with a labelled origin of replication at the top, a labelled terminus region at the bottom, the two replichore arms marked on either side and two replication forks shown as small wedges moving away from the origin. Panel B shows three levels of folding stacked vertically: a relaxed double-stranded duplex at the top, the same duplex wrapped around itself as a plectonemic supercoil in the middle, and at the bottom a loop domain whose base is held by a bridging protein while a bending protein kinks the duplex sharply.</desc>
+<rect width="900" height="520" fill="#fbfaf6"/>
+<text x="24" y="32" font-size="15" font-weight="bold" fill="#172b29">A  The nucleoid in the cell</text>
+<text x="520" y="32" font-size="15" font-weight="bold" fill="#172b29">B  Levels of folding</text>
+
+<!-- Panel A: cell -->
+<rect x="40" y="130" width="440" height="230" rx="112" fill="#eef6f2" stroke="#c0574c" stroke-width="4"/>
+<path d="M92 246 C92 196 136 172 184 182 C232 192 250 176 300 190 C350 204 352 250 332 278 C312 306 320 324 262 334 C204 344 148 320 118 294 C96 274 92 266 92 246 Z" fill="#dcd2ea" stroke="#6b4f8a" stroke-width="2" opacity=".85"/>
+
+<!-- circular chromosome -->
+<circle cx="222" cy="252" r="78" fill="none" stroke="#2f4f8f" stroke-width="3.5"/>
+<circle cx="222" cy="174" r="7" fill="#c0574c" stroke="#8a2f28" stroke-width="2"/>
+<circle cx="222" cy="330" r="7" fill="#125e58" stroke="#0b3b37" stroke-width="2"/>
+<!-- replication forks as wedges -->
+<polygon points="276,198 290,190 288,208" fill="#8a6a2f" stroke="#5a4418" stroke-width="1.5"/>
+<polygon points="168,198 154,190 156,208" fill="#8a6a2f" stroke="#5a4418" stroke-width="1.5"/>
+<!-- direction arcs -->
+<path d="M292 214 A78 78 0 0 1 300 246" fill="none" stroke="#8a6a2f" stroke-width="2" stroke-dasharray="4 3"/>
+<path d="M152 214 A78 78 0 0 0 144 246" fill="none" stroke="#8a6a2f" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="300" y="262" font-size="11" fill="#8a6a2f">right arm</text>
+<text x="86" y="262" font-size="11" fill="#8a6a2f" text-anchor="end">left arm</text>
+
+<!-- Panel A labels -->
+<g stroke="#4c5a57" stroke-width="1.2" fill="none">
+<path d="M222 96 L222 166"/>
+<path d="M330 150 L300 190"/>
+<path d="M60 120 L96 128"/>
+<path d="M222 400 L222 338"/>
+</g>
+<g font-size="12.5" fill="#172b29">
+<text x="222" y="90" text-anchor="middle">Origin of replication</text>
+<text x="336" y="146">Replication fork</text>
+<text x="336" y="162" font-size="11" fill="#5b6b68">(two, moving apart)</text>
+<text x="24" y="112">Nucleoid region</text>
+<text x="222" y="414" text-anchor="middle">Terminus region</text>
+<text x="222" y="430" font-size="11" fill="#5b6b68" text-anchor="middle">where the two forks meet</text>
+<text x="24" y="462" font-size="11.5" fill="#5b6b68">Replichore arms: the two halves copied by the two forks. No membrane surrounds the nucleoid.</text>
+</g>
+
+<!-- Panel B -->
+<!-- relaxed duplex -->
+<g stroke="#2f4f8f" stroke-width="3" fill="none">
+<path d="M540 116 C566 102 592 130 618 116 C644 102 670 130 696 116 C722 102 748 130 774 116"/>
+<path d="M540 132 C566 118 592 146 618 132 C644 118 670 146 696 132 C722 118 748 146 774 132"/>
+</g>
+<text x="540" y="92" font-size="12.5" fill="#172b29">Relaxed duplex</text>
+
+<!-- plectoneme -->
+<g stroke="#2f4f8f" stroke-width="3" fill="none">
+<path d="M540 236 C580 206 600 266 640 236 C680 206 700 266 740 236 C760 222 772 228 780 236"/>
+<path d="M540 236 C580 266 600 206 640 236 C680 266 700 206 740 236 C760 250 772 244 780 236"/>
+</g>
+<text x="540" y="196" font-size="12.5" fill="#172b29">Plectonemic supercoil</text>
+<text x="540" y="212" font-size="11" fill="#5b6b68">the duplex wrapped around itself</text>
+<text x="540" y="272" font-size="11" fill="#5b6b68">main compaction step in bacteria</text>
+
+<!-- loop domain with bridging and bending proteins -->
+<path d="M586 400 C560 360 624 332 672 342 C726 353 744 392 716 404" fill="none" stroke="#2f4f8f" stroke-width="3.5"/>
+<path d="M716 404 C742 414 744 436 716 440" fill="none" stroke="#2f4f8f" stroke-width="3.5"/>
+<path d="M586 400 C560 412 562 436 590 440" fill="none" stroke="#2f4f8f" stroke-width="3.5"/>
+<ellipse cx="651" cy="420" rx="26" ry="14" fill="#e9dcc0" stroke="#8a6a2f" stroke-width="2"/>
+<circle cx="646" cy="337" r="12" fill="#d9ebe4" stroke="#125e58" stroke-width="2"/>
+<text x="540" y="326" font-size="12.5" fill="#172b29">Loop domain</text>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M690 452 L666 434"/><path d="M700 330 L660 334"/></g>
+<g font-size="11.5" fill="#172b29">
+<text x="694" y="462">Bridging protein</text>
+<text x="704" y="326">Bending protein</text>
+</g>
+<text x="540" y="486" font-size="11.5" fill="#5b6b68">Bacteria have no histones; abundant small proteins bend, bridge and wrap the duplex instead.</text>
+<text x="24" y="506" font-size="12" fill="#5b6b68">Schematic, not to scale. Most bacteria have one circular chromosome, but some have two or more, or linear ones.</text>
+</svg>

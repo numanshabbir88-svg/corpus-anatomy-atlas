@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="bma-t bma-d" font-family="Arial, Helvetica, sans-serif">
+<title id="bma-t">Bacterial shapes and cell arrangements</title>
+<desc id="bma-d">Schematic chart, not to scale. Row one shows cocci: a single coccus, diplococci, a streptococcal chain, a staphylococcal cluster, a tetrad and a sarcina packet. Row two shows rods: a bacillus, diplobacilli, a streptobacillary chain, a coccobacillus and palisade arrangement. Row three shows curved and spiral forms: vibrio, spirillum and spirochete.</desc>
+<rect width="900" height="560" fill="#fbfaf6"/>
+<g font-size="13" fill="#5b6b68" font-weight="bold" letter-spacing="1"><text x="20" y="30">COCCI (SPHERES)</text><text x="20" y="210">BACILLI (RODS)</text><text x="20" y="390">CURVED AND SPIRAL FORMS</text></g>
+<g fill="#d9ebe4" stroke="#125e58" stroke-width="2.5">
+<!-- row 1 -->
+<circle cx="75" cy="95" r="16"/>
+<circle cx="200" cy="95" r="15"/><circle cx="232" cy="95" r="15"/>
+<circle cx="325" cy="95" r="12"/><circle cx="350" cy="95" r="12"/><circle cx="375" cy="95" r="12"/><circle cx="400" cy="95" r="12"/><circle cx="425" cy="95" r="12"/>
+<circle cx="510" cy="80" r="12"/><circle cx="534" cy="78" r="12"/><circle cx="556" cy="92" r="12"/><circle cx="522" cy="101" r="12"/><circle cx="546" cy="114" r="12"/><circle cx="498" cy="104" r="12"/><circle cx="572" cy="112" r="12"/><circle cx="530" cy="56" r="12"/>
+<circle cx="650" cy="82" r="12"/><circle cx="675" cy="82" r="12"/><circle cx="650" cy="107" r="12"/><circle cx="675" cy="107" r="12"/>
+<circle cx="784" cy="78" r="11" fill="#b9d6cb"/><circle cx="807" cy="78" r="11" fill="#b9d6cb"/><circle cx="784" cy="101" r="11" fill="#b9d6cb"/><circle cx="807" cy="101" r="11" fill="#b9d6cb"/>
+<circle cx="770" cy="92" r="11"/><circle cx="793" cy="92" r="11"/><circle cx="770" cy="115" r="11"/><circle cx="793" cy="115" r="11"/>
+<!-- row 2 -->
+<rect x="45" y="262" width="70" height="26" rx="13"/>
+<rect x="160" y="262" width="56" height="24" rx="12"/><rect x="219" y="262" width="56" height="24" rx="12"/>
+<rect x="315" y="264" width="44" height="22" rx="11"/><rect x="362" y="264" width="44" height="22" rx="11"/><rect x="409" y="264" width="44" height="22" rx="11"/><rect x="456" y="264" width="44" height="22" rx="11"/>
+<ellipse cx="590" cy="275" rx="24" ry="16"/>
+<rect x="700" y="245" width="16" height="56" rx="8"/><rect x="719" y="245" width="16" height="56" rx="8"/><rect x="738" y="245" width="16" height="56" rx="8"/><rect x="757" y="245" width="16" height="56" rx="8"/><rect x="788" y="252" width="16" height="50" rx="8" transform="rotate(25 796 277)"/><rect x="812" y="252" width="16" height="50" rx="8" transform="rotate(-20 820 277)"/>
+</g>
+<!-- row 3 -->
+<g fill="none" stroke="#125e58" stroke-linecap="round">
+<path d="M70 470 Q95 440 125 452" stroke-width="18" stroke="#125e58"/><path d="M70 470 Q95 440 125 452" stroke-width="13" stroke="#d9ebe4"/>
+<path d="M125 452 Q150 436 168 418" stroke="#6b4f8a" stroke-width="2.5"/>
+<path d="M300 470 C320 430 340 430 360 470 S400 510 420 470 S460 430 480 470" stroke-width="16"/><path d="M300 470 C320 430 340 430 360 470 S400 510 420 470 S460 430 480 470" stroke-width="11" stroke="#d9ebe4"/>
+<path d="M600 465 c8 -16 16 -16 24 0 s16 16 24 0 s16 -16 24 0 s16 16 24 0 s16 -16 24 0 s16 16 24 0 s16 -16 24 0 s16 16 24 0" stroke-width="7"/><path d="M600 465 c8 -16 16 -16 24 0 s16 16 24 0 s16 -16 24 0 s16 16 24 0 s16 -16 24 0 s16 16 24 0 s16 -16 24 0 s16 16 24 0" stroke-width="3" stroke="#d9ebe4"/>
+</g>
+<g font-size="14" fill="#172b29" text-anchor="middle">
+<text x="75" y="150">Coccus</text>
+<text x="216" y="150">Diplococci</text><text x="216" y="166" font-size="11" fill="#5b6b68">pairs</text>
+<text x="375" y="150">Streptococci</text><text x="375" y="166" font-size="11" fill="#5b6b68">chains</text>
+<text x="535" y="150">Staphylococci</text><text x="535" y="166" font-size="11" fill="#5b6b68">grape-like clusters</text>
+<text x="662" y="150">Tetrad</text><text x="662" y="166" font-size="11" fill="#5b6b68">groups of four</text>
+<text x="788" y="150">Sarcina</text><text x="788" y="166" font-size="11" fill="#5b6b68">cubical packets of eight</text>
+<text x="80" y="330">Bacillus</text><text x="80" y="346" font-size="11" fill="#5b6b68">single rod</text>
+<text x="218" y="330">Diplobacilli</text><text x="218" y="346" font-size="11" fill="#5b6b68">pairs</text>
+<text x="407" y="330">Streptobacilli</text><text x="407" y="346" font-size="11" fill="#5b6b68">chains</text>
+<text x="590" y="330">Coccobacillus</text><text x="590" y="346" font-size="11" fill="#5b6b68">short oval rod</text>
+<text x="765" y="330">Palisades</text><text x="765" y="346" font-size="11" fill="#5b6b68">side-by-side, angled (snapping division)</text>
+<text x="115" y="520">Vibrio</text><text x="115" y="536" font-size="11" fill="#5b6b68">comma-shaped rod</text>
+<text x="390" y="520">Spirillum</text><text x="390" y="536" font-size="11" fill="#5b6b68">rigid helix, external flagella</text>
+<text x="700" y="520">Spirochete</text><text x="700" y="536" font-size="11" fill="#5b6b68">flexible tight helix, periplasmic flagella</text>
+</g>
+</svg>

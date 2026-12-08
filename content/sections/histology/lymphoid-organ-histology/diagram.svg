@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="ly-t ly-d" font-family="Arial, Helvetica, sans-serif">
+<title id="ly-t">Four lymphoid arrangements compared: lymph node, spleen, thymus and mucosal aggregate</title>
+<desc id="ly-d">Schematic drawing, not to scale and not a micrograph. Four panels each show one lymphoid arrangement in section with its parts named. Panel A is a lymph node: a bean-shaped organ with a fibrous capsule, a narrow subcapsular sinus just inside it, rounded follicles with pale germinal centres around the outer cortex, a more uniformly cellular paracortex deeper in, and branching medullary cords with pale sinuses between them towards the hilum, where a single efferent vessel leaves; several afferent vessels enter through the capsule on the opposite side. Panel B is the spleen: a rounded field of red pulp containing sinusoids, in which separate white pulp nodules sit, each built around a small central arteriole, with a capsule outside and a fibrous trabecula running inward from it. Panel C is the thymus: a capsule with septa dividing the organ into lobules, each lobule having a densely cellular dark cortex at its edge and a paler medulla in its middle, with one concentric thymic corpuscle drawn in a medulla. Panel D is a mucosal aggregate: a lining epithelium at the top, a dome of diffuse lymphoid tissue beneath it, several follicles with germinal centres below that, and a muscularis mucosae that is interrupted where the aggregate crosses it.</desc>
+<rect width="900" height="600" fill="#fbfaf6"/>
+
+<!-- A: lymph node -->
+<text x="60" y="34" font-size="12.5" font-weight="bold" fill="#5b6b68" letter-spacing="0.8">A — LYMPH NODE</text>
+<g stroke="#5b6b68" stroke-width="1.5" fill="none" marker-end="none">
+<path d="M98 84 L84 62"/><path d="M128 80 L122 58"/><path d="M158 84 L170 60"/>
+</g>
+<ellipse cx="152" cy="182" rx="94" ry="86" fill="#efe6d2" stroke="#7d6a46" stroke-width="3.5"/>
+<ellipse cx="152" cy="182" rx="85" ry="77" fill="#f4e9e4" stroke="#a96f62" stroke-width="1.6"/>
+<ellipse cx="152" cy="196" rx="66" ry="60" fill="#e7e0ef" stroke="#6b5a8a" stroke-width="1.4"/>
+<g fill="#cfdfe8" stroke="#3f6a86" stroke-width="2">
+<circle cx="112" cy="128" r="22"/><circle cx="172" cy="120" r="22"/><circle cx="214" cy="166" r="20"/><circle cx="88" cy="186" r="20"/>
+</g>
+<g fill="#f7fbfd" stroke="#3f6a86" stroke-width="1.2"><circle cx="112" cy="128" r="10"/><circle cx="172" cy="120" r="10"/><circle cx="214" cy="166" r="9"/><circle cx="88" cy="186" r="9"/></g>
+<g stroke="#8a4a4a" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M120 232 q24 12 46 2"/><path d="M106 250 q30 14 60 0"/><path d="M130 212 q26 10 48 0"/>
+</g>
+<path d="M152 262 L152 300" stroke="#7d6a46" stroke-width="7"/>
+<path d="M152 262 L152 300" stroke="#f4e9e4" stroke-width="3"/>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M258 88 L238 142"/><path d="M258 116 L234 122"/><path d="M258 144 L194 124"/><path d="M258 172 L218 194"/><path d="M258 200 L182 236"/><path d="M258 254 L162 288"/><path d="M146 58 L126 76"/>
+</g>
+<g font-size="11" fill="#172b29">
+<text x="262" y="92" font-weight="bold">Capsule</text>
+<text x="262" y="120" font-weight="bold">Subcapsular sinus</text>
+<text x="262" y="148" font-weight="bold">Follicle, germinal centre</text>
+<text x="262" y="176" font-weight="bold">Paracortex</text>
+<text x="262" y="204" font-weight="bold">Medullary cords, sinuses</text>
+<text x="262" y="258" font-weight="bold">Efferent vessel at hilum</text>
+<text x="150" y="54" font-weight="bold">Afferent vessels</text>
+</g>
+
+<!-- B: spleen -->
+<text x="470" y="34" font-size="12.5" font-weight="bold" fill="#5b6b68" letter-spacing="0.8">B — SPLEEN</text>
+<circle cx="562" cy="182" r="94" fill="#f3dcd8" stroke="#7d6a46" stroke-width="3.5"/>
+<g stroke="#c0564c" stroke-width="2" fill="none" stroke-linecap="round">
+<path d="M496 150 q22 14 44 2"/><path d="M500 212 q22 14 44 2"/><path d="M576 244 q22 -14 44 -2"/><path d="M600 196 q20 14 38 2"/><path d="M540 118 q22 -12 42 0"/><path d="M510 182 q18 12 34 0"/><path d="M588 128 q20 12 38 0"/></g>
+<g fill="#d9e4ef" stroke="#3f6a86" stroke-width="2.2">
+<circle cx="520" cy="138" r="25"/><circle cx="614" cy="158" r="23"/><circle cx="548" cy="236" r="24"/>
+</g>
+<g fill="#f6dede" stroke="#9e3b3b" stroke-width="2"><circle cx="520" cy="138" r="7"/><circle cx="614" cy="158" r="7"/><circle cx="548" cy="236" r="7"/></g>
+<path d="M646 112 L606 142 L596 176" stroke="#7d6a46" stroke-width="4" fill="none"/>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M668 92 L650 136"/><path d="M668 120 L638 154"/><path d="M668 148 L622 158"/><path d="M668 204 L626 204"/><path d="M668 232 L604 172"/>
+</g>
+<g font-size="11" fill="#172b29">
+<text x="672" y="96" font-weight="bold">Capsule</text>
+<text x="672" y="124" font-weight="bold">White pulp nodule</text>
+<text x="672" y="152" font-weight="bold">Central arteriole</text>
+<text x="672" y="208" font-weight="bold">Red pulp with sinusoids</text>
+<text x="672" y="236" font-weight="bold">Trabecula</text>
+</g>
+
+<!-- C: thymus -->
+<line x1="40" y1="344" x2="870" y2="344" stroke="#cfc8b4" stroke-width="1.5"/>
+<text x="60" y="372" font-size="12.5" font-weight="bold" fill="#5b6b68" letter-spacing="0.8">C — THYMUS</text>
+<rect x="60" y="390" width="186" height="172" rx="14" fill="#efe6d2" stroke="#7d6a46" stroke-width="3.5"/>
+<g fill="#9aa8c4" stroke="#53618a" stroke-width="1.6">
+<path d="M70 400 h78 v76 h-78 z"/><path d="M158 400 h78 v76 h-78 z"/><path d="M70 486 h166 v66 h-166 z"/>
+</g>
+<g fill="#e4e8f2" stroke="#53618a" stroke-width="1.4">
+<ellipse cx="109" cy="440" rx="24" ry="20"/><ellipse cx="197" cy="440" rx="24" ry="20"/><ellipse cx="153" cy="520" rx="38" ry="22"/>
+</g>
+<g fill="none" stroke="#9a6a4a" stroke-width="1.8"><circle cx="153" cy="520" r="12"/><circle cx="153" cy="520" r="7"/><circle cx="153" cy="520" r="3"/></g>
+<path d="M152 400 L152 476" stroke="#7d6a46" stroke-width="3"/>
+<path d="M70 480 L236 480" stroke="#7d6a46" stroke-width="3"/>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M258 398 L240 392"/><path d="M258 426 L170 410"/><path d="M258 454 L180 444"/><path d="M258 510 L170 518"/><path d="M258 548 L140 548"/>
+</g>
+<g font-size="11" fill="#172b29">
+<text x="262" y="402" font-weight="bold">Capsule and septa</text>
+<text x="262" y="430" font-weight="bold">Cortex, densely cellular</text>
+<text x="262" y="458" font-weight="bold">Medulla, paler</text>
+<text x="262" y="514" font-weight="bold">Thymic corpuscle</text>
+<text x="262" y="552" font-weight="bold">One lobule</text>
+</g>
+
+<!-- D: mucosal aggregate -->
+<text x="470" y="372" font-size="12.5" font-weight="bold" fill="#5b6b68" letter-spacing="0.8">D — MUCOSAL LYMPHOID AGGREGATE</text>
+<rect x="470" y="390" width="190" height="14" fill="#cfe3f0" stroke="#3f6a86" stroke-width="1.6"/>
+<path d="M500 404 q60 -2 110 0 q4 44 -55 48 q-59 -4 -55 -48 z" fill="#e7e0ef" stroke="#6b5a8a" stroke-width="1.6"/>
+<g fill="#cfdfe8" stroke="#3f6a86" stroke-width="2">
+<circle cx="518" cy="476" r="24"/><circle cx="578" cy="482" r="24"/><circle cx="628" cy="448" r="20"/>
+</g>
+<g fill="#f7fbfd" stroke="#3f6a86" stroke-width="1.2"><circle cx="518" cy="476" r="11"/><circle cx="578" cy="482" r="11"/><circle cx="628" cy="448" r="9"/></g>
+<path d="M470 512 L492 512" stroke="#8a4a4a" stroke-width="5"/>
+<path d="M608 512 L660 512" stroke="#8a4a4a" stroke-width="5"/>
+<rect x="470" y="518" width="190" height="34" fill="#f1e8d4" stroke="#9a8a6a" stroke-width="1.4"/>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M668 396 L662 396"/><path d="M668 424 L612 420"/><path d="M668 462 L650 456"/><path d="M668 512 L616 512"/>
+</g>
+<g font-size="11" fill="#172b29">
+<text x="672" y="400" font-weight="bold">Overlying epithelium</text>
+<text x="672" y="428" font-weight="bold">Dome of diffuse tissue</text>
+<text x="672" y="466" font-weight="bold">Follicles, germinal centres</text>
+<text x="672" y="516" font-weight="bold">Muscularis mucosae,</text><text x="672" y="530" font-weight="bold">interrupted</text>
+</g>
+<text x="60" y="586" font-size="10.5" fill="#5b6b68">Schematic, not to scale, and not a micrograph. Pale germinal centres are drawn inside the follicles.</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="ca-t ca-d" font-family="Arial, Helvetica, sans-serif">
+<title id="ca-t">The three types of cartilage and the structure of hyaline cartilage</title>
+<desc id="ca-d">Schematic, not to scale. The left panel shows hyaline cartilage in detail: a fibrous perichondrium at the surface, flattened chondroblasts beneath it, and deeper chondrocytes sitting singly or in isogenous groups within lacunae, surrounded by darker territorial matrix within a paler interterritorial matrix, with no blood vessels anywhere in the tissue. Three smaller panels compare hyaline cartilage with elastic cartilage, whose matrix contains a dense network of elastic fibres, and fibrocartilage, in which thick parallel collagen bundles alternate with rows of chondrocytes and which has no perichondrium.</desc>
+<rect width="900" height="540" fill="#fbfaf6"/>
+<text x="30" y="28" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">HYALINE CARTILAGE IN DETAIL</text>
+<g transform="translate(30 40)">
+<rect width="420" height="330" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+<rect x="0" y="0" width="420" height="34" fill="#f6efe2"/>
+<g stroke="#c9a46b" stroke-width="2.6" fill="none"><path d="M8 12 q70 10 140 -2 t140 6 t124 -6"/><path d="M8 26 q80 -8 150 6 t130 -8 t124 8"/></g>
+<g fill="#f2cfc8" stroke="#b5562f" stroke-width="1.4"><ellipse cx="90" cy="20" rx="13" ry="4"/><ellipse cx="250" cy="22" rx="13" ry="4"/></g>
+<g fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.8"><ellipse cx="70" cy="52" rx="22" ry="9"/><ellipse cx="180" cy="50" rx="22" ry="9"/><ellipse cx="300" cy="54" rx="22" ry="9"/></g>
+<g fill="#2f4f8f"><ellipse cx="70" cy="52" rx="7" ry="4"/><ellipse cx="180" cy="50" rx="7" ry="4"/><ellipse cx="300" cy="54" rx="7" ry="4"/></g>
+<g fill="#dfeaf2" stroke="#4f7fae" stroke-width="2">
+<ellipse cx="90" cy="120" rx="30" ry="22"/><ellipse cx="250" cy="110" rx="30" ry="22"/>
+<ellipse cx="160" cy="196" rx="30" ry="22"/><ellipse cx="196" cy="196" rx="30" ry="22"/>
+<ellipse cx="320" cy="200" rx="30" ry="22"/>
+<ellipse cx="90" cy="270" rx="30" ry="22"/><ellipse cx="126" cy="270" rx="30" ry="22"/>
+<ellipse cx="300" cy="286" rx="30" ry="22"/></g>
+<g fill="#2f4f8f"><circle cx="90" cy="120" r="9"/><circle cx="250" cy="110" r="9"/><circle cx="160" cy="196" r="9"/><circle cx="196" cy="196" r="9"/><circle cx="320" cy="200" r="9"/><circle cx="90" cy="270" r="9"/><circle cx="126" cy="270" r="9"/><circle cx="300" cy="286" r="9"/></g>
+<g fill="none" stroke="#9fb8cc" stroke-width="7" opacity=".55"><ellipse cx="90" cy="120" rx="38" ry="30"/><ellipse cx="250" cy="110" rx="38" ry="30"/><ellipse cx="178" cy="196" rx="62" ry="32"/><ellipse cx="320" cy="200" rx="38" ry="30"/><ellipse cx="108" cy="270" rx="62" ry="32"/><ellipse cx="300" cy="286" rx="38" ry="30"/></g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none">
+<path d="M486 56 L452 56"/><path d="M486 94 L452 92"/><path d="M486 160 L452 160"/><path d="M486 206 L452 206"/><path d="M486 252 L452 250"/><path d="M486 300 L452 300"/><path d="M486 348 L452 346"/></g>
+<g font-size="12.5" fill="#172b29">
+<text x="492" y="52" fill="#8a6a2f">Perichondrium</text><text x="492" y="68" font-size="11" fill="#5b6b68">fibrous outer layer; carries the blood supply</text>
+<text x="492" y="90" fill="#2f4f8f">Chondroblasts</text><text x="492" y="106" font-size="11" fill="#5b6b68">flattened, newly formed, near the surface</text>
+<text x="492" y="156">Chondrocyte in a lacuna</text><text x="492" y="172" font-size="11" fill="#5b6b68">the cell and the space it occupies</text>
+<text x="492" y="202">Isogenous group</text><text x="492" y="218" font-size="11" fill="#5b6b68">daughter cells from one division, still together</text>
+<text x="492" y="248" fill="#5f7f99">Territorial matrix</text><text x="492" y="264" font-size="11" fill="#5b6b68">darker rim immediately around a lacuna</text>
+<text x="492" y="296">Interterritorial matrix</text><text x="492" y="312" font-size="11" fill="#5b6b68">paler matrix filling the rest</text>
+<text x="492" y="344" fill="#b5562f">No blood vessels inside cartilage</text><text x="492" y="360" font-size="11" fill="#5b6b68">nutrients diffuse in from the perichondrium</text>
+</g>
+<!-- three types -->
+<text x="30" y="400" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">THE THREE TYPES</text>
+<g>
+<rect x="30" y="412" width="270" height="104" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+<g fill="#dfeaf2" stroke="#4f7fae" stroke-width="1.6"><ellipse cx="80" cy="452" rx="20" ry="14"/><ellipse cx="170" cy="478" rx="20" ry="14"/><ellipse cx="240" cy="446" rx="20" ry="14"/></g>
+<g fill="#2f4f8f"><circle cx="80" cy="452" r="6"/><circle cx="170" cy="478" r="6"/><circle cx="240" cy="446" r="6"/></g>
+<text x="40" y="434" font-size="12" font-weight="bold" fill="#172b29">Hyaline</text>
+<text x="40" y="508" font-size="11" fill="#5b6b68">glassy matrix; joint surfaces, airways, ribs</text>
+</g>
+<g>
+<rect x="312" y="412" width="270" height="104" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+<g stroke="#9b8fc0" stroke-width="1.5" fill="none"><path d="M322 440 q60 16 120 -6 t130 10"/><path d="M322 462 q70 -14 140 8 t110 -8"/><path d="M322 486 q60 14 130 -8 t120 10"/><path d="M322 500 q80 -10 150 6 t100 -6"/></g>
+<g fill="#dfeaf2" stroke="#4f7fae" stroke-width="1.6"><ellipse cx="370" cy="454" rx="19" ry="13"/><ellipse cx="470" cy="482" rx="19" ry="13"/><ellipse cx="530" cy="448" rx="19" ry="13"/></g>
+<g fill="#2f4f8f"><circle cx="370" cy="454" r="6"/><circle cx="470" cy="482" r="6"/><circle cx="530" cy="448" r="6"/></g>
+<text x="322" y="434" font-size="12" font-weight="bold" fill="#172b29">Elastic</text>
+<text x="322" y="508" font-size="11" fill="#5b6b68">elastic fibre network; ear, epiglottis</text>
+</g>
+<g>
+<rect x="594" y="412" width="276" height="104" rx="8" fill="#f6efe2" stroke="#dedbd1"/>
+<g stroke="#c9a46b" stroke-width="7" stroke-linecap="round"><path d="M606 444 H858"/><path d="M606 470 H858"/><path d="M606 496 H858"/></g>
+<g fill="#dfeaf2" stroke="#4f7fae" stroke-width="1.6"><ellipse cx="660" cy="457" rx="17" ry="9"/><ellipse cx="760" cy="457" rx="17" ry="9"/><ellipse cx="700" cy="483" rx="17" ry="9"/><ellipse cx="810" cy="483" rx="17" ry="9"/></g>
+<g fill="#2f4f8f"><circle cx="660" cy="457" r="5"/><circle cx="760" cy="457" r="5"/><circle cx="700" cy="483" r="5"/><circle cx="810" cy="483" r="5"/></g>
+<text x="604" y="434" font-size="12" font-weight="bold" fill="#172b29">Fibrocartilage</text>
+<text x="604" y="508" font-size="11" fill="#5b6b68">thick collagen bundles; no perichondrium</text>
+</g>
+<text x="30" y="534" font-size="11" fill="#5b6b68">Schematic, not to scale, and not a micrograph. All three types are avascular.</text>
+</svg>

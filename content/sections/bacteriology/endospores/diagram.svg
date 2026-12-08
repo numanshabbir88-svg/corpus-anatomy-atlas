@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="esp-t esp-d" font-family="Arial, Helvetica, sans-serif">
+<title id="esp-t">Endospore layers in section, the stages of sporulation, and germination</title>
+<desc id="esp-d">Schematic, not a micrograph, and not to scale. Panel A, left: a mature endospore drawn as a cut-through circle of concentric shells. From the outside inwards the labelled shells are a dashed exosporium present only in some species, a thick banded protein coat, a thin outer membrane, a thick cortex of loosely cross-linked peptidoglycan, a thin germ cell wall, the inner membrane, and at the centre a pale dehydrated core containing a coiled chromosome. Panel B, upper right: five stacked steps of sporulation, each drawn as a small rod-shaped cell. Step one, the chromosome is copied. Step two, a septum forms near one pole, dividing the cell into a large mother cell and a small forespore. Step three, mother cell membranes grow around the forespore so that it lies inside the mother cell with two membranes around it. Step four, cortex and coat layers are deposited around the forespore. Step five, the mother cell breaks open and the finished spore is released. Panel C, bottom: four stages of germination in a row joined by arrows, from a dormant spore with a dehydrated core, through activation and commitment, to rehydration of the core with the cortex degraded, and finally outgrowth of an ordinary rod-shaped vegetative cell.</desc>
+<rect width="900" height="600" fill="#fbfaf6"/>
+<text x="24" y="30" font-size="14.5" font-weight="bold" fill="#172b29">A  Layers of a mature endospore</text>
+<text x="560" y="30" font-size="14.5" font-weight="bold" fill="#172b29">B  Sporulation, step by step</text>
+
+<!-- Panel A: concentric layers -->
+<circle cx="215" cy="250" r="128" fill="none" stroke="#8a6a2f" stroke-width="2" stroke-dasharray="7 6"/>
+<circle cx="215" cy="250" r="112" fill="none" stroke="#2f4f8f" stroke-width="16"/>
+<circle cx="215" cy="250" r="94" fill="none" stroke="#6b4f8a" stroke-width="3.5"/>
+<circle cx="215" cy="250" r="80" fill="none" stroke="#125e58" stroke-width="20"/>
+<circle cx="215" cy="250" r="62" fill="none" stroke="#a88a52" stroke-width="6"/>
+<circle cx="215" cy="250" r="54" fill="none" stroke="#c0574c" stroke-width="3.5"/>
+<circle cx="215" cy="250" r="51" fill="#eef6f2"/>
+<path d="M186 258 C196 240 212 266 228 246 C240 232 246 252 240 262" fill="none" stroke="#6b4f8a" stroke-width="2.4"/>
+<text x="215" y="236" font-size="11" text-anchor="middle" fill="#5b6b68">dehydrated</text>
+
+<!-- Panel A leader lines -->
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M104 296 L180 275"/>
+<path d="M104 246 L161 250"/>
+<path d="M104 196 L164 214"/>
+<path d="M290 223 L348 205"/>
+<path d="M275 178 L348 160"/>
+<path d="M253 145 L348 118"/>
+<path d="M226 122 L240 88"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="100" y="300" text-anchor="end">Core</text>
+<text x="100" y="315" font-size="10.5" fill="#5b6b68" text-anchor="end">chromosome, ribosomes</text>
+<text x="100" y="250" text-anchor="end">Inner membrane</text>
+<text x="100" y="265" font-size="10.5" fill="#5b6b68" text-anchor="end">barely permeable</text>
+<text x="100" y="200" text-anchor="end">Germ cell wall</text>
+<text x="352" y="209">Cortex</text>
+<text x="352" y="224" font-size="10.5" fill="#5b6b68">loose peptidoglycan</text>
+<text x="352" y="164">Outer membrane</text>
+<text x="352" y="122">Coat</text>
+<text x="352" y="137" font-size="10.5" fill="#5b6b68">protein layers</text>
+<text x="244" y="84">Exosporium</text>
+<text x="244" y="99" font-size="10.5" fill="#5b6b68">not in all species</text>
+</g>
+
+<!-- Panel B: sporulation steps -->
+<g>
+<rect x="570" y="58" width="120" height="44" rx="22" fill="#eef6f2" stroke="#c0574c" stroke-width="3"/>
+<path d="M596 84 C604 70 616 92 628 76" fill="none" stroke="#6b4f8a" stroke-width="2.2"/>
+<path d="M640 86 C648 72 660 94 672 78" fill="none" stroke="#6b4f8a" stroke-width="2.2"/>
+<text x="700" y="76" font-size="11.5" fill="#172b29">1  Chromosome copied</text>
+<text x="700" y="91" font-size="10.5" fill="#5b6b68">two copies in one cell</text>
+</g>
+<g>
+<rect x="570" y="128" width="120" height="44" rx="22" fill="#eef6f2" stroke="#c0574c" stroke-width="3"/>
+<line x1="648" y1="128" x2="648" y2="172" stroke="#c0574c" stroke-width="3"/>
+<text x="700" y="146" font-size="11.5" fill="#172b29">2  Asymmetric septum</text>
+<text x="700" y="161" font-size="10.5" fill="#5b6b68">mother cell plus forespore</text>
+</g>
+<g>
+<rect x="570" y="198" width="120" height="44" rx="22" fill="#eef6f2" stroke="#c0574c" stroke-width="3"/>
+<circle cx="652" cy="220" r="17" fill="#f3f6f3" stroke="#6b4f8a" stroke-width="3"/>
+<circle cx="652" cy="220" r="11" fill="#eef6f2" stroke="#c0574c" stroke-width="2.4"/>
+<text x="700" y="216" font-size="11.5" fill="#172b29">3  Forespore engulfed</text>
+<text x="700" y="231" font-size="10.5" fill="#5b6b68">now has two membranes</text>
+</g>
+<g>
+<rect x="570" y="268" width="120" height="44" rx="22" fill="#eef6f2" stroke="#c0574c" stroke-width="3"/>
+<circle cx="652" cy="290" r="19" fill="none" stroke="#2f4f8f" stroke-width="5"/>
+<circle cx="652" cy="290" r="12" fill="none" stroke="#125e58" stroke-width="6"/>
+<text x="700" y="286" font-size="11.5" fill="#172b29">4  Cortex and coat added</text>
+<text x="700" y="301" font-size="10.5" fill="#5b6b68">core loses water</text>
+</g>
+<g>
+<path d="M572 338 C600 322 626 352 652 334" fill="none" stroke="#c0574c" stroke-width="3" stroke-dasharray="6 5"/>
+<circle cx="610" cy="372" r="20" fill="none" stroke="#2f4f8f" stroke-width="5"/>
+<circle cx="610" cy="372" r="12" fill="none" stroke="#125e58" stroke-width="6"/>
+<text x="700" y="356" font-size="11.5" fill="#172b29">5  Mother cell lyses</text>
+<text x="700" y="371" font-size="10.5" fill="#5b6b68">free spore released</text>
+</g>
+
+<!-- Panel C: germination -->
+<text x="24" y="440" font-size="14.5" font-weight="bold" fill="#172b29">C  Germination and outgrowth</text>
+<g stroke="#8a6a2f" stroke-width="3" fill="none">
+<path d="M146 502 L226 502"/><path d="M336 502 L416 502"/><path d="M530 502 L610 502"/>
+</g>
+<g fill="#8a6a2f">
+<polygon points="226,502 212,495 212,509"/><polygon points="416,502 402,495 402,509"/><polygon points="610,502 596,495 596,509"/>
+</g>
+<circle cx="100" cy="502" r="34" fill="none" stroke="#2f4f8f" stroke-width="8"/>
+<circle cx="100" cy="502" r="20" fill="none" stroke="#125e58" stroke-width="8"/>
+<circle cx="100" cy="502" r="11" fill="#eef6f2"/>
+<circle cx="282" cy="502" r="34" fill="none" stroke="#2f4f8f" stroke-width="8"/>
+<circle cx="282" cy="502" r="20" fill="none" stroke="#125e58" stroke-width="8"/>
+<circle cx="282" cy="502" r="12" fill="#dcd2ea"/>
+<circle cx="478" cy="502" r="34" fill="none" stroke="#2f4f8f" stroke-width="6" stroke-dasharray="8 6"/>
+<circle cx="478" cy="502" r="22" fill="#eef6f2" stroke="#c0574c" stroke-width="3"/>
+<rect x="636" y="478" width="128" height="48" rx="24" fill="#eef6f2" stroke="#c0574c" stroke-width="3.5"/>
+<path d="M664 508 C674 490 690 516 706 496 C716 484 724 504 718 514" fill="none" stroke="#6b4f8a" stroke-width="2.2"/>
+<path d="M620 470 C640 456 650 462 646 478" fill="none" stroke="#2f4f8f" stroke-width="2.4" stroke-dasharray="5 4"/>
+<g font-size="11.5" fill="#172b29">
+<text x="100" y="562" text-anchor="middle">Dormant spore</text>
+<text x="100" y="577" font-size="10.5" fill="#5b6b68" text-anchor="middle">core dehydrated</text>
+<text x="282" y="562" text-anchor="middle">Activation, then commitment</text>
+<text x="282" y="577" font-size="10.5" fill="#5b6b68" text-anchor="middle">a germinant is sensed</text>
+<text x="478" y="562" text-anchor="middle">Core rehydrates</text>
+<text x="478" y="577" font-size="10.5" fill="#5b6b68" text-anchor="middle">cortex degraded</text>
+<text x="700" y="562" text-anchor="middle">Outgrowth</text>
+<text x="700" y="577" font-size="10.5" fill="#5b6b68" text-anchor="middle">an ordinary vegetative cell</text>
+</g>
+<text x="810" y="440" font-size="10.5" fill="#5b6b68" text-anchor="end">Schematic, not a micrograph. Only some bacteria form endospores.</text>
+</svg>

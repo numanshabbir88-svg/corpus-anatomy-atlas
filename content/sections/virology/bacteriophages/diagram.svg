@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" role="img" aria-labelledby="phg-t phg-d" font-family="Arial, Helvetica, sans-serif">
+<title id="phg-t">Bacteriophage anatomy, attachment to a bacterial envelope, and the two cycles</title>
+<desc id="phg-d">Schematic, not to scale, and not a micrograph. Panel A shows a tailed bacteriophage in side view, labelled from the top down: an icosahedral head holding the packed genome; a portal vertex at the base of the head, where one vertex is replaced by a ring of a different protein; a collar; a helical tail built of identical subunits, with an inner tube and an outer contractile sheath; a baseplate at the tip; and tail fibres projecting from the baseplate. Panel B shows the same phage attached to a bacterial envelope: fibres bind molecules on the outer surface, the sheath has contracted, the tail tube has crossed the outer membrane, wall and inner membrane, and the genome is passing down the tube into the cell while the empty particle remains outside. Panel C contrasts the two cycles as two labelled routes from an infected bacterium: the lytic route, in which new particles are assembled and the wall is broken from within so the cell bursts and releases them, and the lysogenic route, in which the phage genome is inserted into the bacterial chromosome as a prophage, copied as the cell divides, and may later switch to the lytic route.</desc>
+<rect width="900" height="580" fill="#fbfaf6"/>
+<text x="30" y="28" font-size="15" font-weight="bold" fill="#172b29">A  Tailed phage anatomy</text>
+<text x="330" y="28" font-size="15" font-weight="bold" fill="#172b29">B  Crossing the bacterial envelope</text>
+<text x="30" y="378" font-size="15" font-weight="bold" fill="#172b29">C  Two cycles after the genome enters</text>
+<!-- A -->
+<g transform="translate(130 60)">
+<polygon points="0,-6 44,20 44,72 0,98 -44,72 -44,20" fill="#d9ebe4" stroke="#125e58" stroke-width="2.5"/>
+<path d="M-24 44 c14 -16 28 14 42 -4 c14 -18 -8 -34 -24 -22 c-18 14 -4 40 18 34" fill="none" stroke="#b5562f" stroke-width="2.6"/>
+<rect x="-14" y="98" width="28" height="9" rx="3" fill="#f0e3c8" stroke="#8a6b2f" stroke-width="2"/>
+<rect x="-18" y="110" width="36" height="10" rx="3" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2"/>
+<rect x="-7" y="120" width="14" height="70" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/>
+<g stroke="#6b4f8a" stroke-width="2" fill="none">
+<path d="M-15 124 h30 M-15 134 h30 M-15 144 h30 M-15 154 h30 M-15 164 h30 M-15 174 h30 M-15 184 h30"/>
+<path d="M-15 122 v66 M15 122 v66"/></g>
+<rect x="-26" y="190" width="52" height="11" rx="3" fill="#f0c9b4" stroke="#b5562f" stroke-width="2"/>
+<g stroke="#b5562f" stroke-width="2.4" stroke-linecap="round" fill="none">
+<path d="M-22 201 L-38 232"/><path d="M-8 201 L-14 238"/><path d="M8 201 L14 238"/><path d="M22 201 L38 232"/></g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M212 70 L178 76"/><path d="M212 100 L154 160"/><path d="M212 130 L152 172"/><path d="M212 160 L150 196"/><path d="M212 190 L124 196"/><path d="M212 220 L160 252"/><path d="M212 250 L152 282"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="218" y="74" fill="#125e58">Icosahedral head</text><text x="218" y="88" font-size="10.5" fill="#b5562f">packed genome inside</text>
+<text x="218" y="104" fill="#8a6b2f">Portal vertex</text>
+<text x="218" y="134" fill="#6b4f8a">Collar</text>
+<text x="218" y="164" fill="#6b4f8a">Contractile sheath</text>
+<text x="218" y="194" fill="#2f4f8f">Tail tube (helical)</text>
+<text x="218" y="224" fill="#b5562f">Baseplate</text>
+<text x="218" y="254" fill="#b5562f">Tail fibres</text>
+</g>
+<!-- B -->
+<g transform="translate(470 0)">
+<rect x="0" y="206" width="380" height="14" fill="#eaf0f6" stroke="#2f4f8f" stroke-width="2"/>
+<rect x="0" y="230" width="380" height="20" fill="#efe6d2" stroke="#8a6b2f" stroke-width="2"/>
+<rect x="0" y="260" width="380" height="14" fill="#eaf0f6" stroke="#2f4f8f" stroke-width="2"/>
+<rect x="0" y="274" width="380" height="60" fill="#f6f3ea" stroke="none"/>
+<g transform="translate(150 0)">
+<polygon points="0,56 44,82 44,134 0,160 -44,134 -44,82" fill="#d9ebe4" stroke="#125e58" stroke-width="2.5"/>
+<rect x="-18" y="160" width="36" height="10" rx="3" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2"/>
+<rect x="-15" y="170" width="30" height="26" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2"/>
+<rect x="-7" y="170" width="14" height="108" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/>
+<rect x="-26" y="196" width="52" height="11" rx="3" fill="#f0c9b4" stroke="#b5562f" stroke-width="2"/>
+<g stroke="#b5562f" stroke-width="2.4" stroke-linecap="round" fill="none">
+<path d="M-22 207 L-44 212"/><path d="M22 207 L44 212"/></g>
+<path d="M0 278 c-10 16 10 26 -2 42 c-12 16 8 26 -2 40" fill="none" stroke="#b5562f" stroke-width="2.6"/>
+</g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none"><path d="M694 288 L676 214"/><path d="M694 304 L672 240"/><path d="M694 320 L668 266"/><path d="M560 318 L604 300"/></g>
+<g font-size="11" fill="#172b29">
+<text x="700" y="292" fill="#2f4f8f">outer membrane</text>
+<text x="700" y="308" fill="#8a6b2f">wall (peptidoglycan)</text>
+<text x="700" y="324" fill="#2f4f8f">inner membrane</text>
+<text x="474" y="322" fill="#b5562f">genome entering</text>
+<text x="474" y="340" font-size="11" fill="#5b6b68">The empty particle stays outside.</text>
+</g>
+<!-- C -->
+<g transform="translate(0 0)">
+<ellipse cx="120" cy="462" rx="66" ry="40" fill="#f6f3ea" stroke="#8a6b2f" stroke-width="2.5"/>
+<path d="M92 452 c14 -12 28 10 44 -4" fill="none" stroke="#b5562f" stroke-width="2.4"/>
+<text x="120" y="516" font-size="11.5" fill="#5b6b68" text-anchor="middle">infected bacterium</text>
+<g stroke="#4c5a57" stroke-width="1.6" fill="none"><path d="M190 440 L250 416"/><path d="M190 486 L250 510"/></g>
+<polygon points="256,414 244,408 246,422" fill="#4c5a57"/>
+<polygon points="256,512 244,506 246,520" fill="#4c5a57"/>
+</g>
+<g transform="translate(270 0)">
+<text x="0" y="408" font-size="13" font-weight="bold" fill="#b5562f">Lytic</text>
+<text x="0" y="428" font-size="11.5" fill="#172b29">New particles are assembled; phage enzymes</text>
+<text x="0" y="444" font-size="11.5" fill="#172b29">break the wall from inside and the cell bursts.</text>
+<g fill="#d9ebe4" stroke="#125e58" stroke-width="1.8">
+<polygon points="360,404 378,414 378,434 360,444 342,434 342,414"/>
+<polygon points="400,420 416,429 416,447 400,456 384,447 384,429"/>
+<polygon points="356,452 372,461 372,479 356,488 340,479 340,461"/></g>
+<text x="0" y="498" font-size="13" font-weight="bold" fill="#2f4f8f">Lysogenic</text>
+<text x="0" y="518" font-size="11.5" fill="#172b29">The genome is inserted into the bacterial chromosome</text>
+<text x="0" y="534" font-size="11.5" fill="#172b29">as a prophage and copied as the cell divides.</text>
+<path d="M352 506 c20 -14 44 14 64 0 s44 14 64 0" fill="none" stroke="#8a6b2f" stroke-width="3"/>
+<rect x="398" y="494" width="26" height="9" rx="3" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/>
+<text x="0" y="552" font-size="11" fill="#5b6b68">A prophage sits within the chromosome and may switch to the lytic route later.</text>
+</g>
+<text x="30" y="572" font-size="12" fill="#5b6b68">Schematic, not to scale. Phages are acellular; the particle has no metabolism and leaves its shell outside the cell.</text>
+</svg>

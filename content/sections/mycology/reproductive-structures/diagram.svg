@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="rs-t rs-d" font-family="Arial, Helvetica, sans-serif">
+<title id="rs-t">Five fungal spore-bearing structures compared</title>
+<desc id="rs-d">Original schematic comparison, not a micrograph and not to scale, showing five spore-bearing structures side by side in two rows. Top left, a sporangium: an upright stalk labelled sporangiophore swells into a round sac labelled sporangium, which is filled with small dots labelled sporangiospores, formed asexually by cleavage of the cytoplasm. Top middle, an ascus: an elongated sac labelled ascus containing a single row of eight oval bodies labelled ascospores, which are sexual spores formed after meiosis inside the sac. Top right, a basidium: a club-shaped cell labelled basidium bearing four short pegs labelled sterigmata, each carrying one oval sexual spore labelled basidiospore on the outside of the cell. Bottom left, a zygosporangium: two short hyphal branches labelled suspensor hyphae meet from left and right and a thick-walled rounded body labelled zygosporangium sits between them, drawn with a warty outline to show its thickened wall. Bottom right, a conidiophore: an upright stalk labelled conidiophore widens at the top into a swollen head, from which short cells labelled conidiogenous cells project, and chains of round asexual spores labelled conidia extend outward from them. A note across the foot of the diagram records that sporangiospores and conidia are asexual while ascospores, basidiospores and the contents of a zygosporangium follow meiosis.</desc>
+<rect width="900" height="540" fill="#fbfaf6"/>
+<text x="40" y="30" font-size="15" font-weight="bold" fill="#172b29">Spore-bearing structures: where fungal spores are made</text>
+<text x="40" y="60" font-size="13" font-weight="bold" fill="#8a6a2f">1. Sporangium</text>
+<line x1="118" y1="236" x2="118" y2="140" stroke="#8a6a2f" stroke-width="7" stroke-linecap="round"/>
+<circle cx="118" cy="110" r="42" fill="#efe6d2" stroke="#8a6a2f" stroke-width="2.5"/>
+<g fill="#8a6a2f">
+<circle cx="104" cy="96" r="4.5"/>
+<circle cx="122" cy="92" r="4.5"/>
+<circle cx="136" cy="106" r="4.5"/>
+<circle cx="100" cy="118" r="4.5"/>
+<circle cx="118" cy="112" r="4.5"/>
+<circle cx="132" cy="124" r="4.5"/>
+<circle cx="110" cy="130" r="4.5"/>
+<circle cx="126" cy="132" r="4.5"/>
+<circle cx="112" cy="80" r="4.5"/>
+<circle cx="128" cy="114" r="4.5"/>
+</g>
+<line x1="92" y1="240" x2="150" y2="240" stroke="#8a6a2f" stroke-width="3"/>
+<g stroke="#4c5a57" stroke-width="1" fill="none"><path d="M160 110 L196 110"/><path d="M128 190 L196 190"/></g>
+<text x="200" y="100" font-size="11.5" fill="#8a6a2f" font-weight="bold">Sporangium</text>
+<text x="200" y="115" font-size="10.5" fill="#5b6b68">sac holding</text>
+<text x="200" y="129" font-size="10.5" fill="#5b6b68">sporangiospores</text>
+<text x="200" y="194" font-size="11.5" fill="#8a6a2f" font-weight="bold">Sporangiophore</text>
+<text x="200" y="209" font-size="10.5" fill="#5b6b68">the stalk beneath</text>
+<text x="40" y="266" font-size="10.5" fill="#5b6b68">asexual; cytoplasm cleaved into spores</text>
+<text x="340" y="60" font-size="13" font-weight="bold" fill="#2f4f8f">2. Ascus</text>
+<path d="M372 236 q0 -150 28 -150 q28 0 28 150 z" fill="#dfe8f6" stroke="#2f4f8f" stroke-width="2.5"/>
+<g fill="#9db6dc" stroke="#2f4f8f" stroke-width="1.4">
+<ellipse cx="400" cy="104" rx="13" ry="7"/>
+<ellipse cx="400" cy="120" rx="13" ry="7"/>
+<ellipse cx="400" cy="136" rx="13" ry="7"/>
+<ellipse cx="400" cy="152" rx="13" ry="7"/>
+<ellipse cx="400" cy="168" rx="13" ry="7"/>
+<ellipse cx="400" cy="184" rx="13" ry="7"/>
+<ellipse cx="400" cy="200" rx="13" ry="7"/>
+<ellipse cx="400" cy="216" rx="13" ry="7"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1" fill="none"><path d="M432 120 L470 120"/><path d="M416 200 L470 200"/></g>
+<text x="474" y="116" font-size="11.5" fill="#2f4f8f" font-weight="bold">Ascus</text>
+<text x="474" y="131" font-size="10.5" fill="#5b6b68">the sac itself</text>
+<text x="474" y="204" font-size="11.5" fill="#2f4f8f" font-weight="bold">Ascospores</text>
+<text x="474" y="219" font-size="10.5" fill="#5b6b68">in a row inside</text>
+<text x="340" y="266" font-size="10.5" fill="#5b6b68">sexual; formed inside the sac after meiosis</text>
+<text x="660" y="60" font-size="13" font-weight="bold" fill="#1f5a4e">3. Basidium</text>
+<path d="M700 236 L700 150 q0 -40 28 -40 q28 0 28 40 L756 236 z" fill="#dcefe4" stroke="#1f5a4e" stroke-width="2.5"/>
+<g stroke="#1f5a4e" stroke-width="3" stroke-linecap="round">
+<line x1="708" y1="112" x2="698" y2="96"/><line x1="720" y1="106" x2="714" y2="88"/>
+<line x1="736" y1="106" x2="742" y2="88"/><line x1="748" y1="112" x2="758" y2="96"/>
+</g>
+<g fill="#9ecfb8" stroke="#1f5a4e" stroke-width="1.4">
+<ellipse cx="692" cy="86" rx="11" ry="8"/>
+<ellipse cx="711" cy="77" rx="11" ry="8"/>
+<ellipse cx="745" cy="77" rx="11" ry="8"/>
+<ellipse cx="764" cy="86" rx="11" ry="8"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1" fill="none"><path d="M680 86 L648 70"/><path d="M698 130 L656 150"/><path d="M700 196 L656 210"/></g>
+<text x="540" y="62" font-size="11.5" fill="#1f5a4e" font-weight="bold">Basidiospores</text>
+<text x="540" y="77" font-size="10.5" fill="#5b6b68">carried outside the cell</text>
+<text x="528" y="152" font-size="11.5" fill="#1f5a4e" font-weight="bold">Sterigmata</text>
+<text x="528" y="167" font-size="10.5" fill="#5b6b68">short pegs</text>
+<text x="528" y="214" font-size="11.5" fill="#1f5a4e" font-weight="bold">Basidium</text>
+<text x="528" y="229" font-size="10.5" fill="#5b6b68">club-shaped cell</text>
+<text x="660" y="266" font-size="10.5" fill="#5b6b68">sexual; spores sit outside</text>
+<line x1="40" y1="286" x2="860" y2="286" stroke="#e0dacd" stroke-width="1.5"/>
+<text x="40" y="312" font-size="13" font-weight="bold" fill="#6b3f7a">4. Zygosporangium</text>
+<line x1="60" y1="390" x2="140" y2="390" stroke="#6b3f7a" stroke-width="7" stroke-linecap="round"/>
+<line x1="276" y1="390" x2="356" y2="390" stroke="#6b3f7a" stroke-width="7" stroke-linecap="round"/>
+<path d="M208 334 q14 6 20 -2 q-4 14 8 16 q-12 8 -4 18 q-14 -4 -16 8 q-6 -12 -18 -6 q4 -14 -8 -16 q12 -8 2 -20 q14 6 16 2 z" transform="translate(0,46) scale(1)" fill="#f1e7f4" stroke="#6b3f7a" stroke-width="2.5"/>
+<circle cx="208" cy="390" r="46" fill="none" stroke="#6b3f7a" stroke-width="2.5" stroke-dasharray="7 5"/>
+<g stroke="#4c5a57" stroke-width="1" fill="none"><path d="M100 382 L100 330"/><path d="M254 390 L300 348"/></g>
+<text x="60" y="326" font-size="11.5" fill="#6b3f7a" font-weight="bold">Suspensor hyphae</text>
+<text x="304" y="344" font-size="11.5" fill="#6b3f7a" font-weight="bold">Zygosporangium</text>
+<text x="304" y="359" font-size="10.5" fill="#5b6b68">thick, warty wall</text>
+<text x="40" y="460" font-size="10.5" fill="#5b6b68">two compatible branches meet; the product follows meiosis</text>
+<text x="470" y="312" font-size="13" font-weight="bold" fill="#c0574c">5. Conidiophore</text>
+<line x1="520" y1="430" x2="520" y2="368" stroke="#c0574c" stroke-width="7" stroke-linecap="round"/>
+<line x1="494" y1="434" x2="546" y2="434" stroke="#c0574c" stroke-width="3"/>
+<circle cx="520" cy="356" r="22" fill="#f6dcd7" stroke="#c0574c" stroke-width="2.5"/>
+<g stroke="#c0574c" stroke-width="3" stroke-linecap="round">
+<line x1="538" y1="346" x2="556" y2="338"/><line x1="540" y1="362" x2="560" y2="362"/><line x1="534" y1="376" x2="550" y2="388"/>
+</g>
+<g fill="#f0b5ab" stroke="#c0574c" stroke-width="1.3">
+<circle cx="568" cy="334" r="8"/>
+<circle cx="582" cy="330" r="8"/>
+<circle cx="596" cy="326" r="8"/>
+<circle cx="610" cy="322" r="8"/>
+<circle cx="572" cy="362" r="8"/>
+<circle cx="588" cy="362" r="8"/>
+<circle cx="604" cy="362" r="8"/>
+<circle cx="620" cy="362" r="8"/>
+<circle cx="560" cy="396" r="8"/>
+<circle cx="574" cy="404" r="8"/>
+<circle cx="588" cy="412" r="8"/>
+<circle cx="602" cy="420" r="8"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1" fill="none"><path d="M520 400 L470 418"/><path d="M548 352 L600 300 L660 300"/><path d="M636 330 L700 346"/></g>
+<text x="380" y="422" font-size="11.5" fill="#c0574c" font-weight="bold">Conidiophore</text>
+<text x="380" y="437" font-size="10.5" fill="#5b6b68">upright stalk</text>
+<text x="664" y="296" font-size="11.5" fill="#c0574c" font-weight="bold">Conidiogenous cells</text>
+<text x="664" y="311" font-size="10.5" fill="#5b6b68">produce the spores</text>
+<text x="704" y="350" font-size="11.5" fill="#c0574c" font-weight="bold">Conidia</text>
+<text x="704" y="365" font-size="10.5" fill="#5b6b68">in chains, always asexual</text>
+<text x="470" y="460" font-size="10.5" fill="#5b6b68">asexual; no cleavage of cytoplasm is involved</text>
+<text x="40" y="494" font-size="11" fill="#5b6b68">Sporangiospores and conidia are asexual. Ascospores, basidiospores and the contents of a zygosporangium follow meiosis.</text>
+<text x="40" y="520" font-size="11" fill="#5b6b68">Schematic, not a micrograph and not to scale. Spore number, shape and arrangement vary widely between genera.</text>
+</svg>

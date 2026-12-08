@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="ncm-t ncm-d" font-family="Arial, Helvetica, sans-serif">
+<title id="ncm-t">Nucleocapsid and matrix: the layers of an enveloped virion</title>
+<desc id="ncm-d">Schematic, not to scale, and not a micrograph. Panel A is an exploded view of an enveloped virion arranged as four concentric layers, labelled from the inside outward: the genome, a single DNA or RNA molecule; the capsid or nucleoprotein coat, which together with the genome forms the nucleocapsid; the matrix protein layer lining the inner face of the envelope; and the envelope itself, a host-derived bilayer carrying glycoprotein spikes whose internal tails reach down to the matrix. Panel B shows a helical nucleocapsid: identical nucleoprotein subunits bound in a row along a strand of RNA, each gripping a fixed number of bases, so the length of the structure is set by the genome. Panel C shows the matrix layer in close-up, a continuous film of protein beneath the bilayer, binding the lipid on its outer side, the cytoplasmic tail of a spike at one point, and a coiled nucleocapsid on its inner side.</desc>
+<rect width="900" height="560" fill="#fbfaf6"/>
+<text x="30" y="30" font-size="15" font-weight="bold" fill="#172b29">A  A virion in layers, genome outward</text>
+<text x="30" y="330" font-size="15" font-weight="bold" fill="#172b29">B  Helical nucleocapsid</text>
+<text x="470" y="330" font-size="15" font-weight="bold" fill="#172b29">C  The matrix layer in close-up</text>
+<!-- A concentric -->
+<g transform="translate(220 170)">
+<circle r="128" fill="none" stroke="#2f4f8f" stroke-width="9"/>
+<circle r="112" fill="#f3f1ea" stroke="#6b4f8a" stroke-width="7"/>
+<circle r="90" fill="#eef5f1" stroke="#125e58" stroke-width="4"/>
+<path d="M-50 -16 c18 -20 34 16 52 -4 s34 18 50 -8" fill="none" stroke="#b5562f" stroke-width="4"/>
+<path d="M-50 24 c18 -20 34 16 52 -4 s34 18 50 -8" fill="none" stroke="#b5562f" stroke-width="4"/>
+<g stroke="#2f4f8f" stroke-width="3" fill="#cfe3f0">
+<g><path d="M0 -128 L0 -156"/><circle cx="0" cy="-162" r="7"/><rect x="-4" y="-120" width="8" height="14" fill="#2f4f8f" stroke="none"/></g>
+<g><path d="M90 -90 L110 -110"/><circle cx="115" cy="-115" r="7"/></g>
+<g><path d="M128 0 L156 0"/><circle cx="162" cy="0" r="7"/></g>
+<g><path d="M90 90 L110 110"/><circle cx="115" cy="115" r="7"/></g>
+<g><path d="M0 128 L0 156"/><circle cx="0" cy="162" r="7"/></g>
+<g><path d="M-90 90 L-110 110"/><circle cx="-115" cy="115" r="7"/></g>
+<g><path d="M-128 0 L-156 0"/><circle cx="-162" cy="0" r="7"/></g>
+<g><path d="M-90 -90 L-110 -110"/><circle cx="-115" cy="-115" r="7"/></g>
+</g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none">
+<path d="M400 60 L352 60"/><path d="M400 100 L336 116"/><path d="M400 140 L300 148"/><path d="M400 180 L262 178"/><path d="M400 220 L238 194"/>
+</g>
+<g font-size="12.5" fill="#172b29">
+<text x="406" y="64" fill="#2f4f8f">Glycoprotein spike</text><text x="406" y="80" font-size="11" fill="#5b6b68">tail reaches the matrix</text>
+<text x="406" y="104" fill="#2f4f8f">Envelope (host lipid)</text>
+<text x="406" y="144" fill="#6b4f8a">Matrix protein layer</text>
+<text x="406" y="184" fill="#125e58">Capsid / nucleoprotein coat</text>
+<text x="406" y="224" fill="#b5562f">Genome: DNA or RNA, never both</text>
+<text x="406" y="256" font-size="11" fill="#5b6b68">Nucleocapsid = genome + its protein coat</text>
+<text x="406" y="274" font-size="11" fill="#5b6b68">Matrix is neither capsid nor envelope</text>
+</g>
+<!-- B helical NC -->
+<g transform="translate(44 388)">
+<path d="M8 44 c18 -24 36 24 54 0 s36 24 54 0 s36 24 54 0 s36 24 54 0 s36 24 54 0 s36 24 54 0" fill="none" stroke="#b5562f" stroke-width="3.5"/>
+<g fill="#d9ebe4" stroke="#125e58" stroke-width="2">
+<rect x="0" y="18" width="18" height="52" rx="6"/><rect x="22" y="18" width="18" height="52" rx="6"/><rect x="44" y="18" width="18" height="52" rx="6"/><rect x="66" y="18" width="18" height="52" rx="6"/><rect x="88" y="18" width="18" height="52" rx="6"/><rect x="110" y="18" width="18" height="52" rx="6"/><rect x="132" y="18" width="18" height="52" rx="6"/><rect x="154" y="18" width="18" height="52" rx="6"/><rect x="176" y="18" width="18" height="52" rx="6"/><rect x="198" y="18" width="18" height="52" rx="6"/><rect x="220" y="18" width="18" height="52" rx="6"/><rect x="242" y="18" width="18" height="52" rx="6"/><rect x="264" y="18" width="18" height="52" rx="6"/><rect x="286" y="18" width="18" height="52" rx="6"/><rect x="308" y="18" width="18" height="52" rx="6"/></g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M120 362 L110 400"/><path d="M300 490 L280 462"/></g>
+<text x="86" y="358" font-size="12.5" fill="#125e58">Nucleoprotein subunits</text>
+<text x="306" y="494" font-size="12.5" fill="#b5562f">RNA strand, coated along its length</text>
+<text x="44" y="520" font-size="11" fill="#5b6b68">Each subunit grips a fixed number of bases, so genome length sets the length.</text>
+<!-- C matrix close-up -->
+<g transform="translate(470 0)">
+<rect x="0" y="366" width="330" height="20" fill="#eaf0f6" stroke="#2f4f8f" stroke-width="2"/>
+<rect x="0" y="392" width="330" height="18" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2"/>
+<g stroke="#2f4f8f" stroke-width="2.6" fill="#cfe3f0">
+<g><path d="M80 366 L80 346"/><circle cx="80" cy="340" r="6"/><path d="M80 386 L80 394" stroke-width="4"/></g>
+<g><path d="M230 366 L230 346"/><circle cx="230" cy="340" r="6"/><path d="M230 386 L230 394" stroke-width="4"/></g>
+</g>
+<path d="M40 456 c30 -34 70 20 100 -10 s70 26 100 -8" fill="none" stroke="#125e58" stroke-width="7" stroke-linecap="round"/>
+<path d="M40 456 c30 -34 70 20 100 -10 s70 26 100 -8" fill="none" stroke="#b5562f" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="0" y="500" font-size="12" fill="#125e58">Coiled nucleocapsid, held from above</text>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M832 376 L804 376"/><path d="M832 402 L804 402"/><path d="M832 340 L748 340"/></g>
+<g font-size="12" fill="#172b29">
+<text x="620" y="336" font-size="11.5" fill="#2f4f8f">spike tail passes through</text>
+<text x="838" y="380" fill="#2f4f8f">Bilayer</text>
+<text x="838" y="406" fill="#6b4f8a">Matrix</text>
+</g>
+<text x="30" y="548" font-size="12" fill="#5b6b68">Schematic, not to scale. These layers are static once assembled; no virion transports anything or spends energy.</text>
+</svg>

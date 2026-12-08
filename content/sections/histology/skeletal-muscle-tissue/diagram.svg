@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="sk-t sk-d" font-family="Arial, Helvetica, sans-serif">
+<title id="sk-t">Skeletal muscle from the whole muscle down to a single sarcomere</title>
+<desc id="sk-d">Schematic, not to scale, and not a micrograph. The figure works downwards through four levels of magnification. At the top left a whole muscle is drawn, tapering at each end into a tendon that attaches to bone, with a dense epimysium around the whole organ. Beneath it the muscle is shown cut across: fascicles, which are bundles of fibres, are each wrapped in perimysium, and the perimysium carries an artery, a vein and a nerve inwards between the bundles. At the top right one fascicle is enlarged to show individual muscle fibres, each surrounded by a delicate endomysium containing capillaries; each fibre is a long multinucleate cell with its many flattened nuclei pressed against the inside of the sarcolemma, and a small satellite cell lies against one fibre beneath that membrane. A short length of one fibre is opened to show the myofibrils packed within it, running along the fibre and all marked by the same transverse bands, so the bands line up across the whole fibre and produce the cross striations. Along the lower band of the figure one myofibril is enlarged into a row of sarcomeres, and one sarcomere is drawn in full: a Z line at each end, thin filaments anchored to the Z lines, thick filaments occupying the centre, the darker A band spanning the thick filaments, the lighter I band where only thin filaments lie, and arrows showing that the Z lines are drawn towards one another when the sarcomere shortens.</desc>
+<rect width="900" height="540" fill="#fbfaf6"/>
+
+<text x="26" y="24" font-size="12.5" font-weight="bold" fill="#5b6b68" letter-spacing="1">1 WHOLE MUSCLE</text>
+<g transform="translate(26 32)">
+  <rect width="404" height="134" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+  <rect x="14" y="52" width="46" height="28" rx="5" fill="#f1e6cf" stroke="#c9a46b" stroke-width="1.6"/>
+  <rect x="344" y="52" width="46" height="28" rx="5" fill="#f1e6cf" stroke="#c9a46b" stroke-width="1.6"/>
+  <path d="M60 66 L100 66" stroke="#dcd3bb" stroke-width="12" stroke-linecap="round"/>
+  <path d="M304 66 L344 66" stroke="#dcd3bb" stroke-width="12" stroke-linecap="round"/>
+  <path d="M100 66 q102 -46 204 0 q-102 46 -204 0" fill="#e2a6a0" stroke="#a8252f" stroke-width="2"/>
+  <g stroke="#c2534a" stroke-width="1.2" fill="none" opacity=".8">
+    <path d="M108 60 q96 -36 190 2"/><path d="M110 70 q96 32 188 -6"/><path d="M106 66 q100 -8 194 2"/>
+  </g>
+  <text x="18" y="44" font-size="10.5" fill="#8a6a2f">bone</text>
+  <text x="66" y="44" font-size="10.5" fill="#5b6b68">tendon</text>
+  <text x="152" y="34" font-size="11" fill="#a8252f">muscle, wrapped in epimysium</text>
+  <text x="14" y="112" font-size="10.5" fill="#5b6b68">The sheaths are continuous with the tendon, so force from every</text>
+  <text x="14" y="126" font-size="10.5" fill="#5b6b68">fibre is carried through them to the bone.</text>
+</g>
+
+<text x="26" y="196" font-size="12.5" font-weight="bold" fill="#5b6b68" letter-spacing="1">2 MUSCLE CUT ACROSS: FASCICLES</text>
+<g transform="translate(26 204)">
+  <rect width="404" height="160" rx="8" fill="#f6efe2" stroke="#dedbd1"/>
+  <circle cx="202" cy="80" r="70" fill="none" stroke="#b5562f" stroke-width="4"/>
+  <g fill="#f4e2df" stroke="#8a6a2f" stroke-width="2">
+    <circle cx="172" cy="52" r="30"/><circle cx="232" cy="52" r="30"/><circle cx="172" cy="110" r="30"/><circle cx="232" cy="110" r="30"/>
+  </g>
+  <g fill="#e2a6a0" stroke="#a8252f" stroke-width="0.9">
+    <circle cx="164" cy="44" r="7"/><circle cx="180" cy="44" r="7"/><circle cx="164" cy="60" r="7"/><circle cx="180" cy="60" r="7"/>
+    <circle cx="224" cy="44" r="7"/><circle cx="240" cy="44" r="7"/><circle cx="224" cy="60" r="7"/><circle cx="240" cy="60" r="7"/>
+    <circle cx="164" cy="102" r="7"/><circle cx="180" cy="102" r="7"/><circle cx="164" cy="118" r="7"/><circle cx="180" cy="118" r="7"/>
+    <circle cx="224" cy="102" r="7"/><circle cx="240" cy="102" r="7"/><circle cx="224" cy="118" r="7"/><circle cx="240" cy="118" r="7"/>
+  </g>
+  <circle cx="202" cy="81" r="5" fill="#a8252f"/>
+  <circle cx="214" cy="81" r="5" fill="#4f7fae"/>
+  <circle cx="202" cy="92" r="4" fill="#7a9a4f"/>
+  <text x="14" y="22" font-size="10.5" fill="#b5562f">epimysium</text>
+  <text x="14" y="150" font-size="10.5" fill="#8a6a2f">perimysium around each fascicle, carrying artery, vein and nerve</text>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none"><path d="M110 240 L158 224"/><path d="M236 285 L300 300"/></g>
+<text x="300" y="304" font-size="10.5" fill="#172b29">vessels and nerve</text>
+
+<text x="452" y="24" font-size="12.5" font-weight="bold" fill="#5b6b68" letter-spacing="1">3 ONE FASCICLE: FIBRES</text>
+<g transform="translate(452 32)">
+  <rect width="422" height="332" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+  <g>
+    <rect x="24" y="28" width="300" height="52" rx="14" fill="#e2a6a0" stroke="#a8252f" stroke-width="2"/>
+    <g fill="#2f4f8f"><ellipse cx="60" cy="36" rx="12" ry="5"/><ellipse cx="124" cy="36" rx="12" ry="5"/><ellipse cx="188" cy="36" rx="12" ry="5"/><ellipse cx="252" cy="36" rx="12" ry="5"/><ellipse cx="92" cy="72" rx="12" ry="5"/><ellipse cx="220" cy="72" rx="12" ry="5"/></g>
+    <ellipse cx="156" cy="72" rx="13" ry="6" fill="#7a9a4f"/>
+    <rect x="24" y="100" width="300" height="52" rx="14" fill="#e2a6a0" stroke="#a8252f" stroke-width="2"/>
+    <g fill="#2f4f8f"><ellipse cx="70" cy="108" rx="12" ry="5"/><ellipse cx="146" cy="108" rx="12" ry="5"/><ellipse cx="226" cy="108" rx="12" ry="5"/><ellipse cx="108" cy="144" rx="12" ry="5"/><ellipse cx="256" cy="144" rx="12" ry="5"/></g>
+    <g stroke="#a8252f" stroke-width="1.6" fill="none" opacity=".85">
+      <path d="M24 92 q74 -12 150 4 t150 -6"/>
+    </g>
+  </g>
+  <rect x="24" y="186" width="376" height="76" rx="12" fill="#f4e2df" stroke="#a8252f" stroke-width="2"/>
+  <g stroke="#c2534a" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M38 204 H388"/><path d="M38 224 H388"/><path d="M38 244 H388"/>
+  </g>
+  <g stroke="#7a2f2f" stroke-width="7" fill="none">
+    <path d="M70 196 v56"/><path d="M130 196 v56"/><path d="M190 196 v56"/><path d="M250 196 v56"/><path d="M310 196 v56"/><path d="M360 196 v56"/>
+  </g>
+  <text x="24" y="180" font-size="11" fill="#172b29">A short length of one fibre, opened: myofibrils with their</text>
+  <text x="24" y="282" font-size="11" fill="#172b29">bands in register, which is what makes the fibre striated.</text>
+  <text x="24" y="304" font-size="10.5" fill="#5b6b68">Nuclei lie at the edge of the fibre, beneath the sarcolemma. That peripheral</text>
+  <text x="24" y="318" font-size="10.5" fill="#5b6b68">position is the surest way to tell skeletal from cardiac muscle.</text>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none"><path d="M608 100 L600 126"/><path d="M644 84 L700 92"/></g>
+<g font-size="10.5" fill="#172b29">
+  <text x="536" y="140" fill="#7a9a4f">satellite cell</text>
+  <text x="702" y="96">endomysium with capillary</text>
+</g>
+
+<text x="26" y="396" font-size="12.5" font-weight="bold" fill="#5b6b68" letter-spacing="1">4 ONE SARCOMERE</text>
+<g transform="translate(26 404)">
+  <rect width="848" height="112" rx="8" fill="#f6efe2" stroke="#dedbd1"/>
+  <g stroke="#7a2f2f" stroke-width="8"><path d="M140 24 v56"/><path d="M560 24 v56"/></g>
+  <g stroke="#9fb8cc" stroke-width="4" stroke-linecap="round">
+    <path d="M140 34 H300"/><path d="M140 46 H300"/><path d="M140 58 H300"/><path d="M140 70 H300"/>
+    <path d="M400 34 H560"/><path d="M400 46 H560"/><path d="M400 58 H560"/><path d="M400 70 H560"/>
+  </g>
+  <g stroke="#a8252f" stroke-width="7" stroke-linecap="round">
+    <path d="M240 40 H460"/><path d="M240 52 H460"/><path d="M240 64 H460"/>
+  </g>
+  <path d="M240 16 H460" stroke="#4c5a57" stroke-width="1.6"/>
+  <path d="M140 94 H240" stroke="#4c5a57" stroke-width="1.6"/>
+  <text x="300" y="12" font-size="10.5" fill="#4c5a57">A band: thick filaments present</text>
+  <text x="128" y="108" font-size="10.5" fill="#4c5a57">I band: thin filaments only</text>
+  <text x="104" y="20" font-size="10.5" fill="#7a2f2f">Z line</text>
+  <text x="572" y="40" font-size="10.5" fill="#7a2f2f">Z line</text>
+  <text x="572" y="60" font-size="10.5" fill="#9fb8cc">thin filament</text>
+  <text x="572" y="76" font-size="10.5" fill="#a8252f">thick filament</text>
+  <path d="M600 92 L660 92 M660 92 l-10 -5 M660 92 l-10 5" stroke="#4c5a57" stroke-width="1.4" fill="none"/>
+  <path d="M760 92 L700 92 M700 92 l10 -5 M700 92 l10 5" stroke="#4c5a57" stroke-width="1.4" fill="none"/>
+  <text x="616" y="108" font-size="10.5" fill="#5b6b68">shortening draws the Z lines together</text>
+</g>
+<text x="26" y="534" font-size="10.5" fill="#5b6b68">Schematic, not to scale, and not a micrograph.</text>
+</svg>

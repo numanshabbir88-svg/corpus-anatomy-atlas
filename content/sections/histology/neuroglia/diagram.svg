@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="ng-t ng-d" font-family="Arial, Helvetica, sans-serif">
+<title id="ng-t">The glial cells of nervous tissue around a neuron, a capillary and a ventricular surface</title>
+<desc id="ng-d">Schematic drawing, not to scale and not a micrograph. The main scene shows central nervous tissue. A capillary runs down the right side of the scene; a branched astrocyte sits beside it and sends two processes that end in broad expansions flattened against the capillary wall, while other processes reach towards a neuron and towards a synapse. A neuron cell body on the left gives off a single axon that runs to the right, carrying two rounded myelin internodes; below the axon an oligodendrocyte sends one process up to each internode, so that one cell myelinates more than one axon segment. A small microglial cell with fine spiky processes lies in the lower middle of the scene. Along the lower left a row of joined ependymal cells lines a ventricular surface, with cilia projecting from their free border. A separate inset below shows the peripheral equivalents: a single Schwann cell forming one internode on a peripheral axon, and a ring of flattened satellite cells encircling a neuron cell body in a ganglion.</desc>
+<rect width="900" height="600" fill="#fbfaf6"/>
+<text x="30" y="28" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">CENTRAL NERVOUS TISSUE — THE GLIAL NEIGHBOURHOOD</text>
+
+<!-- capillary -->
+<g>
+<rect x="468" y="56" width="34" height="248" rx="14" fill="#f6dede" stroke="#9e3b3b" stroke-width="2.5"/>
+<g fill="#c45b5b"><ellipse cx="485" cy="100" rx="11" ry="7"/><ellipse cx="485" cy="170" rx="11" ry="7"/><ellipse cx="485" cy="244" rx="11" ry="7"/></g>
+</g>
+
+<!-- astrocyte -->
+<g stroke="#4f7a4a" stroke-width="4" fill="none" stroke-linecap="round">
+<path d="M348 126 L430 112"/><path d="M344 140 L432 176"/><path d="M312 108 L262 70"/><path d="M308 134 L198 180"/><path d="M332 100 L344 56"/>
+</g>
+<g fill="#9cc49a" stroke="#4f7a4a" stroke-width="2">
+<path d="M428 100 q26 12 2 26 q-20 -10 -2 -26 z"/><path d="M430 164 q28 12 4 28 q-22 -12 -4 -28 z"/>
+</g>
+<circle cx="328" cy="120" r="23" fill="#dcebd8" stroke="#4f7a4a" stroke-width="2.5"/>
+<circle cx="328" cy="120" r="9" fill="#4f7a4a"/>
+
+<!-- neuron and axon -->
+<g stroke="#2f4f8f" stroke-width="5" fill="none" stroke-linecap="round"><path d="M104 208 L62 170"/><path d="M122 202 L112 158"/><path d="M98 254 L52 272"/></g>
+<path d="M146 238 L420 250" stroke="#2f4f8f" stroke-width="5" fill="none"/>
+<circle cx="120" cy="230" r="29" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2.5"/>
+<ellipse cx="120" cy="230" rx="12" ry="11" fill="#f4f1e6" stroke="#2f4f8f" stroke-width="1.6"/>
+<g fill="#f4f1e6" stroke="#8a6a2f" stroke-width="2.5"><rect x="200" y="232" width="74" height="30" rx="14"/><rect x="292" y="234" width="74" height="30" rx="14"/></g>
+
+<!-- oligodendrocyte -->
+<g stroke="#7a4f8f" stroke-width="4" fill="none" stroke-linecap="round"><path d="M242 316 L232 268"/><path d="M262 314 L326 270"/><path d="M234 342 L206 356"/></g>
+<circle cx="250" cy="330" r="17" fill="#e3d4ec" stroke="#7a4f8f" stroke-width="2.5"/>
+<circle cx="250" cy="330" r="7" fill="#7a4f8f"/>
+
+<!-- microglia -->
+<g stroke="#b5562f" stroke-width="2" fill="none" stroke-linecap="round"><path d="M380 358 L380 338"/><path d="M380 382 L380 402"/><path d="M368 370 L348 364"/><path d="M392 370 L414 376"/><path d="M371 361 L356 346"/><path d="M389 379 L404 394"/><path d="M371 379 L354 392"/><path d="M389 361 L406 348"/></g>
+<circle cx="380" cy="370" r="11" fill="#f0d6c8" stroke="#b5562f" stroke-width="2.5"/>
+<circle cx="380" cy="370" r="4.5" fill="#b5562f"/>
+
+<!-- ependyma -->
+<g fill="#cfe3f0" stroke="#2f6f8f" stroke-width="2">
+<rect x="40" y="400" width="34" height="34" rx="5"/><rect x="76" y="400" width="34" height="34" rx="5"/><rect x="112" y="400" width="34" height="34" rx="5"/><rect x="148" y="400" width="34" height="34" rx="5"/><rect x="184" y="400" width="34" height="34" rx="5"/><rect x="220" y="400" width="34" height="34" rx="5"/>
+</g>
+<g fill="#2f6f8f"><circle cx="57" cy="412" r="6"/><circle cx="93" cy="412" r="6"/><circle cx="129" cy="412" r="6"/><circle cx="165" cy="412" r="6"/><circle cx="201" cy="412" r="6"/><circle cx="237" cy="412" r="6"/></g>
+<g stroke="#125e58" stroke-width="1.8" fill="none"><path d="M46 434 q4 12 10 16M58 434 q4 12 10 16M70 434 q4 12 10 16M82 434 q4 12 10 16M94 434 q4 12 10 16M106 434 q4 12 10 16M118 434 q4 12 10 16M130 434 q4 12 10 16M142 434 q4 12 10 16M154 434 q4 12 10 16M166 434 q4 12 10 16M178 434 q4 12 10 16M190 434 q4 12 10 16M202 434 q4 12 10 16M214 434 q4 12 10 16M226 434 q4 12 10 16M238 434 q4 12 10 16"/></g>
+
+<!-- leaders -->
+<g stroke="#4c5a57" stroke-width="1.2" fill="none">
+<path d="M576 64 L504 68"/><path d="M576 110 L470 114"/><path d="M576 200 L368 244"/><path d="M576 334 L270 334"/><path d="M416 374 L394 372"/><path d="M296 422 L258 418"/><path d="M90 192 L108 208"/>
+</g>
+<g font-size="12.5" fill="#172b29">
+<text x="580" y="60" font-weight="bold">Capillary</text><text x="580" y="76" font-size="11" fill="#5b6b68">nervous tissue never touches blood</text>
+<text x="580" y="106" font-weight="bold">Astrocyte</text><text x="580" y="122" font-size="11" fill="#5b6b68">end-feet flattened on the vessel wall</text>
+<text x="580" y="196" font-weight="bold">Myelin internode</text><text x="580" y="212" font-size="11" fill="#5b6b68">one glial process per internode</text>
+<text x="580" y="330" font-weight="bold">Oligodendrocyte</text><text x="580" y="346" font-size="11" fill="#5b6b68">myelinates several axons at once</text>
+<text x="420" y="374" font-weight="bold">Microglia</text><text x="420" y="390" font-size="11" fill="#5b6b68">small, spiky, resident immune cell</text>
+<text x="300" y="418" font-weight="bold">Ependymal cells</text><text x="300" y="434" font-size="11" fill="#5b6b68">ciliated lining of a ventricle</text>
+<text x="30" y="188" font-weight="bold">Neuron cell body</text>
+</g>
+
+<!-- peripheral inset -->
+<line x1="30" y1="466" x2="870" y2="466" stroke="#cfc8b4" stroke-width="1.5"/>
+<text x="30" y="490" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">PERIPHERAL EQUIVALENTS</text>
+<path d="M40 540 L268 540" stroke="#2f4f8f" stroke-width="5"/>
+<rect x="84" y="520" width="100" height="40" rx="18" fill="#f4f1e6" stroke="#8a6a2f" stroke-width="2.5"/>
+<ellipse cx="134" cy="525" rx="13" ry="5" fill="#aa7b39"/>
+<text x="30" y="582" font-size="11" fill="#5b6b68">Schwann cell: one cell forms one internode only</text>
+<circle cx="360" cy="536" r="26" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2.5"/>
+<ellipse cx="360" cy="536" rx="10" ry="9" fill="#f4f1e6" stroke="#2f4f8f" stroke-width="1.4"/>
+<g fill="#dcebd8" stroke="#4f7a4a" stroke-width="1.8"><ellipse cx="360" cy="506" rx="11" ry="5"/><ellipse cx="386" cy="516" rx="10" ry="5" transform="rotate(42 386 516)"/><ellipse cx="392" cy="544" rx="10" ry="5" transform="rotate(80 392 544)"/><ellipse cx="376" cy="564" rx="10" ry="5" transform="rotate(130 376 564)"/><ellipse cx="344" cy="564" rx="10" ry="5" transform="rotate(50 344 564)"/><ellipse cx="328" cy="544" rx="10" ry="5" transform="rotate(100 328 544)"/><ellipse cx="332" cy="514" rx="10" ry="5" transform="rotate(140 332 514)"/></g>
+<path d="M406 536 L390 536" stroke="#4c5a57" stroke-width="1.2" fill="none"/>
+<text x="410" y="532" font-size="12.5" font-weight="bold" fill="#172b29">Satellite cells</text>
+<text x="410" y="548" font-size="11" fill="#5b6b68">ring a ganglion cell body</text>
+<text x="600" y="582" font-size="11" fill="#5b6b68">Schematic, not to scale, and not a micrograph.</text>
+</svg>

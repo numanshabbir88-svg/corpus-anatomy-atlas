@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="cva-t cva-d" font-family="Arial, Helvetica, sans-serif">
+<title id="cva-t">Three forms of complex virus architecture compared</title>
+<desc id="cva-d">Schematic, not a micrograph, and not to scale. Panel A, left: a head-and-tail particle. A hexagonal outline stands for an icosahedral head, with a labelled portal vertex at its lower point, a labelled helical tail tube running downwards from the portal, a labelled baseplate across the bottom of the tail, and labelled tail fibres spreading outwards and downwards from the baseplate. Panel B, centre: a brick-shaped particle drawn as a rounded rectangle. Its outer membrane is the outline, short irregular squiggles on the surface are labelled surface tubules, a second rounded rectangle inside it is labelled internal membrane, a shaded block within that is labelled the core containing the genome, and two small circles lying on either side of the core are labelled lateral bodies. A key beneath identifies the four internal features by shading. Panel C, right: a bullet-shaped enveloped particle, rounded at the top and flat at the base, with short spikes projecting from the envelope, a thin inner line labelled the matrix layer, and a coiled zigzag line inside standing for a helical nucleocapsid folded to fit the particle.</desc>
+<rect width="900" height="400" fill="#fbfaf6"/>
+<text x="24" y="28" font-size="14.5" font-weight="bold" fill="#172b29">A  Head and tail</text>
+<text x="330" y="28" font-size="14.5" font-weight="bold" fill="#172b29">B  Brick-shaped, inner membrane</text>
+<text x="700" y="28" font-size="14.5" font-weight="bold" fill="#172b29">C  Bullet-shaped</text>
+
+<!-- Panel A -->
+<polygon points="150,66 193,91 193,141 150,166 107,141 107,91" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="4"/>
+<rect x="140" y="166" width="20" height="12" fill="#8a6a2f"/>
+<rect x="142" y="178" width="16" height="68" fill="#125e58"/>
+<g stroke="#125e58" stroke-width="1.2">
+<path d="M142 190 L158 190"/><path d="M142 202 L158 202"/><path d="M142 214 L158 214"/><path d="M142 226 L158 226"/><path d="M142 238 L158 238"/>
+</g>
+<rect x="120" y="246" width="60" height="12" rx="4" fill="#c0574c"/>
+<g stroke="#c0574c" stroke-width="2.4" fill="none">
+<path d="M126 258 L104 288"/><path d="M142 258 L132 292"/><path d="M158 258 L168 292"/><path d="M174 258 L196 288"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M160 172 L204 172"/><path d="M158 206 L204 206"/><path d="M180 252 L204 244"/><path d="M196 288 L212 282"/>
+</g>
+<g font-size="11" fill="#172b29">
+<text x="150" y="56" text-anchor="middle">Icosahedral head</text>
+<text x="208" y="176">Portal vertex</text>
+<text x="208" y="210">Tail tube</text>
+<text x="208" y="248">Baseplate</text>
+<text x="216" y="286">Tail fibres</text>
+</g>
+
+<!-- Panel B -->
+<rect x="356" y="78" width="212" height="140" rx="18" fill="#eef6f2" stroke="#2f4f8f" stroke-width="5"/>
+<g stroke="#2f4f8f" stroke-width="2" fill="none">
+<path d="M400 78 C406 70 414 86 420 76"/>
+<path d="M452 78 C458 70 466 86 472 76"/>
+<path d="M504 78 C510 70 518 86 524 76"/>
+</g>
+<rect x="400" y="110" width="124" height="76" rx="12" fill="#f0ecf5" stroke="#6b4f8a" stroke-width="4"/>
+<rect x="414" y="124" width="96" height="48" rx="8" fill="#dcd2ea"/>
+<circle cx="386" cy="148" r="12" fill="#8a6a2f"/>
+<circle cx="538" cy="148" r="12" fill="#8a6a2f"/>
+<path d="M462 76 L462 54" stroke="#4c5a57" stroke-width="1.1" fill="none"/>
+<text x="462" y="48" font-size="11" text-anchor="middle" fill="#172b29">Surface tubules</text>
+<rect x="334" y="244" width="13" height="13" fill="none" stroke="#2f4f8f" stroke-width="3"/>
+<text x="354" y="255" font-size="11" fill="#172b29">Outer membrane</text>
+<rect x="334" y="266" width="13" height="13" fill="#f0ecf5" stroke="#6b4f8a" stroke-width="3"/>
+<text x="354" y="277" font-size="11" fill="#172b29">Internal membrane</text>
+<rect x="334" y="288" width="13" height="13" fill="#dcd2ea"/>
+<text x="354" y="299" font-size="11" fill="#172b29">Core with the genome</text>
+<rect x="334" y="310" width="13" height="13" fill="#8a6a2f"/>
+<text x="354" y="321" font-size="11" fill="#172b29">Lateral body</text>
+
+<!-- Panel C -->
+<path d="M688 118 C688 78 846 78 846 118 L846 230 L688 230 Z" fill="#f3ece6" stroke="#c0574c" stroke-width="5"/>
+<g stroke="#8a6a2f" stroke-width="3" fill="none">
+<path d="M706 90 L700 74"/><path d="M740 80 L738 62"/><path d="M790 80 L792 62"/><path d="M826 90 L834 74"/>
+<path d="M688 150 L670 150"/><path d="M688 196 L670 196"/><path d="M846 150 L864 150"/><path d="M846 196 L864 196"/>
+</g>
+<path d="M700 122 C700 94 834 94 834 122 L834 220 L700 220 Z" fill="none" stroke="#6b4f8a" stroke-width="2.5"/>
+<path d="M714 136 L820 136 L714 158 L820 158 L714 180 L820 180 L714 202 L820 202" fill="none" stroke="#125e58" stroke-width="3"/>
+<g font-size="11" fill="#172b29">
+<text x="672" y="256">Envelope with spikes</text>
+<text x="672" y="276">Matrix layer</text>
+<text x="672" y="296">Helical nucleocapsid, coiled</text>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M690 244 L688 230"/><path d="M706 266 L702 222"/><path d="M740 286 L756 206"/>
+</g>
+<text x="24" y="358" font-size="10.5" fill="#5b6b68">Complex means the particle is not described by helical or icosahedral symmetry alone; the three forms above are not variants of one design.</text>
+<text x="24" y="380" font-size="10.5" fill="#5b6b68">Schematic, not a micrograph. Not to scale: these particles differ greatly in size.</text>
+</svg>

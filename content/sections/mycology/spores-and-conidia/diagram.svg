@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-labelledby="sp-t sp-d" font-family="Arial, Helvetica, sans-serif">
+<title id="sp-t">Six ways fungi produce spores</title>
+<desc id="sp-d">Schematic, not to scale, in six panels. Panel one: a conidiophore ending in a flask-shaped phialide from which a chain of four blastic conidia has been produced, the youngest nearest the phialide. Panel two: a hypha divided by cross-walls, with arrows showing it breaking apart at the septa into five separate box-shaped arthroconidia. Panel three: a sporangiophore with a dome-shaped columella at its tip supporting a round sporangium filled with many sporangiospores enclosed inside it. Panel four: an elongated sac-shaped ascus containing eight ascospores in a row. Panel five: a club-shaped basidium bearing four slender sterigmata, each carrying one basidiospore on the outside. Panel six: two hyphae meeting end to end, each ending in a swollen suspensor, with a thick-walled zygospore formed between them.</desc>
+<rect width="900" height="620" fill="#fbfaf6"/>
+<text x="30" y="32" font-size="15" font-weight="bold" fill="#172b29">Spore types and how they are formed</text>
+<g stroke="#e0dacd" stroke-width="1.5"><line x1="300" y1="56" x2="300" y2="330"/><line x1="600" y1="56" x2="600" y2="330"/><line x1="30" y1="330" x2="870" y2="330"/><line x1="300" y1="340" x2="300" y2="600"/><line x1="600" y1="340" x2="600" y2="600"/></g>
+<!-- A: phialide and blastic conidia -->
+<line x1="150" y1="286" x2="150" y2="192" stroke="#8a3f36" stroke-width="4"/>
+<path d="M136 192 L164 192 L157 164 L143 164 Z" fill="#e8b7ae" stroke="#8a3f36" stroke-width="2.5"/>
+<g fill="#b4612f" stroke="#7a3a22" stroke-width="1.5"><circle cx="150" cy="150" r="11"/><circle cx="150" cy="128" r="10"/><circle cx="150" cy="108" r="9"/><circle cx="150" cy="90" r="8"/></g>
+<text x="150" y="300" text-anchor="middle" font-size="12.5" fill="#172b29">Blastic conidia</text>
+<text x="150" y="316" text-anchor="middle" font-size="11" fill="#5b6b68">budded off a phialide</text>
+<!-- B: arthroconidia -->
+<line x1="334" y1="150" x2="566" y2="150" stroke="#1f5a4e" stroke-width="20" stroke-linecap="round"/>
+<g stroke="#8a3f36" stroke-width="3.5"><line x1="380" y1="140" x2="380" y2="160"/><line x1="426" y1="140" x2="426" y2="160"/><line x1="472" y1="140" x2="472" y2="160"/><line x1="518" y1="140" x2="518" y2="160"/></g>
+<g stroke="#4c5a57" stroke-width="1.6" fill="none"><path d="M450 176 L450 198"/><path d="M444 190 L450 199 L456 190"/></g>
+<g fill="#cfe0d8" stroke="#1f5a4e" stroke-width="2.5"><rect x="340" y="212" width="40" height="26" rx="8"/><rect x="392" y="212" width="40" height="26" rx="8"/><rect x="444" y="212" width="40" height="26" rx="8"/><rect x="496" y="212" width="40" height="26" rx="8"/></g>
+<text x="450" y="300" text-anchor="middle" font-size="12.5" fill="#172b29">Arthroconidia</text>
+<text x="450" y="316" text-anchor="middle" font-size="11" fill="#5b6b68">a hypha breaks at its septa</text>
+<!-- C: sporangium -->
+<line x1="750" y1="290" x2="750" y2="206" stroke="#6b4a16" stroke-width="4"/>
+<path d="M730 206 Q750 178 770 206 Z" fill="#c9a24e" stroke="#6b4a16" stroke-width="2.5"/>
+<circle cx="750" cy="150" r="48" fill="#f3ead6" stroke="#6b4a16" stroke-width="3"/>
+<g fill="#9a7c3a"><circle cx="732" cy="130" r="5"/><circle cx="752" cy="124" r="5"/><circle cx="770" cy="134" r="5"/><circle cx="724" cy="150" r="5"/><circle cx="744" cy="146" r="5"/><circle cx="764" cy="152" r="5"/><circle cx="732" cy="168" r="5"/><circle cx="752" cy="170" r="5"/><circle cx="772" cy="166" r="5"/><circle cx="742" cy="186" r="5"/><circle cx="762" cy="184" r="5"/></g>
+<text x="750" y="300" text-anchor="middle" font-size="12.5" fill="#172b29">Sporangiospores</text>
+<text x="750" y="316" text-anchor="middle" font-size="11" fill="#5b6b68">enclosed in a sporangium</text>
+<!-- D: ascus -->
+<rect x="123" y="352" width="54" height="152" rx="27" fill="#eef4f8" stroke="#2f4f8f" stroke-width="3"/>
+<g fill="#9db8da" stroke="#2f4f8f" stroke-width="1.5"><circle cx="150" cy="373" r="8"/><circle cx="150" cy="391" r="8"/><circle cx="150" cy="409" r="8"/><circle cx="150" cy="427" r="8"/><circle cx="150" cy="445" r="8"/><circle cx="150" cy="463" r="8"/><circle cx="150" cy="481" r="8"/><circle cx="150" cy="497" r="8"/></g>
+<text x="150" y="556" text-anchor="middle" font-size="12.5" fill="#172b29">Ascospores</text>
+<text x="150" y="572" text-anchor="middle" font-size="11" fill="#5b6b68">formed inside an ascus</text>
+<!-- E: basidium -->
+<rect x="432" y="400" width="36" height="104" rx="18" fill="#f0e6f2" stroke="#6b3f7a" stroke-width="3"/>
+<g stroke="#6b3f7a" stroke-width="2.5"><line x1="438" y1="402" x2="428" y2="382"/><line x1="446" y1="399" x2="442" y2="378"/><line x1="454" y1="399" x2="458" y2="378"/><line x1="462" y1="402" x2="472" y2="382"/></g>
+<g fill="#b78cc4" stroke="#6b3f7a" stroke-width="1.5"><ellipse cx="426" cy="372" rx="9" ry="6"/><ellipse cx="441" cy="367" rx="9" ry="6"/><ellipse cx="459" cy="367" rx="9" ry="6"/><ellipse cx="474" cy="372" rx="9" ry="6"/></g>
+<text x="450" y="556" text-anchor="middle" font-size="12.5" fill="#172b29">Basidiospores</text>
+<text x="450" y="572" text-anchor="middle" font-size="11" fill="#5b6b68">borne outside, on sterigmata</text>
+<!-- F: zygospore -->
+<g stroke="#6b4a16" stroke-width="10" stroke-linecap="round"><line x1="648" y1="430" x2="700" y2="430"/><line x1="852" y1="430" x2="800" y2="430"/></g>
+<g fill="#e3d6bd" stroke="#6b4a16" stroke-width="2.5"><rect x="700" y="416" width="18" height="28" rx="6"/><rect x="782" y="416" width="18" height="28" rx="6"/></g>
+<circle cx="750" cy="430" r="34" fill="#8a7a56" stroke="#3b3120" stroke-width="7"/>
+<circle cx="750" cy="430" r="14" fill="#c9b98e" stroke="none"/>
+<text x="750" y="556" text-anchor="middle" font-size="12.5" fill="#172b29">Zygospore</text>
+<text x="750" y="572" text-anchor="middle" font-size="11" fill="#5b6b68">thick-walled, between two suspensors</text>
+<text x="30" y="606" font-size="11" fill="#5b6b68">Schematic, not to scale. Spore number, shape, colour and ornamentation vary by species; the first three panels are asexual, the last three sexual.</text>
+</svg>

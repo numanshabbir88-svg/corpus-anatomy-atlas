@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="df-t df-d" font-family="Arial, Helvetica, sans-serif">
+<title id="df-t">Thermal dimorphism: the mould form and the tissue form</title>
+<desc id="df-d">Schematic, not to scale. Left: the mould form, found in the environment at about 25 degrees Celsius, drawn as three septate hyphae bearing a short conidiophore with three conidia. Centre: two curved arrows. The upper arrow points from the mould form to the tissue form and is labelled as warming to about 37 degrees Celsius in the body; the lower arrow points back and is labelled as cooling to about 25 degrees Celsius in culture, showing that the conversion is reversible and driven by temperature. Right: the tissue form at body temperature, drawn as three budding yeast cells, each with a smaller bud attached. Lower left: an exception, a thick-walled spherule packed with many small endospores, as formed in tissue by Coccidioides instead of a yeast. A note states that most fungi are not dimorphic.</desc>
+<rect width="900" height="520" fill="#fbfaf6"/>
+<text x="40" y="32" font-size="15" font-weight="bold" fill="#172b29">Thermal dimorphism: one fungus, two forms</text>
+<line x1="340" y1="56" x2="340" y2="330" stroke="#e0dacd" stroke-width="1.5"/>
+<line x1="560" y1="56" x2="560" y2="330" stroke="#e0dacd" stroke-width="1.5"/>
+<line x1="40" y1="348" x2="860" y2="348" stroke="#e0dacd" stroke-width="1.5"/>
+<text x="56" y="86" font-size="12.5" font-weight="bold" fill="#1f5a4e">Mould form</text>
+<text x="56" y="102" font-size="11" fill="#5b6b68">in the environment, about 25 °C</text>
+<text x="580" y="86" font-size="12.5" font-weight="bold" fill="#8a6a2f">Tissue form</text>
+<text x="580" y="102" font-size="11" fill="#5b6b68">in the body, about 37 °C</text>
+<!-- mould form -->
+<g fill="none" stroke="#1f5a4e" stroke-width="3">
+<path d="M56 170 C 120 160 190 180 320 168"/>
+<path d="M56 212 C 130 224 200 204 320 214"/>
+<path d="M56 256 C 126 246 196 264 320 254"/></g>
+<g stroke="#8a3f36" stroke-width="2.6">
+<line x1="120" y1="162" x2="120" y2="178"/><line x1="196" y1="164" x2="196" y2="180"/><line x1="264" y1="162" x2="264" y2="178"/>
+<line x1="130" y1="212" x2="130" y2="228"/><line x1="214" y1="198" x2="214" y2="214"/>
+<line x1="150" y1="248" x2="150" y2="264"/><line x1="240" y1="252" x2="240" y2="268"/></g>
+<line x1="170" y1="168" x2="170" y2="130" stroke="#8a3f36" stroke-width="3"/>
+<g fill="#b4612f" stroke="#7a3a22" stroke-width="1.5"><circle cx="170" cy="118" r="10"/><circle cx="152" cy="128" r="9"/><circle cx="188" cy="128" r="9"/></g>
+<!-- arrows -->
+<g fill="none" stroke="#b4612f" stroke-width="2.6">
+<path d="M352 176 C 410 146 490 146 544 176"/><path d="M532 166 L546 177 L531 184"/></g>
+<g fill="none" stroke="#2f6b5e" stroke-width="2.6">
+<path d="M544 254 C 490 284 410 284 352 254"/><path d="M366 244 L351 255 L366 262"/></g>
+<text x="450" y="132" text-anchor="middle" font-size="11.5" fill="#b4612f">warming to 37 °C</text>
+<text x="450" y="300" text-anchor="middle" font-size="11.5" fill="#2f6b5e">cooling to 25 °C</text>
+<text x="450" y="216" text-anchor="middle" font-size="11" fill="#5b6b68">reversible</text>
+<!-- yeast form -->
+<g fill="#efe6d2" stroke="#8a6a2f" stroke-width="3">
+<circle cx="660" cy="158" r="38"/><circle cx="710" cy="116" r="20"/>
+<circle cx="782" cy="214" r="34"/><circle cx="822" cy="186" r="18"/>
+<circle cx="650" cy="256" r="30"/><circle cx="618" cy="292" r="16"/></g>
+<g fill="#c7d8ef" stroke="#2f4f8f" stroke-width="2"><circle cx="652" cy="152" r="12"/><circle cx="776" cy="210" r="11"/><circle cx="646" cy="252" r="10"/></g>
+<!-- spherule -->
+<circle cx="180" cy="432" r="62" fill="#f3ead6" stroke="#6b4a16" stroke-width="8"/>
+<g fill="#9a7c3a"><circle cx="158" cy="408" r="7"/><circle cx="182" cy="402" r="7"/><circle cx="206" cy="412" r="7"/><circle cx="146" cy="430" r="7"/><circle cx="172" cy="426" r="7"/><circle cx="198" cy="434" r="7"/><circle cx="152" cy="452" r="7"/><circle cx="178" cy="450" r="7"/><circle cx="204" cy="456" r="7"/><circle cx="166" cy="472" r="7"/><circle cx="192" cy="474" r="7"/></g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none"><path d="M276 404 L240 420"/></g>
+<text x="282" y="400" font-size="13" fill="#6b4a16">Spherule with endospores</text>
+<text x="282" y="418" font-size="11" fill="#5b6b68">the tissue form of Coccidioides is not a yeast:</text>
+<text x="282" y="434" font-size="11" fill="#5b6b68">a thick-walled spherule fills with endospores,</text>
+<text x="282" y="450" font-size="11" fill="#5b6b68">which are released when it ruptures</text>
+<text x="282" y="478" font-size="11" fill="#5b6b68">Most fungi are not dimorphic: they grow only as moulds, or only as yeasts.</text>
+<text x="40" y="508" font-size="11" fill="#5b6b68">Schematic, not to scale. The exact temperatures, the time taken to convert and the appearance of each form differ between species.</text>
+</svg>

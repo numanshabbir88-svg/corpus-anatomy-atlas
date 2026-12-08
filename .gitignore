@@ -9,3 +9,13 @@ __pycache__/
 .DS_Store
 .env
 .env.*
+
+# Section pages are generated into the repository root by build_sections.py and then
+# copied into /site/ for publishing. They are build output, reproducible from
+# content/sections/, so they are not tracked. (/learn/ and /blog/ predate this and
+# remain tracked; untracking them would be a separate, deliberate change.)
+/articles/
+/bacteriology/
+/virology/
+/mycology/
+/histology/

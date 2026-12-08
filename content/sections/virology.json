@@ -1,0 +1,68 @@
+{
+ "id": "virology",
+ "slug": "virology",
+ "label": "Virology",
+ "order": 3,
+ "title": "Virology: Virus Structure and Replication Library",
+ "h1": "Virology: Architecture and Replication of Viruses",
+ "description": "Virology study library on virus architecture: genomes, capsids, envelopes, spike glycoproteins, helical and icosahedral symmetry, phages and replication.",
+ "intro": "Viruses are acellular infectious agents that replicate only inside host cells. This section explains how virus particles are built and how their parts work during infection.",
+ "chapters": [
+  {
+   "slug": "introduction-to-virus-architecture",
+   "title": "Introduction to Virus Architecture"
+  },
+  {
+   "slug": "viral-genomes",
+   "title": "Viral Genomes: DNA and RNA Viruses"
+  },
+  {
+   "slug": "capsid-and-capsomeres",
+   "title": "Capsid and Capsomeres"
+  },
+  {
+   "slug": "nucleocapsid-and-matrix-proteins",
+   "title": "Nucleocapsid and Matrix Proteins"
+  },
+  {
+   "slug": "viral-envelope",
+   "title": "The Viral Envelope"
+  },
+  {
+   "slug": "spikes-and-glycoproteins",
+   "title": "Surface Spikes and Viral Glycoproteins"
+  },
+  {
+   "slug": "helical-symmetry",
+   "title": "Helical Symmetry"
+  },
+  {
+   "slug": "icosahedral-symmetry",
+   "title": "Icosahedral Symmetry"
+  },
+  {
+   "slug": "complex-viral-architecture",
+   "title": "Complex Viral Architecture"
+  },
+  {
+   "slug": "bacteriophages",
+   "title": "Bacteriophages"
+  },
+  {
+   "slug": "attachment-and-entry",
+   "title": "Viral Attachment and Entry"
+  },
+  {
+   "slug": "replication-cycles",
+   "title": "Viral Replication Cycles"
+  },
+  {
+   "slug": "assembly-and-release",
+   "title": "Viral Assembly and Release"
+  },
+  {
+   "slug": "structural-comparisons",
+   "title": "Structural Comparisons Across Virus Families"
+  }
+ ]
+}

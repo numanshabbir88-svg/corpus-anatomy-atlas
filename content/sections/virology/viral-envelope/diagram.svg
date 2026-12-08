@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="env-t env-d" font-family="Arial, Helvetica, sans-serif">
+<title id="env-t">The viral envelope: enveloped virion, bilayer close-up and budding</title>
+<desc id="env-d">Schematic, not to scale, and not a micrograph. Panel A is a cross-section of an enveloped virion: a nucleocapsid, made of a capsid shell enclosing the genome, lies inside a matrix protein layer, which lines the inner face of a lipid bilayer envelope; virus-encoded glycoproteins cross the bilayer and project outward as spikes. Panel B is a close-up of the envelope bilayer, showing two leaflets of phospholipid with water-loving heads facing outward and water-fearing tails facing each other, a cholesterol molecule between the tails, and a transmembrane glycoprotein anchored through both leaflets with its sugar chains on the outer face. Panel C shows budding: glycoproteins gather in a patch of host membrane, the nucleocapsid presses against that patch from the cytoplasmic side, and the membrane wraps around it until a finished enveloped particle separates, carrying host lipid and viral protein.</desc>
+<rect width="900" height="560" fill="#fbfaf6"/>
+<text x="30" y="30" font-size="15" font-weight="bold" fill="#172b29">A  Enveloped virion in cross-section</text>
+<text x="500" y="30" font-size="15" font-weight="bold" fill="#172b29">B  The envelope bilayer, close-up</text>
+<text x="30" y="330" font-size="15" font-weight="bold" fill="#172b29">C  Budding: how the envelope is acquired</text>
+<!-- A -->
+<g transform="translate(200 165)">
+<circle r="118" fill="none" stroke="#2f4f8f" stroke-width="9"/>
+<circle r="104" fill="#f3f1ea" stroke="#6b4f8a" stroke-width="5"/>
+<circle r="86" fill="#eef5f1" stroke="none"/>
+<circle r="66" fill="#d9ebe4" stroke="#125e58" stroke-width="3"/>
+<path d="M-40 -14 c16 -18 30 14 46 -4 s30 16 44 -6" fill="none" stroke="#b5562f" stroke-width="3.5"/>
+<path d="M-40 22 c16 -18 30 14 46 -4 s30 16 44 -6" fill="none" stroke="#b5562f" stroke-width="3.5"/>
+<g stroke="#2f4f8f" stroke-width="3" fill="#cfe3f0">
+<g><path d="M0 -118 L0 -146"/><circle cx="0" cy="-152" r="7"/></g>
+<g><path d="M83 -83 L103 -103"/><circle cx="108" cy="-108" r="7"/></g>
+<g><path d="M118 0 L146 0"/><circle cx="152" cy="0" r="7"/></g>
+<g><path d="M83 83 L103 103"/><circle cx="108" cy="108" r="7"/></g>
+<g><path d="M0 118 L0 146"/><circle cx="0" cy="152" r="7"/></g>
+<g><path d="M-83 83 L-103 103"/><circle cx="-108" cy="108" r="7"/></g>
+<g><path d="M-118 0 L-146 0"/><circle cx="-152" cy="0" r="7"/></g>
+<g><path d="M-83 -83 L-103 -103"/><circle cx="-108" cy="-108" r="7"/></g>
+</g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none">
+<path d="M352 60 L312 60"/><path d="M352 96 L318 110"/><path d="M352 132 L268 146"/><path d="M352 168 L232 180"/><path d="M352 204 L214 196"/>
+</g>
+<g font-size="12.5" fill="#172b29">
+<text x="358" y="64" fill="#2f4f8f">Glycoprotein spike</text>
+<text x="358" y="100" fill="#2f4f8f">Lipid bilayer envelope</text>
+<text x="358" y="136" fill="#6b4f8a">Matrix protein layer</text>
+<text x="358" y="172" fill="#125e58">Capsid</text>
+<text x="358" y="208" fill="#b5562f">Genome</text>
+<text x="358" y="236" font-size="11" fill="#5b6b68">Capsid + genome = nucleocapsid</text>
+</g>
+<!-- B bilayer -->
+<g transform="translate(512 110)">
+<rect x="0" y="34" width="330" height="56" fill="#eaf0f6"/>
+<g stroke="#2f4f8f" stroke-width="2.2" fill="#cfe3f0">
+<g><circle cx="12" cy="34" r="7"/><path d="M8 41 L8 60 M16 41 L16 60" fill="none"/></g>
+<g><circle cx="36" cy="34" r="7"/><path d="M32 41 L32 60 M40 41 L40 60" fill="none"/></g>
+<g><circle cx="60" cy="34" r="7"/><path d="M56 41 L56 60 M64 41 L64 60" fill="none"/></g>
+<g><circle cx="84" cy="34" r="7"/><path d="M80 41 L80 60 M88 41 L88 60" fill="none"/></g>
+<g><circle cx="204" cy="34" r="7"/><path d="M200 41 L200 60 M208 41 L208 60" fill="none"/></g>
+<g><circle cx="228" cy="34" r="7"/><path d="M224 41 L224 60 M232 41 L232 60" fill="none"/></g>
+<g><circle cx="252" cy="34" r="7"/><path d="M248 41 L248 60 M256 41 L256 60" fill="none"/></g>
+<g><circle cx="300" cy="34" r="7"/><path d="M296 41 L296 60 M304 41 L304 60" fill="none"/></g>
+<g><circle cx="12" cy="90" r="7"/><path d="M8 83 L8 64 M16 83 L16 64" fill="none"/></g>
+<g><circle cx="36" cy="90" r="7"/><path d="M32 83 L32 64 M40 83 L40 64" fill="none"/></g>
+<g><circle cx="60" cy="90" r="7"/><path d="M56 83 L56 64 M64 83 L64 64" fill="none"/></g>
+<g><circle cx="84" cy="90" r="7"/><path d="M80 83 L80 64 M88 83 L88 64" fill="none"/></g>
+<g><circle cx="204" cy="90" r="7"/><path d="M200 83 L200 64 M208 83 L208 64" fill="none"/></g>
+<g><circle cx="228" cy="90" r="7"/><path d="M224 83 L224 64 M232 83 L232 64" fill="none"/></g>
+<g><circle cx="252" cy="90" r="7"/><path d="M248 83 L248 64 M256 83 L256 64" fill="none"/></g>
+<g><circle cx="300" cy="90" r="7"/><path d="M296 83 L296 64 M304 83 L304 64" fill="none"/></g>
+</g>
+<rect x="108" y="40" width="14" height="44" rx="5" fill="#f0e3c8" stroke="#8a6b2f" stroke-width="2"/>
+<rect x="150" y="18" width="26" height="88" rx="8" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2.4"/>
+<g stroke="#6b4f8a" stroke-width="2" fill="#e7d9f0">
+<circle cx="157" cy="8" r="5"/><circle cx="170" cy="4" r="5"/><circle cx="178" cy="14" r="5"/>
+</g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none">
+<path d="M520 132 L560 142"/><path d="M620 146 L625 160"/><path d="M700 60 L678 90"/><path d="M860 144 L825 150"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="500" y="128">Head (water-loving)</text>
+<text x="590" y="162" fill="#8a6b2f">Cholesterol</text>
+<text x="704" y="56" fill="#6b4f8a">Transmembrane glycoprotein</text>
+<text x="704" y="72" font-size="10.5" fill="#5b6b68">sugar chains on the outer face</text>
+<text x="820" y="140" text-anchor="end">Tails face each other</text>
+<text x="512" y="236" font-size="11" fill="#5b6b68">Host-made lipid; virus-coded protein. About 5 nm across.</text>
+</g>
+<!-- C budding -->
+<g transform="translate(0 0)">
+<path d="M40 420 L300 420" stroke="#2f4f8f" stroke-width="8" fill="none"/>
+<text x="40" y="452" font-size="11.5" fill="#5b6b68">1  Glycoproteins gather in a patch</text>
+<g stroke="#2f4f8f" stroke-width="2.6" fill="#cfe3f0">
+<g><path d="M120 416 L120 398"/><circle cx="120" cy="392" r="6"/></g>
+<g><path d="M150 416 L150 398"/><circle cx="150" cy="392" r="6"/></g>
+<g><path d="M180 416 L180 398"/><circle cx="180" cy="392" r="6"/></g>
+<g><path d="M210 416 L210 398"/><circle cx="210" cy="392" r="6"/></g>
+</g>
+<circle cx="165" cy="470" r="26" fill="#d9ebe4" stroke="#125e58" stroke-width="2.5"/>
+<text x="165" y="516" font-size="11.5" fill="#5b6b68" text-anchor="middle">nucleocapsid below</text>
+</g>
+<g transform="translate(330 0)">
+<path d="M40 420 c40 0 50 -44 85 -44 s45 44 85 44" stroke="#2f4f8f" stroke-width="8" fill="none"/>
+<text x="40" y="452" font-size="11.5" fill="#5b6b68">2  The membrane wraps around it</text>
+<g stroke="#2f4f8f" stroke-width="2.6" fill="#cfe3f0">
+<g><path d="M96 390 L88 374"/><circle cx="85" cy="369" r="6"/></g>
+<g><path d="M125 376 L125 358"/><circle cx="125" cy="352" r="6"/></g>
+<g><path d="M154 390 L162 374"/><circle cx="165" cy="369" r="6"/></g>
+</g>
+<circle cx="125" cy="404" r="24" fill="#d9ebe4" stroke="#125e58" stroke-width="2.5"/>
+</g>
+<g transform="translate(700 0)">
+<text x="30" y="452" font-size="11.5" fill="#5b6b68">3  The particle separates</text>
+<g transform="translate(100 400)">
+<circle r="38" fill="none" stroke="#2f4f8f" stroke-width="7"/>
+<circle r="24" fill="#d9ebe4" stroke="#125e58" stroke-width="2.5"/>
+<g stroke="#2f4f8f" stroke-width="2.4" fill="#cfe3f0">
+<g><path d="M0 -38 L0 -54"/><circle cx="0" cy="-59" r="5.5"/></g>
+<g><path d="M27 -27 L38 -38"/><circle cx="42" cy="-42" r="5.5"/></g>
+<g><path d="M38 0 L54 0"/><circle cx="59" cy="0" r="5.5"/></g>
+<g><path d="M0 38 L0 54"/><circle cx="0" cy="59" r="5.5"/></g>
+<g><path d="M-38 0 L-54 0"/><circle cx="-59" cy="0" r="5.5"/></g>
+<g><path d="M-27 -27 L-38 -38"/><circle cx="-42" cy="-42" r="5.5"/></g>
+</g>
+</g>
+</g>
+<text x="30" y="548" font-size="12" fill="#5b6b68">Schematic, not to scale. The envelope is host lipid; only its glycoproteins and matrix are virus-encoded.</text>
+</svg>
