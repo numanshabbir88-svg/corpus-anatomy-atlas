@@ -40,7 +40,12 @@ try {
         if (response.url().startsWith(base) && response.status() >= 400) pageErrors.push(`${response.status()} ${new URL(response.url()).pathname}`);
       });
       const response = await page.goto(base + path, { waitUntil: 'load' });
-      await page.evaluate(() => Promise.all([...document.images].map(img => img.decode().catch(() => {}))));
+      await page.evaluate(async () => {
+        const images = [...document.images];
+        for (const img of images) img.loading = 'eager';
+        await Promise.race([Promise.all(images.map(img => img.decode().catch(() => {}))),
+                            new Promise(resolve => setTimeout(resolve, 10000))]);
+      });
       const info = await page.evaluate(() => ({
         title: document.title, h1: document.querySelectorAll('h1').length,
         scrollWidth: document.documentElement.scrollWidth, width: document.documentElement.clientWidth,
@@ -57,7 +62,8 @@ try {
       errors.push(...pageErrors.map(error => `${path} @${width}: ${error}`));
       if (['/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/'].includes(path)) {
         const filename = (path === '/' ? 'home' : path.replace(/^\/+|\/+$/g, '').replaceAll('/', '-'));
-        await page.screenshot({ path: `browser-audit/${filename}-${width}.png`, fullPage: true });
+        if (path !== '/') await page.locator('.render-plate').first().scrollIntoViewIfNeeded();
+        await page.screenshot({ path: `browser-audit/${filename}-${width}.png` });
       }
       await page.close();
     }

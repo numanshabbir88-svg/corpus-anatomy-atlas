@@ -26,6 +26,7 @@ jobs:
         run: bash -c "$(python3 -c 'import tomllib; print(tomllib.load(open("netlify.toml", "rb"))["build"]["command"])')"
       - run: npm test
       - name: Audit desktop and mobile pages
+        timeout-minutes: 6
         env:
           PLAYWRIGHT_BROWSER_CHANNEL: chrome
         run: |
