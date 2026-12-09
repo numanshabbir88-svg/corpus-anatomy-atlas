@@ -7,19 +7,64 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of skeletal muscle from whole muscle down to the sarcomere: epimysium, perimysium and fascicles, a multinucleate fibre, a myofibril and the banding of one sarcomere. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Epimysium", "note": "the dense sheath surrounding a whole muscle and continuing into its tendon"},
-  {"name": "Perimysium", "note": "the sheath wrapping each bundle of fibres and carrying vessels and nerves inwards"},
-  {"name": "Fascicle", "note": "a bundle of muscle fibres enclosed by perimysium"},
-  {"name": "Endomysium", "note": "the delicate layer around each individual fibre, where capillaries lie"},
-  {"name": "Muscle fibre", "note": "one long multinucleate cell, the unit of skeletal muscle"},
-  {"name": "Peripheral nuclei", "note": "many nuclei pressed against the fibre's edge beneath the sarcolemma"},
-  {"name": "Sarcolemma", "note": "the plasma membrane of the muscle fibre"},
-  {"name": "Myofibril", "note": "a longitudinal bundle of contractile filaments running the length of the fibre"},
-  {"name": "A band and I band", "note": "the darker and lighter transverse bands whose alignment gives cross striations"},
-  {"name": "Z line", "note": "the transverse structure anchoring thin filaments and bounding one sarcomere"},
-  {"name": "Satellite cell", "note": "reserve cell lying against the fibre, able to divide and repair it"}
+  {
+   "name": "Epimysium",
+   "note": "the dense sheath surrounding a whole muscle and continuing into its tendon"
+  },
+  {
+   "name": "Perimysium",
+   "note": "the sheath wrapping each bundle of fibres and carrying vessels and nerves inwards"
+  },
+  {
+   "name": "Fascicle",
+   "note": "a bundle of muscle fibres enclosed by perimysium"
+  },
+  {
+   "name": "Endomysium",
+   "note": "the delicate layer around each individual fibre, where capillaries lie"
+  },
+  {
+   "name": "Muscle fibre",
+   "note": "one long multinucleate cell, the unit of skeletal muscle"
+  },
+  {
+   "name": "Peripheral nuclei",
+   "note": "many nuclei pressed against the fibre's edge beneath the sarcolemma"
+  },
+  {
+   "name": "Sarcolemma",
+   "note": "the plasma membrane of the muscle fibre"
+  },
+  {
+   "name": "Myofibril",
+   "note": "a longitudinal bundle of contractile filaments running the length of the fibre"
+  },
+  {
+   "name": "A band and I band",
+   "note": "the darker and lighter transverse bands whose alignment gives cross striations"
+  },
+  {
+   "name": "Z line",
+   "note": "the transverse structure anchoring thin filaments and bounding one sarcomere"
+  },
+  {
+   "name": "Satellite cell",
+   "note": "reserve cell lying against the fibre, able to divide and repair it"
+  }
  ],
- "sources": ["seer-muscle-tissue", "seer-muscle-structure", "seer-muscle-types", "statpearls-connective"]
+ "sources": [
+  "seer-muscle-tissue",
+  "seer-muscle-structure",
+  "seer-muscle-types",
+  "statpearls-connective"
+ ],
+ "renders": [
+  {
+   "image": "skeletal-muscle-ai",
+   "alt": "AI-generated conceptual illustration: A bundle of parallel striated skeletal muscle fibers.",
+   "caption": "AI-generated conceptual illustration: A bundle of parallel striated skeletal muscle fibers. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## One of three kinds of muscle

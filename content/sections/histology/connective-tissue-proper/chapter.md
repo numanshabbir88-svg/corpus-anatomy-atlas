@@ -7,16 +7,51 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of the cells and matrix of loose connective tissue, with loose, dense irregular and dense regular forms compared. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Fibroblast", "note": "resident cell that makes and maintains the fibres and ground substance"},
-  {"name": "Macrophage", "note": "resident phagocyte that clears debris and presents antigen"},
-  {"name": "Mast cell", "note": "granule-filled cell releasing local inflammatory mediators"},
-  {"name": "Plasma cell", "note": "antibody-secreting cell derived from a B lymphocyte"},
-  {"name": "Collagen fibres", "note": "thick, strong, flexible fibres resisting tension"},
-  {"name": "Elastic fibres", "note": "thinner branching fibres allowing stretch and recoil"},
-  {"name": "Ground substance", "note": "hydrated gel filling the spaces between fibres and cells"},
-  {"name": "Capillary", "note": "connective tissue carries the vessels that supply other tissues"}
+  {
+   "name": "Fibroblast",
+   "note": "resident cell that makes and maintains the fibres and ground substance"
+  },
+  {
+   "name": "Macrophage",
+   "note": "resident phagocyte that clears debris and presents antigen"
+  },
+  {
+   "name": "Mast cell",
+   "note": "granule-filled cell releasing local inflammatory mediators"
+  },
+  {
+   "name": "Plasma cell",
+   "note": "antibody-secreting cell derived from a B lymphocyte"
+  },
+  {
+   "name": "Collagen fibres",
+   "note": "thick, strong, flexible fibres resisting tension"
+  },
+  {
+   "name": "Elastic fibres",
+   "note": "thinner branching fibres allowing stretch and recoil"
+  },
+  {
+   "name": "Ground substance",
+   "note": "hydrated gel filling the spaces between fibres and cells"
+  },
+  {
+   "name": "Capillary",
+   "note": "connective tissue carries the vessels that supply other tissues"
+  }
  ],
- "sources": ["statpearls-connective", "statpearls-staining", "statpearls-epithelial"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-staining",
+  "statpearls-epithelial"
+ ],
+ "renders": [
+  {
+   "image": "connective-tissue-ai",
+   "alt": "AI-generated conceptual illustration: Loose connective tissue with cells and collagen-like fibers.",
+   "caption": "AI-generated conceptual illustration: Loose connective tissue with cells and collagen-like fibers. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## A tissue defined by its matrix

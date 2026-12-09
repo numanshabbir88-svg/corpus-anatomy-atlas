@@ -7,17 +7,56 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of blood: a separated column of blood showing plasma, buffy coat and packed red cells, with the formed elements drawn as they appear on a stained film. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Plasma", "note": "the liquid matrix of blood, in which everything else is suspended"},
-  {"name": "Buffy coat", "note": "the thin pale layer of leucocytes and platelets in a separated column of blood"},
-  {"name": "Erythrocyte", "note": "the biconcave, anucleate red cell that carries oxygen"},
-  {"name": "Neutrophil", "note": "granulocyte with a lobed nucleus and faintly staining granules"},
-  {"name": "Eosinophil", "note": "granulocyte with large granules that bind acidic dyes strongly"},
-  {"name": "Basophil", "note": "granulocyte with coarse granules that bind basic dyes, often obscuring the nucleus"},
-  {"name": "Lymphocyte", "note": "small agranulocyte, almost all nucleus with a thin rim of cytoplasm"},
-  {"name": "Monocyte", "note": "the largest leucocyte, with an indented nucleus and abundant grey cytoplasm"},
-  {"name": "Platelet", "note": "small anucleate cell fragment derived from a very large marrow cell"}
+  {
+   "name": "Plasma",
+   "note": "the liquid matrix of blood, in which everything else is suspended"
+  },
+  {
+   "name": "Buffy coat",
+   "note": "the thin pale layer of leucocytes and platelets in a separated column of blood"
+  },
+  {
+   "name": "Erythrocyte",
+   "note": "the biconcave, anucleate red cell that carries oxygen"
+  },
+  {
+   "name": "Neutrophil",
+   "note": "granulocyte with a lobed nucleus and faintly staining granules"
+  },
+  {
+   "name": "Eosinophil",
+   "note": "granulocyte with large granules that bind acidic dyes strongly"
+  },
+  {
+   "name": "Basophil",
+   "note": "granulocyte with coarse granules that bind basic dyes, often obscuring the nucleus"
+  },
+  {
+   "name": "Lymphocyte",
+   "note": "small agranulocyte, almost all nucleus with a thin rim of cytoplasm"
+  },
+  {
+   "name": "Monocyte",
+   "note": "the largest leucocyte, with an indented nucleus and abundant grey cytoplasm"
+  },
+  {
+   "name": "Platelet",
+   "note": "small anucleate cell fragment derived from a very large marrow cell"
+  }
  ],
- "sources": ["seer-connective", "statpearls-connective", "statpearls-staining", "seer-circulation"]
+ "sources": [
+  "seer-connective",
+  "statpearls-connective",
+  "statpearls-staining",
+  "seer-circulation"
+ ],
+ "renders": [
+  {
+   "image": "blood-elements-ai",
+   "alt": "AI-generated conceptual illustration: Red blood cells, a white blood cell and platelets.",
+   "caption": "AI-generated conceptual illustration: Red blood cells, a white blood cell and platelets. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## A connective tissue with a liquid matrix

@@ -128,10 +128,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/connective-tissue-proper/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "connective-tissue-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Fibroblast",
      "Macrophage",
@@ -156,10 +162,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/adipose-tissue/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "adipose-tissue-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Unilocular adipocyte",
      "Lipid droplet",
@@ -185,10 +197,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/cartilage/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "hyaline-cartilage-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Chondrocyte",
      "Lacuna",
@@ -212,10 +230,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/bone-tissue/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "compact-bone-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Osteon",
      "Central canal",
@@ -242,10 +266,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/blood-and-formed-elements/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "blood-elements-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Plasma",
      "Buffy coat",
@@ -271,10 +301,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/skeletal-muscle-tissue/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "skeletal-muscle-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Epimysium",
      "Perimysium",
@@ -302,10 +338,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/cardiac-muscle-tissue/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "cardiac-muscle-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Cardiac muscle cell",
      "Central nucleus",
@@ -331,10 +373,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/smooth-muscle-tissue/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "smooth-muscle-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Smooth muscle cell",
      "Single central nucleus",
@@ -360,10 +408,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/nervous-tissue-and-neurons/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "multipolar-neuron-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Dendrites",
      "Cell body (perikaryon)",
@@ -1597,10 +1651,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/mycology/hyphae/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-hyphae-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Apical extension zone",
      "Spitzenkorper",

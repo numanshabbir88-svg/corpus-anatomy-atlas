@@ -7,17 +7,56 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of adipose tissue: a unilocular white adipocyte beside a multilocular brown adipocyte, and the lobular organisation of white adipose tissue with its capillaries and reticular fibres. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Unilocular adipocyte", "note": "white fat cell holding one large lipid droplet that fills almost the whole cell"},
-  {"name": "Lipid droplet", "note": "the single store of triglyceride, not bounded by a membrane of its own"},
-  {"name": "Peripheral rim of cytoplasm", "note": "the thin shell of cytoplasm left between droplet and cell membrane"},
-  {"name": "Displaced nucleus", "note": "flattened nucleus pushed to one side, giving the signet-ring outline"},
-  {"name": "Multilocular adipocyte", "note": "brown fat cell with many small droplets and a central nucleus"},
-  {"name": "Mitochondria", "note": "numerous in brown fat; the source of its colour and its heat production"},
-  {"name": "Capillary", "note": "adipose tissue is richly vascular, with vessels reaching every cell"},
-  {"name": "Reticular fibre network", "note": "fine collagen supporting individual adipocytes within a lobule"},
-  {"name": "Interlobular septum", "note": "connective tissue partition dividing adipose tissue into lobules and carrying its vessels"}
+  {
+   "name": "Unilocular adipocyte",
+   "note": "white fat cell holding one large lipid droplet that fills almost the whole cell"
+  },
+  {
+   "name": "Lipid droplet",
+   "note": "the single store of triglyceride, not bounded by a membrane of its own"
+  },
+  {
+   "name": "Peripheral rim of cytoplasm",
+   "note": "the thin shell of cytoplasm left between droplet and cell membrane"
+  },
+  {
+   "name": "Displaced nucleus",
+   "note": "flattened nucleus pushed to one side, giving the signet-ring outline"
+  },
+  {
+   "name": "Multilocular adipocyte",
+   "note": "brown fat cell with many small droplets and a central nucleus"
+  },
+  {
+   "name": "Mitochondria",
+   "note": "numerous in brown fat; the source of its colour and its heat production"
+  },
+  {
+   "name": "Capillary",
+   "note": "adipose tissue is richly vascular, with vessels reaching every cell"
+  },
+  {
+   "name": "Reticular fibre network",
+   "note": "fine collagen supporting individual adipocytes within a lobule"
+  },
+  {
+   "name": "Interlobular septum",
+   "note": "connective tissue partition dividing adipose tissue into lobules and carrying its vessels"
+  }
  ],
- "sources": ["seer-connective", "statpearls-connective", "statpearls-staining", "seer-functions"]
+ "sources": [
+  "seer-connective",
+  "statpearls-connective",
+  "statpearls-staining",
+  "seer-functions"
+ ],
+ "renders": [
+  {
+   "image": "adipose-tissue-ai",
+   "alt": "AI-generated conceptual illustration: A cluster of white adipocyte-like cells.",
+   "caption": "AI-generated conceptual illustration: A cluster of white adipocyte-like cells. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## A specialised connective tissue

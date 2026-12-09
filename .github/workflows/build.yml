@@ -25,3 +25,14 @@ jobs:
           URL: https://corpus-anatomy-atlas.netlify.app
         run: bash -c "$(python3 -c 'import tomllib; print(tomllib.load(open("netlify.toml", "rb"))["build"]["command"])')"
       - run: npm test
+      - name: Install browser for visual checks
+        run: npx playwright install --with-deps chromium
+      - name: Audit desktop and mobile pages
+        run: node scripts/browser-audit.mjs
+      - name: Save browser audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-audit
+          path: browser-audit/
+          if-no-files-found: ignore

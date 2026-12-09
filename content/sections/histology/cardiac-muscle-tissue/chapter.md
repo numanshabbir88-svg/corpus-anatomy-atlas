@@ -7,17 +7,56 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of cardiac muscle: branching cells with central nuclei joined by intercalated discs, with an inset showing the junctions within a disc and a comparison with a skeletal muscle fibre. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Cardiac muscle cell", "note": "short, branching, striated cell, the unit of heart muscle"},
-  {"name": "Central nucleus", "note": "one or occasionally two nuclei lying in the middle of the cell, not at its edge"},
-  {"name": "Intercalated disc", "note": "the specialised junction where two cardiac cells meet end to end"},
-  {"name": "Desmosome-type junction", "note": "component of the disc that holds the cells together mechanically"},
-  {"name": "Gap junction", "note": "component of the disc that lets electrical signal pass directly from cell to cell"},
-  {"name": "Branch", "note": "the side connection by which one cell joins its neighbours, forming a network"},
-  {"name": "Capillary", "note": "lies in the delicate connective tissue between cells; the tissue is densely supplied"},
-  {"name": "Cross striations", "note": "the banding produced by sarcomeres in register, as in skeletal muscle"},
-  {"name": "Mitochondria", "note": "very numerous between the myofibrils, reflecting a continuous energy demand"}
+  {
+   "name": "Cardiac muscle cell",
+   "note": "short, branching, striated cell, the unit of heart muscle"
+  },
+  {
+   "name": "Central nucleus",
+   "note": "one or occasionally two nuclei lying in the middle of the cell, not at its edge"
+  },
+  {
+   "name": "Intercalated disc",
+   "note": "the specialised junction where two cardiac cells meet end to end"
+  },
+  {
+   "name": "Desmosome-type junction",
+   "note": "component of the disc that holds the cells together mechanically"
+  },
+  {
+   "name": "Gap junction",
+   "note": "component of the disc that lets electrical signal pass directly from cell to cell"
+  },
+  {
+   "name": "Branch",
+   "note": "the side connection by which one cell joins its neighbours, forming a network"
+  },
+  {
+   "name": "Capillary",
+   "note": "lies in the delicate connective tissue between cells; the tissue is densely supplied"
+  },
+  {
+   "name": "Cross striations",
+   "note": "the banding produced by sarcomeres in register, as in skeletal muscle"
+  },
+  {
+   "name": "Mitochondria",
+   "note": "very numerous between the myofibrils, reflecting a continuous energy demand"
+  }
  ],
- "sources": ["seer-muscle-types", "seer-muscle-tissue", "seer-heart-structure", "seer-heart-physiology"]
+ "sources": [
+  "seer-muscle-types",
+  "seer-muscle-tissue",
+  "seer-heart-structure",
+  "seer-heart-physiology"
+ ],
+ "renders": [
+  {
+   "image": "cardiac-muscle-ai",
+   "alt": "AI-generated conceptual illustration: Branching striated cardiac muscle fibers.",
+   "caption": "AI-generated conceptual illustration: Branching striated cardiac muscle fibers. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## Striated, but not voluntary

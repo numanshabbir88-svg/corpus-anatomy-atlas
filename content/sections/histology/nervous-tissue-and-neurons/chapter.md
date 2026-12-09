@@ -7,19 +7,65 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a multipolar neuron, a myelinated internode and a peripheral nerve in cross section. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Dendrites", "note": "tapering branched processes; carry Nissl substance into their first stretch"},
-  {"name": "Cell body (perikaryon)", "note": "holds the nucleus and the bulk of the synthetic machinery"},
-  {"name": "Nissl substance", "note": "stacked rough endoplasmic reticulum; the basophilic clumps of a stained neuron"},
-  {"name": "Nucleus with prominent nucleolus", "note": "large, pale, centrally placed in a healthy neuron"},
-  {"name": "Axon hillock", "note": "pale cone where the axon leaves; free of Nissl substance"},
-  {"name": "Myelin internode", "note": "wrapped membrane of one sheath cell; appears as a clear ring in routine section"},
-  {"name": "Node of Ranvier", "note": "short bare gap between consecutive internodes"},
-  {"name": "Sheath cell nucleus", "note": "flattened nucleus pressed against the outside of the internode"},
-  {"name": "Endoneurium", "note": "delicate connective tissue around each axon inside a fascicle"},
-  {"name": "Perineurium", "note": "concentric sheath that defines a fascicle"},
-  {"name": "Epineurium", "note": "dense outer wrapping carrying the vessels of the nerve"}
+  {
+   "name": "Dendrites",
+   "note": "tapering branched processes; carry Nissl substance into their first stretch"
+  },
+  {
+   "name": "Cell body (perikaryon)",
+   "note": "holds the nucleus and the bulk of the synthetic machinery"
+  },
+  {
+   "name": "Nissl substance",
+   "note": "stacked rough endoplasmic reticulum; the basophilic clumps of a stained neuron"
+  },
+  {
+   "name": "Nucleus with prominent nucleolus",
+   "note": "large, pale, centrally placed in a healthy neuron"
+  },
+  {
+   "name": "Axon hillock",
+   "note": "pale cone where the axon leaves; free of Nissl substance"
+  },
+  {
+   "name": "Myelin internode",
+   "note": "wrapped membrane of one sheath cell; appears as a clear ring in routine section"
+  },
+  {
+   "name": "Node of Ranvier",
+   "note": "short bare gap between consecutive internodes"
+  },
+  {
+   "name": "Sheath cell nucleus",
+   "note": "flattened nucleus pressed against the outside of the internode"
+  },
+  {
+   "name": "Endoneurium",
+   "note": "delicate connective tissue around each axon inside a fascicle"
+  },
+  {
+   "name": "Perineurium",
+   "note": "concentric sheath that defines a fascicle"
+  },
+  {
+   "name": "Epineurium",
+   "note": "dense outer wrapping carrying the vessels of the nerve"
+  }
  ],
- "sources": ["seer-nervous-tissue", "seer-nerve-tissue", "seer-cell-structure", "statpearls-staining", "statpearls-connective"]
+ "sources": [
+  "seer-nervous-tissue",
+  "seer-nerve-tissue",
+  "seer-cell-structure",
+  "statpearls-staining",
+  "statpearls-connective"
+ ],
+ "renders": [
+  {
+   "image": "multipolar-neuron-ai",
+   "alt": "AI-generated conceptual illustration: A multipolar neuron with dendrites and an axon.",
+   "caption": "AI-generated conceptual illustration: A multipolar neuron with dendrites and an axon. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## Why nervous tissue looks the way it does

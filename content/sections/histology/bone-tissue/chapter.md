@@ -7,18 +7,60 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of bone tissue: an osteon of compact bone in cross section with its central canal, concentric lamellae, osteocytes in lacunae joined by canaliculi, beside the trabecular arrangement of spongy bone. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Osteon", "note": "the cylindrical unit of compact bone, built of concentric lamellae around a canal"},
-  {"name": "Central canal", "note": "the longitudinal channel at the axis of an osteon carrying a vessel and a nerve"},
-  {"name": "Concentric lamella", "note": "one layer of matrix with its collagen aligned in a single direction"},
-  {"name": "Osteocyte in a lacuna", "note": "the mature bone cell, enclosed in the matrix it helped to make"},
-  {"name": "Canaliculus", "note": "fine channel housing an osteocyte process and linking one lacuna to the next"},
-  {"name": "Perforating canal", "note": "transverse channel connecting central canals and reaching the bone surface"},
-  {"name": "Interstitial lamellae", "note": "the remnants of older osteons left between the present ones"},
-  {"name": "Periosteum", "note": "the fibrous and cellular covering of the outer surface of a bone"},
-  {"name": "Endosteum", "note": "the thin cellular lining of the marrow cavity and the spaces of spongy bone"},
-  {"name": "Trabecula", "note": "the strut or plate of bone forming the lattice of spongy bone"}
+  {
+   "name": "Osteon",
+   "note": "the cylindrical unit of compact bone, built of concentric lamellae around a canal"
+  },
+  {
+   "name": "Central canal",
+   "note": "the longitudinal channel at the axis of an osteon carrying a vessel and a nerve"
+  },
+  {
+   "name": "Concentric lamella",
+   "note": "one layer of matrix with its collagen aligned in a single direction"
+  },
+  {
+   "name": "Osteocyte in a lacuna",
+   "note": "the mature bone cell, enclosed in the matrix it helped to make"
+  },
+  {
+   "name": "Canaliculus",
+   "note": "fine channel housing an osteocyte process and linking one lacuna to the next"
+  },
+  {
+   "name": "Perforating canal",
+   "note": "transverse channel connecting central canals and reaching the bone surface"
+  },
+  {
+   "name": "Interstitial lamellae",
+   "note": "the remnants of older osteons left between the present ones"
+  },
+  {
+   "name": "Periosteum",
+   "note": "the fibrous and cellular covering of the outer surface of a bone"
+  },
+  {
+   "name": "Endosteum",
+   "note": "the thin cellular lining of the marrow cavity and the spaces of spongy bone"
+  },
+  {
+   "name": "Trabecula",
+   "note": "the strut or plate of bone forming the lattice of spongy bone"
+  }
  ],
- "sources": ["seer-bone-tissue", "statpearls-bones", "seer-bone-growth", "statpearls-connective"]
+ "sources": [
+  "seer-bone-tissue",
+  "statpearls-bones",
+  "seer-bone-growth",
+  "statpearls-connective"
+ ],
+ "renders": [
+  {
+   "image": "compact-bone-ai",
+   "alt": "AI-generated conceptual illustration: A conceptual cutaway of compact bone around a central canal.",
+   "caption": "AI-generated conceptual illustration: A conceptual cutaway of compact bone around a central canal. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## A connective tissue that has been mineralised

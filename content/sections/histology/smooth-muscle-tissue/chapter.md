@@ -7,17 +7,56 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of smooth muscle: spindle-shaped cells packed in a sheet, one cell enlarged to show its obliquely arranged filaments and dense bodies, and the two muscle layers of a hollow organ wall. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Smooth muscle cell", "note": "small spindle-shaped cell, broad in the middle and tapering at both ends"},
-  {"name": "Single central nucleus", "note": "one elongated nucleus in the thickest part of the cell"},
-  {"name": "Staggered packing", "note": "the thick part of one cell lying against the thin ends of its neighbours"},
-  {"name": "Contractile filaments", "note": "thin and thick filaments running obliquely, not in transverse register"},
-  {"name": "Dense body", "note": "anchoring structure in the cytoplasm into which filaments insert"},
-  {"name": "Gap junction", "note": "channel between neighbouring cells letting activity spread through the sheet"},
-  {"name": "Circular layer", "note": "layer whose cells run around the circumference, narrowing the lumen when it contracts"},
-  {"name": "Longitudinal layer", "note": "layer whose cells run along the organ, shortening it when it contracts"},
-  {"name": "Nerve plexus", "note": "network of nerve cells and fibres lying between the muscle layers of the gut wall"}
+  {
+   "name": "Smooth muscle cell",
+   "note": "small spindle-shaped cell, broad in the middle and tapering at both ends"
+  },
+  {
+   "name": "Single central nucleus",
+   "note": "one elongated nucleus in the thickest part of the cell"
+  },
+  {
+   "name": "Staggered packing",
+   "note": "the thick part of one cell lying against the thin ends of its neighbours"
+  },
+  {
+   "name": "Contractile filaments",
+   "note": "thin and thick filaments running obliquely, not in transverse register"
+  },
+  {
+   "name": "Dense body",
+   "note": "anchoring structure in the cytoplasm into which filaments insert"
+  },
+  {
+   "name": "Gap junction",
+   "note": "channel between neighbouring cells letting activity spread through the sheet"
+  },
+  {
+   "name": "Circular layer",
+   "note": "layer whose cells run around the circumference, narrowing the lumen when it contracts"
+  },
+  {
+   "name": "Longitudinal layer",
+   "note": "layer whose cells run along the organ, shortening it when it contracts"
+  },
+  {
+   "name": "Nerve plexus",
+   "note": "network of nerve cells and fibres lying between the muscle layers of the gut wall"
+  }
  ],
- "sources": ["seer-muscle-types", "seer-muscle-tissue", "seer-digestive-structure", "seer-vessels"]
+ "sources": [
+  "seer-muscle-types",
+  "seer-muscle-tissue",
+  "seer-digestive-structure",
+  "seer-vessels"
+ ],
+ "renders": [
+  {
+   "image": "smooth-muscle-ai",
+   "alt": "AI-generated conceptual illustration: A bundle of spindle-shaped smooth muscle cells.",
+   "caption": "AI-generated conceptual illustration: A bundle of spindle-shaped smooth muscle cells. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## The third kind of muscle

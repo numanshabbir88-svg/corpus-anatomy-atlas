@@ -7,15 +7,47 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of hyaline cartilage in detail, with elastic cartilage and fibrocartilage compared. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Chondrocyte", "note": "the mature cartilage cell, sitting within a lacuna"},
-  {"name": "Lacuna", "note": "the small cavity in the matrix that a chondrocyte occupies"},
-  {"name": "Isogenous group", "note": "two or more chondrocytes from one division still lying together"},
-  {"name": "Chondroblast", "note": "flattened, newly formed cell near the surface, still laying down matrix"},
-  {"name": "Territorial matrix", "note": "darker-staining rim of matrix immediately around a lacuna"},
-  {"name": "Interterritorial matrix", "note": "paler matrix filling the space between territories"},
-  {"name": "Perichondrium", "note": "fibrous covering carrying the blood supply; absent from fibrocartilage and articular surfaces"}
+  {
+   "name": "Chondrocyte",
+   "note": "the mature cartilage cell, sitting within a lacuna"
+  },
+  {
+   "name": "Lacuna",
+   "note": "the small cavity in the matrix that a chondrocyte occupies"
+  },
+  {
+   "name": "Isogenous group",
+   "note": "two or more chondrocytes from one division still lying together"
+  },
+  {
+   "name": "Chondroblast",
+   "note": "flattened, newly formed cell near the surface, still laying down matrix"
+  },
+  {
+   "name": "Territorial matrix",
+   "note": "darker-staining rim of matrix immediately around a lacuna"
+  },
+  {
+   "name": "Interterritorial matrix",
+   "note": "paler matrix filling the space between territories"
+  },
+  {
+   "name": "Perichondrium",
+   "note": "fibrous covering carrying the blood supply; absent from fibrocartilage and articular surfaces"
+  }
  ],
- "sources": ["statpearls-connective", "statpearls-bones", "statpearls-staining"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-bones",
+  "statpearls-staining"
+ ],
+ "renders": [
+  {
+   "image": "hyaline-cartilage-ai",
+   "alt": "AI-generated conceptual illustration: Cartilage cells in spaces within a translucent matrix.",
+   "caption": "AI-generated conceptual illustration: Cartilage cells in spaces within a translucent matrix. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## A specialized connective tissue

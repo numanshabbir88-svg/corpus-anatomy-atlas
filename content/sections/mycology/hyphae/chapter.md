@@ -7,19 +7,64 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a hypha in longitudinal section: apical extension zone, Spitzenkorper, secretory vesicles, septum with central pore and Woronin bodies, nuclei, a branch and an older vacuolated region, with a non-septate hypha below. Not to scale.",
  "structures": [
-  {"name": "Apical extension zone", "note": "the dome at the tip where new wall is added and where the wall is thin and plastic"},
-  {"name": "Spitzenkorper", "note": "a cluster of vesicles and cytoskeletal material at the apex that behaves as a vesicle supply centre"},
-  {"name": "Secretory vesicles", "note": "carry wall precursors and wall-synthesising enzymes forward to the tip"},
-  {"name": "Mature wall", "note": "the region behind the apex, where cross-linking has made the wall rigid"},
-  {"name": "Septum", "note": "a cross-wall laid down behind the tip, dividing the tube into compartments"},
-  {"name": "Septal pore", "note": "a central opening that keeps adjacent compartments in cytoplasmic continuity"},
-  {"name": "Woronin body", "note": "a dense organelle beside the pore that can plug it when the hypha is damaged"},
-  {"name": "Nucleus", "note": "one or more per compartment; nuclei migrate forward as the hypha extends"},
-  {"name": "Branch", "note": "a new apex established on the side of an existing hypha, with its own growth axis"},
-  {"name": "Vacuolated older region", "note": "the oldest part of the filament, where a large vacuole occupies much of the volume"},
-  {"name": "Non-septate (coenocytic) hypha", "note": "a continuous tube without cross-walls, containing many nuclei in shared cytoplasm"}
+  {
+   "name": "Apical extension zone",
+   "note": "the dome at the tip where new wall is added and where the wall is thin and plastic"
+  },
+  {
+   "name": "Spitzenkorper",
+   "note": "a cluster of vesicles and cytoskeletal material at the apex that behaves as a vesicle supply centre"
+  },
+  {
+   "name": "Secretory vesicles",
+   "note": "carry wall precursors and wall-synthesising enzymes forward to the tip"
+  },
+  {
+   "name": "Mature wall",
+   "note": "the region behind the apex, where cross-linking has made the wall rigid"
+  },
+  {
+   "name": "Septum",
+   "note": "a cross-wall laid down behind the tip, dividing the tube into compartments"
+  },
+  {
+   "name": "Septal pore",
+   "note": "a central opening that keeps adjacent compartments in cytoplasmic continuity"
+  },
+  {
+   "name": "Woronin body",
+   "note": "a dense organelle beside the pore that can plug it when the hypha is damaged"
+  },
+  {
+   "name": "Nucleus",
+   "note": "one or more per compartment; nuclei migrate forward as the hypha extends"
+  },
+  {
+   "name": "Branch",
+   "note": "a new apex established on the side of an existing hypha, with its own growth axis"
+  },
+  {
+   "name": "Vacuolated older region",
+   "note": "the oldest part of the filament, where a large vacuole occupies much of the volume"
+  },
+  {
+   "name": "Non-septate (coenocytic) hypha",
+   "note": "a continuous tube without cross-walls, containing many nuclei in shared cytoplasm"
+  }
  ],
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "baron-structure", "cooper-membranes"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "baron-structure",
+  "cooper-membranes"
+ ],
+ "renders": [
+  {
+   "image": "fungal-hyphae-ai",
+   "alt": "AI-generated conceptual illustration: Branching fungal hyphae with septum-like divisions.",
+   "caption": "AI-generated conceptual illustration: Branching fungal hyphae with septum-like divisions. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## One tube, one growing point

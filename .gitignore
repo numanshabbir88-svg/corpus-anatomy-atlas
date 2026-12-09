@@ -19,3 +19,6 @@ __pycache__/
 /virology/
 /mycology/
 /histology/
+
+# Browser audit screenshots and report
+/browser-audit/
