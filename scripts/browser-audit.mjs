@@ -27,7 +27,7 @@ const errors = [], findings = [];
 mkdirSync('browser-audit', { recursive: true });
 let browser;
 try {
-  browser = await chromium.launch({ headless: true });
+  browser = await chromium.launch({ headless: true, channel: process.env.PLAYWRIGHT_BROWSER_CHANNEL || undefined });
   for (const width of [390, 1440]) {
     const context = await browser.newContext({ viewport: { width, height: 900 } });
     // External ads/fonts are not part of the local site audit.
