@@ -50,7 +50,7 @@ try {
         title: document.title, h1: document.querySelectorAll('h1').length,
         scrollWidth: document.documentElement.scrollWidth, width: document.documentElement.clientWidth,
         missingAlt: [...document.images].filter(img => !img.hasAttribute('alt')).length,
-        brokenImages: [...document.images].filter(img => !img.naturalWidth).map(img => img.getAttribute('src')),
+        brokenImages: [...document.images].filter(img => img.complete && !img.naturalWidth).map(img => img.getAttribute('src')),
         main: document.querySelectorAll('main').length,
       }));
       if (!response || response.status() !== 200) pageErrors.push(`page HTTP ${response?.status()}`);
