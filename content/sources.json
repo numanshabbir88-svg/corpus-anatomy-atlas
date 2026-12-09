@@ -1,0 +1,635 @@
+{
+ "_note": "Reference registry. Every entry was opened or located on its publisher/PubMed page on 2026-12-07. 'use' says how the site may rely on it. Citing a source is not permission to copy it: all site text and diagrams are original.",
+ "baron-structure": {
+  "title": "Salton MRJ, Kim K-S. Structure. In: Baron S, ed. Medical Microbiology, 4th ed. University of Texas Medical Branch at Galveston; 1996. Chapter 2",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK8477/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "statpearls-gram": {
+  "title": "Tripathi N, Zubair M, Sapra A. Gram Staining. StatPearls (NCBI Bookshelf)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK562156/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "silhavy-envelope": {
+  "title": "Silhavy TJ, Kahne D, Walker S. The bacterial cell envelope. Cold Spring Harb Perspect Biol. 2010;2(5):a000414",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2857177/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "vollmer-peptidoglycan": {
+  "title": "Vollmer W, Blanot D, de Pedro MA. Peptidoglycan structure and architecture. FEMS Microbiol Rev. 2008;32(2):149-167",
+  "url": "https://academic.oup.com/femsre/article/32/2/149/523812",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "depedro-wall": {
+  "title": "de Pedro MA, Cava F. Structural constraints and dynamics of bacterial cell wall architecture. Front Microbiol. 2015;6:449",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4424881/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "sun-outer-membrane": {
+  "title": "Sun J, Rutherford ST, Silhavy TJ, Huang KC. Physical properties of the bacterial outer membrane. Nat Rev Microbiol. 2022;20(4):236-248",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8934262/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "young-shape": {
+  "title": "Young KD. The selective value of bacterial shape. Microbiol Mol Biol Rev. 2006;70(3):660-703",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1594593/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "capsules-review-2024": {
+  "title": "Bacterial capsules: occurrence, mechanism, and function. npj Biofilms and Microbiomes. 2024",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10937973/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "cooper-plasma-membrane": {
+  "title": "Cooper GM. Structure of the Plasma Membrane. In: The Cell: A Molecular Approach, 2nd ed. Sinauer; 2000",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK9898/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "cooper-membranes": {
+  "title": "Cooper GM. Cell Membranes. In: The Cell: A Molecular Approach, 2nd ed. Sinauer; 2000",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK9928/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "alberts-bilayer": {
+  "title": "Alberts B, et al. The Lipid Bilayer. In: Molecular Biology of the Cell, 4th ed. Garland Science; 2002",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK26871/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "alberts-membrane-proteins": {
+  "title": "Alberts B, et al. Membrane Proteins. In: Molecular Biology of the Cell, 4th ed. Garland Science; 2002",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK26878/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "openstax-prokaryotic": {
+  "title": "OpenStax Microbiology, 3.3 Unique Characteristics of Prokaryotic Cells (further reading only)",
+  "url": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+  "verified": "2026-12-07",
+  "use": "link-only",
+  "license_note": "CC BY-NC-SA 4.0; OpenStax states the book may not be ingested into generative AI without written permission. Linked as further reading only; no text or figures are derived from it."
+ },
+ "openstax-staining": {
+  "title": "OpenStax Microbiology, 2.4 Staining Microscopic Specimens (further reading only)",
+  "url": "https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens",
+  "verified": "2026-12-07",
+  "use": "link-only",
+  "license_note": "As above: link only."
+ },
+ "volland-giant-bacterium": {
+  "title": "Volland J-M, Gonzalez-Rizzo S, Gros O, et al. A centimeter-long bacterium with DNA contained in metabolically active membrane-bound organelles. Science. 2022;376(6600):1453-1458",
+  "url": "https://doi.org/10.1126/science.abb3634",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "cdc-pinkbook-hib": {
+  "title": "Centers for Disease Control and Prevention. Chapter 8: Haemophilus influenzae. Epidemiology and Prevention of Vaccine-Preventable Diseases (Pink Book)",
+  "url": "https://www.cdc.gov/pinkbook/hcp/table-of-contents/chapter-8-haemophilus-influenzae.html",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "brown-wta": {
+  "title": "Brown S, Santa Maria JP, Walker S. Wall teichoic acids of gram-positive bacteria. Annu Rev Microbiol. 2013;67",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3883102/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "neuhaus-teichoic": {
+  "title": "Neuhaus FC, Baddiley J. A continuum of anionic charge: structures and functions of D-alanyl-teichoic acids in gram-positive bacteria. Microbiol Mol Biol Rev. 2003;67(4):686-723",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC309049/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "reichmann-lta": {
+  "title": "Reichmann NT, Gründling A. Location, synthesis and function of glycolipids and polyglycerolphosphate lipoteichoic acid in Gram-positive bacteria of the phylum Firmicutes",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3089915/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "dame-chromosome": {
+  "title": "Dame RT, Rashid FZM, Grainger DC. Chromosome organization in bacteria: mechanistic insights into genome structure and function. Nat Rev Genet",
+  "url": "https://www.nature.com/articles/s41576-019-0185-4",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "schwab-naps": {
+  "title": "Schwab S, Dame RT. Identification, characterization and classification of prokaryotic nucleoid-associated proteins. Mol Microbiol. 2024;123(3):206-217",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11894785/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "lloyd-plasmids": {
+  "title": "Lloyd GS, Thomas CM. Microbial Primer: The logic of bacterial plasmids. Microbiology. 2023;169(7):001336",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10433415/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "dewan-plasmids": {
+  "title": "Dewan I, Uecker H. A mathematician's guide to plasmids: an introduction to plasmid biology for modellers. Microbiology. 2023;169(7):001362",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/37505810/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "henry-polyp": {
+  "title": "Henry JT, Crosson S. Chromosome replication and segregation govern the biogenesis and inheritance of inorganic polyphosphate granules",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3806658/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "racki-polyp": {
+  "title": "Racki LR, Freddolino L. Polyphosphate: the 'dark matter' of bacterial chromatin structure. Mol Microbiol. 2025;123(3):279-293",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11894788/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "brown-ribitol-wta": {
+  "title": "Brown S, Meredith T, Swoboda J, Walker S. Staphylococcus aureus and Bacillus subtilis W23 make polyribitol wall teichoic acids using different enzymatic pathways",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3018828/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "gelderblom-virus": {
+  "title": "Gelderblom HR. Structure and Classification of Viruses. In: Baron S, ed. Medical Microbiology, 4th ed. University of Texas Medical Branch at Galveston; 1996. Chapter 41",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK8174/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "mcginnis-mycology": {
+  "title": "McGinnis MR, Tyring SK. Introduction to Mycology. In: Baron S, ed. Medical Microbiology, 4th ed. University of Texas Medical Branch at Galveston; 1996",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK8125/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "gow-fungal-wall": {
+  "title": "Gow NAR, Latgé J-P, Munro CA. The fungal cell wall: structure, biosynthesis, and function. Microbiol Spectrum. 2017;5(3):FUNK-0035-2016",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/11687499/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "ictv-taxonomy": {
+  "title": "International Committee on Taxonomy of Viruses (ICTV). Virus Taxonomy (current release)",
+  "url": "https://ictv.global/taxonomy",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "lefkowitz-ictv": {
+  "title": "Lefkowitz EJ, et al. Virus taxonomy: the database of the International Committee on Taxonomy of Viruses (ICTV). Nucleic Acids Res. 2018;46(D1):D708-D717",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5753373/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "statpearls-epithelial": {
+  "title": "Kurn H, Daly DT. Histology, Epithelial Cell. StatPearls (NCBI Bookshelf)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK559063/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "statpearls-connective": {
+  "title": "Kamrani P, Marston G, Arbor TC, Jan A. Anatomy, Connective Tissue. StatPearls (NCBI Bookshelf)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK538534/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "statpearls-staining": {
+  "title": "Histology, Staining. StatPearls (NCBI Bookshelf)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK557663/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "statpearls-bones": {
+  "title": "Anatomy, Bones. StatPearls (NCBI Bookshelf)",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK537199/",
+  "verified": "2026-12-07",
+  "use": "cite"
+ },
+ "seer-body": {
+  "title": "Intro to the Human Body. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/body/",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-terminology": {
+  "title": "Anatomical Terminology. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-functions": {
+  "title": "Body Functions & Life Process. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-cell-structure": {
+  "title": "Cell Structure. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-cell-function": {
+  "title": "Cell Function. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-epithelial": {
+  "title": "Epithelial Tissue. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/epithelial.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-connective": {
+  "title": "Connective Tissue. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/connective.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-muscle-tissue": {
+  "title": "Muscle Tissue. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/muscle.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-nervous-tissue": {
+  "title": "Nervous Tissue. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/nervous.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-membranes": {
+  "title": "Membranes. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/membranes.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-bone-tissue": {
+  "title": "Structure of Bone Tissue. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/tissue.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-bone-growth": {
+  "title": "Bone Development & Growth. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/growth.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-bone-classes": {
+  "title": "Classification of Bones. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/classification.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-axial": {
+  "title": "Axial Skeleton. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/divisions/axial.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-appendicular": {
+  "title": "Appendicular Skeleton. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/divisions/appendicular.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-joints": {
+  "title": "Articulations. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/articulations.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-muscle-structure": {
+  "title": "Structure of Skeletal Muscle. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/structure.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-muscle-types": {
+  "title": "Muscle Types. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/types.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-muscles-head": {
+  "title": "Muscle Groups: Head and Neck. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/head_neck.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-muscles-trunk": {
+  "title": "Muscle Groups: Trunk. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/trunk.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-muscles-upper": {
+  "title": "Muscle Groups: Upper Extremity. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/upper.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-muscles-lower": {
+  "title": "Muscle Groups: Lower Extremity. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/lower.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-nerve-tissue": {
+  "title": "Nerve Tissue. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/tissue.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-cns": {
+  "title": "The Central Nervous System. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-pns": {
+  "title": "The Peripheral Nervous System. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-hormones": {
+  "title": "Characteristics of Hormones. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/hormones.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-pituitary": {
+  "title": "Pituitary & Pineal Glands. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pituitary.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-thyroid": {
+  "title": "Thyroid & Parathyroid Glands. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/thyroid.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-adrenal": {
+  "title": "Adrenal Gland. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/adrenal.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-pancreas-endo": {
+  "title": "Pancreas (endocrine). SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pancreas.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-gonads": {
+  "title": "Gonads. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/gonads.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-endocrine-other": {
+  "title": "Other Endocrine Glands. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/other.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-heart-structure": {
+  "title": "Structure of the Heart. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/structure.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-heart-physiology": {
+  "title": "Physiology of the Heart. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/physiology.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-vessels": {
+  "title": "Classification & Structure of Blood Vessels. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/classification.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-circulation": {
+  "title": "Physiology of Circulation. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/physiology.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-pathways": {
+  "title": "Circulatory Pathways. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/pathways.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-lymph-nodes": {
+  "title": "Lymph Nodes. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/nodes.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-tonsils": {
+  "title": "Tonsils. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/tonsils.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-spleen": {
+  "title": "Spleen. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/spleen.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-thymus": {
+  "title": "Thymus. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/thymus.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-ventilation": {
+  "title": "Mechanics of Ventilation. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/mechanics.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-lung-volumes": {
+  "title": "Respiratory Volumes and Capacities. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/capacity.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-nose": {
+  "title": "Nose, Nasal Cavities & Paranasal Sinuses. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/nose.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-pharynx-resp": {
+  "title": "Pharynx. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/pharynx.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-larynx": {
+  "title": "Larynx & Trachea. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/larynx.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-bronchi": {
+  "title": "Bronchi, Bronchial Tree, & Lungs. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/bronchi.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-digestive-structure": {
+  "title": "Digestive System: General Structure. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/structure.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-mouth": {
+  "title": "Mouth. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/mouth.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-oesophagus": {
+  "title": "Pharynx & Esophagus. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/pharynx.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-stomach": {
+  "title": "Stomach. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/stomach.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-intestine": {
+  "title": "Small & Large Intestine. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/intestine.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-accessory": {
+  "title": "Accessory Organs of Digestion. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-kidney": {
+  "title": "Kidneys. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-ureters": {
+  "title": "Ureters. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/ureters.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-bladder": {
+  "title": "Urinary Bladder. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/bladder.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-urethra": {
+  "title": "Urethra. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/urethra.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-testes": {
+  "title": "Testes. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/testes.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-male-ducts": {
+  "title": "Male Duct System. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/duct.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-male-glands": {
+  "title": "Male Accessory Glands. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/glands.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-penis": {
+  "title": "Penis. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/penis.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-male-response": {
+  "title": "Male Sexual Response & Hormone Control. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/response.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-ovaries": {
+  "title": "Ovaries. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/ovaries.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-genital-tract": {
+  "title": "Female Genital Tract. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/tract.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-external-genitalia": {
+  "title": "Female External Genitalia. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/genitalia.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-female-response": {
+  "title": "Female Sexual Response & Hormone Control. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/response.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "seer-mammary": {
+  "title": "Mammary Glands. SEER Training Modules, Anatomy & Physiology (U.S. National Cancer Institute)",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/glands.html",
+  "use": "cite",
+  "verified": "2026-12-07: path taken from the module table of contents fetched from training.seer.cancer.gov/anatomy/"
+ },
+ "nei-how-eyes-work": {
+  "title": "How the Eyes Work. National Eye Institute, U.S. National Institutes of Health",
+  "url": "https://www.nei.nih.gov/learn-about-eye-health/healthy-vision/how-eyes-work",
+  "use": "cite",
+  "verified": "2026-12-07: page fetched; heading \"How the Eyes Work\" confirmed"
+ },
+ "nidcd-how-do-we-hear": {
+  "title": "How Do We Hear? National Institute on Deafness and Other Communication Disorders, U.S. National Institutes of Health",
+  "url": "https://www.nidcd.nih.gov/health/how-do-we-hear",
+  "use": "cite",
+  "verified": "2026-12-07: page fetched; title \"How Do We Hear? | NIDCD\" confirmed"
+ },
+ "openstax-ap2e": {
+  "title": "OpenStax, Anatomy and Physiology 2e (further reading)",
+  "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+  "use": "link-only",
+  "verified": "2026-12-07: book landing page fetched; licence not stated on the page, so held as link-only"
+ }
+}

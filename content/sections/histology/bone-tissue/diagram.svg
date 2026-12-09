@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="bo-t bo-d" font-family="Arial, Helvetica, sans-serif">
+<title id="bo-t">The osteon of compact bone and the trabecular lattice of spongy bone</title>
+<desc id="bo-d">Schematic, not to scale, and not a micrograph. The left panel shows one osteon of compact bone cut across. At its axis is a central canal containing a small artery, a vein and a nerve. Four concentric lamellae of mineralised matrix surround the canal, and short hatching marks within each lamella show that the collagen runs in one direction in a given lamella and changes direction in the next. Osteocytes sit in oval lacunae at the junctions between lamellae, and fine canaliculi radiate from each lacuna to meet those of its neighbours and reach the central canal. A perforating canal runs transversely across the bottom of the panel, linking the central canal of this osteon to the next one and to the bone surface, and wedge-shaped interstitial lamellae, the remnants of older osteons, fill the angles between complete osteons. The right upper panel shows the surfaces of a bone in a wedge of its wall: a fibrous periosteum on the outside, circumferential lamellae beneath it, the osteons of compact bone, then the thin cellular endosteum lining the marrow cavity. The right lower panel shows spongy bone as a lattice of trabeculae with marrow in the spaces between them, each trabecula thin enough for its osteocytes to be supplied from the marrow, and with no osteons; an arrow marks the direction of habitual load along which the trabeculae are aligned.</desc>
+<rect width="900" height="540" fill="#fbfaf6"/>
+
+<text x="26" y="26" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">ONE OSTEON OF COMPACT BONE</text>
+<g transform="translate(26 36)">
+  <rect width="430" height="470" rx="8" fill="#f6efe2" stroke="#dedbd1"/>
+  <g fill="none" stroke="#c9a46b">
+    <circle cx="200" cy="200" r="176" stroke-width="2.4" fill="#f1e6cf"/>
+    <circle cx="200" cy="200" r="140" stroke-width="2.4" fill="#f6efe2"/>
+    <circle cx="200" cy="200" r="104" stroke-width="2.4" fill="#f1e6cf"/>
+    <circle cx="200" cy="200" r="68" stroke-width="2.4" fill="#f6efe2"/>
+  </g>
+  <g stroke="#d8c49a" stroke-width="1.6">
+    <path d="M200 42 l0 20 M240 46 l-4 20 M160 46 l4 20 M278 60 l-10 18 M122 60 l10 18"/>
+    <path d="M60 180 l20 0 M60 220 l20 0 M64 140 l19 6 M64 260 l19 -6 M320 180 l20 0 M320 220 l20 0"/>
+    <path d="M152 112 l14 14 M248 112 l-14 14 M152 288 l14 -14 M248 288 l-14 -14"/>
+    <path d="M200 268 l0 20 M170 274 l6 18 M230 274 l-6 18"/>
+  </g>
+  <circle cx="200" cy="200" r="34" fill="#eaf1f4" stroke="#4c5a57" stroke-width="2"/>
+  <circle cx="190" cy="192" r="9" fill="#a8252f"/>
+  <circle cx="212" cy="196" r="9" fill="#4f7fae"/>
+  <circle cx="200" cy="216" r="6" fill="#7a9a4f"/>
+  <g stroke="#4f7fae" stroke-width="1" fill="none" opacity=".9">
+    <path d="M200 166 L200 120 M200 166 L160 130 M200 166 L240 130"/>
+    <path d="M166 200 L120 200 M166 200 L128 164 M166 200 L128 238"/>
+    <path d="M234 200 L280 200 M234 200 L272 164 M234 200 L272 238"/>
+    <path d="M200 234 L200 280 M200 234 L160 270 M200 234 L240 270"/>
+  </g>
+  <g fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.6">
+    <ellipse cx="200" cy="116" rx="13" ry="8"/><ellipse cx="156" cy="126" rx="13" ry="8"/><ellipse cx="244" cy="126" rx="13" ry="8"/>
+    <ellipse cx="116" cy="200" rx="8" ry="13"/><ellipse cx="124" cy="160" rx="12" ry="9"/><ellipse cx="124" cy="242" rx="12" ry="9"/>
+    <ellipse cx="284" cy="200" rx="8" ry="13"/><ellipse cx="276" cy="160" rx="12" ry="9"/><ellipse cx="276" cy="242" rx="12" ry="9"/>
+    <ellipse cx="200" cy="284" rx="13" ry="8"/><ellipse cx="156" cy="274" rx="13" ry="8"/><ellipse cx="244" cy="274" rx="13" ry="8"/>
+    <ellipse cx="200" cy="54" rx="13" ry="8"/><ellipse cx="200" cy="346" rx="13" ry="8"/>
+    <ellipse cx="62" cy="200" rx="8" ry="13"/><ellipse cx="338" cy="200" rx="8" ry="13"/>
+  </g>
+  <g fill="#2f4f8f">
+    <circle cx="200" cy="116" r="4"/><circle cx="156" cy="126" r="4"/><circle cx="244" cy="126" r="4"/>
+    <circle cx="116" cy="200" r="4"/><circle cx="124" cy="160" r="4"/><circle cx="124" cy="242" r="4"/>
+    <circle cx="284" cy="200" r="4"/><circle cx="276" cy="160" r="4"/><circle cx="276" cy="242" r="4"/>
+    <circle cx="200" cy="284" r="4"/><circle cx="156" cy="274" r="4"/><circle cx="244" cy="274" r="4"/>
+    <circle cx="200" cy="54" r="4"/><circle cx="200" cy="346" r="4"/><circle cx="62" cy="200" r="4"/><circle cx="338" cy="200" r="4"/>
+  </g>
+  <path d="M200 234 L200 376 M234 200 L404 200" stroke="#9fb8cc" stroke-width="0" fill="none"/>
+  <path d="M14 420 H416" stroke="#8a6a2f" stroke-width="12" stroke-linecap="round"/>
+  <path d="M14 420 H416" stroke="#eaf1f4" stroke-width="5" stroke-linecap="round"/>
+  <path d="M200 376 L200 414" stroke="#8a6a2f" stroke-width="10"/>
+  <path d="M200 378 L200 414" stroke="#eaf1f4" stroke-width="4"/>
+  <g fill="#e2d4b4" stroke="#c9a46b" stroke-width="1.6">
+    <path d="M10 10 q70 0 56 56 q-30 -34 -56 -14 Z"/>
+    <path d="M420 390 q-70 0 -56 -56 q30 34 56 14 Z"/>
+  </g>
+  <text x="14" y="446" font-size="11" fill="#5b6b68">Within one lamella the collagen runs in a single direction;</text>
+  <text x="14" y="461" font-size="11" fill="#5b6b68">the direction changes in the next, like the plies of plywood.</text>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+  <path d="M252 220 L330 150"/><path d="M296 162 L340 120"/><path d="M322 310 L352 330"/><path d="M226 456 L300 470"/><path d="M96 70 L140 52"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+  <text x="316" y="146">central canal:</text><text x="316" y="160" font-size="10.5" fill="#5b6b68">artery, vein, nerve</text>
+  <text x="330" y="112">osteocyte in a lacuna</text>
+  <text x="330" y="338">canaliculi</text><text x="330" y="352" font-size="10.5" fill="#5b6b68">link lacuna to lacuna</text>
+  <text x="300" y="474" font-size="11">perforating canal</text>
+  <text x="128" y="48" font-size="11">interstitial lamellae</text>
+</g>
+
+<text x="486" y="26" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">THE SURFACES OF A BONE</text>
+<g transform="translate(486 36)">
+  <rect width="388" height="188" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+  <rect x="16" y="24" width="356" height="20" fill="#f2cfc8" stroke="#b5562f" stroke-width="1.4"/>
+  <rect x="16" y="44" width="356" height="18" fill="#f1e6cf" stroke="#c9a46b" stroke-width="1.2"/>
+  <rect x="16" y="62" width="356" height="80" fill="#f6efe2" stroke="#c9a46b" stroke-width="1.2"/>
+  <g fill="none" stroke="#c9a46b" stroke-width="1.6">
+    <circle cx="70" cy="102" r="28"/><circle cx="70" cy="102" r="16"/>
+    <circle cx="150" cy="102" r="28"/><circle cx="150" cy="102" r="16"/>
+    <circle cx="230" cy="102" r="28"/><circle cx="230" cy="102" r="16"/>
+    <circle cx="310" cy="102" r="28"/><circle cx="310" cy="102" r="16"/>
+  </g>
+  <g fill="#eaf1f4" stroke="#4c5a57" stroke-width="1.2"><circle cx="70" cy="102" r="7"/><circle cx="150" cy="102" r="7"/><circle cx="230" cy="102" r="7"/><circle cx="310" cy="102" r="7"/></g>
+  <rect x="16" y="142" width="356" height="8" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1"/>
+  <rect x="16" y="150" width="356" height="24" fill="#f4dcd8"/>
+  <text x="20" y="18" font-size="11" fill="#b5562f">periosteum (fibrous and cellular)</text>
+  <text x="212" y="58" font-size="10" fill="#8a6a2f">circumferential lamellae</text>
+  <text x="20" y="168" font-size="10.5" fill="#a8252f">marrow cavity</text>
+  <text x="212" y="140" font-size="10" fill="#2f4f8f">endosteum</text>
+  <text x="20" y="186" font-size="10.5" fill="#5b6b68">osteons run mostly along the length of the bone</text>
+</g>
+
+<text x="486" y="250" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">SPONGY BONE: TRABECULAE</text>
+<g transform="translate(486 260)">
+  <rect width="388" height="246" rx="8" fill="#f6efe2" stroke="#dedbd1"/>
+  <g stroke="#c9a46b" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 30 L40 210"/><path d="M120 24 L120 214"/><path d="M200 30 L200 206"/><path d="M280 26 L280 212"/>
+    <path d="M40 70 L120 54 M120 54 L200 72 M200 72 L280 56"/>
+    <path d="M40 126 L120 112 M120 112 L200 130 M200 130 L280 114"/>
+    <path d="M40 182 L120 168 M120 168 L200 186 M200 186 L280 170"/>
+  </g>
+  <g fill="#f4dcd8" opacity=".85">
+    <circle cx="80" cy="92" r="15"/><circle cx="160" cy="96" r="15"/><circle cx="240" cy="92" r="15"/>
+    <circle cx="80" cy="148" r="15"/><circle cx="160" cy="152" r="15"/><circle cx="240" cy="148" r="15"/>
+  </g>
+  <path d="M334 24 L334 210" stroke="#a8252f" stroke-width="2.4" fill="none"/>
+  <path d="M334 210 l-6 -14 M334 210 l6 -14" stroke="#a8252f" stroke-width="2.4" fill="none"/>
+  <text x="300" y="18" font-size="10.5" fill="#a8252f">habitual</text>
+  <text x="300" y="30" font-size="10.5" fill="#a8252f">load</text>
+  <text x="20" y="232" font-size="11" fill="#5b6b68">Trabeculae align with the loads the bone carries. Each is thin</text>
+  <text x="20" y="244" font-size="11" fill="#5b6b68">enough to be supplied from the marrow, so there are no osteons.</text>
+</g>
+<text x="486" y="532" font-size="11" fill="#5b6b68">Schematic, not to scale, and not a micrograph.</text>
+</svg>

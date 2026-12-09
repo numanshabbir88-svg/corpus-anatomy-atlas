@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="va-t va-d" font-family="Arial, Helvetica, sans-serif">
+<title id="va-t">Basic architecture of a virus particle</title>
+<desc id="va-d">Schematic, not to scale. Left: a non-enveloped icosahedral virion, showing the nucleic acid genome inside a capsid built from repeated protein subunits; capsid plus genome is the nucleocapsid. Right: an enveloped virion, in which a helical nucleocapsid is surrounded by a matrix layer and a host-derived lipid envelope carrying glycoprotein spikes. Below: a size comparison showing that virions are far smaller than a typical bacterium.</desc>
+<rect width="900" height="560" fill="#fbfaf6"/>
+<text x="30" y="32" font-size="15" font-weight="bold" fill="#172b29">A  Non-enveloped (naked) virion</text>
+<text x="500" y="32" font-size="15" font-weight="bold" fill="#172b29">B  Enveloped virion</text>
+<!-- A: icosahedral capsid, centre (205,215) r=100 -->
+<g transform="translate(205 215)">
+<polygon points="0,-100 87,-50 87,50 0,100 -87,50 -87,-50" fill="#d9ebe4" stroke="#125e58" stroke-width="3"/>
+<g stroke="#125e58" stroke-width="1.4" opacity=".6" fill="none">
+<path d="M0,-100 L0,-33 M87,-50 L0,-33 M-87,-50 L0,-33 M0,100 L0,33 M87,50 L0,33 M-87,50 L0,33 M0,-33 L0,33 M87,-50 L44,0 M87,50 L44,0 M44,0 L0,-33 M44,0 L0,33 M-87,-50 L-44,0 M-87,50 L-44,0 M-44,0 L0,-33 M-44,0 L0,33"/></g>
+<path d="M-38,-16 C-10,-42 20,-6 40,-24 S28,30 2,20 S-24,42 -38,-16 Z" fill="none" stroke="#2f4f8f" stroke-width="2.6"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M120 96 L160 138"/><path d="M96 352 L182 252"/></g>
+<g font-size="13" fill="#172b29">
+<text x="30" y="92">Capsid</text><text x="30" y="108" font-size="11" fill="#5b6b68">(repeated protein subunits)</text>
+<text x="30" y="368" fill="#2f4f8f">Nucleic acid genome</text><text x="30" y="384" font-size="11" fill="#5b6b68">(DNA or RNA, never both)</text>
+<text x="205" y="348" text-anchor="middle">Nucleocapsid = capsid + genome</text>
+</g>
+<!-- B: enveloped virion, centre (670,210) r=100, spikes to 128 -->
+<g transform="translate(670 210)">
+<circle r="100" fill="#f6dcd7" stroke="#c0574c" stroke-width="3"/>
+<circle r="82" fill="#fbf2ef" stroke="#c0574c" stroke-width="1.5" stroke-dasharray="4 4"/>
+<g stroke="#6b4f8a" stroke-width="3" stroke-linecap="round">
+<path d="M0,-100 L0,-124"/><path d="M50,-87 L62,-108"/><path d="M87,-50 L108,-62"/><path d="M100,0 L124,0"/><path d="M87,50 L108,62"/><path d="M50,87 L62,108"/><path d="M0,100 L0,124"/><path d="M-50,87 L-62,108"/><path d="M-87,50 L-108,62"/><path d="M-100,0 L-124,0"/><path d="M-87,-50 L-108,-62"/><path d="M-50,-87 L-62,-108"/></g>
+<g fill="#6b4f8a"><circle cx="0" cy="-128" r="6"/><circle cx="64" cy="-111" r="6"/><circle cx="111" cy="-64" r="6"/><circle cx="128" cy="0" r="6"/><circle cx="111" cy="64" r="6"/><circle cx="64" cy="111" r="6"/><circle cx="0" cy="128" r="6"/><circle cx="-64" cy="111" r="6"/><circle cx="-111" cy="64" r="6"/><circle cx="-128" cy="0" r="6"/><circle cx="-111" cy="-64" r="6"/><circle cx="-64" cy="-111" r="6"/></g>
+<path d="M-52,-26 c12,-14 24,8 36,-5 s24,8 36,-5" fill="none" stroke="#125e58" stroke-width="12" stroke-linecap="round"/>
+<path d="M-52,-26 c12,-14 24,8 36,-5 s24,8 36,-5" fill="none" stroke="#2f4f8f" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M-52,30 c12,-14 24,8 36,-5 s24,8 36,-5" fill="none" stroke="#125e58" stroke-width="12" stroke-linecap="round"/>
+<path d="M-52,30 c12,-14 24,8 36,-5 s24,8 36,-5" fill="none" stroke="#2f4f8f" stroke-width="3.5" stroke-linecap="round"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M670 76 L670 92"/><path d="M500 150 L566 182"/><path d="M866 290 L744 248"/><path d="M670 390 L670 300"/></g>
+<g font-size="13" fill="#172b29">
+<text x="670" y="68" text-anchor="middle" fill="#6b4f8a">Glycoprotein spikes</text>
+<text x="496" y="146" text-anchor="end" fill="#c0574c">Lipid envelope</text><text x="496" y="162" text-anchor="end" font-size="11" fill="#5b6b68">(taken from host membrane)</text>
+<text x="872" y="286" text-anchor="end">Matrix layer</text>
+<text x="670" y="406" text-anchor="middle">Helical nucleocapsid</text><text x="670" y="422" text-anchor="middle" font-size="11" fill="#5b6b68">(genome coiled in protein)</text>
+</g>
+<!-- scale -->
+<g transform="translate(30 452)">
+<text x="0" y="0" font-size="12" font-weight="bold" fill="#5b6b68" letter-spacing="1">RELATIVE SIZE</text>
+<rect x="0" y="12" width="380" height="20" fill="#d9ebe4" stroke="#125e58" stroke-width="1.5" rx="10"/>
+<text x="10" y="27" font-size="12" fill="#125e58">a typical bacterium (about 1000 nm long)</text>
+<rect x="398" y="12" width="38" height="20" fill="#f6dcd7" stroke="#c0574c" stroke-width="1.5" rx="10"/>
+<text x="446" y="27" font-size="12" fill="#172b29">an influenza-sized virion (about 100 nm)</text>
+<rect x="398" y="42" width="11" height="12" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="1.5" rx="5"/>
+<text x="446" y="53" font-size="12" fill="#172b29">a poliovirus-sized virion (about 30 nm)</text>
+</g>
+<text x="30" y="542" font-size="11" fill="#5b6b68">Schematic, not to scale within each panel. Viruses are acellular: no ribosomes, no metabolism, no membrane of their own making.</text>
+</svg>

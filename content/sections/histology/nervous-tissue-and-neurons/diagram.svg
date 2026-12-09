@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="nt-t nt-d" font-family="Arial, Helvetica, sans-serif">
+<title id="nt-t">A multipolar neuron, a myelinated axon and a peripheral nerve in cross section</title>
+<desc id="nt-d">Schematic drawing, not to scale and not a micrograph. Panel A shows a multipolar neuron in side view: four tapering dendrites converge on a rounded cell body that contains a pale nucleus with a single prominent nucleolus and clumps of Nissl substance in the surrounding cytoplasm; a pale cone, the axon hillock, marks where a single long axon leaves the cell body and runs to the right, ending in a small synaptic terminal. Panel B shows the same axon enlarged in side view as three rounded myelin internodes separated by two short bare gaps, the nodes of Ranvier, with a flattened sheath cell nucleus lying on the outside of each internode. Panel C shows a peripheral nerve cut across: an oval outlined by epineurium encloses three rounded fascicles, each ringed by perineurium, and within one fascicle individual axons appear as dots inside clear rings of endoneurium.</desc>
+<rect width="900" height="600" fill="#fbfaf6"/>
+
+<text x="30" y="28" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">A — MULTIPOLAR NEURON: CELL BODY AND PROCESSES</text>
+
+<!-- dendrites -->
+<g stroke="#2f4f8f" fill="none" stroke-linecap="round">
+<path d="M225 150 L150 112 L110 90" stroke-width="9"/><path d="M150 112 L128 142" stroke-width="5"/>
+<path d="M238 136 L205 96 L185 70" stroke-width="8"/><path d="M205 96 L236 76" stroke-width="4.5"/>
+<path d="M268 134 L292 94 L300 66" stroke-width="8"/><path d="M292 94 L322 84" stroke-width="4.5"/>
+<path d="M288 150 L340 122 L370 110" stroke-width="7"/><path d="M340 122 L352 150" stroke-width="4"/>
+</g>
+<!-- axon -->
+<path d="M296 186 L320 195 L620 198" stroke="#2f4f8f" stroke-width="6" fill="none"/>
+<path d="M286 168 L316 184 L316 206 L286 220 Z" fill="#e8dfc6" stroke="#2f4f8f" stroke-width="2"/>
+<ellipse cx="636" cy="198" rx="16" ry="11" fill="#b5562f" stroke="#7d3a1f" stroke-width="2"/>
+<!-- soma -->
+<circle cx="250" cy="180" r="52" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2.5"/>
+<g fill="#4a6fa8"><ellipse cx="214" cy="146" rx="9" ry="5"/><ellipse cx="232" cy="222" rx="10" ry="5"/><ellipse cx="276" cy="214" rx="9" ry="5"/><ellipse cx="286" cy="166" rx="8" ry="5"/><ellipse cx="204" cy="196" rx="9" ry="5"/><ellipse cx="258" cy="134" rx="9" ry="5"/></g>
+<ellipse cx="250" cy="180" rx="24" ry="22" fill="#f4f1e6" stroke="#2f4f8f" stroke-width="2"/>
+<circle cx="250" cy="180" r="7" fill="#2f4f8f"/>
+
+<g stroke="#4c5a57" stroke-width="1.2" fill="none">
+<path d="M74 62 L112 88"/><path d="M186 292 L228 214"/><path d="M416 252 L292 204"/><path d="M360 156 L306 184"/><path d="M534 176 L526 192"/><path d="M690 224 L648 206"/>
+</g>
+<g font-size="12.5" fill="#172b29">
+<text x="30" y="56" font-weight="bold">Dendrites</text>
+<text x="30" y="300" font-weight="bold">Nucleus, pale with one nucleolus</text>
+<text x="420" y="256" font-weight="bold">Nissl substance (stacked rough ER)</text>
+<text x="330" y="150" font-weight="bold">Axon hillock</text>
+<text x="500" y="172" font-weight="bold">Axon</text>
+<text x="694" y="228" font-weight="bold">Synaptic terminal</text>
+</g>
+<text x="420" y="272" font-size="11" fill="#5b6b68">absent from the axon hillock</text>
+<text x="30" y="316" font-size="11" fill="#5b6b68">chromatin mostly dispersed, so the nucleus looks open</text>
+
+<text x="30" y="360" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">B — MYELINATED AXON, SIDE VIEW</text>
+<path d="M40 420 L440 420" stroke="#2f4f8f" stroke-width="5"/>
+<g fill="#f4f1e6" stroke="#8a6a2f" stroke-width="2.5">
+<rect x="50" y="400" width="110" height="40" rx="18"/><rect x="172" y="400" width="110" height="40" rx="18"/><rect x="294" y="400" width="110" height="40" rx="18"/>
+</g>
+<g fill="#aa7b39"><ellipse cx="105" cy="404" rx="12" ry="5"/><ellipse cx="227" cy="404" rx="12" ry="5"/><ellipse cx="349" cy="404" rx="12" ry="5"/></g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M104 470 L105 444"/><path d="M166 496 L166 444"/><path d="M330 384 L349 398"/></g>
+<g font-size="12.5" fill="#172b29">
+<text x="40" y="482" font-weight="bold">Myelin internode</text>
+<text x="118" y="508" font-weight="bold">Node of Ranvier</text>
+<text x="224" y="380" font-weight="bold">Sheath cell nucleus</text>
+</g>
+<text x="40" y="534" font-size="11" fill="#5b6b68">Routine processing removes most of the lipid, so an internode reads as a clear ring.</text>
+
+<text x="498" y="360" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">C — PERIPHERAL NERVE, CROSS SECTION</text>
+<ellipse cx="590" cy="452" rx="82" ry="74" fill="#efe6d2" stroke="#7d6a46" stroke-width="3"/>
+<g fill="#dcebd8" stroke="#4f7a4a" stroke-width="2.5">
+<circle cx="558" cy="426" r="30"/><circle cx="628" cy="446" r="26"/><circle cx="584" cy="494" r="24"/>
+</g>
+<g fill="none" stroke="#2f4f8f" stroke-width="1.6">
+<circle cx="546" cy="414" r="6"/><circle cx="566" cy="412" r="5"/><circle cx="552" cy="436" r="6"/><circle cx="572" cy="434" r="5"/><circle cx="542" cy="430" r="4"/><circle cx="564" cy="446" r="4"/>
+<circle cx="620" cy="438" r="5"/><circle cx="636" cy="444" r="5"/><circle cx="624" cy="456" r="4"/>
+<circle cx="578" cy="486" r="5"/><circle cx="592" cy="494" r="5"/><circle cx="578" cy="502" r="4"/>
+</g>
+<g fill="#2f4f8f"><circle cx="546" cy="414" r="2"/><circle cx="566" cy="412" r="2"/><circle cx="552" cy="436" r="2"/><circle cx="572" cy="434" r="2"/><circle cx="620" cy="438" r="2"/><circle cx="636" cy="444" r="2"/><circle cx="578" cy="486" r="2"/><circle cx="592" cy="494" r="2"/></g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M686 398 L652 414"/><path d="M686 450 L654 446"/><path d="M686 502 L606 494"/></g>
+<g font-size="12.5" fill="#172b29">
+<text x="690" y="402" font-weight="bold">Epineurium</text><text x="690" y="418" font-size="10.5" fill="#5b6b68">dense outer wrap with vessels</text>
+<text x="690" y="454" font-weight="bold">Perineurium</text><text x="690" y="470" font-size="10.5" fill="#5b6b68">defines each fascicle</text>
+<text x="690" y="506" font-weight="bold">Endoneurium</text><text x="690" y="522" font-size="10.5" fill="#5b6b68">around individual axons</text>
+</g>
+<text x="498" y="562" font-size="11" fill="#5b6b68">Schematic, not to scale, and not a micrograph.</text>
+</svg>

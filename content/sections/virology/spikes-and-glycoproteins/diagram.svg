@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="spk-t spk-d" font-family="Arial, Helvetica, sans-serif">
+<title id="spk-t">Viral surface spikes: glycoprotein anatomy, trimer and two-protein systems</title>
+<desc id="spk-d">Schematic, not to scale, and not a micrograph. Panel A shows one envelope glycoprotein in side view, anchored in the lipid bilayer of the virion envelope: a hydrophobic transmembrane segment crosses the bilayer, a short cytoplasmic tail lies inside the particle, a stalk rises from the membrane, and a head at the top carries the receptor-binding domain; host-added sugar chains stud the outer surface, and a hydrophobic fusion peptide lies folded away inside the stalk until it is triggered. Panel B shows the same spike viewed from above as a trimer, three identical chains arranged around a central axis with the receptor-binding surfaces at the interfaces between chains. Panel C compares two arrangements: on the left a single glycoprotein that both binds the receptor and drives fusion, and on the right a separate attachment glycoprotein that binds a receptor on the host cell and then signals to a neighbouring dedicated fusion glycoprotein.</desc>
+<rect width="900" height="560" fill="#fbfaf6"/>
+<text x="30" y="30" font-size="15" font-weight="bold" fill="#172b29">A  One glycoprotein, side view</text>
+<text x="420" y="30" font-size="15" font-weight="bold" fill="#172b29">B  Trimer, from above</text>
+<text x="30" y="330" font-size="15" font-weight="bold" fill="#172b29">C  One protein does both jobs, or two divide them</text>
+<!-- A -->
+<g transform="translate(150 0)">
+<rect x="-110" y="238" width="250" height="26" fill="#eaf0f6" stroke="#2f4f8f" stroke-width="2"/>
+<text x="-106" y="286" font-size="11.5" fill="#5b6b68">Envelope bilayer</text>
+<rect x="-10" y="232" width="24" height="38" rx="6" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2.4"/>
+<path d="M2 232 L2 150" stroke="#6b4f8a" stroke-width="14" stroke-linecap="round" fill="none"/>
+<ellipse cx="2" cy="118" rx="44" ry="34" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2.6"/>
+<path d="M-26 108 a26 22 0 0 0 50 6" fill="none" stroke="#b5562f" stroke-width="3.5"/>
+<rect x="-4" y="270" width="12" height="22" rx="4" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/>
+<path d="M-6 200 c-14 -10 -14 -26 0 -34" fill="none" stroke="#125e58" stroke-width="3.5" stroke-dasharray="5 4"/>
+<g fill="#d9ebe4" stroke="#125e58" stroke-width="1.6">
+<circle cx="-36" cy="92" r="6"/><circle cx="-46" cy="78" r="6"/><circle cx="38" cy="96" r="6"/><circle cx="50" cy="84" r="6"/><circle cx="16" cy="88" r="6"/><circle cx="24" cy="190" r="6"/><circle cx="34" cy="178" r="6"/>
+</g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none">
+<path d="M296 112 L200 120"/><path d="M296 148 L172 108"/><path d="M296 184 L160 176"/><path d="M296 220 L126 180"/><path d="M296 250 L170 250"/><path d="M296 286 L156 288"/>
+</g>
+<g font-size="12.5" fill="#172b29">
+<text x="302" y="116" fill="#6b4f8a">Head</text><text x="340" y="116" font-size="11" fill="#5b6b68">(outer domain)</text>
+<text x="302" y="152" fill="#b5562f">Receptor-binding domain</text>
+<text x="302" y="188" fill="#6b4f8a">Stalk</text>
+<text x="302" y="224" fill="#125e58">Fusion peptide, hidden</text>
+<text x="302" y="254" fill="#6b4f8a">Transmembrane anchor</text>
+<text x="302" y="290" fill="#2f4f8f">Cytoplasmic tail</text>
+<text x="302" y="318" font-size="11" fill="#5b6b68">Green beads: host-added sugar chains</text>
+</g>
+<!-- B trimer top view -->
+<g transform="translate(560 150)">
+<circle r="74" fill="none" stroke="#5b6b68" stroke-width="1" stroke-dasharray="4 5"/>
+<g fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2.4">
+<path d="M0 -6 L0 -62 a58 58 0 0 1 50 29 Z"/>
+<path d="M4 2 L53 30 a58 58 0 0 1 -100 0 Z"/>
+<path d="M-4 2 L-53 30 a58 58 0 0 1 50 -92 Z"/>
+</g>
+<circle r="8" fill="#fbfaf6" stroke="#6b4f8a" stroke-width="2"/>
+<g fill="#b5562f"><circle cx="30" cy="-24" r="6"/><circle cx="-4" cy="38" r="6"/><circle cx="-32" cy="-20" r="6"/></g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M690 96 L612 112"/><path d="M690 212 L600 196"/></g>
+<g font-size="12" fill="#172b29">
+<text x="696" y="92">Three identical chains</text><text x="696" y="108" font-size="11" fill="#5b6b68">around a central axis</text>
+<text x="696" y="208" fill="#b5562f">Binding surfaces lie</text><text x="696" y="224" font-size="11" fill="#5b6b68">at the chain interfaces</text>
+</g>
+<!-- C -->
+<g transform="translate(0 0)">
+<rect x="40" y="436" width="300" height="22" fill="#eaf0f6" stroke="#2f4f8f" stroke-width="2"/>
+<g transform="translate(150 0)">
+<rect x="-8" y="430" width="20" height="34" rx="6" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2.2"/>
+<path d="M2 430 L2 390" stroke="#6b4f8a" stroke-width="11" stroke-linecap="round"/>
+<ellipse cx="2" cy="372" rx="30" ry="22" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2.4"/>
+<path d="M-16 366 a18 15 0 0 0 34 5" fill="none" stroke="#b5562f" stroke-width="3"/>
+<path d="M-8 416 c-12 -8 -12 -20 0 -27" fill="none" stroke="#125e58" stroke-width="3" stroke-dasharray="5 4"/>
+</g>
+<text x="40" y="488" font-size="12" fill="#172b29">One glycoprotein: binds and fuses</text>
+<text x="40" y="506" font-size="11" fill="#5b6b68">often cut by a host protease into two linked pieces</text>
+</g>
+<g transform="translate(470 0)">
+<rect x="0" y="436" width="330" height="22" fill="#eaf0f6" stroke="#2f4f8f" stroke-width="2"/>
+<g transform="translate(90 0)">
+<rect x="-8" y="430" width="20" height="34" rx="6" fill="#f0e3c8" stroke="#8a6b2f" stroke-width="2.2"/>
+<path d="M2 430 L2 392" stroke="#8a6b2f" stroke-width="11" stroke-linecap="round"/>
+<ellipse cx="2" cy="376" rx="28" ry="20" fill="#f0e3c8" stroke="#8a6b2f" stroke-width="2.4"/>
+<path d="M-14 370 a17 14 0 0 0 32 5" fill="none" stroke="#b5562f" stroke-width="3"/>
+</g>
+<g transform="translate(190 0)">
+<rect x="-8" y="430" width="20" height="34" rx="6" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2.2"/>
+<path d="M2 430 L2 392" stroke="#6b4f8a" stroke-width="11" stroke-linecap="round"/>
+<ellipse cx="2" cy="376" rx="28" ry="20" fill="#e7d9f0" stroke="#6b4f8a" stroke-width="2.4"/>
+<path d="M-8 418 c-12 -8 -12 -20 0 -27" fill="none" stroke="#125e58" stroke-width="3" stroke-dasharray="5 4"/>
+</g>
+<path d="M124 372 c20 -14 44 -14 62 0" fill="none" stroke="#4c5a57" stroke-width="1.6" stroke-dasharray="4 4"/>
+<text x="0" y="488" font-size="12" fill="#172b29">Two glycoproteins: one attaches,</text>
+<text x="0" y="504" font-size="12" fill="#172b29">the other fuses when signalled</text>
+<text x="0" y="522" font-size="11" fill="#8a6b2f">gold = attachment protein</text>
+<text x="170" y="522" font-size="11" fill="#6b4f8a">purple = fusion protein</text>
+</g>
+<text x="30" y="548" font-size="12" fill="#5b6b68">Schematic, not to scale. Spikes are virus-encoded protein; the bilayer they sit in is host lipid.</text>
+</svg>

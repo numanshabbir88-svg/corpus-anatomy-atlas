@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="flg-t flg-d" font-family="Arial, Helvetica, sans-serif">
+<title id="flg-t">A bacterial flagellum crossing the envelope, and four flagellar arrangements</title>
+<desc id="flg-d">Schematic, not to scale. Panel A, left: the layers of a Gram-negative envelope are drawn as horizontal bands, with the outer membrane above, the peptidoglycan layer in the periplasm below it, and the plasma membrane beneath. A flagellum rises through them: a long wavy filament of flagellin above the cell, a short curved hook below it, and a rod that passes through an L ring in the outer membrane and a P ring at the peptidoglycan layer. In the plasma membrane the rod joins the MS ring, with a wider C ring in the cytoplasm beneath it carrying the direction switch, and two stator units flanking the MS ring in the membrane. Panel B, right: four small rod-shaped cells show the standard flagellar arrangements, labelled from top to bottom as monotrichous with one polar flagellum, lophotrichous with a polar tuft, amphitrichous with flagella at both poles, and peritrichous with flagella over the whole surface.</desc>
+<rect width="900" height="520" fill="#fbfaf6"/>
+<text x="24" y="30" font-size="14.5" font-weight="bold" fill="#172b29">A  A flagellum crossing a Gram-negative envelope</text>
+<text x="560" y="30" font-size="14.5" font-weight="bold" fill="#172b29">B  Arrangements</text>
+
+<!-- envelope layers -->
+<rect x="40" y="250" width="440" height="18" fill="#f6dcd7" stroke="#c0574c" stroke-width="2"/>
+<rect x="40" y="268" width="440" height="52" fill="#f3f6f3"/>
+<rect x="40" y="288" width="440" height="12" fill="#d9ebe4" stroke="#125e58" stroke-width="2"/>
+<rect x="40" y="320" width="440" height="18" fill="#f6dcd7" stroke="#c0574c" stroke-width="2"/>
+<rect x="40" y="338" width="440" height="62" fill="#eef6f2"/>
+
+<!-- filament -->
+<path d="M234 250 C198 226 270 206 234 182 C198 158 270 138 234 114 C198 90 270 70 236 48" fill="none" stroke="#6b4f8a" stroke-width="6" stroke-linecap="round"/>
+<!-- hook -->
+<path d="M234 250 C234 262 240 268 244 272" fill="none" stroke="#8a6a2f" stroke-width="8" stroke-linecap="round"/>
+<!-- rod -->
+<line x1="244" y1="268" x2="244" y2="330" stroke="#5b6b68" stroke-width="7"/>
+<!-- rings -->
+<ellipse cx="244" cy="259" rx="30" ry="9" fill="none" stroke="#c0574c" stroke-width="4"/>
+<ellipse cx="244" cy="294" rx="26" ry="8" fill="none" stroke="#125e58" stroke-width="4"/>
+<ellipse cx="244" cy="329" rx="30" ry="9" fill="none" stroke="#2f4f8f" stroke-width="4"/>
+<ellipse cx="244" cy="356" rx="44" ry="12" fill="none" stroke="#6b4f8a" stroke-width="4"/>
+<!-- stators -->
+<rect x="186" y="318" width="20" height="22" rx="5" fill="#e9dcc0" stroke="#8a6a2f" stroke-width="2"/>
+<rect x="282" y="318" width="20" height="22" rx="5" fill="#e9dcc0" stroke="#8a6a2f" stroke-width="2"/>
+
+<!-- Panel A labels -->
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M300 120 L248 128"/>
+<path d="M300 268 L266 266"/>
+<path d="M320 259 L276 259"/>
+<path d="M330 294 L272 294"/>
+<path d="M330 329 L276 329"/>
+<path d="M330 360 L290 357"/>
+<path d="M160 330 L184 330"/>
+<path d="M30 248 L40 254"/>
+<path d="M30 292 L40 294"/>
+<path d="M30 326 L40 328"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="304" y="116">Filament (flagellin)</text>
+<text x="304" y="131" font-size="10.5" fill="#5b6b68">rigid helix; rotates</text>
+<text x="304" y="272">Hook</text>
+<text x="324" y="255">L ring</text>
+<text x="334" y="290">P ring</text>
+<text x="334" y="325">MS ring</text>
+<text x="334" y="356">C ring (direction switch)</text>
+<text x="156" y="326" text-anchor="end">Stator units</text>
+<text x="156" y="341" font-size="10.5" fill="#5b6b68" text-anchor="end">conduct protons</text>
+<text x="26" y="244" text-anchor="end" font-size="10.5" fill="#5b6b68">Outer</text>
+<text x="26" y="256" text-anchor="end" font-size="10.5" fill="#5b6b68">membrane</text>
+<text x="26" y="290" text-anchor="end" font-size="10.5" fill="#5b6b68">Peptidoglycan</text>
+<text x="26" y="324" text-anchor="end" font-size="10.5" fill="#5b6b68">Plasma</text>
+<text x="26" y="336" text-anchor="end" font-size="10.5" fill="#5b6b68">membrane</text>
+<text x="244" y="380" text-anchor="middle" font-size="10.5" fill="#5b6b68">Cytoplasm</text>
+</g>
+<text x="40" y="432" font-size="11.5" fill="#5b6b68">A Gram-positive cell has no outer membrane, so it needs no L ring; the rest of the motor is comparable.</text>
+<text x="40" y="452" font-size="11.5" fill="#5b6b68">The filament grows at its tip: subunits travel up its own central channel.</text>
+
+<!-- Panel B: arrangements -->
+<g>
+<!-- monotrichous -->
+<rect x="560" y="72" width="96" height="30" rx="15" fill="#eef6f2" stroke="#c0574c" stroke-width="2.5"/>
+<path d="M656 87 C672 76 688 98 704 87 C716 79 724 92 736 87" fill="none" stroke="#6b4f8a" stroke-width="3"/>
+<text x="560" y="62" font-size="11.5" fill="#172b29">Monotrichous: one polar flagellum</text>
+<!-- lophotrichous -->
+<rect x="560" y="162" width="96" height="30" rx="15" fill="#eef6f2" stroke="#c0574c" stroke-width="2.5"/>
+<g fill="none" stroke="#6b4f8a" stroke-width="3">
+<path d="M656 170 C674 158 690 178 710 166"/>
+<path d="M656 177 C676 168 692 188 714 177"/>
+<path d="M656 184 C674 178 690 198 710 190"/>
+</g>
+<text x="560" y="152" font-size="11.5" fill="#172b29">Lophotrichous: a polar tuft</text>
+<!-- amphitrichous -->
+<rect x="596" y="252" width="96" height="30" rx="15" fill="#eef6f2" stroke="#c0574c" stroke-width="2.5"/>
+<path d="M692 267 C708 256 724 278 740 267" fill="none" stroke="#6b4f8a" stroke-width="3"/>
+<path d="M596 267 C580 256 564 278 548 267" fill="none" stroke="#6b4f8a" stroke-width="3"/>
+<text x="548" y="242" font-size="11.5" fill="#172b29">Amphitrichous: flagella at both poles</text>
+<!-- peritrichous -->
+<rect x="596" y="352" width="96" height="30" rx="15" fill="#eef6f2" stroke="#c0574c" stroke-width="2.5"/>
+<g fill="none" stroke="#6b4f8a" stroke-width="3">
+<path d="M616 352 C612 338 628 334 622 320"/>
+<path d="M650 352 C646 338 662 334 656 320"/>
+<path d="M684 352 C680 338 696 334 690 320"/>
+<path d="M620 382 C616 396 632 400 626 414"/>
+<path d="M660 382 C656 396 672 400 666 414"/>
+<path d="M692 367 C708 362 714 376 730 371"/>
+</g>
+<text x="548" y="342" font-size="11.5" fill="#172b29">Peritrichous: over the whole surface</text>
+<text x="548" y="440" font-size="11" fill="#5b6b68">Arrangement is stable within a species</text>
+<text x="548" y="456" font-size="11" fill="#5b6b68">and is used in identification.</text>
+</g>
+<text x="24" y="498" font-size="12" fill="#5b6b68">Schematic, not to scale. Many bacteria have no flagella at all; motility is species-dependent.</text>
+</svg>

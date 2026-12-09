@@ -1,0 +1,37 @@
+{
+ "bact-morphology-3d": {
+  "method": "procedural 3D ray-marched render (scripts/render3d.py)",
+  "scene": "morphology",
+  "generated": "2026-12-07",
+  "third_party_assets": "none",
+  "ai_generated": false
+ },
+ "bact-overview-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "virus-overview-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "fungal-budding-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "epithelial-layer-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ }
+}

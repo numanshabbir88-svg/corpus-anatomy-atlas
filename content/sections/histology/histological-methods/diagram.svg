@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="hm-t hm-d" font-family="Arial, Helvetica, sans-serif">
+<title id="hm-t">From tissue specimen to stained histology slide</title>
+<desc id="hm-d">Schematic flow chart in six numbered steps: fixation of the fresh specimen in formalin; processing, in which water is replaced by alcohol and then a clearing agent; embedding in paraffin wax to form a block; sectioning the block into thin slices with a microtome and floating them onto a glass slide; staining, with hematoxylin colouring nuclei blue-purple and eosin colouring cytoplasm and matrix pink; and mounting under a coverslip for microscopy. A panel at the lower right shows what the two routine dyes stain.</desc>
+<rect width="900" height="520" fill="#fbfaf6"/>
+<text x="30" y="30" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">FROM SPECIMEN TO SLIDE</text>
+<g font-size="12.5">
+<!-- 1 fixation -->
+<g transform="translate(30 52)">
+<rect width="128" height="118" rx="10" fill="#fdfcf8" stroke="#dedbd1"/>
+<circle cx="64" cy="26" r="13" fill="#125e58"/><text x="64" y="31" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">1</text>
+<path d="M40 54 h48 l-6 40 h-36 z" fill="#dfeaf2" stroke="#2f4f8f" stroke-width="1.8"/>
+<ellipse cx="64" cy="70" rx="14" ry="6" fill="#f2cfc8" stroke="#b5562f" stroke-width="1.5"/>
+<text x="64" y="112" text-anchor="middle" font-weight="bold" fill="#172b29">Fixation</text>
+</g>
+<!-- 2 processing -->
+<g transform="translate(188 52)">
+<rect width="128" height="118" rx="10" fill="#fdfcf8" stroke="#dedbd1"/>
+<circle cx="64" cy="26" r="13" fill="#125e58"/><text x="64" y="31" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">2</text>
+<g fill="#dfeaf2" stroke="#2f4f8f" stroke-width="1.6"><rect x="24" y="52" width="20" height="36" rx="4"/><rect x="54" y="52" width="20" height="36" rx="4"/><rect x="84" y="52" width="20" height="36" rx="4"/></g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none" marker-end="url(#ar)"><path d="M46 70 h6"/><path d="M76 70 h6"/></g>
+<text x="64" y="112" text-anchor="middle" font-weight="bold" fill="#172b29">Processing</text>
+</g>
+<!-- 3 embedding -->
+<g transform="translate(346 52)">
+<rect width="128" height="118" rx="10" fill="#fdfcf8" stroke="#dedbd1"/>
+<circle cx="64" cy="26" r="13" fill="#125e58"/><text x="64" y="31" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+<rect x="30" y="52" width="68" height="40" rx="4" fill="#f2e3c4" stroke="#8a6a2f" stroke-width="1.8"/>
+<ellipse cx="64" cy="72" rx="13" ry="7" fill="#f2cfc8" stroke="#b5562f" stroke-width="1.5"/>
+<text x="64" y="112" text-anchor="middle" font-weight="bold" fill="#172b29">Embedding</text>
+</g>
+<!-- 4 sectioning -->
+<g transform="translate(504 52)">
+<rect width="128" height="118" rx="10" fill="#fdfcf8" stroke="#dedbd1"/>
+<circle cx="64" cy="26" r="13" fill="#125e58"/><text x="64" y="31" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">4</text>
+<rect x="22" y="58" width="46" height="34" rx="3" fill="#f2e3c4" stroke="#8a6a2f" stroke-width="1.8"/>
+<path d="M74 50 L104 72 L74 94 z" fill="#cfd8e2" stroke="#4c5a57" stroke-width="1.6"/>
+<g stroke="#8a6a2f" stroke-width="1.2"><path d="M68 64 h8M68 72 h8M68 80 h8"/></g>
+<text x="64" y="112" text-anchor="middle" font-weight="bold" fill="#172b29">Sectioning</text>
+</g>
+<!-- 5 staining -->
+<g transform="translate(662 52)">
+<rect width="128" height="118" rx="10" fill="#fdfcf8" stroke="#dedbd1"/>
+<circle cx="64" cy="26" r="13" fill="#125e58"/><text x="64" y="31" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">5</text>
+<rect x="28" y="54" width="72" height="36" rx="3" fill="#f7e2ea" stroke="#b05a7c" stroke-width="1.8"/>
+<g fill="#5b3f8a"><circle cx="44" cy="72" r="5"/><circle cx="64" cy="66" r="5"/><circle cx="84" cy="76" r="5"/></g>
+<text x="64" y="112" text-anchor="middle" font-weight="bold" fill="#172b29">Staining</text>
+</g>
+</g>
+<!-- 6 mounting -->
+<g transform="translate(30 196)">
+<rect width="128" height="104" rx="10" fill="#fdfcf8" stroke="#dedbd1"/>
+<circle cx="64" cy="24" r="13" fill="#125e58"/><text x="64" y="29" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">6</text>
+<rect x="20" y="48" width="88" height="28" fill="#eef4f6" stroke="#9aa8a3" stroke-width="1.5"/>
+<rect x="38" y="54" width="52" height="16" fill="#f7e2ea" stroke="#b05a7c" stroke-width="1.2"/>
+<text x="64" y="96" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#172b29">Mounting</text>
+</g>
+<g stroke="#4c5a57" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+<path d="M160 110 h24"/><path d="M318 110 h24"/><path d="M476 110 h24"/><path d="M634 110 h24"/><path d="M726 174 v10 h-640 v10"/></g>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4c5a57"/></marker></defs>
+<g font-size="11.5" fill="#5b6b68">
+<text x="30" y="332">1  Formalin preserves structure and hardens the tissue.</text>
+<text x="30" y="352">2  Water is replaced by alcohol, then by a clearing agent, so wax can enter.</text>
+<text x="30" y="372">3  The specimen is set in paraffin wax as a firm block.</text>
+<text x="30" y="392">4  A microtome cuts sections a few micrometres thick onto a glass slide.</text>
+<text x="30" y="412">5  Dyes give contrast; without them most tissue is colourless.</text>
+<text x="30" y="432">6  A coverslip protects the section and clears it optically.</text>
+</g>
+<!-- H&E panel -->
+<g transform="translate(560 320)">
+<rect width="310" height="150" rx="10" fill="#fdfcf8" stroke="#dedbd1"/>
+<text x="16" y="26" font-size="12.5" font-weight="bold" fill="#172b29">The routine pair: H and E</text>
+<circle cx="30" cy="54" r="10" fill="#5b3f8a"/>
+<text x="50" y="52" font-size="12" fill="#172b29">Hematoxylin</text><text x="50" y="68" font-size="11" fill="#5b6b68">basic dye; nuclei blue-purple</text>
+<rect x="20" y="88" width="20" height="20" rx="4" fill="#f0a6b8"/>
+<text x="50" y="96" font-size="12" fill="#172b29">Eosin</text><text x="50" y="112" font-size="11" fill="#5b6b68">acidic dye; cytoplasm and matrix pink</text>
+<text x="16" y="136" font-size="11" fill="#5b6b68">Colour shows chemistry, not identity.</text>
+</g>
+<text x="30" y="500" font-size="11" fill="#5b6b68">Schematic, not to scale, and not a micrograph. Frozen sections skip wax embedding for speed.</text>
+</svg>

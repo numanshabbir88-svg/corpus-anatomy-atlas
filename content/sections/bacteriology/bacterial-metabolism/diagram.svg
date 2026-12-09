@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="met-t met-d" font-family="Arial, Helvetica, sans-serif">
+<title id="met-t">The flow of bacterial metabolism, the two fates of electrons, and stored reserves</title>
+<desc id="met-d">Schematic, not a micrograph, and not to scale. Panel A, across the top: a left-to-right flow diagram. A box labelled nutrients leads by an arrow to a box labelled catabolism, meaning breaking down. One arrow leads downwards from catabolism to a box labelled waste products. Three arrows lead rightwards from catabolism to three stacked boxes labelled ATP, reducing power and precursor metabolites, which are the three things catabolism earns. Arrows from all three converge on a box labelled anabolism, meaning building up, which leads by a final arrow to a box labelled cell material, listing wall, membrane and protein. Panel B, lower left: a box labelled reduced substrate branches by two arrows into an upper box labelled fermentation and a lower box labelled respiration, each with a short note beside it. The fermentation note says that an organic molecule made by the cell accepts the electrons, products are excreted and less ATP is obtained per substrate. The respiration note says that electrons pass along a membrane chain to a terminal acceptor and more ATP is obtained per substrate. Panel C, lower right: a rod-shaped cell drawn in outline containing two shaded granules, with a key beneath identifying a polyphosphate granule and a carbon storage granule.</desc>
+<rect width="900" height="520" fill="#fbfaf6"/>
+<text x="24" y="28" font-size="14.5" font-weight="bold" fill="#172b29">A  What a cell earns, and what it spends it on</text>
+
+<!-- Panel A boxes -->
+<rect x="24" y="96" width="116" height="48" rx="6" fill="#eef6f2" stroke="#125e58" stroke-width="2.5"/>
+<text x="82" y="125" font-size="11.5" text-anchor="middle" fill="#172b29">Nutrients</text>
+
+<rect x="176" y="96" width="136" height="48" rx="6" fill="#f3ece6" stroke="#c0574c" stroke-width="2.5"/>
+<text x="244" y="118" font-size="11.5" text-anchor="middle" fill="#172b29">Catabolism</text>
+<text x="244" y="134" font-size="10" text-anchor="middle" fill="#5b6b68">breaking down</text>
+
+<rect x="176" y="190" width="136" height="40" rx="6" fill="#f7f4ee" stroke="#8a6a2f" stroke-width="2.5"/>
+<text x="244" y="215" font-size="11.5" text-anchor="middle" fill="#172b29">Waste products</text>
+
+<rect x="352" y="46" width="170" height="40" rx="6" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="2.5"/>
+<text x="437" y="71" font-size="11.5" text-anchor="middle" fill="#172b29">ATP</text>
+<rect x="352" y="100" width="170" height="40" rx="6" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="2.5"/>
+<text x="437" y="125" font-size="11.5" text-anchor="middle" fill="#172b29">Reducing power</text>
+<rect x="352" y="154" width="170" height="40" rx="6" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="2.5"/>
+<text x="437" y="179" font-size="11.5" text-anchor="middle" fill="#172b29">Precursor metabolites</text>
+
+<rect x="562" y="96" width="130" height="48" rx="6" fill="#f0ecf5" stroke="#6b4f8a" stroke-width="2.5"/>
+<text x="627" y="118" font-size="11.5" text-anchor="middle" fill="#172b29">Anabolism</text>
+<text x="627" y="134" font-size="10" text-anchor="middle" fill="#5b6b68">building up</text>
+
+<rect x="732" y="96" width="146" height="48" rx="6" fill="#eef6f2" stroke="#125e58" stroke-width="2.5"/>
+<text x="805" y="118" font-size="11.5" text-anchor="middle" fill="#172b29">Cell material</text>
+<text x="805" y="134" font-size="10" text-anchor="middle" fill="#5b6b68">wall, membrane, protein</text>
+
+<!-- Panel A arrows -->
+<g stroke="#4c5a57" stroke-width="2" fill="none">
+<path d="M140 120 L170 120"/>
+<path d="M244 144 L244 184"/>
+<path d="M312 120 L332 120 L332 66 L346 66"/>
+<path d="M332 120 L346 120"/>
+<path d="M332 120 L332 174 L346 174"/>
+<path d="M522 66 L540 66 L540 120 L556 120"/>
+<path d="M522 120 L556 120"/>
+<path d="M522 174 L540 174 L540 120"/>
+<path d="M692 120 L726 120"/>
+</g>
+<g fill="#4c5a57">
+<polygon points="170,120 160,115 160,125"/>
+<polygon points="244,184 239,174 249,174"/>
+<polygon points="346,66 336,61 336,71"/>
+<polygon points="346,120 336,115 336,125"/>
+<polygon points="346,174 336,169 336,179"/>
+<polygon points="556,120 546,115 546,125"/>
+<polygon points="726,120 716,115 716,125"/>
+</g>
+
+<!-- Panel B -->
+<text x="24" y="262" font-size="14.5" font-weight="bold" fill="#172b29">B  Where the electrons go</text>
+<rect x="24" y="300" width="150" height="42" rx="6" fill="#eef6f2" stroke="#125e58" stroke-width="2.5"/>
+<text x="99" y="326" font-size="11.5" text-anchor="middle" fill="#172b29">Reduced substrate</text>
+<rect x="228" y="288" width="130" height="38" rx="6" fill="#f3ece6" stroke="#c0574c" stroke-width="2.5"/>
+<text x="293" y="312" font-size="11.5" text-anchor="middle" fill="#172b29">Fermentation</text>
+<rect x="228" y="352" width="130" height="38" rx="6" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="2.5"/>
+<text x="293" y="376" font-size="11.5" text-anchor="middle" fill="#172b29">Respiration</text>
+<g stroke="#4c5a57" stroke-width="2" fill="none">
+<path d="M174 318 L200 318 L200 307 L222 307"/>
+<path d="M200 318 L200 371 L222 371"/>
+</g>
+<g fill="#4c5a57">
+<polygon points="222,307 212,302 212,312"/>
+<polygon points="222,371 212,366 212,376"/>
+</g>
+<g font-size="10.5" fill="#5b6b68">
+<text x="368" y="304">An organic molecule made by the cell</text>
+<text x="368" y="319">accepts the electrons; less ATP earned</text>
+<text x="368" y="368">Electrons pass along a membrane chain</text>
+<text x="368" y="383">to a terminal acceptor; more ATP earned</text>
+</g>
+
+<!-- Panel C -->
+<text x="630" y="262" font-size="14.5" font-weight="bold" fill="#172b29">C  Reserves</text>
+<rect x="636" y="288" width="234" height="104" rx="52" fill="#eef6f2" stroke="#c0574c" stroke-width="3.5"/>
+<circle cx="700" cy="322" r="17" fill="#8a6a2f"/>
+<circle cx="796" cy="356" r="19" fill="#125e58"/>
+<circle cx="760" cy="314" r="9" fill="#8a6a2f"/>
+<rect x="630" y="412" width="13" height="13" fill="#8a6a2f"/>
+<text x="650" y="423" font-size="11.5" fill="#172b29">Polyphosphate granule</text>
+<rect x="630" y="436" width="13" height="13" fill="#125e58"/>
+<text x="650" y="447" font-size="11.5" fill="#172b29">Carbon storage granule</text>
+<text x="24" y="500" font-size="10.5" fill="#5b6b68">Schematic, not a micrograph. Not to scale. Bacteria differ greatly in which of these routes they can use.</text>
+</svg>

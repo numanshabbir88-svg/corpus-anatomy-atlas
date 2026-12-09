@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="ep-t ep-d" font-family="Arial, Helvetica, sans-serif">
+<title id="ep-t">Classification of epithelia and the surfaces of an epithelial cell</title>
+<desc id="ep-d">Schematic, not to scale. The upper rows show six epithelial types in side view, each resting on a basement membrane: simple squamous with flattened cells, simple cuboidal, simple columnar with a brush border, pseudostratified ciliated columnar whose nuclei lie at different levels although every cell reaches the basement membrane, stratified squamous with several layers flattening toward the surface, and transitional with dome-shaped surface cells. A lower panel shows one columnar cell with an apical surface bearing microvilli, lateral surfaces joined by a junctional complex, and a basal surface on the basement membrane.</desc>
+<rect width="900" height="600" fill="#fbfaf6"/>
+<text x="30" y="28" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">SIMPLE EPITHELIA — ONE LAYER, EVERY CELL ON THE BASEMENT MEMBRANE</text>
+<g stroke="#2f4f8f" stroke-width="2" fill="#cfe3f0">
+<!-- simple squamous -->
+<g transform="translate(30 44)">
+<rect x="0" y="26" width="54" height="14" rx="6"/><rect x="56" y="26" width="54" height="14" rx="6"/><rect x="112" y="26" width="54" height="14" rx="6"/><rect x="168" y="26" width="52" height="14" rx="6"/>
+<g fill="#2f4f8f" stroke="none"><ellipse cx="27" cy="33" rx="8" ry="4"/><ellipse cx="83" cy="33" rx="8" ry="4"/><ellipse cx="139" cy="33" rx="8" ry="4"/><ellipse cx="194" cy="33" rx="8" ry="4"/></g>
+<rect x="0" y="42" width="220" height="5" fill="#aa7b39" stroke="none"/>
+<text x="0" y="66" font-size="12" font-weight="bold" fill="#172b29" stroke="none">Simple squamous</text>
+<text x="0" y="80" font-size="11" fill="#5b6b68" stroke="none">flat; exchange and lining</text>
+</g>
+<!-- simple cuboidal -->
+<g transform="translate(290 44)">
+<rect x="0" y="12" width="34" height="28" rx="5"/><rect x="36" y="12" width="34" height="28" rx="5"/><rect x="72" y="12" width="34" height="28" rx="5"/><rect x="108" y="12" width="34" height="28" rx="5"/><rect x="144" y="12" width="34" height="28" rx="5"/><rect x="180" y="12" width="34" height="28" rx="5"/>
+<g fill="#2f4f8f" stroke="none"><circle cx="17" cy="26" r="6"/><circle cx="53" cy="26" r="6"/><circle cx="89" cy="26" r="6"/><circle cx="125" cy="26" r="6"/><circle cx="161" cy="26" r="6"/><circle cx="197" cy="26" r="6"/></g>
+<rect x="0" y="42" width="214" height="5" fill="#aa7b39" stroke="none"/>
+<text x="0" y="66" font-size="12" font-weight="bold" fill="#172b29" stroke="none">Simple cuboidal</text>
+<text x="0" y="80" font-size="11" fill="#5b6b68" stroke="none">ducts, kidney tubules</text>
+</g>
+<!-- simple columnar -->
+<g transform="translate(560 44)">
+<rect x="0" y="0" width="30" height="40" rx="5"/><rect x="32" y="0" width="30" height="40" rx="5"/><rect x="64" y="0" width="30" height="40" rx="5"/><rect x="96" y="0" width="30" height="40" rx="5"/><rect x="128" y="0" width="30" height="40" rx="5"/><rect x="160" y="0" width="30" height="40" rx="5"/>
+<g fill="#2f4f8f" stroke="none"><ellipse cx="15" cy="30" rx="6" ry="8"/><ellipse cx="47" cy="30" rx="6" ry="8"/><ellipse cx="79" cy="30" rx="6" ry="8"/><ellipse cx="111" cy="30" rx="6" ry="8"/><ellipse cx="143" cy="30" rx="6" ry="8"/><ellipse cx="175" cy="30" rx="6" ry="8"/></g>
+<g stroke="#8a6a2f" stroke-width="1.6"><path d="M2 0 v-7M8 0 v-7M14 0 v-7M20 0 v-7M26 0 v-7M34 0 v-7M40 0 v-7M46 0 v-7M52 0 v-7M58 0 v-7M66 0 v-7M72 0 v-7M78 0 v-7M84 0 v-7M90 0 v-7M98 0 v-7M104 0 v-7M110 0 v-7M116 0 v-7M122 0 v-7M130 0 v-7M136 0 v-7M142 0 v-7M148 0 v-7M154 0 v-7M162 0 v-7M168 0 v-7M174 0 v-7M180 0 v-7M186 0 v-7"/></g>
+<rect x="0" y="42" width="190" height="5" fill="#aa7b39" stroke="none"/>
+<text x="0" y="66" font-size="12" font-weight="bold" fill="#172b29" stroke="none">Simple columnar</text>
+<text x="0" y="80" font-size="11" fill="#5b6b68" stroke="none">gut; often with a brush border</text>
+</g>
+</g>
+<text x="30" y="166" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">PSEUDOSTRATIFIED AND STRATIFIED</text>
+<g stroke="#2f4f8f" stroke-width="2" fill="#cfe3f0">
+<!-- pseudostratified -->
+<g transform="translate(30 182)">
+<path d="M0 0 h26 v56 h-26 z" rx="4"/><path d="M28 10 h26 v46 h-26 z"/><path d="M56 0 h26 v56 h-26 z"/><path d="M84 14 h26 v42 h-26 z"/><path d="M112 0 h26 v56 h-26 z"/><path d="M140 8 h26 v48 h-26 z"/><path d="M168 0 h26 v56 h-26 z"/>
+<g fill="#2f4f8f" stroke="none"><circle cx="13" cy="20" r="6"/><circle cx="41" cy="38" r="6"/><circle cx="69" cy="18" r="6"/><circle cx="97" cy="40" r="6"/><circle cx="125" cy="22" r="6"/><circle cx="153" cy="36" r="6"/><circle cx="181" cy="18" r="6"/></g>
+<g stroke="#125e58" stroke-width="1.6"><path d="M4 0 q3 -10 7 -12M12 0 q3 -10 7 -12M20 0 q3 -10 7 -12M60 0 q3 -10 7 -12M68 0 q3 -10 7 -12M76 0 q3 -10 7 -12M116 0 q3 -10 7 -12M124 0 q3 -10 7 -12M132 0 q3 -10 7 -12M172 0 q3 -10 7 -12M180 0 q3 -10 7 -12M188 0 q3 -10 7 -12"/></g>
+<rect x="0" y="58" width="194" height="5" fill="#aa7b39" stroke="none"/>
+<text x="0" y="82" font-size="12" font-weight="bold" fill="#172b29" stroke="none">Pseudostratified ciliated</text>
+<text x="0" y="96" font-size="11" fill="#5b6b68" stroke="none">one layer; nuclei at different levels</text>
+</g>
+<!-- stratified squamous -->
+<g transform="translate(330 182)">
+<g><rect x="0" y="44" width="28" height="18" rx="4"/><rect x="30" y="44" width="28" height="18" rx="4"/><rect x="60" y="44" width="28" height="18" rx="4"/><rect x="90" y="44" width="28" height="18" rx="4"/><rect x="120" y="44" width="28" height="18" rx="4"/><rect x="150" y="44" width="28" height="18" rx="4"/></g>
+<g><rect x="4" y="28" width="30" height="14" rx="5"/><rect x="38" y="28" width="30" height="14" rx="5"/><rect x="72" y="28" width="30" height="14" rx="5"/><rect x="106" y="28" width="30" height="14" rx="5"/><rect x="140" y="28" width="34" height="14" rx="5"/></g>
+<g><rect x="2" y="16" width="40" height="10" rx="5"/><rect x="46" y="16" width="40" height="10" rx="5"/><rect x="90" y="16" width="40" height="10" rx="5"/><rect x="134" y="16" width="42" height="10" rx="5"/></g>
+<g><rect x="0" y="4" width="56" height="8" rx="4"/><rect x="60" y="4" width="56" height="8" rx="4"/><rect x="120" y="4" width="58" height="8" rx="4"/></g>
+<rect x="0" y="62" width="178" height="5" fill="#aa7b39" stroke="none"/>
+<text x="0" y="86" font-size="12" font-weight="bold" fill="#172b29" stroke="none">Stratified squamous</text>
+<text x="0" y="100" font-size="11" fill="#5b6b68" stroke="none">many layers; flattens toward surface</text>
+</g>
+<!-- transitional -->
+<g transform="translate(610 182)">
+<g><rect x="0" y="44" width="30" height="18" rx="4"/><rect x="32" y="44" width="30" height="18" rx="4"/><rect x="64" y="44" width="30" height="18" rx="4"/><rect x="96" y="44" width="30" height="18" rx="4"/><rect x="128" y="44" width="30" height="18" rx="4"/></g>
+<g><rect x="4" y="26" width="34" height="16" rx="6"/><rect x="42" y="26" width="34" height="16" rx="6"/><rect x="80" y="26" width="34" height="16" rx="6"/><rect x="118" y="26" width="38" height="16" rx="6"/></g>
+<g><path d="M2 24 a26 18 0 0 1 52 0 z"/><path d="M58 24 a26 18 0 0 1 52 0 z"/><path d="M114 24 a24 18 0 0 1 46 0 z"/></g>
+<rect x="0" y="62" width="158" height="5" fill="#aa7b39" stroke="none"/>
+<text x="0" y="86" font-size="12" font-weight="bold" fill="#172b29" stroke="none">Transitional (urothelium)</text>
+<text x="0" y="100" font-size="11" fill="#5b6b68" stroke="none">dome-shaped surface cells; stretches</text>
+</g>
+</g>
+<!-- single cell panel -->
+<text x="30" y="330" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">THE THREE SURFACES OF AN EPITHELIAL CELL</text>
+<g transform="translate(120 350)">
+<rect x="0" y="40" width="150" height="150" rx="8" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2.5"/>
+<ellipse cx="75" cy="150" rx="22" ry="26" fill="#2f4f8f"/>
+<g stroke="#8a6a2f" stroke-width="2.6"><path d="M10 40 v-22M26 40 v-22M42 40 v-22M58 40 v-22M74 40 v-22M90 40 v-22M106 40 v-22M122 40 v-22M138 40 v-22"/></g>
+<rect x="0" y="190" width="150" height="8" fill="#aa7b39"/>
+<g fill="#b5562f"><rect x="-6" y="56" width="12" height="10" rx="3"/><rect x="144" y="56" width="12" height="10" rx="3"/><rect x="-6" y="76" width="12" height="10" rx="3"/><rect x="144" y="76" width="12" height="10" rx="3"/></g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M330 368 L270 368"/><path d="M330 418 L286 418"/><path d="M330 548 L276 544"/></g>
+<g font-size="12.5" fill="#172b29">
+<text x="336" y="364" fill="#8a6a2f">Apical surface</text><text x="336" y="380" font-size="11" fill="#5b6b68">faces the lumen; microvilli or cilia here</text>
+<text x="336" y="414" fill="#b5562f">Lateral surfaces</text><text x="336" y="430" font-size="11" fill="#5b6b68">junctional complex joins neighbouring cells</text>
+<text x="336" y="544" fill="#aa7b39">Basal surface and basement membrane</text><text x="336" y="560" font-size="11" fill="#5b6b68">anchors the sheet; nutrients cross here from vessels below</text>
+</g>
+<text x="30" y="586" font-size="11" fill="#5b6b68">Schematic, not to scale, and not a micrograph. No epithelium contains blood vessels.</text>
+</svg>

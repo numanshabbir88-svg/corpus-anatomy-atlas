@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="gl-t gl-d" font-family="Arial, Helvetica, sans-serif">
+<title id="gl-t">How glands arise from epithelium, the shapes of exocrine glands, and the three modes of secretion</title>
+<desc id="gl-d">Schematic, not to scale, and not a micrograph. The upper left panel shows a surface epithelium on a basement membrane sending a solid cord of cells down into the connective tissue beneath. Two outcomes are drawn from that cord. In the exocrine outcome the cord hollows out and keeps its connection to the surface, so a duct leads down to a rounded acinus of secretory cells wrapped by a contractile myoepithelial cell. In the endocrine outcome the connection to the surface is lost, leaving a ductless cord of secretory cells beside a fenestrated capillary that carries the hormone away in the blood. The upper right panel compares four multicellular exocrine shapes: simple tubular, simple acinar, compound tubular and compound tubuloacinar, each drawn as a duct with its secretory units. The lower band shows the three modes of release: merocrine, in which a vesicle fuses with the apical membrane and the cell stays intact; apocrine, in which the product leaves inside a thin pinched-off envelope of apical cytoplasm; and holocrine, in which the whole cell fills with product, dies and becomes the secretion while a basal cell divides to replace it.</desc>
+<rect width="900" height="540" fill="#fbfaf6"/>
+
+<text x="26" y="26" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">HOW A GLAND FORMS</text>
+<g transform="translate(26 36)">
+  <rect width="430" height="300" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+  <rect x="0" y="0" width="430" height="26" fill="#f6efe2"/>
+  <g fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.4">
+    <rect x="8" y="5" width="18" height="18" rx="3"/><rect x="28" y="5" width="18" height="18" rx="3"/>
+    <rect x="48" y="5" width="18" height="18" rx="3"/><rect x="68" y="5" width="18" height="18" rx="3"/>
+    <rect x="240" y="5" width="18" height="18" rx="3"/><rect x="260" y="5" width="18" height="18" rx="3"/>
+    <rect x="280" y="5" width="18" height="18" rx="3"/><rect x="300" y="5" width="18" height="18" rx="3"/>
+    <rect x="320" y="5" width="18" height="18" rx="3"/><rect x="340" y="5" width="18" height="18" rx="3"/>
+  </g>
+  <path d="M0 26 H430" stroke="#b5562f" stroke-width="2.2"/>
+  <text x="8" y="44" font-size="10.5" fill="#b5562f">basement membrane</text>
+
+  <!-- exocrine branch -->
+  <path d="M96 26 L96 120" stroke="#2f4f8f" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <path d="M96 26 L96 120" stroke="#eaf1f4" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <g fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.6">
+    <circle cx="96" cy="154" r="34"/>
+  </g>
+  <circle cx="96" cy="154" r="13" fill="#eaf1f4" stroke="#2f4f8f" stroke-width="1.2"/>
+  <g fill="#2f4f8f"><circle cx="76" cy="136" r="4"/><circle cx="116" cy="136" r="4"/><circle cx="76" cy="172" r="4"/><circle cx="116" cy="172" r="4"/></g>
+  <path d="M62 154 q-14 -30 10 -44 M130 154 q14 -30 -10 -44 M62 154 q-14 30 10 44 M130 154 q14 30 -10 44" stroke="#7a9a4f" stroke-width="3.4" fill="none"/>
+  <text x="18" y="214" font-size="11.5" font-weight="bold" fill="#2f4f8f">EXOCRINE</text>
+  <text x="18" y="230" font-size="10.5" fill="#5b6b68">duct kept; product goes to a surface</text>
+
+  <!-- endocrine branch -->
+  <path d="M330 26 L330 70" stroke="#9fb8cc" stroke-width="4" stroke-dasharray="5 6" fill="none"/>
+  <text x="246" y="90" font-size="10.5" fill="#5b6b68">connection lost</text>
+  <g fill="#f2cfc8" stroke="#b5562f" stroke-width="1.6">
+    <circle cx="300" cy="140" r="17"/><circle cx="334" cy="152" r="17"/><circle cx="302" cy="174" r="17"/><circle cx="336" cy="186" r="17"/>
+  </g>
+  <path d="M374 118 q24 40 0 84" stroke="#a8252f" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M374 118 q24 40 0 84" stroke="#f4dcd8" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-dasharray="7 5"/>
+  <text x="246" y="214" font-size="11.5" font-weight="bold" fill="#b5562f">ENDOCRINE</text>
+  <text x="246" y="230" font-size="10.5" fill="#5b6b68">no duct; hormone enters the blood</text>
+  <text x="246" y="246" font-size="10.5" fill="#5b6b68">beside a fenestrated capillary</text>
+  <text x="18" y="276" font-size="10.5" fill="#5b6b68">Both begin as the same solid cord of</text>
+  <text x="18" y="290" font-size="10.5" fill="#5b6b68">dividing surface epithelial cells.</text>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+  <path d="M136 108 L176 102"/><path d="M136 190 L176 196"/><path d="M160 196 L176 196"/><path d="M416 180 L436 180"/>
+</g>
+<g font-size="11" fill="#172b29">
+  <text x="180" y="100">duct</text>
+  <text x="180" y="200">acinus with</text><text x="180" y="213">myoepithelial cell</text>
+</g>
+
+<text x="486" y="26" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">SHAPES OF EXOCRINE GLANDS</text>
+<g transform="translate(486 36)">
+  <rect width="388" height="300" rx="8" fill="#f6efe2" stroke="#dedbd1"/>
+  <g stroke="#2f4f8f" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M44 30 L44 96"/>
+    <path d="M150 30 L150 76"/>
+    <path d="M250 30 L250 60 M250 60 L214 94 M250 60 L286 94"/>
+    <path d="M44 170 L44 206 M44 206 L20 236 M44 206 L68 236"/>
+    <path d="M190 170 L190 200 M190 200 L152 228 M190 200 L228 228 M190 200 L190 232"/>
+  </g>
+  <rect x="34" y="96" width="20" height="56" rx="9" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.6"/>
+  <circle cx="150" cy="104" r="26" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.6"/>
+  <g fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.6">
+    <rect x="204" y="94" width="20" height="50" rx="9"/><rect x="276" y="94" width="20" height="50" rx="9"/>
+    <rect x="10" y="236" width="20" height="44" rx="9"/><rect x="58" y="236" width="20" height="44" rx="9"/>
+    <circle cx="152" cy="246" r="18"/><circle cx="228" cy="246" r="18"/>
+    <rect x="180" y="232" width="20" height="44" rx="9"/>
+  </g>
+  <g font-size="11" font-weight="bold" fill="#172b29">
+    <text x="14" y="24">Simple tubular</text>
+    <text x="118" y="24">Simple acinar</text>
+    <text x="214" y="24">Compound tubular</text>
+  </g>
+  <g font-size="11" font-weight="bold" fill="#172b29">
+    <text x="10" y="164">Compound tubular,</text>
+    <text x="146" y="164">Compound tubuloacinar</text>
+  </g>
+  <text x="10" y="178" font-size="10" fill="#5b6b68">branched further</text>
+  <text x="146" y="178" font-size="10" fill="#5b6b68">tubes and sacs on one duct tree</text>
+  <text x="14" y="296" font-size="10.5" fill="#5b6b68">Name a gland twice over: the duct (simple or compound)</text>
+</g>
+<text x="500" y="348" font-size="10.5" fill="#5b6b68">and the secretory unit (tubular, acinar or both).</text>
+
+<text x="26" y="368" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">THREE MODES OF RELEASE</text>
+<g transform="translate(26 378)">
+  <rect width="276" height="128" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+  <path d="M10 34 H266" stroke="#4f7fae" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="40" y="34" width="54" height="72" rx="6" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.5"/>
+  <rect x="104" y="34" width="54" height="72" rx="6" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.5"/>
+  <rect x="168" y="34" width="54" height="72" rx="6" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.5"/>
+  <g fill="#7a9a4f"><circle cx="67" cy="74" r="7"/><circle cx="131" cy="80" r="7"/><circle cx="195" cy="70" r="7"/><circle cx="131" cy="58" r="7"/></g>
+  <g fill="#7a9a4f"><circle cx="67" cy="24" r="6"/><circle cx="131" cy="20" r="6"/><circle cx="195" cy="26" r="6"/></g>
+  <text x="12" y="22" font-size="11.5" font-weight="bold" fill="#172b29">Merocrine</text>
+  <text x="12" y="122" font-size="10.5" fill="#5b6b68">vesicle fuses; the cell stays whole</text>
+</g>
+<g transform="translate(312 378)">
+  <rect width="276" height="128" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+  <path d="M10 34 H266" stroke="#4f7fae" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="60" y="34" width="60" height="72" rx="6" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.5"/>
+  <rect x="150" y="34" width="60" height="72" rx="6" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.5"/>
+  <g fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.5"><ellipse cx="90" cy="20" rx="20" ry="12"/><ellipse cx="180" cy="18" rx="20" ry="12"/></g>
+  <g fill="#7a9a4f"><circle cx="90" cy="20" r="7"/><circle cx="180" cy="18" r="7"/><circle cx="90" cy="70" r="7"/><circle cx="180" cy="72" r="7"/></g>
+  <text x="12" y="22" font-size="11.5" font-weight="bold" fill="#172b29">Apocrine</text>
+  <text x="12" y="122" font-size="10.5" fill="#5b6b68">product leaves in a rim of apical cytoplasm</text>
+</g>
+<g transform="translate(598 378)">
+  <rect width="276" height="128" rx="8" fill="#f6efe2" stroke="#dedbd1"/>
+  <path d="M10 30 H266" stroke="#4f7fae" stroke-width="2" stroke-dasharray="4 4"/>
+  <g fill="#e6dec4" stroke="#8a6a2f" stroke-width="1.5"><circle cx="70" cy="56" r="22"/><circle cx="128" cy="50" r="20"/></g>
+  <g fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.5"><circle cx="182" cy="74" r="19"/><circle cx="228" cy="86" r="17"/></g>
+  <g fill="#2f4f8f"><circle cx="182" cy="74" r="6"/><circle cx="228" cy="86" r="6"/></g>
+  <path d="M152 62 L166 68" stroke="#4c5a57" stroke-width="1.1"/>
+  <text x="12" y="22" font-size="11.5" font-weight="bold" fill="#172b29">Holocrine</text>
+  <text x="12" y="112" font-size="10.5" fill="#5b6b68">the whole cell dies and becomes</text>
+  <text x="12" y="124" font-size="10.5" fill="#5b6b68">the secretion; basal cells replace it</text>
+</g>
+<text x="26" y="532" font-size="11" fill="#5b6b68">Schematic, not to scale, and not a micrograph. Colours mark cell types, not stains.</text>
+</svg>

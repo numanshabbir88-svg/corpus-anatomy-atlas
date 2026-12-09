@@ -9,6 +9,7 @@ from html import escape as h
 from pathlib import Path
 from urllib.parse import urlparse
 import csv, json, os, re, shutil, subprocess, sys
+import build_sections
 from datetime import date
 
 ROOT = Path(__file__).resolve().parent
@@ -151,6 +152,7 @@ STANDARD='https://openstax.org/details/books/anatomy-and-physiology-2e'
 EXTRA_RELATIONS={'lungs':['larynx'], 'skeleton':['skullface','marrow'], 'thyroid':['endocrine'], 'larynx':['cranialnerves']}
 SENSITIVE={'breast','gynvulva','gynvagina','gyncervix','gynadnexa','gynuterus','gynsupport','femalepelvis','maleprostate','maletestis','malepelvis','clitoralcomplex','penileerectile','male','female'}
 
+SECTION_NAV = build_sections.nav_sections(ROOT)
 def E(value): return h(str(value or ''),quote=True)
 def url(path): return BASE + path if BASE else ''
 def canonical(path): return f'<link rel="canonical" href="{E(url(path))}">' if BASE else '<meta name="robots" content="noindex,follow">'
@@ -178,19 +180,19 @@ def schema(path,crumbs,questions=None):
 
 def header(depth=0,current=''):
     root='../'*depth or './'
-    links=[('Study guides',root+'learn/','learn'),('Blog',root+'blog/','blog'),('Interactive atlas',root,'atlas'),('Body map',root+'body-map/','map'),('Quiz',root+'anatomy-quiz/','quiz'),('About us',root+'about.html','about')]
+    links=[('Study guides',root+'learn/','learn')]+[(label,root+slug+'/',slug) for label,slug in SECTION_NAV]+[('Articles',root+('articles/' if SECTION_NAV else 'blog/'),'articles'),('Blog',root+'blog/','blog'),('Interactive atlas',root,'atlas'),('Body map',root+'body-map/','map'),('Quiz',root+'anatomy-quiz/','quiz'),('About us',root+'about.html','about')]
     nav=''.join(f'<a href="{E(link)}" {"aria-current=page" if key==current else ""}>{E(label)}</a>' for label,link,key in links)
     return f'<a class="skip" href="#content">Skip to content</a><header class="site-head"><div class="shell head-inner"><a class="brand" href="{root}" aria-label="Corpus Anatomy Atlas home"><span class="brand-mark">♥</span><span class="brand-name">Corpus<small>Anatomy Atlas</small></span></a><nav class="head-nav" aria-label="Main navigation">{nav}</nav></div></header>'
 
 def footer(depth=0):
     root='../'*depth or './'
-    links=[('Study guides','learn/'),('Blog','blog/'),('Interactive atlas',''),('Body map','body-map/'),('All organs','all-organs/'),('About & editorial policy','about.html'),('Privacy policy','privacy-policy/')]
+    links=[('Study guides','learn/')]+[(label,slug+'/') for label,slug in SECTION_NAV]+([('Article library','articles/')] if SECTION_NAV else [])+[('Blog','blog/'),('Interactive atlas',''),('Body map','body-map/'),('All organs','all-organs/'),('About & editorial policy','about.html'),('Privacy policy','privacy-policy/')]
     return f'<footer class="site-foot"><div class="shell foot-inner"><div><strong>Corpus Anatomy Atlas</strong><p>Illustrated anatomy for learning, not a diagnostic or surgical reference. Digital renders explain regions; they are not clinical photographs or substitutes for histology slides.</p></div><nav class="foot-links" aria-label="Footer">'+''.join(f'<a href="{root+path}">{E(name)}</a>' for name,path in links)+'</nav></div></footer>'
 
 def document(title,description,path,body,depth=0,image='',extra='',keywords=''):
     root='../'*depth or './'
     full_title=title if len(title)==55 else f'{title} | Corpus'
-    head=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#125e58"><title>{E(full_title)}</title>{meta(full_title,description,path,image,keywords)}{extra}<link rel="icon" href="{root}favicon.svg"><link rel="stylesheet" href="{root}editorial.css?v=64"></head><body>'
+    head=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#125e58"><title>{E(full_title)}</title>{meta(full_title,description,path,image,keywords)}{extra}<link rel="icon" href="{root}favicon.svg"><link rel="stylesheet" href="{root}editorial.css?v=66"></head><body>'
     return head+header(depth)+body+footer(depth)+f'<script defer src="{root}bot-loader.js?v=1"></script></body></html>'
 
 def write(path,text):
@@ -528,6 +530,16 @@ def article(key,o):
             ('skull-face-medial','Medial skull · sagittal cutaway','Sagittal section reveals the sphenoid body, ethmoid perpendicular plate, vomer, palatine bones, inferior nasal concha, and internal cranial vault.')):
             skull_cards.append(f'<article class="skull-guide-card"><button type="button" class="reading-mini-trigger skull-view-trigger" data-plate-preview data-preview-kind="region" data-preview-context="true" data-part-name="{E(view_title)}" data-plate-src="../../img/webp/{file}.webp" aria-label="Enlarge {E(view_title)}"><img src="../../img/thumb/{file}.webp" {dimensions("thumb/"+file+".webp")} alt="{E(view_title)} educational digital skull illustration" loading="lazy" decoding="async"></button><div><h3>{E(view_title)}</h3><p>{E(view_description)}</p></div></article>')
         skull_html='<section id="skull-views" class="content-section skull-reading"><div class="eyebrow">Skull perspectives</div><h2>14 facial + 8 cranial bones</h2><p class="section-lead">Compare the anterior facial skeleton and the medial sagittal cutaway to trace all 22 skull bones, sutures, nasal septum components, and associated hyoid and middle-ear ossicles.</p><div class="skull-reading-grid">'+''.join(skull_cards)+f'</div><p><a href="../{E(S("skeleton"))}/">See all 206 adult bones →</a> · <a href="../{E(S("facialnerve"))}/">Facial nerve CN VII →</a> · <a href="../{E(S("trigeminalnerve"))}/">Facial sensation CN V →</a></p></section>'
+    chapter_articles=ANATOMY_ARTICLES.get(key,[])
+    articles_html=''
+    if chapter_articles:
+        _cards=''.join(
+            f'<a class="article-card" href="./{E(_a["front"]["slug"])}/"><small>Article {_n} · {E(_a["front"]["angle"])} · {max(3,round(_a["words"]/220))} min read</small>'
+            f'<strong>{E(_a["front"]["h1"])}</strong><em>{E(_a["front"]["description"])}</em></a>'
+            for _n,_a in enumerate(chapter_articles,1))
+        articles_html=(f'<section id="articles" class="content-section"><div class="eyebrow">In-depth articles</div>'
+            f'<h2>Five articles on {E(o["title"])}</h2><p class="section-lead">Each article takes one angle on this chapter in depth, '
+            f'with its own references. They are written to be read in any order.</p><div class="article-cards">{_cards}</div></section>')
     related=list(dict.fromkeys(r for r in EXTRA_RELATIONS.get(key,[])+o.get('related',[]) if r in ORGANS and r!=key))[:4]
     related_cards=''.join(
         f'<a class="related-card" href="../{E(S(ref))}/">'
@@ -545,12 +557,12 @@ def article(key,o):
     faq_html=f'<section id="questions" class="content-section questions"><div class="eyebrow">Questions people ask</div><h2>Five questions about {E(o["title"])}</h2><p class="section-lead">Short answers grounded in the structures described above. Use the illustrated guide for anatomical context.</p><div class="qa-list">{faq_items}</div></section>'
     notes=f'<section id="sources" class="content-section sources"><div class="eyebrow">Reference desk</div><h2>Further reading</h2><p class="section-lead">General anatomy references and related source chapters for continued study. These links do not make the digital illustrations clinical images or certify every anatomical variant.</p><ul>{source_list}</ul><p class="disclaimer">This educational page is not medical advice and has not undergone formal clinical peer review. Spotted an error? <a href="../../about.html#contact">Contact the editor</a>.</p></section>'
     connect=f'<div class="end-link"><div><strong>See the structures in context</strong><p>{"Open the regional digital plate, study entries and a short self-test. Visible markers occur only for identifiable sperm and oocyte structures." if key in LIFE_PATH else "Open the realistic interactive plate, label lines, focus view and self-test."}</p></div><a class="button" href="../../{E(seo_slug)}/">Open interactive view →</a></div>'
-    sidebar=f'<aside class="sidebar" aria-label="On this page"><div class="side-card"><h2>In this guide</h2><a href="#overview">Overview</a><a href="#parts">{("Illustrated structures ("+str(len(pinned))+")") if pinned else ("Study entries ("+str(len(deep))+")")}</a>'+(f'<a href="#deep">Deep study notes ({len(deep)})</a>' if deep and pinned else '')+('<a href="#under-the-lens">Under the lens</a>' if micro_html else '')+('<a href="#skull-views">Skull perspectives</a>' if skull_html else '')+('<a href="#dental-chart">Tooth charts</a>' if dental_html else '')+('<a href="#region-chart">Region charts</a>' if key=='bodyregions' else '')+('<a href="#tissue-gallery">Four tissue images</a>' if key=='tissuefoundations' else '')+('<a href="#repro-path">Conception to birth path</a>' if reproduction_html else '')+('<a href="#repro-gallery">Picture library</a>' if repro_gallery_html else '')+'<a href="#questions">Five questions &amp; answers</a><a href="#related">Related guides</a><a href="#sources">Further reading</a></div><div class="side-card"><div class="count">20+</div><p>Documented anatomy and developmental entries in every Corpus chapter. Images are orientation aids, not clinical evidence.</p></div></aside>'
+    sidebar=f'<aside class="sidebar" aria-label="On this page"><div class="side-card"><h2>In this guide</h2><a href="#overview">Overview</a><a href="#parts">{("Illustrated structures ("+str(len(pinned))+")") if pinned else ("Study entries ("+str(len(deep))+")")}</a>'+(f'<a href="#deep">Deep study notes ({len(deep)})</a>' if deep and pinned else '')+('<a href="#under-the-lens">Under the lens</a>' if micro_html else '')+('<a href="#skull-views">Skull perspectives</a>' if skull_html else '')+('<a href="#dental-chart">Tooth charts</a>' if dental_html else '')+('<a href="#region-chart">Region charts</a>' if key=='bodyregions' else '')+('<a href="#tissue-gallery">Four tissue images</a>' if key=='tissuefoundations' else '')+('<a href="#repro-path">Conception to birth path</a>' if reproduction_html else '')+('<a href="#repro-gallery">Picture library</a>' if repro_gallery_html else '')+'<a href="#questions">Five questions &amp; answers</a>'+('<a href="#articles">Five in-depth articles</a>' if chapter_articles else '')+'<a href="#related">Related guides</a><a href="#sources">Further reading</a></div><div class="side-card"><div class="count">20+</div><p>Documented anatomy and developmental entries in every Corpus chapter. Images are orientation aids, not clinical evidence.</p></div></aside>'
     overview_gap=' style="margin-top:14px"'
     overview_html=''.join(f'<p class="intro-text"{overview_gap if idx>0 else ""}>{E(para)}</p>' for idx,para in enumerate(overview_paras))
     rel_inline=', '.join(f'<a href="../{E(S(ref))}/">{E(ORGANS[ref]["title"])}</a>' for ref in related[:3])
     overview_rel=(f'<p class="note" style="margin-top:14px">Connected study pathways in this atlas: {rel_inline}.</p>' if rel_inline else '')
-    body='<div class="reading-track" aria-hidden="true"><span id="reading-progress"></span></div>'+opening+f'<div class="shell article-grid"><main id="content">{photo}<section id="overview"><div class="eyebrow">Overview</div><h2>How this part of the body works</h2>{overview_html}{overview_rel}{facts_html}</section>{micro_html}{skull_html}{dental_html}{foundation_html}{reproduction_html}{repro_gallery_html}{pinned_html}{deep_html}{faq_html}{related_html}{notes}{connect}</main>{sidebar}</div>'
+    body='<div class="reading-track" aria-hidden="true"><span id="reading-progress"></span></div>'+opening+f'<div class="shell article-grid"><main id="content">{photo}<section id="overview"><div class="eyebrow">Overview</div><h2>How this part of the body works</h2>{overview_html}{overview_rel}{facts_html}</section>{micro_html}{skull_html}{dental_html}{foundation_html}{reproduction_html}{repro_gallery_html}{pinned_html}{deep_html}{faq_html}{articles_html}{related_html}{notes}{connect}</main>{sidebar}</div>'
     article_json=schema(f'/learn/{seo_slug}/',crumb,GUIDES[key]['questions'])
     kw_obj=GUIDES[key].get('keywords',{})
     kw_str=', '.join(dict.fromkeys([kw_obj.get('primary','')]+list(kw_obj.get('secondary',[]))+list(kw_obj.get('semantic',[]))[:4]))
@@ -558,6 +570,8 @@ def article(key,o):
 
 # Build every chapter from the exact atlas data. No automatic keyword stuffing or fabricated bylines.
 learn=ROOT/'learn'
+ANATOMY_CHAPTERS=[{'key':_k,'slug':S(_k),'title':_o['title']} for _k,_o in ORGANS.items()]
+ANATOMY_ARTICLES=build_sections.load_attached(ROOT,ANATOMY_CHAPTERS)
 if (OUT / 'privacy.html').exists(): (OUT / 'privacy.html').unlink()
 if (OUT / 'blog').exists(): shutil.rmtree(OUT / 'blog')
 if learn.exists(): shutil.rmtree(learn)
@@ -802,6 +816,12 @@ blog_hub_body = (
 )
 write(BLOG_OUT / 'index.html', document('Human Anatomy Blog: Study Articles & Clinical Exam Maps', 'Read in-depth human anatomy study articles, cranial nerve tables, heart conduction guides, and clinical study notes connected to our 74 illustrated guides.', '/blog/', blog_hub_body, depth=1, extra=schema('/blog/', [('Home','/'),('Blog','/blog/')])))
 
+# ---------- Educational sections (histology, bacteriology, virology, mycology) + /articles/ ----------
+# Generated section folders are rebuilt from content/ on every build.
+for _old in ['articles']+[json.loads(_p.read_text(encoding='utf-8'))['slug'] for _p in (ROOT/'content'/'sections').glob('*.json')]:
+    if (ROOT/_old).is_dir(): shutil.rmtree(ROOT/_old)
+SECTIONS_RESULT = build_sections.build(ROOT, {'document': document, 'url': url, 'base': BASE, 'write': write, 'dims': dimensions, 'legacy_count': len(BLOG_POSTS), 'anatomy_chapters': ANATOMY_CHAPTERS})
+
 contact_html=(f'<a href="mailto:{E(CONTACT)}">{E(CONTACT)}</a>' if CONTACT else 'A public publisher contact address has not yet been provided. The publisher must add one before a monetization application.')
 about=f'''<main id="content" class="shell about-profile">
 <section class="about-intro" aria-labelledby="about-title"><div class="about-intro-copy">
@@ -980,10 +1000,11 @@ write(ROOT/'bot-knowledge.json',json.dumps({'chapters':_kb_chapters,'parts':_kb_
 if OUT.exists(): shutil.rmtree(OUT)
 OUT.mkdir()
 dims_count=write_img_dims()
-for file in ['index.html','editorial.css','reading.js','preview.js','styles.css','corpus-bot.css','corpus-bot.js','bot-loader.js','img-dims.js','bot-knowledge.json','organs.js','brain-and-micro-chapters.js','deep-chapters.js','part-enrichment-notes.js','chapter-enrichment.js','skull-chapter.js','dental-chapter.js','foundations-chapters.js','reproduction-stages.js','repro-image-enrichment.js','micro-lens.js','part-pins.js','muscle-atlas.js','app.js','about.html','404.html','blog-studio.html']:
+for file in ['index.html','editorial.css','reading.js','preview.js','styles.css','corpus-bot.css','corpus-bot.js','bot-loader.js','img-dims.js','bot-knowledge.json','organs.js','brain-and-micro-chapters.js','deep-chapters.js','part-enrichment-notes.js','chapter-enrichment.js','skull-chapter.js','dental-chapter.js','foundations-chapters.js','reproduction-stages.js','repro-image-enrichment.js','micro-lens.js','part-pins.js','muscle-atlas.js','app.js','library-filter.js','about.html','404.html','blog-studio.html']:
     shutil.copy2(ROOT/file,OUT/file)
 shutil.copytree(learn,OUT/'learn')
 shutil.copytree(BLOG_OUT,OUT/'blog')
+for _d in SECTIONS_RESULT['dirs']: shutil.copytree(ROOT/_d,OUT/_d)
 shutil.copytree(ROOT/'privacy-policy',OUT/'privacy-policy')
 for _sec_slug in SPA_SECTIONS:
     shutil.copytree(ROOT/_sec_slug,OUT/_sec_slug)
@@ -1059,12 +1080,14 @@ write(OUT/'llms.txt', llms_txt)
 write(ROOT/'llms.txt', llms_txt)
 
 if BASE:
-    paths=['/']+[f'/{s}/' for s in SPA_SECTIONS]+['/learn/','/blog/']+[f'/blog/{p["slug"]}/' for p in BLOG_POSTS]+[f'/learn/{S(key)}/' for key in ORGANS]+['/about.html','/privacy-policy/']
+    paths=['/']+[f'/{s}/' for s in SPA_SECTIONS]+['/learn/','/blog/']+[f'/blog/{p["slug"]}/' for p in BLOG_POSTS]+[f'/learn/{S(key)}/' for key in ORGANS]+[p['path'] for p in SECTIONS_RESULT['pages']]+['/about.html','/privacy-policy/']
+    SECTION_DATES={p['path']:p['updated'] for p in SECTIONS_RESULT['pages']}
     blog_dates={p['slug']:p.get('updated',CONTENT_UPDATED) for p in BLOG_POSTS}
     def last_modified(path):
         slug=path.strip('/').split('/')[-1]
         if path.startswith('/learn/') and slug in SLUG_MAP: return GUIDES[SLUG_MAP[slug]]['updated']
         if path.startswith('/blog/') and slug in blog_dates: return blog_dates[slug]
+        if path in SECTION_DATES: return SECTION_DATES[path]
         return CONTENT_UPDATED
     xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join(f'<url><loc>{E(url(path))}</loc><lastmod>{last_modified(path)}</lastmod></url>\n' for path in paths)+'</urlset>\n'
     write(OUT/'sitemap.xml',xml)

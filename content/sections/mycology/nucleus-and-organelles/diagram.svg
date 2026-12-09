@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="no-t no-d" font-family="Arial, Helvetica, sans-serif">
+<title id="no-t">Interior of a fungal cell: nucleus and organelles</title>
+<desc id="no-d">Original schematic drawing, not a micrograph and not to scale. A single fungal cell is drawn cut open. Its outer boundary is a thick pale band labelled cell wall, and immediately inside it a thin darker line labelled plasma membrane. Within the cytoplasm, towards the left, sits a large round nucleus bounded by two closely spaced lines labelled double nuclear envelope, with gaps in that envelope labelled nuclear pores. Inside the nucleus are an oval body labelled nucleolus and several irregular threads labelled chromatin. To the upper right of the nucleus lies an elongated oval labelled mitochondrion, drawn with internal folds. Below it is a large empty-looking round compartment labelled vacuole. Small solid dots scattered through the cytoplasm are labelled ribosomes. Long straight lines running across the cytoplasm are labelled microtubules, with a note that they form spindle fibres during nuclear division. Small circles near the inner face of the plasma membrane are labelled chitosomes, the vesicles in which chitin is made before it reaches the wall. Labels sit to the right of the cell and below it, each joined to its structure by a thin leader line.</desc>
+<rect width="900" height="540" fill="#fbfaf6"/>
+<text x="40" y="30" font-size="15" font-weight="bold" fill="#172b29">Inside a fungal cell: the nucleus and the main organelles</text>
+<rect x="62" y="62" width="500" height="348" rx="70" fill="#efe6d2" stroke="#8a6a2f" stroke-width="2"/>
+<rect x="78" y="78" width="468" height="316" rx="58" fill="#eef6f2" stroke="#c0574c" stroke-width="2.5"/>
+<g stroke="#7a8b88" stroke-width="2" stroke-linecap="round" opacity="0.85">
+<line x1="120" y1="350" x2="500" y2="300"/>
+<line x1="120" y1="118" x2="470" y2="150"/>
+<line x1="300" y1="92" x2="420" y2="372"/>
+</g>
+<circle cx="212" cy="232" r="86" fill="#dfe8f6" stroke="#2f4f8f" stroke-width="2.5"/>
+<circle cx="212" cy="232" r="78" fill="#dfe8f6" stroke="#2f4f8f" stroke-width="2.5"/>
+<g stroke="#fbfaf6" stroke-width="7" stroke-linecap="butt">
+<line x1="212" y1="142" x2="212" y2="162"/>
+<line x1="290" y1="200" x2="308" y2="192"/>
+<line x1="150" y1="300" x2="136" y2="314"/>
+</g>
+<g fill="#2f4f8f"><circle cx="212" cy="152" r="4"/><circle cx="299" cy="196" r="4"/><circle cx="143" cy="307" r="4"/></g>
+<ellipse cx="238" cy="206" rx="30" ry="22" fill="#9db6dc" stroke="#2f4f8f" stroke-width="1.8"/>
+<g stroke="#44568a" stroke-width="2.6" fill="none">
+<path d="M160 258 q24 -18 48 2 t46 6"/>
+<path d="M168 286 q28 16 56 -4 t44 4"/>
+<path d="M164 220 q20 -22 44 -6"/>
+</g>
+<ellipse cx="438" cy="150" rx="68" ry="34" fill="#dcefe4" stroke="#1f5a4e" stroke-width="2.5"/>
+<g stroke="#1f5a4e" stroke-width="2" fill="none">
+<path d="M392 128 q16 22 0 44"/><path d="M420 126 q16 24 0 48"/><path d="M448 126 q16 24 0 48"/><path d="M476 130 q14 20 0 40"/>
+</g>
+<circle cx="420" cy="292" r="62" fill="#f1e7f4" stroke="#6b3f7a" stroke-width="2.5"/>
+<g fill="#5b6b68">
+<circle cx="330" cy="232" r="5"/>
+<circle cx="348" cy="262" r="5"/>
+<circle cx="312" cy="196" r="5"/>
+<circle cx="356" cy="206" r="5"/>
+<circle cx="336" cy="330" r="5"/>
+<circle cx="300" cy="356" r="5"/>
+<circle cx="352" cy="360" r="5"/>
+<circle cx="130" cy="174" r="5"/>
+<circle cx="160" cy="160" r="5"/>
+<circle cx="500" cy="222" r="5"/>
+<circle cx="492" cy="254" r="5"/>
+<circle cx="474" cy="338" r="5"/>
+<circle cx="240" cy="348" r="5"/>
+<circle cx="206" cy="364" r="5"/>
+<circle cx="272" cy="320" r="5"/>
+<circle cx="508" cy="186" r="5"/>
+</g>
+<g fill="#c9a24e" stroke="#6b4a16" stroke-width="1.3">
+<circle cx="512" cy="120" r="8"/>
+<circle cx="524" cy="152" r="8"/>
+<circle cx="506" cy="96" r="8"/>
+<circle cx="534" cy="118" r="8"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M480 64 L612 84"/>
+<path d="M500 82 L612 130"/>
+<path d="M268 206 L612 176"/>
+<path d="M300 250 L612 222"/>
+<path d="M482 292 L612 282"/>
+<path d="M438 116 L438 48 L656 48 L656 320"/>
+<path d="M143 307 L90 452"/>
+<path d="M206 364 L280 452"/>
+<path d="M420 372 L470 452"/>
+<path d="M524 160 L700 452"/>
+</g>
+<g font-size="12.5" fill="#172b29">
+<text x="618" y="88" font-weight="bold" fill="#8a6a2f">Cell wall</text>
+<text x="618" y="104" font-size="10.5" fill="#5b6b68">chitin microfibrils in a matrix</text>
+<text x="618" y="134" font-weight="bold" fill="#c0574c">Plasma membrane</text>
+<text x="618" y="150" font-size="10.5" fill="#5b6b68">bilayer carrying ergosterol</text>
+<text x="618" y="180" font-weight="bold" fill="#2f4f8f">Nucleolus</text>
+<text x="618" y="196" font-size="10.5" fill="#5b6b68">within the nucleus</text>
+<text x="618" y="226" font-weight="bold" fill="#2f4f8f">Nucleus</text>
+<text x="618" y="242" font-size="10.5" fill="#5b6b68">double nuclear envelope</text>
+<text x="618" y="257" font-size="10.5" fill="#5b6b68">enclosing chromatin</text>
+<text x="618" y="286" font-weight="bold" fill="#6b3f7a">Vacuole</text>
+<text x="618" y="302" font-size="10.5" fill="#5b6b68">store and digestive space</text>
+<text x="662" y="328" font-weight="bold" fill="#1f5a4e">Mitochondrion</text>
+<text x="662" y="344" font-size="10.5" fill="#5b6b68">holds its own genetic material</text>
+<text x="40" y="472" font-weight="bold" fill="#2f4f8f">Nuclear pores</text>
+<text x="40" y="488" font-size="10.5" fill="#5b6b68">gaps in the envelope</text>
+<text x="240" y="472" font-weight="bold" fill="#5b6b68">Ribosomes</text>
+<text x="240" y="488" font-size="10.5" fill="#5b6b68">RNA and protein; make protein</text>
+<text x="440" y="472" font-weight="bold" fill="#7a8b88">Microtubules</text>
+<text x="440" y="488" font-size="10.5" fill="#5b6b68">move organelles; form spindles</text>
+<text x="660" y="472" font-weight="bold" fill="#6b4a16">Chitosomes</text>
+<text x="660" y="488" font-size="10.5" fill="#5b6b68">where chitin is made</text>
+</g>
+<text x="40" y="520" font-size="11" fill="#5b6b68">Schematic, not a micrograph and not to scale. Organelle number, size and position vary with species, growth form and stage of the cell cycle.</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="ad-t ad-d" font-family="Arial, Helvetica, sans-serif">
+<title id="ad-t">The white unilocular adipocyte, the brown multilocular adipocyte, and the lobular organisation of adipose tissue</title>
+<desc id="ad-d">Schematic, not to scale, and not a micrograph. The upper left panel shows a single white adipocyte: one very large lipid droplet occupies almost the whole cell, the cytoplasm is reduced to a thin peripheral rim, and the flattened nucleus is pushed to one side so that a section through it gives a signet-ring outline. A few mitochondria lie in the rim. The upper right panel shows a brown adipocyte of the same outline for comparison: its lipid is divided among many small droplets, its nucleus stays round and central, and numerous mitochondria are scattered between the droplets. The lower band shows white adipose tissue as a whole: closely packed polygonal adipocytes grouped into lobules, a connective tissue septum between two lobules carrying an arteriole and a venule, capillaries running between individual cells, and a fine network of reticular fibres basketing each cell. A note at the right states that lipid dissolves away during routine processing, so that only the cell outlines and the displaced nuclei remain on an ordinary section.</desc>
+<rect width="900" height="540" fill="#fbfaf6"/>
+
+<text x="26" y="26" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">WHITE: ONE LARGE DROPLET</text>
+<g transform="translate(26 36)">
+  <rect width="390" height="252" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+  <circle cx="150" cy="126" r="104" fill="#f7f1dc" stroke="#c9a46b" stroke-width="3"/>
+  <circle cx="150" cy="126" r="92" fill="#fdfbf0" stroke="#e0d2a8" stroke-width="1.4"/>
+  <ellipse cx="150" cy="38" rx="26" ry="13" fill="#2f4f8f"/>
+  <g fill="#7a9a4f"><ellipse cx="62" cy="96" rx="8" ry="4"/><ellipse cx="74" cy="168" rx="8" ry="4"/><ellipse cx="226" cy="170" rx="8" ry="4"/><ellipse cx="238" cy="100" rx="8" ry="4"/></g>
+  <text x="104" y="131" font-size="12" fill="#8a6a2f">single lipid droplet</text>
+  <text x="112" y="147" font-size="11" fill="#a08a55">(no membrane of its own)</text>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+  <path d="M202 74 L286 60"/><path d="M118 42 L286 32"/><path d="M110 206 L286 222"/><path d="M100 134 L286 190"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+  <text x="292" y="36">flattened nucleus,</text><text x="292" y="50" font-size="10.5" fill="#5b6b68">pushed to one side</text>
+  <text x="292" y="78">thin rim of cytoplasm</text>
+  <text x="292" y="194">mitochondria, few</text>
+  <text x="292" y="226">cell membrane</text>
+</g>
+
+<text x="486" y="26" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">BROWN: MANY SMALL DROPLETS</text>
+<g transform="translate(486 36)">
+  <rect width="388" height="252" rx="8" fill="#f6efe2" stroke="#dedbd1"/>
+  <circle cx="150" cy="126" r="104" fill="#f0e3d2" stroke="#b5562f" stroke-width="3"/>
+  <g fill="#fdfbf0" stroke="#c9a46b" stroke-width="1.4">
+    <circle cx="106" cy="76" r="20"/><circle cx="162" cy="62" r="18"/><circle cx="208" cy="100" r="19"/>
+    <circle cx="90" cy="134" r="18"/><circle cx="210" cy="160" r="18"/><circle cx="104" cy="188" r="19"/>
+    <circle cx="160" cy="196" r="17"/><circle cx="214" cy="60" r="13"/><circle cx="66" cy="100" r="13"/>
+  </g>
+  <circle cx="150" cy="126" r="24" fill="#2f4f8f"/>
+  <g fill="#7a9a4f"><ellipse cx="134" cy="94" rx="9" ry="4.5"/><ellipse cx="186" cy="130" rx="9" ry="4.5"/><ellipse cx="128" cy="160" rx="9" ry="4.5"/><ellipse cx="186" cy="84" rx="9" ry="4.5"/><ellipse cx="118" cy="214" rx="9" ry="4.5"/><ellipse cx="196" cy="188" rx="9" ry="4.5"/></g>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+  <path d="M660 162 L612 212"/><path d="M700 186 L740 226"/><path d="M592 112 L556 90"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+  <text x="516" y="232">round central nucleus</text>
+  <text x="700" y="242">many mitochondria</text>
+  <text x="496" y="82">small droplets</text>
+</g>
+
+<text x="26" y="312" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">THE TISSUE: LOBULES, VESSELS AND FIBRES</text>
+<g transform="translate(26 322)">
+  <rect width="560" height="178" rx="8" fill="#eaf1f4" stroke="#dedbd1"/>
+  <g fill="#fdfbf0" stroke="#c9a46b" stroke-width="2">
+    <circle cx="66" cy="50" r="30"/><circle cx="130" cy="44" r="28"/><circle cx="192" cy="54" r="29"/>
+    <circle cx="60" cy="118" r="29"/><circle cx="126" cy="116" r="28"/><circle cx="190" cy="124" r="27"/>
+    <circle cx="376" cy="50" r="30"/><circle cx="440" cy="44" r="28"/><circle cx="502" cy="54" r="29"/>
+    <circle cx="372" cy="118" r="29"/><circle cx="438" cy="116" r="28"/><circle cx="502" cy="124" r="27"/>
+  </g>
+  <g fill="#2f4f8f">
+    <ellipse cx="66" cy="22" rx="11" ry="5"/><ellipse cx="130" cy="18" rx="11" ry="5"/><ellipse cx="192" cy="27" rx="11" ry="5"/>
+    <ellipse cx="60" cy="90" rx="11" ry="5"/><ellipse cx="126" cy="89" rx="11" ry="5"/><ellipse cx="190" cy="98" rx="11" ry="5"/>
+    <ellipse cx="376" cy="22" rx="11" ry="5"/><ellipse cx="440" cy="18" rx="11" ry="5"/><ellipse cx="502" cy="27" rx="11" ry="5"/>
+    <ellipse cx="372" cy="90" rx="11" ry="5"/><ellipse cx="438" cy="89" rx="11" ry="5"/><ellipse cx="502" cy="98" rx="11" ry="5"/>
+  </g>
+  <rect x="246" y="10" width="72" height="158" fill="#f6efe2" stroke="#dedbd1"/>
+  <path d="M262 10 q10 50 -2 80 q-10 40 4 78" stroke="#a8252f" stroke-width="6" fill="none"/>
+  <path d="M300 10 q-10 50 2 80 q10 40 -4 78" stroke="#4f7fae" stroke-width="6" fill="none"/>
+  <g stroke="#a8252f" stroke-width="2.2" fill="none">
+    <path d="M246 60 q-30 14 -60 -4 t-60 10 t-60 -8"/>
+    <path d="M318 60 q30 14 60 -4 t60 10 t60 -8"/>
+  </g>
+  <g stroke="#7a9a4f" stroke-width="1" fill="none" opacity=".8">
+    <path d="M36 50 q30 -26 60 0 t60 -4"/><path d="M36 118 q30 26 60 0 t60 4"/>
+    <path d="M346 50 q30 -26 60 0 t60 -4"/><path d="M346 118 q30 26 60 0 t60 4"/>
+  </g>
+  <text x="14" y="164" font-size="10.5" fill="#5b6b68">lobule</text>
+  <text x="352" y="164" font-size="10.5" fill="#5b6b68">lobule</text>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+  <path d="M292 500 L292 514"/><path d="M330 404 L360 404"/><path d="M160 460 L160 476"/>
+</g>
+<g font-size="11" fill="#172b29">
+  <text x="218" y="528">interlobular septum with arteriole and venule</text>
+  <text x="92" y="492" fill="#a8252f">capillaries between cells</text>
+</g>
+<g transform="translate(600 322)">
+  <rect width="274" height="178" rx="8" fill="#f6efe2" stroke="#dedbd1"/>
+  <text x="14" y="26" font-size="11.5" font-weight="bold" fill="#172b29">On a routine section</text>
+  <text x="14" y="48" font-size="11" fill="#5b6b68">Solvents dissolve the lipid away, so</text>
+  <text x="14" y="64" font-size="11" fill="#5b6b68">the droplets are gone before the</text>
+  <text x="14" y="80" font-size="11" fill="#5b6b68">section is cut. What is left is a</text>
+  <text x="14" y="96" font-size="11" fill="#5b6b68">honeycomb of empty compartments</text>
+  <text x="14" y="112" font-size="11" fill="#5b6b68">outlined by thin rims of cytoplasm,</text>
+  <text x="14" y="128" font-size="11" fill="#5b6b68">with a flattened nucleus here and</text>
+  <text x="14" y="144" font-size="11" fill="#5b6b68">there. Fine reticular fibres (green)</text>
+  <text x="14" y="160" font-size="11" fill="#5b6b68">basket each individual cell.</text>
+</g>
+<text x="26" y="534" font-size="11" fill="#5b6b68">Schematic, not to scale, and not a micrograph.</text>
+</svg>

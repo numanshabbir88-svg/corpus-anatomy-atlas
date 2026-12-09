@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 530" role="img" aria-labelledby="scm-t scm-d" font-family="Arial, Helvetica, sans-serif">
+<title id="scm-t">Five virus particle designs compared, and the four characters used to compare them</title>
+<desc id="scm-d">Schematic, not a micrograph, and not to scale; the drawings show arrangement only and nothing about relative size. Panel A, across the top: five particle designs side by side, each labelled. First, a naked icosahedral particle drawn as a plain hexagonal outline. Second, an enveloped icosahedral particle drawn as a smaller hexagon inside a circle, with short spikes projecting from the circle. Third, a helical naked particle drawn as a rod with a coiled line running along it. Fourth, an enveloped pleomorphic particle drawn as an irregular rounded outline with spikes, containing a coiled nucleocapsid. Fifth, a head-and-tail particle drawn as a hexagonal head with a short striped tail and fibres at its tip. Panel B, lower half: four boxes in a row naming the characters along which virus particles are usefully compared, each with a short note beneath its title. The first is genome, noted as DNA or RNA, single or double stranded, and which polarity. The second is envelope, noted as lipid outside the protein, inside the particle, or absent. The third is symmetry, noted as helical, icosahedral or complex. The fourth is relative size, noted as used comparatively and not measured here. A line of text beneath states that the four characters are independent, so knowing one does not fix the others.</desc>
+<rect width="900" height="530" fill="#fbfaf6"/>
+<text x="24" y="28" font-size="14.5" font-weight="bold" fill="#172b29">A  Five designs, side by side</text>
+
+<!-- 1 naked icosahedral -->
+<polygon points="110,96 150,119 150,165 110,188 70,165 70,119" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="4"/>
+<!-- 2 enveloped icosahedral -->
+<circle cx="275" cy="142" r="50" fill="#f3ece6" stroke="#c0574c" stroke-width="4"/>
+<g stroke="#8a6a2f" stroke-width="3" fill="none">
+<path d="M275 92 L275 76"/><path d="M240 107 L229 96"/><path d="M310 107 L321 96"/><path d="M275 192 L275 208"/><path d="M240 177 L229 188"/><path d="M310 177 L321 188"/>
+</g>
+<polygon points="275,112 301,127 301,157 275,172 249,157 249,127" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="3"/>
+<!-- 3 helical naked -->
+<rect x="390" y="120" width="112" height="44" rx="10" fill="#eef6f2" stroke="#125e58" stroke-width="4"/>
+<path d="M400 152 L492 152 L400 142 L492 142 L400 132 L492 132" fill="none" stroke="#6b4f8a" stroke-width="2.4"/>
+<!-- 4 enveloped pleomorphic -->
+<path d="M612 94 C652 86 684 108 682 136 C680 166 650 192 616 188 C582 184 560 160 566 130 C571 106 586 99 612 94 Z" fill="#f3ece6" stroke="#c0574c" stroke-width="4"/>
+<g stroke="#8a6a2f" stroke-width="3" fill="none">
+<path d="M620 92 L622 76"/><path d="M670 110 L684 100"/><path d="M682 148 L698 152"/><path d="M618 188 L616 204"/><path d="M567 140 L551 140"/><path d="M576 110 L562 100"/>
+</g>
+<path d="M592 158 C606 134 626 164 644 138 C656 120 666 142 658 154" fill="none" stroke="#6b4f8a" stroke-width="2.6"/>
+<!-- 5 head and tail -->
+<polygon points="790,94 820,111 820,145 790,162 760,145 760,111" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="4"/>
+<rect x="783" y="162" width="14" height="40" fill="#125e58"/>
+<g stroke="#125e58" stroke-width="1.2">
+<path d="M783 172 L797 172"/><path d="M783 182 L797 182"/><path d="M783 192 L797 192"/>
+</g>
+<rect x="772" y="202" width="36" height="9" rx="3" fill="#c0574c"/>
+<g stroke="#c0574c" stroke-width="2.2" fill="none">
+<path d="M776 211 L762 230"/><path d="M790 211 L790 232"/><path d="M804 211 L818 230"/>
+</g>
+
+<g font-size="11.5" fill="#172b29">
+<text x="110" y="248" text-anchor="middle">Naked icosahedral</text>
+<text x="110" y="263" font-size="10.5" fill="#5b6b68" text-anchor="middle">protein outside</text>
+<text x="275" y="248" text-anchor="middle">Enveloped icosahedral</text>
+<text x="275" y="263" font-size="10.5" fill="#5b6b68" text-anchor="middle">lipid outside the shell</text>
+<text x="446" y="248" text-anchor="middle">Helical, naked</text>
+<text x="446" y="263" font-size="10.5" fill="#5b6b68" text-anchor="middle">a rod, not a shell</text>
+<text x="622" y="248" text-anchor="middle">Enveloped, pleomorphic</text>
+<text x="622" y="263" font-size="10.5" fill="#5b6b68" text-anchor="middle">no fixed outline</text>
+<text x="790" y="248" text-anchor="middle">Head and tail</text>
+<text x="790" y="263" font-size="10.5" fill="#5b6b68" text-anchor="middle">two symmetries at once</text>
+</g>
+
+<!-- Panel B -->
+<text x="24" y="310" font-size="14.5" font-weight="bold" fill="#172b29">B  The four characters worth comparing</text>
+<rect x="24" y="334" width="196" height="88" rx="8" fill="#eef6f2" stroke="#125e58" stroke-width="2.5"/>
+<text x="122" y="362" font-size="12.5" text-anchor="middle" fill="#172b29">1  Genome</text>
+<text x="122" y="384" font-size="10" text-anchor="middle" fill="#5b6b68">DNA or RNA; one strand</text>
+<text x="122" y="399" font-size="10" text-anchor="middle" fill="#5b6b68">or two; which polarity</text>
+
+<rect x="244" y="334" width="196" height="88" rx="8" fill="#f3ece6" stroke="#c0574c" stroke-width="2.5"/>
+<text x="342" y="362" font-size="12.5" text-anchor="middle" fill="#172b29">2  Envelope</text>
+<text x="342" y="384" font-size="10" text-anchor="middle" fill="#5b6b68">lipid outside the protein,</text>
+<text x="342" y="399" font-size="10" text-anchor="middle" fill="#5b6b68">inside the particle, or none</text>
+
+<rect x="464" y="334" width="196" height="88" rx="8" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="2.5"/>
+<text x="562" y="362" font-size="12.5" text-anchor="middle" fill="#172b29">3  Symmetry</text>
+<text x="562" y="384" font-size="10" text-anchor="middle" fill="#5b6b68">helical, icosahedral,</text>
+<text x="562" y="399" font-size="10" text-anchor="middle" fill="#5b6b68">or complex</text>
+
+<rect x="684" y="334" width="192" height="88" rx="8" fill="#f0ecf5" stroke="#6b4f8a" stroke-width="2.5"/>
+<text x="780" y="362" font-size="12.5" text-anchor="middle" fill="#172b29">4  Relative size</text>
+<text x="780" y="384" font-size="10" text-anchor="middle" fill="#5b6b68">compared with others,</text>
+<text x="780" y="399" font-size="10" text-anchor="middle" fill="#5b6b68">not measured here</text>
+
+<text x="24" y="452" font-size="11" fill="#172b29">The four are independent: knowing one does not fix the others, so all four have to be asked.</text>
+<text x="24" y="482" font-size="10.5" fill="#5b6b68">Similar designs occur in unrelated viruses, so resemblance is not evidence of relationship; classification rests on genome and sequence.</text>
+<text x="24" y="504" font-size="10.5" fill="#5b6b68">Schematic, not a micrograph. Not to scale, and nothing in the drawings indicates how large any of these particles is.</text>
+</svg>

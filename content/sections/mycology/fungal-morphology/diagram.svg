@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-labelledby="fmo-t fmo-d" font-family="Arial, Helvetica, sans-serif">
+<title id="fmo-t">Morphological features used to identify fungi</title>
+<desc id="fmo-d">Original schematic diagram, not a micrograph and not to scale, in two halves. The left half represents what is seen of a colony without a microscope. An upper circle labelled colony obverse shows the top of a colony, with a shaded ring at its edge labelled colony margin, a stippled central zone labelled aerial mycelium and a note that surface texture and surface pigment are read here. A lower circle labelled colony reverse shows the same colony viewed from underneath, shaded to indicate reverse pigment. An arrow between the two circles is labelled growth rate, marking that the time a colony takes to reach a given size is also recorded. The right half represents what is seen with a microscope. At the top, a long tube crossed at intervals by straight lines is labelled regularly septate hypha, with one crossing line labelled septum. Below it, a similar tube with only one crossing line far along its length is labelled sparsely septate hypha. Below that, a tube drawn with a dark heavy outline is labelled pigmented hypha, with a note that melanin in the wall makes such fungi appear dark. At the foot, two spore shapes are drawn: a single round body labelled one-celled conidium, and an elongated body divided by two internal lines labelled multiseptate conidium, with a short chain of round spores beside them labelled conidia in chains. A note across the bottom records that these features are used together, and that colony colour and texture depend on the medium and the age of the culture.</desc>
+<rect width="900" height="540" fill="#fbfaf6"/>
+<text x="40" y="30" font-size="15" font-weight="bold" fill="#172b29">What is recorded when a fungus is identified by its morphology</text>
+<line x1="430" y1="48" x2="430" y2="498" stroke="#e0dacd" stroke-width="1.5"/>
+<text x="40" y="70" font-size="13" font-weight="bold" fill="#8a6a2f">Seen without a microscope</text>
+<circle cx="150" cy="168" r="78" fill="#efe6d2" stroke="#8a6a2f" stroke-width="2.5"/>
+<circle cx="150" cy="168" r="58" fill="#e3d4b2" stroke="#8a6a2f" stroke-width="1.5"/>
+<g fill="#8a6a2f" opacity="0.65">
+<circle cx="132" cy="150" r="4"/>
+<circle cx="150" cy="142" r="4"/>
+<circle cx="168" cy="152" r="4"/>
+<circle cx="126" cy="170" r="4"/>
+<circle cx="150" cy="168" r="4"/>
+<circle cx="174" cy="172" r="4"/>
+<circle cx="136" cy="188" r="4"/>
+<circle cx="158" cy="190" r="4"/>
+<circle cx="146" cy="206" r="4"/>
+<circle cx="164" cy="134" r="4"/>
+</g>
+<circle cx="150" cy="384" r="78" fill="#cbb98f" stroke="#8a6a2f" stroke-width="2.5"/>
+<circle cx="150" cy="384" r="40" fill="#a8905f" stroke="#8a6a2f" stroke-width="1.5"/>
+<g stroke="#4c5a57" stroke-width="2" fill="none"><path d="M150 256 L150 296"/><path d="M144 288 L150 298 L156 288"/></g>
+<text x="166" y="282" font-size="11.5" fill="#5b6b68" font-weight="bold">Growth rate</text>
+<text x="166" y="296" font-size="10.5" fill="#5b6b68">days to reach a size</text>
+<g stroke="#4c5a57" stroke-width="1" fill="none">
+<path d="M228 134 L270 110"/><path d="M196 168 L300 168"/><path d="M228 400 L286 420"/>
+</g>
+<text x="46" y="94" font-size="11.5" fill="#8a6a2f" font-weight="bold">Colony obverse</text>
+<text x="274" y="106" font-size="11.5" fill="#8a6a2f" font-weight="bold">Colony margin</text>
+<text x="274" y="120" font-size="10.5" fill="#5b6b68">even or irregular</text>
+<text x="304" y="164" font-size="11.5" fill="#8a6a2f" font-weight="bold">Aerial mycelium</text>
+<text x="304" y="178" font-size="10.5" fill="#5b6b68">texture and surface</text>
+<text x="304" y="192" font-size="10.5" fill="#5b6b68">pigment read here</text>
+<text x="46" y="478" font-size="11.5" fill="#8a6a2f" font-weight="bold">Colony reverse</text>
+<text x="290" y="424" font-size="11.5" fill="#8a6a2f" font-weight="bold">Reverse pigment</text>
+<text x="290" y="438" font-size="10.5" fill="#5b6b68">seen from beneath</text>
+<text x="452" y="70" font-size="13" font-weight="bold" fill="#2f4f8f">Seen with a microscope</text>
+<rect x="452" y="96" width="300" height="26" rx="4" fill="#dfe8f6" stroke="#2f4f8f" stroke-width="2"/>
+<g stroke="#2f4f8f" stroke-width="2.2">
+<line x1="512" y1="96" x2="512" y2="122"/>
+<line x1="572" y1="96" x2="572" y2="122"/>
+<line x1="632" y1="96" x2="632" y2="122"/>
+<line x1="692" y1="96" x2="692" y2="122"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1" fill="none"><path d="M572 96 L640 74"/></g>
+<text x="646" y="78" font-size="11" fill="#2f4f8f" font-weight="bold">Septum</text>
+<text x="452" y="142" font-size="11.5" fill="#2f4f8f" font-weight="bold">Regularly septate hypha</text>
+<rect x="452" y="166" width="300" height="26" rx="4" fill="#dfe8f6" stroke="#2f4f8f" stroke-width="2"/>
+<line x1="668" y1="166" x2="668" y2="192" stroke="#2f4f8f" stroke-width="2.2"/>
+<text x="452" y="212" font-size="11.5" fill="#2f4f8f" font-weight="bold">Sparsely septate hypha</text>
+<rect x="452" y="236" width="300" height="26" rx="4" fill="#9a8f7a" stroke="#3b3426" stroke-width="4"/>
+<text x="452" y="282" font-size="11.5" fill="#3b3426" font-weight="bold">Pigmented hypha</text>
+<text x="452" y="297" font-size="10.5" fill="#5b6b68">melanin in the wall; such fungi look dark</text>
+<text x="452" y="334" font-size="13" font-weight="bold" fill="#c0574c">Conidial features</text>
+<circle cx="482" cy="370" r="18" fill="#f6dcd7" stroke="#c0574c" stroke-width="2.2"/>
+<text x="452" y="406" font-size="11" fill="#c0574c" font-weight="bold">One-celled</text>
+<text x="452" y="420" font-size="11" fill="#c0574c" font-weight="bold">conidium</text>
+<rect x="556" y="352" width="104" height="36" rx="16" fill="#f6dcd7" stroke="#c0574c" stroke-width="2.2"/>
+<g stroke="#c0574c" stroke-width="2.2"><line x1="590" y1="352" x2="590" y2="388"/><line x1="624" y1="352" x2="624" y2="388"/></g>
+<text x="552" y="406" font-size="11" fill="#c0574c" font-weight="bold">Multiseptate</text>
+<text x="552" y="420" font-size="11" fill="#c0574c" font-weight="bold">conidium</text>
+<g fill="#f0b5ab" stroke="#c0574c" stroke-width="1.6">
+<circle cx="712" cy="370" r="12"/>
+<circle cx="738" cy="370" r="12"/>
+<circle cx="764" cy="370" r="12"/>
+<circle cx="790" cy="370" r="12"/>
+</g>
+<text x="700" y="406" font-size="11" fill="#c0574c" font-weight="bold">Conidia in</text>
+<text x="700" y="420" font-size="11" fill="#c0574c" font-weight="bold">chains</text>
+<text x="452" y="452" font-size="10.5" fill="#5b6b68">arrangement, colour and septation are read together</text>
+<text x="40" y="500" font-size="11" fill="#5b6b68">Schematic, not a micrograph and not to scale. Colony colour and texture depend on the medium</text>
+<text x="40" y="518" font-size="11" fill="#5b6b68">and on the age of the culture, so these features are always read as a set.</text>
+</svg>
