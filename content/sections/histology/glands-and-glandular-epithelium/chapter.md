@@ -7,17 +7,56 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of glandular epithelium: the formation of exocrine and endocrine glands from a surface epithelium, the shapes of multicellular exocrine glands, and the three modes of secretory release. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Surface epithelium", "note": "the covering layer from which every gland originates"},
-  {"name": "Downgrowth", "note": "the cord of proliferating epithelial cells that burrows into the underlying connective tissue"},
-  {"name": "Duct", "note": "the retained hollow stalk that carries exocrine secretion back to the surface"},
-  {"name": "Acinus", "note": "the rounded cluster of secretory cells at the end of a duct"},
-  {"name": "Secretory tubule", "note": "a secretory unit shaped as a tube of roughly even diameter rather than a sac"},
-  {"name": "Myoepithelial cell", "note": "contractile basket cell wrapped around an acinus, squeezing secretion into the duct"},
-  {"name": "Endocrine cord or follicle", "note": "a ductless secretory group that releases its product towards nearby capillaries"},
-  {"name": "Fenestrated capillary", "note": "the perforated vessel that receives endocrine secretion and carries it into the blood"},
-  {"name": "Basement membrane", "note": "the layer separating every glandular epithelium from the connective tissue around it"}
+  {
+   "name": "Surface epithelium",
+   "note": "the covering layer from which every gland originates"
+  },
+  {
+   "name": "Downgrowth",
+   "note": "the cord of proliferating epithelial cells that burrows into the underlying connective tissue"
+  },
+  {
+   "name": "Duct",
+   "note": "the retained hollow stalk that carries exocrine secretion back to the surface"
+  },
+  {
+   "name": "Acinus",
+   "note": "the rounded cluster of secretory cells at the end of a duct"
+  },
+  {
+   "name": "Secretory tubule",
+   "note": "a secretory unit shaped as a tube of roughly even diameter rather than a sac"
+  },
+  {
+   "name": "Myoepithelial cell",
+   "note": "contractile basket cell wrapped around an acinus, squeezing secretion into the duct"
+  },
+  {
+   "name": "Endocrine cord or follicle",
+   "note": "a ductless secretory group that releases its product towards nearby capillaries"
+  },
+  {
+   "name": "Fenestrated capillary",
+   "note": "the perforated vessel that receives endocrine secretion and carries it into the blood"
+  },
+  {
+   "name": "Basement membrane",
+   "note": "the layer separating every glandular epithelium from the connective tissue around it"
+  }
  ],
- "sources": ["seer-epithelial", "statpearls-epithelial", "seer-hormones", "statpearls-staining"]
+ "sources": [
+  "seer-epithelial",
+  "statpearls-epithelial",
+  "seer-hormones",
+  "statpearls-staining"
+ ],
+ "renders": [
+  {
+   "image": "exocrine-gland-ai",
+   "alt": "AI-generated conceptual illustration: A stylized model of an exocrine gland opening onto a surface.",
+   "caption": "AI-generated conceptual illustration: A stylized model of an exocrine gland opening onto a surface. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## What makes a gland a gland

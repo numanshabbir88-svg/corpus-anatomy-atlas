@@ -55,3 +55,26 @@ test('diagrams are self-contained accessible SVG with no external references', (
     assert.doesNotMatch(svg, /<script/i);
   }
 });
+
+test('illustrations have accessible text, provenance, and all responsive assets', () => {
+  const provenance = JSON.parse(readFileSync(join(root, 'content', 'visual-provenance.json'), 'utf8'));
+  for (const s of sections) for (const c of s.chapters) {
+    const file = join(secDir, s.id, c.slug, 'chapter.md');
+    if (!existsSync(file)) continue;
+    for (const render of front(file).renders || []) {
+      assert.match(render.image, /^[a-z0-9-]+$/, `${file}: unsafe image name`);
+      assert.ok(render.alt?.trim(), `${file}: missing alt text`);
+      assert.ok(render.caption?.trim(), `${file}: missing image caption`);
+      assert.ok(provenance[render.image], `${file}: missing image provenance`);
+      for (const variant of ['webp', 'medium', 'thumb']) {
+        const path = join(root, 'img', variant, `${render.image}.webp`);
+        assert.ok(existsSync(path) && statSync(path).size > 0, `${file}: missing ${variant} image`);
+      }
+      if (provenance[render.image].ai_generated) {
+        assert.match(render.caption, /AI-generated/i, `${file}: AI image must be disclosed`);
+        assert.match(render.caption, /not a micrograph/i, `${file}: conceptual image must be distinguished from micrograph`);
+        assert.match(render.caption, /review pending/i, `${file}: pending review must be disclosed`);
+      }
+    }
+  }
+});

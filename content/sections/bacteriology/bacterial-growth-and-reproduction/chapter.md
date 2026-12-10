@@ -7,20 +7,68 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of binary fission in four stages, a cut-through view of a forming septum with its layers labelled, and the shape of a batch culture growth curve with its four phases. Schematic only, not to scale, and not a micrograph.",
  "structures": [
-  {"name": "Elongating cell", "note": "a rod adding new envelope material along its side wall before dividing"},
-  {"name": "Replication origin", "note": "the site where chromosome copying begins; copies move apart as replication proceeds"},
-  {"name": "Replication forks", "note": "the two points at which the duplex is being copied, travelling away from the origin"},
-  {"name": "Terminus region", "note": "the last part of the chromosome to be copied, resolved before the septum closes"},
-  {"name": "Division ring", "note": "the cytoskeletal ring that marks the division site and recruits the wall-building machinery"},
-  {"name": "Invaginating membrane", "note": "plasma membrane drawn inwards as the septum forms"},
-  {"name": "Septal peptidoglycan", "note": "new wall synthesised inwards at the division site, later split to separate the cells"},
-  {"name": "Daughter cells", "note": "the two products of fission, each with a complete chromosome and its own envelope"},
-  {"name": "Lag phase", "note": "the interval after inoculation in which cells adjust and do not yet increase in number"},
-  {"name": "Exponential phase", "note": "the period of balanced growth in which cell number doubles at a constant interval"},
-  {"name": "Stationary phase", "note": "the plateau reached when a resource runs out or waste accumulates"},
-  {"name": "Death phase", "note": "the decline in viable cells that follows prolonged starvation"}
+  {
+   "name": "Elongating cell",
+   "note": "a rod adding new envelope material along its side wall before dividing"
+  },
+  {
+   "name": "Replication origin",
+   "note": "the site where chromosome copying begins; copies move apart as replication proceeds"
+  },
+  {
+   "name": "Replication forks",
+   "note": "the two points at which the duplex is being copied, travelling away from the origin"
+  },
+  {
+   "name": "Terminus region",
+   "note": "the last part of the chromosome to be copied, resolved before the septum closes"
+  },
+  {
+   "name": "Division ring",
+   "note": "the cytoskeletal ring that marks the division site and recruits the wall-building machinery"
+  },
+  {
+   "name": "Invaginating membrane",
+   "note": "plasma membrane drawn inwards as the septum forms"
+  },
+  {
+   "name": "Septal peptidoglycan",
+   "note": "new wall synthesised inwards at the division site, later split to separate the cells"
+  },
+  {
+   "name": "Daughter cells",
+   "note": "the two products of fission, each with a complete chromosome and its own envelope"
+  },
+  {
+   "name": "Lag phase",
+   "note": "the interval after inoculation in which cells adjust and do not yet increase in number"
+  },
+  {
+   "name": "Exponential phase",
+   "note": "the period of balanced growth in which cell number doubles at a constant interval"
+  },
+  {
+   "name": "Stationary phase",
+   "note": "the plateau reached when a resource runs out or waste accumulates"
+  },
+  {
+   "name": "Death phase",
+   "note": "the decline in viable cells that follows prolonged starvation"
+  }
  ],
- "sources": ["baron-structure", "depedro-wall", "dame-chromosome", "vollmer-peptidoglycan"]
+ "sources": [
+  "baron-structure",
+  "depedro-wall",
+  "dame-chromosome",
+  "vollmer-peptidoglycan"
+ ],
+ "renders": [
+  {
+   "image": "bacterial-division-ai",
+   "alt": "AI-generated conceptual illustration: A stylized rod-shaped bacterium constricting during division.",
+   "caption": "AI-generated conceptual illustration: A stylized rod-shaped bacterium constricting during division. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## Reproduction without sex, without mitosis

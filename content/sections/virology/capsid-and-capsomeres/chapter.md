@@ -7,15 +7,48 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of capsid architecture: an icosahedral capsid with pentons and hexons, a single capsomere, a helical capsid and a complex phage with head and tail.",
  "structures": [
-  {"name": "Protomer", "note": "the basic protein building unit of a capsid"},
-  {"name": "Capsomere", "note": "the cluster of protomers seen as one morphological unit in micrographs"},
-  {"name": "Penton", "note": "capsomere of five subunits sitting at a vertex; twelve per icosahedral capsid"},
-  {"name": "Hexon", "note": "capsomere of six subunits on the faces; its number varies with capsid size"},
-  {"name": "Icosahedral capsid", "note": "closed shell with 20 triangular faces, 12 vertices and 30 edges"},
-  {"name": "Helical capsid", "note": "subunits bound along the genome in a spiral, forming a rod or filament"},
-  {"name": "Complex capsid", "note": "architecture combining symmetries, as in a phage head and tail"}
+  {
+   "name": "Protomer",
+   "note": "the basic protein building unit of a capsid"
+  },
+  {
+   "name": "Capsomere",
+   "note": "the cluster of protomers seen as one morphological unit in micrographs"
+  },
+  {
+   "name": "Penton",
+   "note": "capsomere of five subunits sitting at a vertex; twelve per icosahedral capsid"
+  },
+  {
+   "name": "Hexon",
+   "note": "capsomere of six subunits on the faces; its number varies with capsid size"
+  },
+  {
+   "name": "Icosahedral capsid",
+   "note": "closed shell with 20 triangular faces, 12 vertices and 30 edges"
+  },
+  {
+   "name": "Helical capsid",
+   "note": "subunits bound along the genome in a spiral, forming a rod or filament"
+  },
+  {
+   "name": "Complex capsid",
+   "note": "architecture combining symmetries, as in a phage head and tail"
+  }
  ],
- "sources": ["gelderblom-virus", "lefkowitz-ictv", "baron-structure", "ictv-taxonomy"]
+ "sources": [
+  "gelderblom-virus",
+  "lefkowitz-ictv",
+  "baron-structure",
+  "ictv-taxonomy"
+ ],
+ "renders": [
+  {
+   "image": "virus-capsid-ai",
+   "alt": "AI-generated conceptual illustration: A stylized protein shell of a virus; capsid forms vary.",
+   "caption": "AI-generated conceptual illustration: A stylized protein shell of a virus; capsid forms vary. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## Why build a shell from repeated parts

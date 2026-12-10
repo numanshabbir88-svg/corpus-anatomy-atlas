@@ -7,19 +7,64 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a budding yeast cell with bud neck, septum, bud scars and birth scar, with insets showing fission and pseudohyphal growth. Not to scale.",
  "structures": [
-  {"name": "Mother cell", "note": "the parent yeast cell, enclosed by a layered wall of chitin, glucan and mannoprotein"},
-  {"name": "Bud", "note": "the daughter cell, which expands outward from a single site on the mother surface"},
-  {"name": "Bud neck and septum", "note": "the narrow junction where a chitin-rich cross-wall is built and division occurs"},
-  {"name": "Layered cell wall", "note": "the same polysaccharide composite found in hyphae, but deposited over the whole bud surface"},
-  {"name": "Bud scar", "note": "a raised chitin ring left on the mother surface after a bud separates"},
-  {"name": "Birth scar", "note": "the flatter mark where this cell was itself once attached to its own mother"},
-  {"name": "Nucleus", "note": "divides once per cycle, with one nucleus passing through the neck into the bud"},
-  {"name": "Vacuole", "note": "large storage and degradative compartment, prominent in older cells"},
-  {"name": "Mitochondria", "note": "sites of aerobic respiration; many yeasts can also ferment"},
-  {"name": "Fission", "note": "division of a cylindrical cell by a septum across its middle into two equal cells"},
-  {"name": "Pseudohypha", "note": "a chain of budded cells that remain attached, constricted at each junction"}
+  {
+   "name": "Mother cell",
+   "note": "the parent yeast cell, enclosed by a layered wall of chitin, glucan and mannoprotein"
+  },
+  {
+   "name": "Bud",
+   "note": "the daughter cell, which expands outward from a single site on the mother surface"
+  },
+  {
+   "name": "Bud neck and septum",
+   "note": "the narrow junction where a chitin-rich cross-wall is built and division occurs"
+  },
+  {
+   "name": "Layered cell wall",
+   "note": "the same polysaccharide composite found in hyphae, but deposited over the whole bud surface"
+  },
+  {
+   "name": "Bud scar",
+   "note": "a raised chitin ring left on the mother surface after a bud separates"
+  },
+  {
+   "name": "Birth scar",
+   "note": "the flatter mark where this cell was itself once attached to its own mother"
+  },
+  {
+   "name": "Nucleus",
+   "note": "divides once per cycle, with one nucleus passing through the neck into the bud"
+  },
+  {
+   "name": "Vacuole",
+   "note": "large storage and degradative compartment, prominent in older cells"
+  },
+  {
+   "name": "Mitochondria",
+   "note": "sites of aerobic respiration; many yeasts can also ferment"
+  },
+  {
+   "name": "Fission",
+   "note": "division of a cylindrical cell by a septum across its middle into two equal cells"
+  },
+  {
+   "name": "Pseudohypha",
+   "note": "a chain of budded cells that remain attached, constricted at each junction"
+  }
  ],
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "baron-structure", "cooper-membranes"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "baron-structure",
+  "cooper-membranes"
+ ],
+ "renders": [
+  {
+   "image": "yeast-budding-ai",
+   "alt": "AI-generated conceptual illustration: A stylized group of yeast cells, including budding cells.",
+   "caption": "AI-generated conceptual illustration: A stylized group of yeast cells, including budding cells. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## A growth form, not a taxonomic group

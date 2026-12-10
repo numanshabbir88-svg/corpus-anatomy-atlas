@@ -7,19 +7,64 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a 70S ribosome in section with its two subunits, tRNA sites and exit tunnel (left), and of several ribosomes translating a transcript that is still being made (right). Not to scale.",
  "structures": [
-  {"name": "50S subunit", "note": "the large subunit, containing 23S and 5S ribosomal RNA and about thirty proteins"},
-  {"name": "30S subunit", "note": "the small subunit, containing 16S ribosomal RNA and about twenty proteins"},
-  {"name": "Messenger RNA", "note": "threaded through the channel between the subunits and read three bases at a time"},
-  {"name": "A site", "note": "where an incoming aminoacyl-tRNA is tested against the codon"},
-  {"name": "P site", "note": "holds the tRNA carrying the growing peptide chain"},
-  {"name": "E site", "note": "the exit position from which the spent tRNA leaves"},
-  {"name": "Peptidyl transferase centre", "note": "the catalytic site in the large subunit, built from ribosomal RNA rather than protein"},
-  {"name": "Exit tunnel", "note": "the channel through the large subunit along which the new chain leaves"},
-  {"name": "Nascent polypeptide", "note": "the chain being made, which begins to fold as it emerges"},
-  {"name": "RNA polymerase", "note": "still transcribing the gene while ribosomes translate the transcript behind it"},
-  {"name": "Polysome", "note": "several ribosomes translating one message at the same time"}
+  {
+   "name": "50S subunit",
+   "note": "the large subunit, containing 23S and 5S ribosomal RNA and about thirty proteins"
+  },
+  {
+   "name": "30S subunit",
+   "note": "the small subunit, containing 16S ribosomal RNA and about twenty proteins"
+  },
+  {
+   "name": "Messenger RNA",
+   "note": "threaded through the channel between the subunits and read three bases at a time"
+  },
+  {
+   "name": "A site",
+   "note": "where an incoming aminoacyl-tRNA is tested against the codon"
+  },
+  {
+   "name": "P site",
+   "note": "holds the tRNA carrying the growing peptide chain"
+  },
+  {
+   "name": "E site",
+   "note": "the exit position from which the spent tRNA leaves"
+  },
+  {
+   "name": "Peptidyl transferase centre",
+   "note": "the catalytic site in the large subunit, built from ribosomal RNA rather than protein"
+  },
+  {
+   "name": "Exit tunnel",
+   "note": "the channel through the large subunit along which the new chain leaves"
+  },
+  {
+   "name": "Nascent polypeptide",
+   "note": "the chain being made, which begins to fold as it emerges"
+  },
+  {
+   "name": "RNA polymerase",
+   "note": "still transcribing the gene while ribosomes translate the transcript behind it"
+  },
+  {
+   "name": "Polysome",
+   "note": "several ribosomes translating one message at the same time"
+  }
  ],
- "sources": ["baron-structure", "dame-chromosome", "silhavy-envelope", "volland-giant-bacterium"]
+ "sources": [
+  "baron-structure",
+  "dame-chromosome",
+  "silhavy-envelope",
+  "volland-giant-bacterium"
+ ],
+ "renders": [
+  {
+   "image": "bacterial-ribosome-ai",
+   "alt": "AI-generated conceptual illustration: A stylized molecular model suggesting ribosomal subunits and an RNA strand.",
+   "caption": "AI-generated conceptual illustration: A stylized molecular model suggesting ribosomal subunits and an RNA strand. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## The busiest structure in the cell

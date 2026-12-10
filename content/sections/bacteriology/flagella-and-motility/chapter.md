@@ -7,20 +7,68 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a flagellum crossing a Gram-negative envelope with its rings and motor labelled (left), and of four common flagellar arrangements (right). Not to scale.",
  "structures": [
-  {"name": "Filament", "note": "the long rigid helix of flagellin subunits that acts as a propeller"},
-  {"name": "Hook", "note": "the short curved segment joining filament to rod, working as a flexible coupling"},
-  {"name": "Rod", "note": "the shaft that transmits torque outwards through the envelope"},
-  {"name": "L ring", "note": "bushing in the outer membrane of a Gram-negative cell; absent in Gram-positive bacteria"},
-  {"name": "P ring", "note": "bushing at the level of the peptidoglycan layer"},
-  {"name": "MS ring", "note": "the ring embedded in the plasma membrane on which the rotor is built"},
-  {"name": "C ring", "note": "the cytoplasmic ring that carries the switch controlling direction of rotation"},
-  {"name": "Stator units", "note": "membrane protein complexes that conduct protons and push against the rotor"},
-  {"name": "Monotrichous arrangement", "note": "a single flagellum at one pole"},
-  {"name": "Lophotrichous arrangement", "note": "a tuft of several flagella at one pole"},
-  {"name": "Amphitrichous arrangement", "note": "flagella at both poles"},
-  {"name": "Peritrichous arrangement", "note": "flagella distributed over the whole surface"}
+  {
+   "name": "Filament",
+   "note": "the long rigid helix of flagellin subunits that acts as a propeller"
+  },
+  {
+   "name": "Hook",
+   "note": "the short curved segment joining filament to rod, working as a flexible coupling"
+  },
+  {
+   "name": "Rod",
+   "note": "the shaft that transmits torque outwards through the envelope"
+  },
+  {
+   "name": "L ring",
+   "note": "bushing in the outer membrane of a Gram-negative cell; absent in Gram-positive bacteria"
+  },
+  {
+   "name": "P ring",
+   "note": "bushing at the level of the peptidoglycan layer"
+  },
+  {
+   "name": "MS ring",
+   "note": "the ring embedded in the plasma membrane on which the rotor is built"
+  },
+  {
+   "name": "C ring",
+   "note": "the cytoplasmic ring that carries the switch controlling direction of rotation"
+  },
+  {
+   "name": "Stator units",
+   "note": "membrane protein complexes that conduct protons and push against the rotor"
+  },
+  {
+   "name": "Monotrichous arrangement",
+   "note": "a single flagellum at one pole"
+  },
+  {
+   "name": "Lophotrichous arrangement",
+   "note": "a tuft of several flagella at one pole"
+  },
+  {
+   "name": "Amphitrichous arrangement",
+   "note": "flagella at both poles"
+  },
+  {
+   "name": "Peritrichous arrangement",
+   "note": "flagella distributed over the whole surface"
+  }
  ],
- "sources": ["baron-structure", "silhavy-envelope", "young-shape", "sun-outer-membrane"]
+ "sources": [
+  "baron-structure",
+  "silhavy-envelope",
+  "young-shape",
+  "sun-outer-membrane"
+ ],
+ "renders": [
+  {
+   "image": "bacterial-flagella-ai",
+   "alt": "AI-generated conceptual illustration: A stylized bacterium bearing flagellar filaments; their arrangement varies.",
+   "caption": "AI-generated conceptual illustration: A stylized bacterium bearing flagellar filaments; their arrangement varies. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## Not all bacteria swim

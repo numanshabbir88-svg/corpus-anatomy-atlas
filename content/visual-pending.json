@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "note": "Diagrams and illustrations are tracked separately from scientific review. Generated conceptual illustrations are not micrographs and need expert review. See VISUALS.md and content/visual-provenance.json.",
  "chapters": [
   {
@@ -99,10 +99,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/glands-and-glandular-epithelium/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "exocrine-gland-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Surface epithelium",
      "Downgrowth",
@@ -474,10 +480,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/skin-histology/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "skin-histology-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Stratum corneum",
      "Stratum lucidum",
@@ -912,10 +924,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/bacteriology/ribosomes-and-protein-synthesis/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-ribosome-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "50S subunit",
      "30S subunit",
@@ -943,10 +961,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/bacteriology/flagella-and-motility/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-flagella-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Filament",
      "Hook",
@@ -1034,10 +1058,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/bacteriology/bacterial-growth-and-reproduction/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-division-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Elongating cell",
      "Replication origin",
@@ -1191,10 +1221,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/virology/capsid-and-capsomeres/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "virus-capsid-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Protomer",
      "Capsomere",
@@ -1383,10 +1419,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/virology/bacteriophages/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "tailed-phage-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Head",
      "Portal vertex",
@@ -1688,10 +1730,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/mycology/mycelium/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-mycelium-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Origin",
      "Hyphal network",
@@ -1716,10 +1764,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/mycology/yeasts/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "yeast-budding-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Mother cell",
      "Bud",

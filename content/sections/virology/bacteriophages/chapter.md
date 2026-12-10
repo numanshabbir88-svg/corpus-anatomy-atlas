@@ -7,15 +7,48 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a tailed bacteriophage with head, collar, tail and baseplate, shown beside its attachment to a bacterial envelope and the two cycles it may follow; schematic only, not to scale.",
  "structures": [
-  {"name": "Head", "note": "icosahedral capsid holding the genome; often a shell of high triangulation number"},
-  {"name": "Portal vertex", "note": "one vertex replaced by a ring through which the genome is pumped in"},
-  {"name": "Collar", "note": "junction region between head and tail"},
-  {"name": "Tail tube", "note": "helical tube forming the channel for the genome"},
-  {"name": "Contractile sheath", "note": "outer helical layer that shortens in some phages, driving the tube inward"},
-  {"name": "Baseplate", "note": "structure at the tail tip that triggers the tail when the host surface is recognized"},
-  {"name": "Tail fibres", "note": "projections that bind specific molecules on the bacterial surface"}
+  {
+   "name": "Head",
+   "note": "icosahedral capsid holding the genome; often a shell of high triangulation number"
+  },
+  {
+   "name": "Portal vertex",
+   "note": "one vertex replaced by a ring through which the genome is pumped in"
+  },
+  {
+   "name": "Collar",
+   "note": "junction region between head and tail"
+  },
+  {
+   "name": "Tail tube",
+   "note": "helical tube forming the channel for the genome"
+  },
+  {
+   "name": "Contractile sheath",
+   "note": "outer helical layer that shortens in some phages, driving the tube inward"
+  },
+  {
+   "name": "Baseplate",
+   "note": "structure at the tail tip that triggers the tail when the host surface is recognized"
+  },
+  {
+   "name": "Tail fibres",
+   "note": "projections that bind specific molecules on the bacterial surface"
+  }
  ],
- "sources": ["gelderblom-virus", "silhavy-envelope", "ictv-taxonomy", "statpearls-gram"]
+ "sources": [
+  "gelderblom-virus",
+  "silhavy-envelope",
+  "ictv-taxonomy",
+  "statpearls-gram"
+ ],
+ "renders": [
+  {
+   "image": "tailed-phage-ai",
+   "alt": "AI-generated conceptual illustration: A stylized tailed bacteriophage particle; not all phages have this form.",
+   "caption": "AI-generated conceptual illustration: A stylized tailed bacteriophage particle; not all phages have this form. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## Viruses with a different problem to solve

@@ -7,24 +7,85 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a vertical section through skin, with a detail panel of the epidermal cells that are not keratinocytes. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Stratum corneum", "note": "dead flattened squames filled with keratin; no nuclei remain"},
-  {"name": "Stratum lucidum", "note": "thin clear band, found only where the epidermis is thick"},
-  {"name": "Stratum granulosum", "note": "flattening cells with dark granules; the last layer with nuclei"},
-  {"name": "Stratum spinosum", "note": "polygonal cells joined by numerous desmosomes"},
-  {"name": "Stratum basale", "note": "single row on the basement membrane; the only dividing layer"},
-  {"name": "Papillary dermis", "note": "fine fibres and capillary loops filling the upward papillae"},
-  {"name": "Reticular dermis", "note": "thick interwoven collagen bundles; the mechanical bulk of skin"},
-  {"name": "Hypodermis", "note": "adipose tissue beneath the dermis"},
-  {"name": "Hair follicle", "note": "a tube of epidermis sunk into the dermis"},
-  {"name": "Hair bulb", "note": "expanded deep end of the follicle"},
-  {"name": "Sebaceous gland", "note": "rounded lobule emptying into the follicle"},
-  {"name": "Sweat gland coil", "note": "coiled secretory tubule lying deep in the dermis"},
-  {"name": "Sweat duct", "note": "spirals up through the layers to open at the surface"},
-  {"name": "Melanocyte", "note": "branched basal cell that passes pigment to keratinocytes"},
-  {"name": "Merkel cell", "note": "basal cell associated with a sensory nerve ending"},
-  {"name": "Langerhans cell", "note": "dendritic immune cell among the spinous cells"}
+  {
+   "name": "Stratum corneum",
+   "note": "dead flattened squames filled with keratin; no nuclei remain"
+  },
+  {
+   "name": "Stratum lucidum",
+   "note": "thin clear band, found only where the epidermis is thick"
+  },
+  {
+   "name": "Stratum granulosum",
+   "note": "flattening cells with dark granules; the last layer with nuclei"
+  },
+  {
+   "name": "Stratum spinosum",
+   "note": "polygonal cells joined by numerous desmosomes"
+  },
+  {
+   "name": "Stratum basale",
+   "note": "single row on the basement membrane; the only dividing layer"
+  },
+  {
+   "name": "Papillary dermis",
+   "note": "fine fibres and capillary loops filling the upward papillae"
+  },
+  {
+   "name": "Reticular dermis",
+   "note": "thick interwoven collagen bundles; the mechanical bulk of skin"
+  },
+  {
+   "name": "Hypodermis",
+   "note": "adipose tissue beneath the dermis"
+  },
+  {
+   "name": "Hair follicle",
+   "note": "a tube of epidermis sunk into the dermis"
+  },
+  {
+   "name": "Hair bulb",
+   "note": "expanded deep end of the follicle"
+  },
+  {
+   "name": "Sebaceous gland",
+   "note": "rounded lobule emptying into the follicle"
+  },
+  {
+   "name": "Sweat gland coil",
+   "note": "coiled secretory tubule lying deep in the dermis"
+  },
+  {
+   "name": "Sweat duct",
+   "note": "spirals up through the layers to open at the surface"
+  },
+  {
+   "name": "Melanocyte",
+   "note": "branched basal cell that passes pigment to keratinocytes"
+  },
+  {
+   "name": "Merkel cell",
+   "note": "basal cell associated with a sensory nerve ending"
+  },
+  {
+   "name": "Langerhans cell",
+   "note": "dendritic immune cell among the spinous cells"
+  }
  ],
- "sources": ["statpearls-epithelial", "statpearls-connective", "seer-epithelial", "seer-connective", "seer-membranes"]
+ "sources": [
+  "statpearls-epithelial",
+  "statpearls-connective",
+  "seer-epithelial",
+  "seer-connective",
+  "seer-membranes"
+ ],
+ "renders": [
+  {
+   "image": "skin-histology-ai",
+   "alt": "AI-generated conceptual illustration: A stylized section of skin with a hair follicle.",
+   "caption": "AI-generated conceptual illustration: A stylized section of skin with a hair follicle. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## Two tissues, stacked

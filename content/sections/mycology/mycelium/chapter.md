@@ -7,16 +7,52 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a mycelium spreading from a germinated spore, with details of a hyphal cord, a sclerotium and a point of hyphal fusion. Not to scale.",
  "structures": [
-  {"name": "Origin", "note": "the germinated spore or fragment from which the mycelium began"},
-  {"name": "Hyphal network", "note": "the branching system of hyphae that makes up the vegetative body"},
-  {"name": "Branch point", "note": "where a new apex was established on the side of an existing hypha"},
-  {"name": "Growing margin", "note": "the advancing front; the only part of the network that extends outward"},
-  {"name": "Hyphal cord", "note": "hyphae bundled in parallel, forming a route for transport between regions"},
-  {"name": "Translocation", "note": "movement of water, nutrients and signals through the connected network"},
-  {"name": "Sclerotium", "note": "a compact resting body of tightly packed hyphae, often with a hardened rind"},
-  {"name": "Hyphal fusion (anastomosis)", "note": "the joining of two hyphae so that their cytoplasm becomes continuous"}
+  {
+   "name": "Origin",
+   "note": "the germinated spore or fragment from which the mycelium began"
+  },
+  {
+   "name": "Hyphal network",
+   "note": "the branching system of hyphae that makes up the vegetative body"
+  },
+  {
+   "name": "Branch point",
+   "note": "where a new apex was established on the side of an existing hypha"
+  },
+  {
+   "name": "Growing margin",
+   "note": "the advancing front; the only part of the network that extends outward"
+  },
+  {
+   "name": "Hyphal cord",
+   "note": "hyphae bundled in parallel, forming a route for transport between regions"
+  },
+  {
+   "name": "Translocation",
+   "note": "movement of water, nutrients and signals through the connected network"
+  },
+  {
+   "name": "Sclerotium",
+   "note": "a compact resting body of tightly packed hyphae, often with a hardened rind"
+  },
+  {
+   "name": "Hyphal fusion (anastomosis)",
+   "note": "the joining of two hyphae so that their cytoplasm becomes continuous"
+  }
  ],
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "baron-structure", "cooper-membranes"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "baron-structure",
+  "cooper-membranes"
+ ],
+ "renders": [
+  {
+   "image": "fungal-mycelium-ai",
+   "alt": "AI-generated conceptual illustration: A stylized network of branching fungal filaments.",
+   "caption": "AI-generated conceptual illustration: A stylized network of branching fungal filaments. Not a micrograph or to scale. Scientific review pending."
+  }
+ ]
 }
 ---
 ## From a filament to a body
