@@ -308,6 +308,8 @@ def build(root, h):
         """A conceptual image; curated links remain usable without JavaScript."""
         prefix = '../' * depth
         image = render['image']
+        if not re.fullmatch(r'[a-z0-9-]+', image):
+            raise SystemExit(f'invalid illustration name: {image}')
         marks, lines = [], []
         for spot in render.get('hotspots', []):
             x, y = spot['point']
@@ -424,8 +426,10 @@ def build(root, h):
                 available = {r['image']: r for r in f.get('renders', [])}
                 if any(image not in available for image in selected):
                     raise SystemExit(f'{aroute}: unknown chapter illustration')
-                article_visuals = ('<section class="visual-gallery" aria-label="Conceptual illustrations"><div class="eyebrow">Visual guide</div><h2>Explore the illustrations</h2>'
-                                   + ''.join(visual_plate(available[image], 3) for image in selected) + '</section>') if selected else ''
+                article_renders = af.get('article_renders', [])
+                renders = article_renders + [available[image] for image in selected]
+                article_visuals = ('<section class="visual-gallery" aria-label="Illustrations"><div class="eyebrow">Visual guide</div><h2>Explore the illustrations</h2>'
+                                   + ''.join(visual_plate(render, 3) for render in renders) + '</section>') if renders else ''
                 a_main = f'<main id="content">{objective}{article_visuals}{a_html}{faq_html(af)}{refs_html(a["srcs"], af["updated"], rel4)}{more}</main>'
                 a_page = ('<div class="reading-track" aria-hidden="true"><span id="reading-progress"></span></div>' + crumbs_html([(n, rel4(p)) for n, p in a_crumbs])
                           + a_hero + f'<div class="shell article-grid">{a_main}{a_side}</div>')
@@ -433,7 +437,8 @@ def build(root, h):
                                'datePublished': af['updated'], 'dateModified': af['updated'], 'url': url(aroute), 'wordCount': a['words'],
                                'author': {'@type': 'Organization', 'name': 'Corpus Anatomy Atlas'},
                                'publisher': {'@type': 'Organization', 'name': 'Corpus Anatomy Atlas'},
-                               'isPartOf': {'@type': 'WebPage', 'url': url(route)}}, crumb_ld(a_crumbs)] + faq_schema(af))
+                               'isPartOf': {'@type': 'WebPage', 'url': url(route)},
+                               **({'image': [url('/img/webp/' + r['image'] + '.webp') for r in renders]} if renders else {})}, crumb_ld(a_crumbs)] + faq_schema(af))
                 html = document(af['title'], af['description'], aroute, a_page, depth=3, extra=a_extra)
                 html = html.replace('<script defer src="../../../bot-loader.js?v=1"></script></body>',
                                     '<script defer src="../../../reading.js?v=33"></script><script defer src="../../../bot-loader.js?v=1"></script></body>')

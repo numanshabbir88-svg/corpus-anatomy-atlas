@@ -79,6 +79,17 @@ def main():
         if site_origin():
             if len(schema) != 1:
                 raise SystemExit(f'{source}: production needs one FAQPage schema')
+            articles = [s for s in page.schemas if isinstance(s, dict) and s.get('@type') == 'Article']
+            expected_images = [r['image'] for r in front.get('article_renders', [])] + front.get('visuals', [])
+            if len(articles) != 1:
+                raise SystemExit(f'{source}: production needs one Article schema')
+            if expected_images:
+                urls = [site_origin() + '/img/webp/' + image + '.webp' for image in expected_images]
+                if articles[0].get('image') != urls:
+                    raise SystemExit(f'{source}: Article image schema differs from visible illustrations')
+                for image in expected_images:
+                    if not (ROOT / 'site' / 'img' / 'webp' / (image + '.webp')).is_file():
+                        raise SystemExit(f'{source}: Article schema image file missing: {image}')
             entities = schema[0].get('mainEntity', [])
             if ([q.get('name') for q in entities] != expected_q or
                 [q.get('acceptedAnswer', {}).get('text') for q in entities] != expected_a):

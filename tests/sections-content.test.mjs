@@ -110,6 +110,36 @@ test('curated visual-guide labels point to real article sections and valid image
   assert.ok(count > 0, 'at least one curated label should be tested');
 });
 
+test('article-specific annotated illustrations have valid assets and local destinations', () => {
+  const provenance = JSON.parse(readFileSync(join(root, 'content', 'visual-provenance.json'), 'utf8'));
+  let count = 0;
+  for (const s of sections) for (const c of s.chapters) {
+    const dir = join(secDir, s.id, c.slug, 'articles');
+    if (!existsSync(dir)) continue;
+    for (const name of readdirSync(dir).filter(n => n.endsWith('.md'))) {
+      const file = join(dir, name), article = front(file);
+      const headings = [...readFileSync(file, 'utf8').matchAll(/^## (.+)$/gm)].map(m => m[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60));
+      for (const render of article.article_renders || []) {
+        count++;
+        assert.match(render.image, /^[a-z0-9-]+$/);
+        assert.ok(provenance[render.image]?.scientific_review, `${file}: review status required`);
+        assert.ok(render.alt?.trim() && render.caption?.trim());
+        for (const variant of ['webp', 'medium', 'thumb']) assert.ok(statSync(join(root, 'img', variant, `${render.image}.webp`)).size > 0);
+        assert.ok(render.hotspots?.length);
+        for (const pin of render.hotspots) {
+          assert.ok(pin.name?.trim());
+          assert.equal(pin.point.length, 2); assert.equal(pin.label.length, 2);
+          for (const coordinate of [...pin.point, ...pin.label]) assert.ok(Number.isFinite(coordinate) && coordinate >= 0 && coordinate <= 100);
+          const prefix = `/${s.slug}/${c.slug}/${article.slug}/#`;
+          assert.ok(pin.href.startsWith(prefix), `${file}: labels must link to their own article`);
+          assert.ok(headings.includes(pin.href.slice(prefix.length)), `${file}: missing label target`);
+        }
+      }
+    }
+  }
+  assert.ok(count > 0, 'expected at least one annotated article illustration');
+});
+
 test('curated article FAQs have exactly five distinct useful question-answer pairs', () => {
   let curated = 0;
   for (const section of readdirSync(secDir)) {

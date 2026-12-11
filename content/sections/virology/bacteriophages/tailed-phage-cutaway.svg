@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Tailed bacteriophage cutaway</title>
+<desc id="desc">Schematic of a contractile-tailed phage. A polygonal capsid encloses a coiled genome. A portal connects the base of the head to a collar. A partial cutaway of the tail sheath exposes the central tube. A baseplate at the end of the tail carries fibres. The arrangement is illustrative and not to scale.</desc>
+<defs>
+ <linearGradient id="head" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6eee1"/><stop offset="1" stop-color="#83c3ac"/></linearGradient>
+ <linearGradient id="tail" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2a9a83"/><stop offset="1" stop-color="#79c5a8"/></linearGradient>
+</defs>
+<rect width="1200" height="900" fill="#07383b"/>
+<circle cx="600" cy="460" r="365" fill="#0a4547"/>
+<!-- Opened head: the pale perimeter represents the capsid and the dark interior is a cutaway. -->
+<path d="M600 72 L733 146 L733 272 L600 346 L467 272 L467 146 Z" fill="url(#head)" stroke="#e1f6e9" stroke-width="6"/>
+<path d="M600 94 L713 157 L713 261 L600 324 L487 261 L487 157 Z" fill="#124f50" stroke="#66bca3" stroke-width="3"/>
+<!-- A continuous coiled line is schematic genome, not a literal packing pattern. -->
+<path d="M526 171 C576 133 675 136 684 171 C692 201 533 179 520 207 C505 237 681 209 681 239 C680 267 526 251 539 276 C548 293 620 298 653 279" fill="none" stroke="#f4cb79" stroke-width="10" stroke-linecap="round"/>
+<path d="M567 340 L633 340 L625 358 L575 358 Z" fill="#f2ca79" stroke="#fff0bd" stroke-width="4"/>
+<rect x="560" y="359" width="80" height="28" rx="10" fill="#d28b5d" stroke="#ffe4b8" stroke-width="4"/>
+<!-- Split longitudinal cutaway: central delivery tube is visible between sheath halves. -->
+<rect x="582" y="387" width="36" height="329" rx="5" fill="#f0cd83" stroke="#fff0c3" stroke-width="4"/>
+<rect x="596" y="387" width="8" height="325" fill="#704d36"/>
+<path d="M547 397 L577 397 L577 693 L547 693 Z M623 397 L653 397 L653 693 L623 693 Z" fill="url(#tail)" stroke="#b7ebd8" stroke-width="4"/>
+<g stroke="#d3f2e5" stroke-width="5" opacity=".85">
+ <path d="M548 422 l28 12 M548 454 l28 12 M548 486 l28 12 M548 518 l28 12 M548 550 l28 12 M548 582 l28 12 M548 614 l28 12 M548 646 l28 12 M548 678 l28 12"/>
+ <path d="M624 434 l28 -12 M624 466 l28 -12 M624 498 l28 -12 M624 530 l28 -12 M624 562 l28 -12 M624 594 l28 -12 M624 626 l28 -12 M624 658 l28 -12 M624 690 l28 -12"/>
+</g>
+<path d="M548 697 L652 697 L667 722 L639 742 L561 742 L533 722 Z" fill="#d28b5d" stroke="#ffe1b4" stroke-width="5"/>
+<!-- Fibres extend from the baseplate. -->
+<g fill="none" stroke="#b8ebd6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M554 727 L493 755 L451 831"/><path d="M567 741 L535 790 L517 852"/><path d="M646 727 L707 755 L749 831"/><path d="M633 741 L665 790 L683 852"/></g>
+<g fill="#f1ca81"><circle cx="451" cy="831" r="8"/><circle cx="517" cy="852" r="8"/><circle cx="749" cy="831" r="8"/><circle cx="683" cy="852" r="8"/></g>
+</svg>

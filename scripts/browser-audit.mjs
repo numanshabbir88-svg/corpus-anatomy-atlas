@@ -71,7 +71,7 @@ try {
       if (info.brokenImages.length) pageErrors.push(`broken images: ${info.brokenImages.join(', ')}`);
       findings.push({ path, width, ...info, errors: pageErrors });
       errors.push(...pageErrors.map(error => `${path} @${width}: ${error}`));
-      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/virology/viral-envelope/', '/mycology/nucleus-and-organelles/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/'].includes(path)) {
+      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/virology/viral-envelope/', '/mycology/nucleus-and-organelles/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/', '/virology/bacteriophages/anatomy-of-a-tailed-phage/'].includes(path)) {
         const filename = (path === '/' ? 'home' : path.replace(/^\/+|\/+$/g, '').replaceAll('/', '-'));
         if (path !== '/') await page.locator('.render-plate').first().scrollIntoViewIfNeeded();
         await page.screenshot({ path: `browser-audit/${filename}-${width}.png` });
@@ -110,6 +110,27 @@ try {
         errors.push(`FAQ count ${path} @${width}`);
       if (!(await probe.locator('.article-faq dd').first().isVisible())) errors.push(`FAQ answer not visible ${path} @${width}`);
     }
+    // The article-specific cutaway has eight distinct linked labels and thin leader lines.
+    await probe.goto(base + '/virology/bacteriophages/anatomy-of-a-tailed-phage/', { waitUntil: 'load' });
+    const plate = probe.locator('.visual-plate').first();
+    const labels = plate.locator('.visual-label');
+    if (await labels.count() !== 8 || await plate.locator('.visual-leaders line').count() !== 8)
+      errors.push(`article cutaway annotation count @${width}`);
+    const rects = await labels.evaluateAll(els => els.map(el => {
+      const r = el.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.bottom };
+    }));
+    for (let i = 0; i < rects.length; i++) for (let j = i + 1; j < rects.length; j++) {
+      const a = rects[i], b = rects[j];
+      if (a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top)
+        errors.push(`article cutaway labels overlap @${width}: ${i + 1} and ${j + 1}`);
+    }
+    for (let i = 0; i < await labels.count(); i++) {
+      const label = labels.nth(i), destination = new URL(await label.getAttribute('href'), probe.url());
+      if (!(await probe.locator(destination.hash).count())) errors.push(`article cutaway destination missing @${width}: ${destination.hash}`);
+    }
+    await labels.nth(2).focus();
+    await labels.nth(2).press('Enter');
+    if (!probe.url().endsWith('#the-portal-vertex')) errors.push(`article cutaway keyboard navigation @${width}`);
     await noJs.close();
     await context.close();
   }
