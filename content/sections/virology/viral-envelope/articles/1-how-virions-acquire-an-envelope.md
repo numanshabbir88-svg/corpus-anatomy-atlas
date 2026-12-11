@@ -7,7 +7,37 @@
  "angle": "Structural overview",
  "objective": "Trace the steps by which a virion takes a bilayer from a host membrane and leaves the cell carrying it.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "cooper-membranes", "alberts-membrane-proteins"]
+ "sources": [
+  "gelderblom-virus",
+  "cooper-membranes",
+  "alberts-membrane-proteins"
+ ],
+ "visuals": [
+  "viral-envelope-concept-ai",
+  "viral-spikes-model-ai"
+ ],
+ "faqs": [
+  {
+   "question": "Where does a viral envelope come from?",
+   "answer": "An enveloped virus acquires a lipid bilayer from a host cell membrane during its assembly and release."
+  },
+  {
+   "question": "How do viral glycoproteins reach the envelope?",
+   "answer": "The infected cell makes viral glycoproteins and inserts them into cellular membranes. These proteins can be incorporated into the envelope as a particle buds."
+  },
+  {
+   "question": "What happens during viral budding?",
+   "answer": "A forming particle becomes wrapped in a host-derived membrane and separates from it. The details of assembly and scission differ among viruses."
+  },
+  {
+   "question": "Do all enveloped viruses bud at the cell surface?",
+   "answer": "No. Some bud at the plasma membrane, while others acquire envelopes at internal cellular membranes and leave by other routes."
+  },
+  {
+   "question": "What is viral maturation after budding?",
+   "answer": "Maturation refers to changes in viral components that produce an infectious particle. The timing and mechanism depend on the virus."
+  }
+ ]
 }
 ---
 ## An envelope is taken, never made

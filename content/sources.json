@@ -631,5 +631,17 @@
   "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
   "use": "link-only",
   "verified": "2026-12-07: book landing page fetched; licence not stated on the page, so held as link-only"
+ },
+ "cdc-disinfectants": {
+  "title": "Centers for Disease Control and Prevention. Chemical Disinfectants: Guideline for Disinfection and Sterilization in Healthcare Facilities",
+  "url": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/chemical-disinfectants.html",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "cdc-handwashing": {
+  "title": "Centers for Disease Control and Prevention. About Handwashing",
+  "url": "https://www.cdc.gov/clean-hands/about/index.html",
+  "verified": "2026-12-09",
+  "use": "cite"
  }
 }

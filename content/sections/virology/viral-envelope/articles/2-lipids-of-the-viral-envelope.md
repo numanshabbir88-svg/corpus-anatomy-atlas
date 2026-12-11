@@ -15,6 +15,28 @@
  "visuals": [
   "viral-envelope-concept-ai",
   "viral-spikes-model-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What lipids make up a viral envelope?",
+   "answer": "An envelope is a host-derived lipid bilayer containing phospholipids and, in many animal viruses, cholesterol. Its exact composition varies."
+  },
+  {
+   "question": "Why do membrane lipids form a bilayer?",
+   "answer": "Many membrane lipids have water-attracting heads and water-avoiding tails. In water, a bilayer shields the tails while the heads face the surrounding fluid."
+  },
+  {
+   "question": "Is a viral envelope rigid?",
+   "answer": "The lipid bilayer is fluid: lipids and some proteins can move within it. Its physical properties depend on its composition and environment."
+  },
+  {
+   "question": "Why can cholesterol matter in a viral envelope?",
+   "answer": "Cholesterol can influence membrane order, fluidity and permeability. Its abundance varies with the membrane from which a virus buds."
+  },
+  {
+   "question": "Why do viral envelopes differ in lipid composition?",
+   "answer": "Different viruses acquire membranes from different cellular locations; host cell type and selective incorporation can also affect composition."
+  }
  ]
 }
 ---
