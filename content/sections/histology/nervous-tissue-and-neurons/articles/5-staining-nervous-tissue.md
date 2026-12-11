@@ -96,7 +96,7 @@
      ],
      "label": [
       13,
-      30
+      18
      ],
      "href": "/histology/nervous-tissue-and-neurons/staining-nervous-tissue/#lipid-sparing-methods-mapping-the-sheaths"
     }
