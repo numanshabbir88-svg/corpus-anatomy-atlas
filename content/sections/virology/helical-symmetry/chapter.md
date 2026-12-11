@@ -7,14 +7,44 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of helical symmetry: a rod in side view with pitch and subunit rise marked, a cross-section showing the central channel, and a flexible nucleocapsid coiled inside an envelope; schematic only, not to scale.",
  "structures": [
-  {"name": "Protein subunit", "note": "one identical building unit; many copies follow the same spiral path"},
-  {"name": "Genome strand", "note": "nucleic acid running along the helix, a fixed number of bases bound per subunit"},
-  {"name": "Pitch", "note": "the distance along the axis covered by one complete turn of the helix"},
-  {"name": "Rise", "note": "the axial step from one subunit to the next"},
-  {"name": "Central channel", "note": "the hollow core left along the axis in many helical particles"},
-  {"name": "Flexible nucleocapsid", "note": "a helical coat that bends and coils, found inside enveloped virions"}
+  {
+   "name": "Protein subunit",
+   "note": "one identical building unit; many copies follow the same spiral path"
+  },
+  {
+   "name": "Genome strand",
+   "note": "nucleic acid running along the helix, a fixed number of bases bound per subunit"
+  },
+  {
+   "name": "Pitch",
+   "note": "the distance along the axis covered by one complete turn of the helix"
+  },
+  {
+   "name": "Rise",
+   "note": "the axial step from one subunit to the next"
+  },
+  {
+   "name": "Central channel",
+   "note": "the hollow core left along the axis in many helical particles"
+  },
+  {
+   "name": "Flexible nucleocapsid",
+   "note": "a helical coat that bends and coils, found inside enveloped virions"
+  }
  ],
- "sources": ["gelderblom-virus", "ictv-taxonomy", "baron-structure", "lefkowitz-ictv"]
+ "sources": [
+  "gelderblom-virus",
+  "ictv-taxonomy",
+  "baron-structure",
+  "lefkowitz-ictv"
+ ],
+ "renders": [
+  {
+   "image": "helical-virus-model-ai",
+   "alt": "A stylized rod-shaped virus with a repeating protein coat.",
+   "caption": "Conceptual illustration: A stylized rod-shaped virus with a repeating protein coat. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## The simplest way to coat a genome

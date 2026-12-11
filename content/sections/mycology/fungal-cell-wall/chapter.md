@@ -7,15 +7,48 @@
  "updated": "2026-12-07",
  "caption": "Original schematic cross-section of the fungal wall: chitin inner layer, beta-glucan network, mannoprotein outer layer, with the two main drug-target enzymes marked. Not to scale.",
  "structures": [
-  {"name": "Chitin microfibrils", "note": "inner skeletal layer of N-acetylglucosamine polymers"},
-  {"name": "Beta-1,3-glucan", "note": "branched glucose polymer forming the main load-bearing network"},
-  {"name": "Beta-1,6-glucan", "note": "cross-links that tie glucan, chitin and surface proteins together"},
-  {"name": "Mannoproteins", "note": "heavily glycosylated outer-layer proteins that shield inner wall components"},
-  {"name": "Glucan synthase", "note": "membrane enzyme making beta-1,3-glucan; the echinocandin target"},
-  {"name": "Chitin synthase", "note": "membrane enzyme making chitin; target of chitin synthase inhibitors"},
-  {"name": "Plasma membrane", "note": "lies beneath the wall and carries the synthesizing enzymes"}
+  {
+   "name": "Chitin microfibrils",
+   "note": "inner skeletal layer of N-acetylglucosamine polymers"
+  },
+  {
+   "name": "Beta-1,3-glucan",
+   "note": "branched glucose polymer forming the main load-bearing network"
+  },
+  {
+   "name": "Beta-1,6-glucan",
+   "note": "cross-links that tie glucan, chitin and surface proteins together"
+  },
+  {
+   "name": "Mannoproteins",
+   "note": "heavily glycosylated outer-layer proteins that shield inner wall components"
+  },
+  {
+   "name": "Glucan synthase",
+   "note": "membrane enzyme making beta-1,3-glucan; the echinocandin target"
+  },
+  {
+   "name": "Chitin synthase",
+   "note": "membrane enzyme making chitin; target of chitin synthase inhibitors"
+  },
+  {
+   "name": "Plasma membrane",
+   "note": "lies beneath the wall and carries the synthesizing enzymes"
+  }
  ],
- "sources": ["gow-fungal-wall", "mcginnis-mycology", "cooper-membranes", "baron-structure"]
+ "sources": [
+  "gow-fungal-wall",
+  "mcginnis-mycology",
+  "cooper-membranes",
+  "baron-structure"
+ ],
+ "renders": [
+  {
+   "image": "fungal-wall-model-ai",
+   "alt": "A stylized cutaway of a fungal cell showing a wall outside the membrane.",
+   "caption": "Conceptual illustration: A stylized cutaway of a fungal cell showing a wall outside the membrane. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## A structure with no human counterpart

@@ -29,7 +29,7 @@ Run one with:
 
 ## Illustrations and review status (2026-12-09)
 
-Thirty-three AI-generated conceptual, 3D-style illustrations have been added across selected
+Forty-one AI-generated conceptual, 3D-style illustrations have been added across selected
 histology, bacteriology, virology and mycology chapters. Their provenance is recorded here and in the manifest. Captions describe them as
 conceptual illustrations, not to scale, and not micrographs. They are not a substitute for the labelled
 schematic and require scientific expert review before their accuracy can be relied upon.

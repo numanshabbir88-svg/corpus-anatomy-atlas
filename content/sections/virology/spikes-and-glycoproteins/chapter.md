@@ -7,15 +7,48 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a surface spike: a glycoprotein with receptor-binding head, stalk, membrane anchor and sugar chains, shown singly, as an oligomer and in a two-protein system; schematic only, not to scale.",
  "structures": [
-  {"name": "Spike", "note": "a projection on the virion surface formed by one or more glycoprotein molecules"},
-  {"name": "Receptor-binding domain", "note": "the part of the head that fits a molecule on the host cell"},
-  {"name": "Stalk", "note": "the elongated region linking head to membrane anchor"},
-  {"name": "Transmembrane anchor", "note": "hydrophobic segment holding the glycoprotein in the envelope"},
-  {"name": "Cytoplasmic tail", "note": "short internal segment that contacts matrix or capsid during assembly"},
-  {"name": "Glycan", "note": "host-added sugar chain on the external surface of the protein"},
-  {"name": "Fusion peptide", "note": "hydrophobic segment, hidden until triggered, that inserts into the target membrane"}
+  {
+   "name": "Spike",
+   "note": "a projection on the virion surface formed by one or more glycoprotein molecules"
+  },
+  {
+   "name": "Receptor-binding domain",
+   "note": "the part of the head that fits a molecule on the host cell"
+  },
+  {
+   "name": "Stalk",
+   "note": "the elongated region linking head to membrane anchor"
+  },
+  {
+   "name": "Transmembrane anchor",
+   "note": "hydrophobic segment holding the glycoprotein in the envelope"
+  },
+  {
+   "name": "Cytoplasmic tail",
+   "note": "short internal segment that contacts matrix or capsid during assembly"
+  },
+  {
+   "name": "Glycan",
+   "note": "host-added sugar chain on the external surface of the protein"
+  },
+  {
+   "name": "Fusion peptide",
+   "note": "hydrophobic segment, hidden until triggered, that inserts into the target membrane"
+  }
  ],
- "sources": ["gelderblom-virus", "alberts-membrane-proteins", "cooper-plasma-membrane", "lefkowitz-ictv"]
+ "sources": [
+  "gelderblom-virus",
+  "alberts-membrane-proteins",
+  "cooper-plasma-membrane",
+  "lefkowitz-ictv"
+ ],
+ "renders": [
+  {
+   "image": "viral-spikes-model-ai",
+   "alt": "A stylized viral envelope with surface projections; these vary by virus.",
+   "caption": "Conceptual illustration: A stylized viral envelope with surface projections; these vary by virus. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## What a spike is

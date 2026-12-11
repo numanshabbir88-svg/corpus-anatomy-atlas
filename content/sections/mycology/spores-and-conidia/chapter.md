@@ -7,18 +7,60 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of six ways fungi produce spores: blastic conidia from a phialide, arthroconidia, sporangiospores, ascospores, basidiospores and a zygospore. Not to scale.",
  "structures": [
-  {"name": "Phialide", "note": "a flask-shaped cell from which conidia are produced in succession"},
-  {"name": "Blastic conidia", "note": "asexual spores budded from a conidiogenous cell, borne externally"},
-  {"name": "Arthroconidia", "note": "asexual spores formed by fragmentation of an existing hypha at its septa"},
-  {"name": "Sporangiophore and columella", "note": "the stalk and its dome-shaped tip supporting a sporangium"},
-  {"name": "Sporangium with sporangiospores", "note": "a sac within which asexual spores are enclosed until release"},
-  {"name": "Ascus with ascospores", "note": "a sac in which sexual spores form after meiosis, characteristically in eights"},
-  {"name": "Basidium with sterigmata", "note": "a club-shaped cell bearing sexual spores externally on slender stalks"},
-  {"name": "Basidiospores", "note": "sexual spores borne on the outside of a basidium"},
-  {"name": "Suspensors", "note": "the swollen ends of the two hyphae between which a zygospore forms"},
-  {"name": "Zygospore", "note": "a thick-walled resting sexual spore characteristic of the Mucorales and relatives"}
+  {
+   "name": "Phialide",
+   "note": "a flask-shaped cell from which conidia are produced in succession"
+  },
+  {
+   "name": "Blastic conidia",
+   "note": "asexual spores budded from a conidiogenous cell, borne externally"
+  },
+  {
+   "name": "Arthroconidia",
+   "note": "asexual spores formed by fragmentation of an existing hypha at its septa"
+  },
+  {
+   "name": "Sporangiophore and columella",
+   "note": "the stalk and its dome-shaped tip supporting a sporangium"
+  },
+  {
+   "name": "Sporangium with sporangiospores",
+   "note": "a sac within which asexual spores are enclosed until release"
+  },
+  {
+   "name": "Ascus with ascospores",
+   "note": "a sac in which sexual spores form after meiosis, characteristically in eights"
+  },
+  {
+   "name": "Basidium with sterigmata",
+   "note": "a club-shaped cell bearing sexual spores externally on slender stalks"
+  },
+  {
+   "name": "Basidiospores",
+   "note": "sexual spores borne on the outside of a basidium"
+  },
+  {
+   "name": "Suspensors",
+   "note": "the swollen ends of the two hyphae between which a zygospore forms"
+  },
+  {
+   "name": "Zygospore",
+   "note": "a thick-walled resting sexual spore characteristic of the Mucorales and relatives"
+  }
  ],
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "baron-structure", "cooper-membranes"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "baron-structure",
+  "cooper-membranes"
+ ],
+ "renders": [
+  {
+   "image": "fungal-conidia-model-ai",
+   "alt": "A stylized fungal structure bearing conidia; fungal spore structures vary.",
+   "caption": "Conceptual illustration: A stylized fungal structure bearing conidia; fungal spore structures vary. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## Why the vocabulary has to be exact

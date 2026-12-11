@@ -23,7 +23,8 @@ const base = `http://127.0.0.1:${server.address().port}`;
 const pages = ['/', '/learn/heart-anatomy/', '/learn/heart-anatomy/coronary-circulation/', '/articles/',
   '/histology/epithelial-tissue/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/',
   '/virology/introduction-to-virus-architecture/', '/mycology/fungal-cell-overview/', '/mycology/hyphae/',
-  '/virology/bacteriophages/', '/bacteriology/flagella-and-motility/', '/mycology/yeasts/', '/histology/skin-histology/'];
+  '/virology/bacteriophages/', '/bacteriology/flagella-and-motility/', '/mycology/yeasts/', '/histology/skin-histology/',
+  '/histology/histological-methods/', '/virology/helical-symmetry/', '/mycology/spores-and-conidia/'];
 const errors = [], findings = [];
 mkdirSync('browser-audit', { recursive: true });
 let browser;

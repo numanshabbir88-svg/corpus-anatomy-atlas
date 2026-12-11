@@ -7,14 +7,46 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a section of bacterial plasma membrane with representative proteins for transport, respiration, ATP synthesis and protein export (not to scale).",
  "structures": [
-  {"name": "Phospholipid bilayer", "note": "two leaflets with polar heads outward and fatty acid tails inward"},
-  {"name": "Transport protein", "note": "moves specific nutrients or ions across the membrane"},
-  {"name": "Respiratory chain complex", "note": "passes electrons and pumps protons outward in respiring bacteria"},
-  {"name": "ATP synthase", "note": "uses the inward proton flow to make ATP"},
-  {"name": "Protein-export channel", "note": "translocates proteins destined for the envelope or outside"},
-  {"name": "Peripheral protein", "note": "associated with one surface of the membrane rather than spanning it"}
+  {
+   "name": "Phospholipid bilayer",
+   "note": "two leaflets with polar heads outward and fatty acid tails inward"
+  },
+  {
+   "name": "Transport protein",
+   "note": "moves specific nutrients or ions across the membrane"
+  },
+  {
+   "name": "Respiratory chain complex",
+   "note": "passes electrons and pumps protons outward in respiring bacteria"
+  },
+  {
+   "name": "ATP synthase",
+   "note": "uses the inward proton flow to make ATP"
+  },
+  {
+   "name": "Protein-export channel",
+   "note": "translocates proteins destined for the envelope or outside"
+  },
+  {
+   "name": "Peripheral protein",
+   "note": "associated with one surface of the membrane rather than spanning it"
+  }
  ],
- "sources": ["cooper-plasma-membrane", "cooper-membranes", "alberts-bilayer", "alberts-membrane-proteins", "silhavy-envelope", "baron-structure"]
+ "sources": [
+  "cooper-plasma-membrane",
+  "cooper-membranes",
+  "alberts-bilayer",
+  "alberts-membrane-proteins",
+  "silhavy-envelope",
+  "baron-structure"
+ ],
+ "renders": [
+  {
+   "image": "bacterial-membrane-ai",
+   "alt": "A stylized model of a membrane bilayer with embedded proteins.",
+   "caption": "Conceptual illustration: A stylized model of a membrane bilayer with embedded proteins. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## The boundary of the cell

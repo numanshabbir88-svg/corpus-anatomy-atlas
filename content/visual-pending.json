@@ -42,10 +42,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/histological-methods/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "histology-microtome-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Fixation",
      "Processing",
@@ -612,10 +618,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/lymphoid-organ-histology/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "lymph-node-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Capsule",
      "Subcapsular sinus",
@@ -754,10 +766,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/bacteriology/bacterial-cell-wall/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-wall-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "N-acetylglucosamine (G)",
      "N-acetylmuramic acid (M)",
@@ -782,10 +800,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/bacteriology/bacterial-plasma-membrane/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-membrane-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Phospholipid bilayer",
      "Transport protein",
@@ -1360,10 +1384,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/virology/spikes-and-glycoproteins/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "viral-spikes-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Spike",
      "Receptor-binding domain",
@@ -1387,10 +1417,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/virology/helical-symmetry/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "helical-virus-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Protein subunit",
      "Genome strand",
@@ -1660,10 +1696,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/mycology/fungal-cell-wall/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-wall-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Chitin microfibrils",
      "Beta-1,3-glucan",
@@ -1915,10 +1957,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/mycology/spores-and-conidia/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-conidia-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Phialide",
      "Blastic conidia",
