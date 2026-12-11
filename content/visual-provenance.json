@@ -348,5 +348,12 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "peptidoglycan-mesh": {
+  "method": "Original vector schematic, rasterized from content/sections/bacteriology/bacterial-cell-wall/peptidoglycan-mesh.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }

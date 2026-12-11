@@ -7,7 +7,34 @@
  "angle": "Differences across bacterial groups",
  "objective": "Compare the wall and envelope organization of Gram-positive, Gram-negative and acid-fast bacteria and mycoplasmas, and relate each to staining and drug susceptibility.",
  "updated": "2026-12-07",
- "sources": ["silhavy-envelope", "vollmer-peptidoglycan", "statpearls-gram", "sun-outer-membrane"]
+ "sources": [
+  "silhavy-envelope",
+  "vollmer-peptidoglycan",
+  "statpearls-gram",
+  "sun-outer-membrane"
+ ],
+ "faqs": [
+  {
+   "question": "How do Gram-positive and Gram-negative cell walls differ?",
+   "answer": "Gram-positive bacteria generally have thick peptidoglycan outside the plasma membrane. Gram-negative bacteria have thinner peptidoglycan between inner and outer membranes."
+  },
+  {
+   "question": "What is special about the mycobacterial cell envelope?",
+   "answer": "Mycobacterial peptidoglycan is linked to arabinogalactan and mycolic acids, contributing to an outer lipid-rich barrier and acid-fast staining."
+  },
+  {
+   "question": "Do mycoplasmas have a peptidoglycan wall?",
+   "answer": "No. Mycoplasmas lack a peptidoglycan wall and are naturally resistant to antibiotics that act on that wall."
+  },
+  {
+   "question": "Do archaea have bacterial peptidoglycan?",
+   "answer": "Archaea do not have bacterial peptidoglycan. Their surface layers vary; some have protein layers or chemically distinct pseudopeptidoglycan."
+  },
+  {
+   "question": "Does the Gram stain always identify envelope type perfectly?",
+   "answer": "No. Gram staining is useful but results can vary with sample quality, culture age and other factors; interpretation may require further testing."
+  }
+ ]
 }
 ---
 ## Variations on one theme
