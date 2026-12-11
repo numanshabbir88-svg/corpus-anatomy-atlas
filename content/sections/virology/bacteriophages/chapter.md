@@ -45,10 +45,87 @@
  "renders": [
   {
    "image": "tailed-phage-ai",
-   "alt": "Conceptual illustration: A stylized tailed bacteriophage particle; not all phages have this form.",
-   "caption": "Conceptual illustration: A stylized tailed bacteriophage particle; not all phages have this form. Not a micrograph or to scale."
+   "alt": "A conceptual bacteriophage with an angular head, tail and tail fibres.",
+   "caption": "Conceptual illustration of a tailed bacteriophage. Structures vary among phages; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Phage head",
+     "point": [
+      28,
+      27
+     ],
+     "label": [
+      13,
+      13
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-head"
+    },
+    {
+     "name": "Tail",
+     "point": [
+      48,
+      46
+     ],
+     "label": [
+      16,
+      82
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-tail"
+    },
+    {
+     "name": "Tail fibres",
+     "point": [
+      69,
+      67
+     ],
+     "label": [
+      85,
+      15
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-fibres"
+    }
+   ]
+  },
+  {
+   "image": "bact-overview-ai",
+   "alt": "A conceptual bacterium with surface appendages.",
+   "caption": "Conceptual illustration of a bacterial cell shown as phage-host context; appendages are not present in every bacterium. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Bacterial surface",
+     "point": [
+      29,
+      41
+     ],
+     "label": [
+      14,
+      14
+     ],
+     "href": "/virology/bacteriophages/phage-attachment-to-the-bacterial-envelope/#the-barrier-to-be-crossed"
+    }
+   ]
+  },
+  {
+   "image": "helical-virus-model-ai",
+   "alt": "A conceptual helical protein coat forming a rod.",
+   "caption": "Conceptual illustration of a helical viral coat for comparison with tailed particles; not a specific phage, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Helical coat",
+     "point": [
+      50,
+      47
+     ],
+     "label": [
+      15,
+      16
+     ],
+     "href": "/virology/bacteriophages/phage-diversity-beyond-tailed-phages/#filamentous-phages"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## Viruses with a different problem to solve

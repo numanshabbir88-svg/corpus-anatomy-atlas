@@ -7,7 +7,37 @@
  "angle": "Differences across groups",
  "objective": "Survey the architectural variety of bacteriophages and explain why tail morphology no longer defines phage families.",
  "updated": "2026-12-07",
- "sources": ["ictv-taxonomy", "lefkowitz-ictv", "gelderblom-virus"]
+ "sources": [
+  "ictv-taxonomy",
+  "lefkowitz-ictv",
+  "gelderblom-virus"
+ ],
+ "visuals": [
+  "tailed-phage-ai",
+  "helical-virus-model-ai"
+ ],
+ "faqs": [
+  {
+   "question": "Do all bacteriophages have a head and tail?",
+   "answer": "No. Tailed particles are common, but phages also include filamentous and small icosahedral forms, among other architectures."
+  },
+  {
+   "question": "What is a filamentous phage?",
+   "answer": "A filamentous phage has an elongated particle built around its genome. Some are released continuously from a growing host rather than by immediate cell lysis."
+  },
+  {
+   "question": "Can bacteriophages contain lipid membranes?",
+   "answer": "Yes. Some phages have an internal lipid membrane, while a smaller number have an envelope on the outside of the particle."
+  },
+  {
+   "question": "Do all phages have DNA genomes?",
+   "answer": "No. Phages can have DNA or RNA genomes, with different strandedness and organization in different groups."
+  },
+  {
+   "question": "Why does phage appearance not determine its family by itself?",
+   "answer": "Modern virus classification uses evolutionary and molecular evidence as well as structural information. Similar particle shapes do not necessarily establish close relationships."
+  }
+ ]
 }
 ---
 ## The familiar form is not the only one
