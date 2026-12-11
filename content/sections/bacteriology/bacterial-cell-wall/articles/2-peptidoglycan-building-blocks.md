@@ -7,7 +7,114 @@
  "angle": "Molecular organization",
  "objective": "Identify the sugars, peptide components and cross-link types of peptidoglycan, and explain which features are unique to bacteria.",
  "updated": "2026-12-07",
- "sources": ["vollmer-peptidoglycan", "baron-structure", "silhavy-envelope"]
+ "sources": [
+  "vollmer-peptidoglycan",
+  "baron-structure",
+  "silhavy-envelope"
+ ],
+ "faqs": [
+  {
+   "question": "What sugars make up peptidoglycan?",
+   "answer": "Peptidoglycan glycan strands generally contain alternating N-acetylglucosamine, or NAG, and N-acetylmuramic acid, or NAM."
+  },
+  {
+   "question": "What is attached to NAM in peptidoglycan?",
+   "answer": "A short peptide stem is attached to NAM. Its amino-acid sequence and length vary among bacteria and with wall maturation."
+  },
+  {
+   "question": "How are peptidoglycan strands connected?",
+   "answer": "Peptide stems on neighbouring glycan strands can be cross-linked directly or through a short peptide bridge, depending on the organism."
+  },
+  {
+   "question": "Why does peptidoglycan contain D-amino acids?",
+   "answer": "Its peptide stems commonly include D-alanine and D-glutamate. Their presence contributes to the distinctive chemistry of bacterial cell walls."
+  },
+  {
+   "question": "Which peptidoglycan bond does lysozyme cut?",
+   "answer": "Lysozyme cleaves the beta-1,4 glycosidic linkage in the glycan backbone between NAM and NAG sugars."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "peptidoglycan-mesh",
+   "alt": "Schematic of two bacterial peptidoglycan sugar strands with alternating NAG and NAM, peptide stems and a cross-link.",
+   "caption": "Schematic peptidoglycan mesh, not a micrograph or to scale. Green circles indicate NAG, orange circles NAM, and small circles represent peptide units; one direct cross-link is shown. Wall chemistry and cross-links vary among bacteria.",
+   "hotspots": [
+    {
+     "name": "NAG sugar",
+     "point": [
+      31.7,
+      33.9
+     ],
+     "label": [
+      13,
+      18
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/#the-sugars"
+    },
+    {
+     "name": "Glycosidic bond",
+     "point": [
+      36.25,
+      33.9
+     ],
+     "label": [
+      13,
+      38
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/#the-sugars"
+    },
+    {
+     "name": "Peptide stem",
+     "point": [
+      40.8,
+      41.1
+     ],
+     "label": [
+      13,
+      59
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/#the-peptide-stem"
+    },
+    {
+     "name": "NAM sugar",
+     "point": [
+      40.8,
+      33.9
+     ],
+     "label": [
+      87,
+      18
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/#the-sugars"
+    },
+    {
+     "name": "Cross-link",
+     "point": [
+      50,
+      51.4
+     ],
+     "label": [
+      87,
+      42
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/#cross-links"
+    },
+    {
+     "name": "Glycan strand",
+     "point": [
+      54.2,
+      66.1
+     ],
+     "label": [
+      87,
+      65
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/#the-sugars"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The parts list

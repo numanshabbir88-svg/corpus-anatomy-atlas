@@ -34,7 +34,8 @@ const pages = ['/', '/learn/heart-anatomy/', '/learn/heart-anatomy/coronary-circ
   '/histology/introduction-to-microanatomy/the-four-basic-tissues/', '/bacteriology/bacterial-cell-overview/layers-of-the-bacterial-cell/',
   '/virology/spikes-and-glycoproteins/', '/virology/spikes-and-glycoproteins/anatomy-of-a-viral-spike/', '/virology/helical-symmetry/geometry-of-a-helical-capsid/',
   '/virology/bacteriophages/anatomy-of-a-tailed-phage/', '/virology/viral-envelope/envelope-fragility-and-disinfection/',
-  '/virology/viral-envelope/how-virions-acquire-an-envelope/', '/virology/viral-envelope/lipids-of-the-viral-envelope/'];
+  '/virology/viral-envelope/how-virions-acquire-an-envelope/', '/virology/viral-envelope/lipids-of-the-viral-envelope/',
+  '/bacteriology/bacterial-cell-wall/peptidoglycan-sacculus-architecture/', '/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/'];
 const errors = [], findings = [];
 mkdirSync('browser-audit', { recursive: true });
 let browser;
@@ -72,7 +73,7 @@ try {
       if (info.brokenImages.length) pageErrors.push(`broken images: ${info.brokenImages.join(', ')}`);
       findings.push({ path, width, ...info, errors: pageErrors });
       errors.push(...pageErrors.map(error => `${path} @${width}: ${error}`));
-      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/virology/viral-envelope/', '/mycology/nucleus-and-organelles/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/', '/virology/bacteriophages/anatomy-of-a-tailed-phage/', '/virology/viral-envelope/how-virions-acquire-an-envelope/', '/virology/viral-envelope/lipids-of-the-viral-envelope/'].includes(path)) {
+      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/virology/viral-envelope/', '/mycology/nucleus-and-organelles/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/', '/virology/bacteriophages/anatomy-of-a-tailed-phage/', '/virology/viral-envelope/how-virions-acquire-an-envelope/', '/virology/viral-envelope/lipids-of-the-viral-envelope/', '/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/'].includes(path)) {
         const filename = (path === '/' ? 'home' : path.replace(/^\/+|\/+$/g, '').replaceAll('/', '-'));
         if (path !== '/') await page.locator('.render-plate').first().scrollIntoViewIfNeeded();
         await page.screenshot({ path: `browser-audit/${filename}-${width}.png` });
@@ -116,6 +117,8 @@ try {
       ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
       ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
       ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
+      ['/bacteriology/bacterial-cell-wall/peptidoglycan-sacculus-architecture/', 6, '#the-basic-mesh'],
+      ['/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', 6, '#the-peptide-stem'],
     ]) {
       await probe.goto(base + path, { waitUntil: 'load' });
       const plate = probe.locator('.visual-plate').first();

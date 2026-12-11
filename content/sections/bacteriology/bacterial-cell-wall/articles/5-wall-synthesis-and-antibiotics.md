@@ -7,7 +7,34 @@
  "angle": "Growth and clinical significance",
  "objective": "Outline the stages of peptidoglycan synthesis and explain where lysozyme, beta-lactams, glycopeptides and other agents act, including common resistance mechanisms.",
  "updated": "2026-12-07",
- "sources": ["vollmer-peptidoglycan", "silhavy-envelope", "depedro-wall", "baron-structure"]
+ "sources": [
+  "vollmer-peptidoglycan",
+  "silhavy-envelope",
+  "depedro-wall",
+  "baron-structure"
+ ],
+ "faqs": [
+  {
+   "question": "What is lipid II in bacterial wall synthesis?",
+   "answer": "Lipid II is a membrane-linked carrier bearing a peptidoglycan building block. It is transported across the membrane for incorporation into the wall."
+  },
+  {
+   "question": "How do beta-lactam antibiotics affect the bacterial wall?",
+   "answer": "Beta-lactams inhibit susceptible penicillin-binding proteins involved in peptidoglycan cross-linking, disrupting wall synthesis in susceptible bacteria."
+  },
+  {
+   "question": "How does vancomycin interfere with peptidoglycan synthesis?",
+   "answer": "Vancomycin binds the D-alanyl-D-alanine end of susceptible precursors, hindering their incorporation into the growing wall."
+  },
+  {
+   "question": "How does lysozyme damage bacterial peptidoglycan?",
+   "answer": "Lysozyme cleaves a glycosidic bond in the peptidoglycan backbone. Access and susceptibility vary between bacteria."
+  },
+  {
+   "question": "How can bacteria resist wall-targeting antibiotics?",
+   "answer": "Mechanisms include enzymes that break down beta-lactams, altered drug targets, changes to precursor termini and reduced drug entry. The mechanism depends on the bacterium and drug."
+  }
+ ]
 }
 ---
 ## A wall that is always under construction

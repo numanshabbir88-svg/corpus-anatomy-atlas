@@ -7,7 +7,37 @@
  "angle": "Functions of structures",
  "objective": "Explain the main functions of the peptidoglycan wall and predict the consequences for a bacterium when the wall is damaged or absent.",
  "updated": "2026-12-07",
- "sources": ["vollmer-peptidoglycan", "depedro-wall", "silhavy-envelope", "young-shape"]
+ "sources": [
+  "vollmer-peptidoglycan",
+  "depedro-wall",
+  "silhavy-envelope",
+  "young-shape"
+ ],
+ "faqs": [
+  {
+   "question": "What is the main function of the bacterial cell wall?",
+   "answer": "The peptidoglycan wall helps most bacteria resist internal pressure and maintain their shape."
+  },
+  {
+   "question": "How does the cell wall help bacterial division?",
+   "answer": "New peptidoglycan is made at the division site to form a septum. Wall-remodelling enzymes help separate the resulting daughter cells."
+  },
+  {
+   "question": "Can bacterial cells survive without a cell wall?",
+   "answer": "Some bacteria naturally lack a wall. Other cells can survive wall removal under suitable protective conditions, but are often fragile."
+  },
+  {
+   "question": "Does the bacterial cell wall act like a plasma membrane?",
+   "answer": "No. Peptidoglycan is a porous structural mesh; the plasma membrane is a selective barrier. Gram-negative bacteria also have an outer membrane."
+  },
+  {
+   "question": "How does the immune system detect bacterial cell-wall fragments?",
+   "answer": "Innate immune receptors, including NOD proteins inside cells, can recognize particular peptidoglycan fragments released during bacterial growth or breakdown."
+  }
+ ],
+ "visuals": [
+  "bacterial-wall-model-ai"
+ ]
 }
 ---
 ## A structure with several jobs

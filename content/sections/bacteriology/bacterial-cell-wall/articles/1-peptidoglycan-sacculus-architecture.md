@@ -7,7 +7,117 @@
  "angle": "Structural overview",
  "objective": "Describe the overall architecture of the peptidoglycan wall as a single cross-linked sacculus, and explain how its thickness and connections differ between envelope types.",
  "updated": "2026-12-07",
- "sources": ["vollmer-peptidoglycan", "depedro-wall", "silhavy-envelope"]
+ "sources": [
+  "vollmer-peptidoglycan",
+  "depedro-wall",
+  "silhavy-envelope"
+ ],
+ "faqs": [
+  {
+   "question": "What is the bacterial peptidoglycan sacculus?",
+   "answer": "The sacculus is the cross-linked peptidoglycan mesh that surrounds the cytoplasmic membrane of most bacteria and helps maintain cell shape."
+  },
+  {
+   "question": "What are the main components of the peptidoglycan mesh?",
+   "answer": "Glycan strands of alternating sugars are connected by links between short peptide stems, forming a network around the cell."
+  },
+  {
+   "question": "Is the peptidoglycan wall the same thickness in all bacteria?",
+   "answer": "No. It is generally thick in Gram-positive bacteria and much thinner in Gram-negative bacteria, where it lies between two membranes."
+  },
+  {
+   "question": "Can molecules pass through the bacterial cell wall?",
+   "answer": "The peptidoglycan mesh is porous. Passage depends on the molecule and on other envelope layers, including the outer membrane of Gram-negative bacteria."
+  },
+  {
+   "question": "How can a bacterial sacculus grow without losing integrity?",
+   "answer": "Wall-building enzymes add material while other enzymes cut existing bonds in a coordinated process. The details vary among bacteria."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "peptidoglycan-mesh",
+   "alt": "Schematic of two bacterial peptidoglycan sugar strands with alternating NAG and NAM, peptide stems and a cross-link.",
+   "caption": "Schematic peptidoglycan mesh, not a micrograph or to scale. Green circles indicate NAG, orange circles NAM, and small circles represent peptide units; one direct cross-link is shown. Wall chemistry and cross-links vary among bacteria.",
+   "hotspots": [
+    {
+     "name": "NAG sugar",
+     "point": [
+      31.7,
+      33.9
+     ],
+     "label": [
+      13,
+      18
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-sacculus-architecture/#the-basic-mesh"
+    },
+    {
+     "name": "Glycosidic bond",
+     "point": [
+      36.25,
+      33.9
+     ],
+     "label": [
+      13,
+      38
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-sacculus-architecture/#the-basic-mesh"
+    },
+    {
+     "name": "Peptide stem",
+     "point": [
+      40.8,
+      41.1
+     ],
+     "label": [
+      13,
+      59
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-sacculus-architecture/#the-basic-mesh"
+    },
+    {
+     "name": "NAM sugar",
+     "point": [
+      40.8,
+      33.9
+     ],
+     "label": [
+      87,
+      18
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-sacculus-architecture/#the-basic-mesh"
+    },
+    {
+     "name": "Cross-link",
+     "point": [
+      50,
+      51.4
+     ],
+     "label": [
+      87,
+      42
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-sacculus-architecture/#the-basic-mesh"
+    },
+    {
+     "name": "Glycan strand",
+     "point": [
+      54.2,
+      66.1
+     ],
+     "label": [
+      87,
+      65
+     ],
+     "href": "/bacteriology/bacterial-cell-wall/peptidoglycan-sacculus-architecture/#the-basic-mesh"
+    }
+   ]
+  }
+ ],
+ "visuals": [
+  "bacterial-wall-model-ai"
+ ]
 }
 ---
 ## A wall made of one molecule
