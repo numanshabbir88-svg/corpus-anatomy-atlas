@@ -30,7 +30,8 @@ const pages = ['/', '/learn/heart-anatomy/', '/learn/heart-anatomy/coronary-circ
   '/histology/glands-and-glandular-epithelium/', '/mycology/yeasts/budding-and-the-yeast-cell-cycle/',
   '/histology/cardiac-muscle-tissue/', '/mycology/molds/', '/mycology/mycelium/', '/mycology/dimorphic-fungi/',
   '/mycology/fungal-membrane-and-ergosterol/', '/virology/viral-envelope/',
-  '/histology/respiratory-tract-histology/', '/histology/neuroglia/', '/mycology/nucleus-and-organelles/', '/mycology/reproductive-structures/'];
+  '/histology/respiratory-tract-histology/', '/histology/neuroglia/', '/mycology/nucleus-and-organelles/', '/mycology/reproductive-structures/',
+  '/histology/introduction-to-microanatomy/the-four-basic-tissues/', '/bacteriology/bacterial-cell-overview/layers-of-the-bacterial-cell/'];
 const errors = [], findings = [];
 mkdirSync('browser-audit', { recursive: true });
 let browser;
@@ -99,6 +100,12 @@ try {
       if (!(await first.evaluate(el => el === document.activeElement))) errors.push(`visual label not keyboard focusable ${path} @${width}`);
       await first.press('Enter');
       if (probe.url() !== destination.href || !(await probe.locator(destination.hash).count())) errors.push(`visual label destination ${path} @${width}`);
+    }
+    for (const path of ['/histology/introduction-to-microanatomy/the-four-basic-tissues/', '/bacteriology/bacterial-cell-overview/layers-of-the-bacterial-cell/']) {
+      await probe.goto(base + path, { waitUntil: 'load' });
+      if (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5)
+        errors.push(`FAQ count ${path} @${width}`);
+      if (!(await probe.locator('.article-faq dd').first().isVisible())) errors.push(`FAQ answer not visible ${path} @${width}`);
     }
     await noJs.close();
     await context.close();

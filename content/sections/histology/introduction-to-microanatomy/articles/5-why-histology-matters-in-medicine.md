@@ -7,7 +7,33 @@
  "angle": "Clinical significance",
  "objective": "Explain how histological examination contributes to diagnosis and treatment, and state what a slide can and cannot establish.",
  "updated": "2026-12-07",
- "sources": ["statpearls-staining", "statpearls-epithelial", "statpearls-connective"]
+ "sources": [
+  "statpearls-staining",
+  "statpearls-epithelial",
+  "statpearls-connective"
+ ],
+ "faqs": [
+  {
+   "question": "Why is histology useful in medicine?",
+   "answer": "Histology shows tissue architecture and cellular changes that can contribute to diagnosing disease. Findings are interpreted with the patient’s clinical and other test information."
+  },
+  {
+   "question": "What is the difference between a biopsy and an excision specimen?",
+   "answer": "A biopsy samples tissue for examination. An excision specimen removes a whole lesion or organ and can also be examined for disease at its margins."
+  },
+  {
+   "question": "What is a frozen section used for?",
+   "answer": "A frozen section provides a rapid tissue assessment, sometimes during surgery. It is faster than routine processing but usually provides less detail."
+  },
+  {
+   "question": "How can immunohistochemistry help assess a tumour?",
+   "answer": "It uses antibodies to identify proteins in tumour cells. The results may help establish tissue of origin or inform whether a targeted treatment is likely to be useful."
+  },
+  {
+   "question": "Can a tissue slide provide a diagnosis on its own?",
+   "answer": "A slide is one piece of evidence and may sample only part of a lesion. A qualified pathologist interprets it in context alongside clinical information and other tests."
+  }
+ ]
 }
 ---
 ## Structure is the evidence

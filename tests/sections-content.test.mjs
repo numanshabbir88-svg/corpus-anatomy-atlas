@@ -109,3 +109,28 @@ test('curated visual-guide labels point to real article sections and valid image
   }
   assert.ok(count > 0, 'at least one curated label should be tested');
 });
+
+test('curated article FAQs have exactly five distinct useful question-answer pairs', () => {
+  let curated = 0;
+  for (const section of readdirSync(secDir)) {
+    const sectionPath = join(secDir, section);
+    if (!statSync(sectionPath).isDirectory()) continue;
+    for (const chapter of readdirSync(sectionPath)) {
+      const articles = join(sectionPath, chapter, 'articles');
+      if (!existsSync(articles)) continue;
+      for (const name of readdirSync(articles).filter(n => n.endsWith('.md'))) {
+        const file = join(articles, name), faqs = front(file).faqs;
+        if (faqs === undefined) continue;
+        curated++;
+        assert.equal(faqs.length, 5, `${file}: requires five FAQs`);
+        assert.equal(new Set(faqs.map(f => f.question.trim().toLowerCase())).size, 5, `${file}: duplicate questions`);
+        for (const { question, answer } of faqs) {
+          assert.ok(question.trim().endsWith('?') && question.trim().length >= 10 && question.length <= 200, file);
+          assert.ok(answer.trim().length >= 20 && answer.length <= 600, file);
+          assert.doesNotMatch(question + answer, /[<>]/, `${file}: FAQ must be plain text`);
+        }
+      }
+    }
+  }
+  assert.ok(curated >= 10, 'expected at least the initial ten curated articles');
+});

@@ -15,6 +15,28 @@
  "visuals": [
   "organ-wall-layers-ai",
   "epithelial-layer-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What are the four basic tissue types?",
+   "answer": "The four basic types are epithelial, connective, muscle and nervous tissue. They differ in how their cells and extracellular material are arranged and in the functions they perform."
+  },
+  {
+   "question": "How does epithelium differ from connective tissue?",
+   "answer": "Epithelium is made of closely packed cells that form sheets. Connective tissue generally has fewer cells spread through abundant extracellular matrix."
+  },
+  {
+   "question": "Does epithelial tissue contain blood vessels?",
+   "answer": "Epithelium is avascular. Its cells receive oxygen and nutrients by diffusion from vessels in the underlying connective tissue."
+  },
+  {
+   "question": "What are the three types of muscle tissue?",
+   "answer": "Skeletal, cardiac and smooth muscle differ in cell shape, the presence of striations and whether their activity is under voluntary control."
+  },
+  {
+   "question": "What are the main components of nervous tissue?",
+   "answer": "Nervous tissue contains neurons that carry signals and glial cells that support neurons, maintain their environment and help insulate their processes."
+  }
  ]
 }
 ---

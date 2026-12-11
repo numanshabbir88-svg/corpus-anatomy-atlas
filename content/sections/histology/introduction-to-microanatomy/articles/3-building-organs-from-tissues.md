@@ -15,6 +15,28 @@
  "visuals": [
   "organ-wall-layers-ai",
   "epithelial-layer-ai"
+ ],
+ "faqs": [
+  {
+   "question": "How are organs built from tissues?",
+   "answer": "Organs combine the four basic tissue types in different arrangements and proportions. Their architecture depends on how those tissues support the organ’s work."
+  },
+  {
+   "question": "What is the general plan of a hollow organ wall?",
+   "answer": "A common simplified plan has a lining epithelium, supporting connective tissue, muscle and an outer covering. The layers and their thickness vary among organs."
+  },
+  {
+   "question": "What is the difference between parenchyma and stroma?",
+   "answer": "Parenchyma performs an organ’s characteristic work. Stroma is its supporting framework, including connective tissue, vessels and nerves."
+  },
+  {
+   "question": "What are an organ capsule and septa?",
+   "answer": "A capsule is a connective tissue covering around many solid organs. Septa extend inward from it, subdividing tissue and carrying vessels and nerves."
+  },
+  {
+   "question": "How do mucous and serous membranes differ?",
+   "answer": "Mucous membranes line passages that open to the outside. Serous membranes line closed body cavities and cover organs, helping surfaces slide against one another."
+  }
  ]
 }
 ---

@@ -7,7 +7,33 @@
  "angle": "Practical identification method",
  "objective": "Apply a repeatable sequence for identifying an unknown histological section and avoid the common errors of plane of section and artefact.",
  "updated": "2026-12-07",
- "sources": ["statpearls-staining", "statpearls-epithelial", "statpearls-connective"]
+ "sources": [
+  "statpearls-staining",
+  "statpearls-epithelial",
+  "statpearls-connective"
+ ],
+ "faqs": [
+  {
+   "question": "Why begin examining a histology slide at low magnification?",
+   "answer": "Low magnification shows overall architecture, including a lumen, capsule, layers or lobules. It helps prevent a small unrepresentative area from being mistaken for the whole section."
+  },
+  {
+   "question": "How does a lumen help orient a tissue section?",
+   "answer": "A lumen suggests a hollow structure. Once it is found, the lining epithelium can be identified and the surrounding layers followed outward."
+  },
+  {
+   "question": "How can the plane of section change a structure’s appearance?",
+   "answer": "A tube cut across can look like a ring, while the same tube cut lengthwise may appear as parallel walls. Oblique cuts can produce other profiles."
+  },
+  {
+   "question": "What are common histology preparation artefacts?",
+   "answer": "Shrinkage spaces, folds, tears, stain deposits and loss of material such as fat can arise during processing. They should not automatically be interpreted as normal structures."
+  },
+  {
+   "question": "Why should tissue not be identified by colour alone?",
+   "answer": "Stain colours depend on the method used and indicate chemical properties rather than identity by themselves. Tissue architecture and cell features are also needed."
+  }
+ ]
 }
 ---
 ## The problem with memorising slides

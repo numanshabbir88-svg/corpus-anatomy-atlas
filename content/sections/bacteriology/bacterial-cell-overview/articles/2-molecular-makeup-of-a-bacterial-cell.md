@@ -7,7 +7,34 @@
  "angle": "Molecular organization",
  "objective": "Describe the major classes of molecules in a bacterial cell, where each is located, and which envelope polymers are unique to bacteria.",
  "updated": "2026-12-07",
- "sources": ["baron-structure", "vollmer-peptidoglycan", "silhavy-envelope", "cooper-membranes"]
+ "sources": [
+  "baron-structure",
+  "vollmer-peptidoglycan",
+  "silhavy-envelope",
+  "cooper-membranes"
+ ],
+ "faqs": [
+  {
+   "question": "What are the major classes of bacterial macromolecules?",
+   "answer": "Bacterial cells contain proteins, nucleic acids, lipids and polysaccharides. These molecules contribute to cell structure, information storage and metabolism."
+  },
+  {
+   "question": "Why is water important to a bacterial cell?",
+   "answer": "Water is the medium in which dissolved substances move and many cellular reactions occur. It is a major component of the cytoplasm."
+  },
+  {
+   "question": "What do bacterial proteins do?",
+   "answer": "Proteins act as enzymes and also form structural and transport components. Their functions depend on the particular proteins and where they are located."
+  },
+  {
+   "question": "Where are lipids found in a bacterial cell?",
+   "answer": "Lipids are important components of bacterial membranes. Their arrangement in a bilayer helps form a boundary between the cytoplasm and its surroundings."
+  },
+  {
+   "question": "What is peptidoglycan made from?",
+   "answer": "Peptidoglycan is a bacterial cell-wall polymer made of sugar chains linked by short peptides. It helps the wall resist internal pressure."
+  }
+ ]
 }
 ---
 ## Thinking about a cell as chemistry

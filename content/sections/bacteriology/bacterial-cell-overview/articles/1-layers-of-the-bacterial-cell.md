@@ -7,7 +7,33 @@
  "angle": "Structural overview",
  "objective": "Name the layers and compartments of a typical bacterial cell in order from outside to inside, and state which of them are present in every bacterium.",
  "updated": "2026-12-07",
- "sources": ["baron-structure", "silhavy-envelope", "openstax-prokaryotic"]
+ "sources": [
+  "baron-structure",
+  "silhavy-envelope",
+  "openstax-prokaryotic"
+ ],
+ "faqs": [
+  {
+   "question": "What is a bacterial cell envelope?",
+   "answer": "The envelope includes the plasma membrane and, in most bacteria, a cell wall. Gram-negative bacteria also have an outer membrane outside a thin peptidoglycan layer."
+  },
+  {
+   "question": "How do a capsule and a slime layer differ?",
+   "answer": "A capsule is an organised, firmly attached outer layer. A slime layer is looser and more diffuse; both are forms of glycocalyx."
+  },
+  {
+   "question": "What is the role of bacterial peptidoglycan?",
+   "answer": "Peptidoglycan forms a cross-linked mesh that helps resist internal pressure and contributes to bacterial cell shape. Some bacteria, including mycoplasmas, lack a cell wall."
+  },
+  {
+   "question": "What is the bacterial nucleoid?",
+   "answer": "The nucleoid is the region containing the bacterial chromosome. It is not enclosed within a membrane-bound nucleus."
+  },
+  {
+   "question": "Are plasmids present in every bacterial cell?",
+   "answer": "No. Plasmids are optional DNA molecules that replicate independently of the chromosome and can carry additional genes, including antibiotic resistance genes."
+  }
+ ]
 }
 ---
 ## Reading a bacterium like a cross-section
