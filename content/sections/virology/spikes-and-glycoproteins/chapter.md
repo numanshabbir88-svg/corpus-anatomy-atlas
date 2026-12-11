@@ -45,10 +45,68 @@
  "renders": [
   {
    "image": "viral-spikes-model-ai",
-   "alt": "A stylized viral envelope with surface projections; these vary by virus.",
-   "caption": "Conceptual illustration: A stylized viral envelope with surface projections; these vary by virus. Not a micrograph or to scale."
+   "alt": "A conceptual close view of viral surface projections in a lipid bilayer.",
+   "caption": "Conceptual illustration of viral surface proteins embedded in a lipid envelope. The shape varies between viruses; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Spike head",
+     "point": [
+      53,
+      19
+     ],
+     "label": [
+      84,
+      14
+     ],
+     "href": "/virology/spikes-and-glycoproteins/anatomy-of-a-viral-spike/#the-head"
+    },
+    {
+     "name": "Lipid bilayer",
+     "point": [
+      53,
+      44
+     ],
+     "label": [
+      15,
+      84
+     ],
+     "href": "/virology/spikes-and-glycoproteins/anatomy-of-a-viral-spike/#the-transmembrane-anchor"
+    }
+   ]
+  },
+  {
+   "image": "viral-envelope-concept-ai",
+   "alt": "A conceptual enveloped virus particle with projections on its surface.",
+   "caption": "Conceptual illustration of a generic enveloped virus and its surface projections. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Surface spikes",
+     "point": [
+      44,
+      14
+     ],
+     "label": [
+      84,
+      15
+     ],
+     "href": "/virology/spikes-and-glycoproteins/receptor-binding-and-tropism/#infection-begins-with-a-fit"
+    },
+    {
+     "name": "Envelope",
+     "point": [
+      30,
+      50
+     ],
+     "label": [
+      15,
+      83
+     ],
+     "href": "/virology/spikes-and-glycoproteins/how-fusion-proteins-merge-membranes/#the-problem-fusion-solves"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## What a spike is

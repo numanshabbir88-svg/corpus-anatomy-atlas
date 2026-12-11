@@ -13589,7 +13589,7 @@
        "kind": "svg_diagram",
        "file": "content/sections/virology/spikes-and-glycoproteins/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
@@ -13597,6 +13597,16 @@
        "kind": "3d_render",
        "image": "viral-spikes-model-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "viral-envelope-concept-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
        "integrated": true,
@@ -13723,7 +13733,7 @@
        "kind": "svg_diagram",
        "file": "content/sections/virology/helical-symmetry/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
@@ -13731,6 +13741,26 @@
        "kind": "3d_render",
        "image": "helical-virus-model-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "tailed-phage-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "viral-envelope-concept-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
        "integrated": true,

@@ -7,7 +7,36 @@
  "angle": "Biological significance",
  "objective": "Weigh the advantages and limitations of helical architecture and explain where it is favoured over a closed shell.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "ictv-taxonomy", "baron-structure"]
+ "sources": [
+  "gelderblom-virus",
+  "ictv-taxonomy",
+  "baron-structure"
+ ],
+ "visuals": [
+  "helical-virus-model-ai"
+ ],
+ "faqs": [
+  {
+   "question": "Why can a helical coat be genetically economical?",
+   "answer": "A repeated coat can be built from many copies of the same protein, allowing a relatively small amount of genetic information to specify a large structure."
+  },
+  {
+   "question": "How can a helical coat accommodate changes in genome length?",
+   "answer": "A coat assembled along the genome can, in suitable systems, grow longer or shorter as the length of the nucleic acid changes. The limits depend on the virus."
+  },
+  {
+   "question": "How does a helical coat protect a viral genome?",
+   "answer": "Coat proteins associate along the nucleic acid and can shield it from the environment. The exact protection and accessibility depend on the nucleocapsid."
+  },
+  {
+   "question": "What is a limitation of an unenveloped helical particle?",
+   "answer": "Its protein coat forms the exposed outer surface and must withstand the surrounding environment. An elongated shape can also impose mechanical constraints."
+  },
+  {
+   "question": "How is a helical coat different from a closed shell?",
+   "answer": "A helical coat is assembled along an axis, often around its genome. A closed icosahedral shell forms a bounded container with a more fixed internal volume."
+  }
+ ]
 }
 ---
 ## A design question worth asking

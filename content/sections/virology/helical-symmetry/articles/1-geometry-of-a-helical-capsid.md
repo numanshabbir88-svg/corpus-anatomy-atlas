@@ -7,7 +7,37 @@
  "angle": "Geometry and structural overview",
  "objective": "Define the parameters that describe a helical capsid and explain what each one is determined by.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "baron-structure", "ictv-taxonomy"]
+ "sources": [
+  "gelderblom-virus",
+  "baron-structure",
+  "ictv-taxonomy"
+ ],
+ "visuals": [
+  "helical-virus-model-ai",
+  "tailed-phage-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is a helical viral capsid?",
+   "answer": "A helical capsid is a protein coat whose repeating subunits are arranged around an axis. It can form a rod or a flexible filament, depending on the virus."
+  },
+  {
+   "question": "What do pitch and rise mean in a helical capsid?",
+   "answer": "Pitch is the distance advanced along the axis in one complete turn. Rise is the axial advance between successive subunits."
+  },
+  {
+   "question": "Must a helix have a whole number of subunits per turn?",
+   "answer": "No. A helix can have a non-integral number of subunits per turn, so its exact pattern repeats only after more than one turn."
+  },
+  {
+   "question": "What influences the length of a helical nucleocapsid?",
+   "answer": "In a simple helical nucleocapsid, coat proteins assemble along the genome, so genome length is an important determinant of the completed structure’s length."
+  },
+  {
+   "question": "Are bacteriophage tails helical capsids?",
+   "answer": "Many phage tails contain helical protein assemblies, but they are not the genome-containing capsid. In tailed phages, the genome is held in the head."
+  }
+ ]
 }
 ---
 ## A helix is defined by three numbers

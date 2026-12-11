@@ -41,10 +41,87 @@
  "renders": [
   {
    "image": "helical-virus-model-ai",
-   "alt": "A stylized rod-shaped virus with a repeating protein coat.",
-   "caption": "Conceptual illustration: A stylized rod-shaped virus with a repeating protein coat. Not a micrograph or to scale."
+   "alt": "A conceptual rod-shaped virus coat with repeated protein-like subunits and an open end.",
+   "caption": "Conceptual illustration of a helical viral coat. This simplified model does not show the genome; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Helical coat",
+     "point": [
+      49,
+      48
+     ],
+     "label": [
+      14,
+      16
+     ],
+     "href": "/virology/helical-symmetry/geometry-of-a-helical-capsid/#a-helix-is-defined-by-three-numbers"
+    },
+    {
+     "name": "Central channel",
+     "point": [
+      14,
+      47
+     ],
+     "label": [
+      16,
+      83
+     ],
+     "href": "/virology/helical-symmetry/geometry-of-a-helical-capsid/#the-central-channel"
+    }
+   ]
+  },
+  {
+   "image": "tailed-phage-ai",
+   "alt": "A conceptual tailed bacteriophage, with a head and a tubular tail.",
+   "caption": "Conceptual illustration of a tailed phage for comparison: the tail is a helical structure, not the genome-containing coat shown above. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Phage tail",
+     "point": [
+      49,
+      47
+     ],
+     "label": [
+      15,
+      17
+     ],
+     "href": "/virology/helical-symmetry/geometry-of-a-helical-capsid/#helical-tails"
+    }
+   ]
+  },
+  {
+   "image": "viral-envelope-concept-ai",
+   "alt": "A conceptual spherical enveloped virus with surface projections.",
+   "caption": "Conceptual illustration of an enveloped viral particle. This is a separate generic model, not a depiction of a particular helical nucleocapsid. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Envelope",
+     "point": [
+      30,
+      50
+     ],
+     "label": [
+      14,
+      17
+     ],
+     "href": "/virology/helical-symmetry/helical-nucleocapsids-in-enveloped-viruses/#the-envelope-supplies-what-the-filament-lacks"
+    },
+    {
+     "name": "Surface spikes",
+     "point": [
+      44,
+      14
+     ],
+     "label": [
+      84,
+      16
+     ],
+     "href": "/virology/helical-symmetry/helical-nucleocapsids-in-enveloped-viruses/#the-envelope-supplies-what-the-filament-lacks"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## The simplest way to coat a genome

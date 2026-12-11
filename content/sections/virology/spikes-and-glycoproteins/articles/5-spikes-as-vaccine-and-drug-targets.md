@@ -7,7 +7,37 @@
  "angle": "Applied and clinical significance",
  "objective": "Explain how the structure of spike glycoproteins is exploited in vaccines, therapeutic antibodies and entry-blocking drugs.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "alberts-membrane-proteins", "cooper-membranes"]
+ "sources": [
+  "gelderblom-virus",
+  "alberts-membrane-proteins",
+  "cooper-membranes"
+ ],
+ "visuals": [
+  "viral-spikes-model-ai",
+  "viral-envelope-concept-ai"
+ ],
+ "faqs": [
+  {
+   "question": "Why are viral spikes used as vaccine targets?",
+   "answer": "Surface spikes are accessible to antibodies and can be important for attachment or entry. An immune response against them may help prevent a virus from entering cells."
+  },
+  {
+   "question": "How can an antibody neutralize an enveloped virus?",
+   "answer": "A neutralizing antibody can interfere with a required step such as receptor binding or membrane fusion. The mechanism depends on the antibody and virus."
+  },
+  {
+   "question": "How can vaccines present a viral spike?",
+   "answer": "Depending on the vaccine, a spike can be presented as part of a particle, as a purified protein or through instructions that enable cells to produce the protein."
+  },
+  {
+   "question": "What do viral entry inhibitors target?",
+   "answer": "Entry inhibitors interfere with a step required for the virus to enter a cell, such as a protein interaction or a fusion-related change in shape."
+  },
+  {
+   "question": "What is viral escape from an antibody?",
+   "answer": "Escape occurs when a viral change reduces recognition by an antibody while the virus retains enough function to continue replicating. The effect is specific to the interaction."
+  }
+ ]
 }
 ---
 ## Why intervention concentrates on the surface

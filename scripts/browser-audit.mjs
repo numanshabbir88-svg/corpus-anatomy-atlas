@@ -31,7 +31,8 @@ const pages = ['/', '/learn/heart-anatomy/', '/learn/heart-anatomy/coronary-circ
   '/histology/cardiac-muscle-tissue/', '/mycology/molds/', '/mycology/mycelium/', '/mycology/dimorphic-fungi/',
   '/mycology/fungal-membrane-and-ergosterol/', '/virology/viral-envelope/',
   '/histology/respiratory-tract-histology/', '/histology/neuroglia/', '/mycology/nucleus-and-organelles/', '/mycology/reproductive-structures/',
-  '/histology/introduction-to-microanatomy/the-four-basic-tissues/', '/bacteriology/bacterial-cell-overview/layers-of-the-bacterial-cell/'];
+  '/histology/introduction-to-microanatomy/the-four-basic-tissues/', '/bacteriology/bacterial-cell-overview/layers-of-the-bacterial-cell/',
+  '/virology/spikes-and-glycoproteins/', '/virology/spikes-and-glycoproteins/anatomy-of-a-viral-spike/', '/virology/helical-symmetry/geometry-of-a-helical-capsid/'];
 const errors = [], findings = [];
 mkdirSync('browser-audit', { recursive: true });
 let browser;
@@ -88,6 +89,7 @@ try {
       ['/mycology/dimorphic-fungi/', 3], ['/mycology/fungal-membrane-and-ergosterol/', 4], ['/virology/viral-envelope/', 4],
       ['/histology/respiratory-tract-histology/', 3], ['/histology/neuroglia/', 3], ['/histology/skin-histology/', 4],
       ['/mycology/nucleus-and-organelles/', 4], ['/mycology/reproductive-structures/', 5],
+      ['/virology/helical-symmetry/', 5], ['/virology/spikes-and-glycoproteins/', 4],
     ];
     for (const [path, count] of guides) {
       await probe.goto(base + path, { waitUntil: 'load' });
@@ -101,7 +103,7 @@ try {
       await first.press('Enter');
       if (probe.url() !== destination.href || !(await probe.locator(destination.hash).count())) errors.push(`visual label destination ${path} @${width}`);
     }
-    for (const path of ['/histology/introduction-to-microanatomy/the-four-basic-tissues/', '/bacteriology/bacterial-cell-overview/layers-of-the-bacterial-cell/']) {
+    for (const path of ['/histology/introduction-to-microanatomy/the-four-basic-tissues/', '/bacteriology/bacterial-cell-overview/layers-of-the-bacterial-cell/', '/virology/spikes-and-glycoproteins/anatomy-of-a-viral-spike/', '/virology/helical-symmetry/geometry-of-a-helical-capsid/']) {
       await probe.goto(base + path, { waitUntil: 'load' });
       if (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5)
         errors.push(`FAQ count ${path} @${width}`);

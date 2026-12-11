@@ -7,7 +7,37 @@
  "angle": "Function and host range",
  "objective": "Explain how spike-receptor binding determines which cells, tissues and species a virus can infect.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "cooper-plasma-membrane", "alberts-membrane-proteins"]
+ "sources": [
+  "gelderblom-virus",
+  "cooper-plasma-membrane",
+  "alberts-membrane-proteins"
+ ],
+ "visuals": [
+  "viral-spikes-model-ai",
+  "viral-envelope-concept-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is a viral receptor?",
+   "answer": "A viral receptor is a host molecule that a virus can bind and use during entry. Receptors have normal functions in the host; they are not made specifically for viruses."
+  },
+  {
+   "question": "How is an attachment factor different from an entry receptor?",
+   "answer": "An attachment factor can hold or concentrate particles at a cell surface. An entry receptor participates in or permits a subsequent step in entry."
+  },
+  {
+   "question": "What does viral tropism mean?",
+   "answer": "Tropism describes the cells, tissues or hosts a virus can productively infect. Receptor availability is important, but other steps in the viral life cycle also matter."
+  },
+  {
+   "question": "Why can several weak spike contacts produce firm attachment?",
+   "answer": "Multiple spike–receptor interactions can act together, increasing the overall strength of attachment compared with one isolated interaction."
+  },
+  {
+   "question": "Does receptor binding alone guarantee infection?",
+   "answer": "No. Binding is an early step; successful infection also depends on entry and on whether the cell supports the later stages of viral replication."
+  }
+ ]
 }
 ---
 ## Infection begins with a fit

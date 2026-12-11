@@ -7,7 +7,37 @@
  "angle": "Mechanism",
  "objective": "Describe the sequence of conformational events by which a viral fusion protein joins the viral and host membranes.",
  "updated": "2026-12-07",
- "sources": ["alberts-bilayer", "gelderblom-virus", "alberts-membrane-proteins"]
+ "sources": [
+  "alberts-bilayer",
+  "gelderblom-virus",
+  "alberts-membrane-proteins"
+ ],
+ "visuals": [
+  "viral-spikes-model-ai",
+  "viral-envelope-concept-ai"
+ ],
+ "faqs": [
+  {
+   "question": "Why do some viruses need membrane fusion?",
+   "answer": "An enveloped virus can use fusion to join its envelope with a host membrane, allowing its internal contents to enter the cell."
+  },
+  {
+   "question": "What is the role of a viral fusion protein?",
+   "answer": "A fusion protein undergoes a triggered change in shape that helps bring viral and host membranes together and promotes their merger."
+  },
+  {
+   "question": "What is a fusion peptide?",
+   "answer": "A fusion peptide is a region of certain viral fusion proteins that can insert into a target membrane during the fusion process."
+  },
+  {
+   "question": "Where can viral membrane fusion occur?",
+   "answer": "Depending on the virus, fusion can occur at the cell surface or after uptake into an endosome. The trigger and location vary between viruses."
+  },
+  {
+   "question": "What is a syncytium?",
+   "answer": "A syncytium is a multinucleated cell formed when cells fuse. Viral fusion proteins on an infected cell can contribute to this process in some infections."
+  }
+ ]
 }
 ---
 ## The problem fusion solves

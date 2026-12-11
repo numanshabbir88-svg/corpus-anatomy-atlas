@@ -7,7 +7,37 @@
  "angle": "Structural overview",
  "objective": "Name the structural regions of an envelope glycoprotein and state what each contributes to the finished spike.",
  "updated": "2026-12-07",
- "sources": ["alberts-membrane-proteins", "gelderblom-virus", "cooper-plasma-membrane"]
+ "sources": [
+  "alberts-membrane-proteins",
+  "gelderblom-virus",
+  "cooper-plasma-membrane"
+ ],
+ "visuals": [
+  "viral-spikes-model-ai",
+  "viral-envelope-concept-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is a viral spike glycoprotein?",
+   "answer": "A viral spike is a surface protein, often carrying sugar chains, that projects from a virus particle. Its detailed shape and functions vary between viruses."
+  },
+  {
+   "question": "What is the ectodomain of a viral spike?",
+   "answer": "The ectodomain is the part of a membrane-associated spike exposed outside the viral envelope. It can include a stalk and a receptor-binding head."
+  },
+  {
+   "question": "What anchors a spike in a viral envelope?",
+   "answer": "Many envelope spikes have a hydrophobic transmembrane segment that spans the lipid bilayer. Not every viral surface protein has the same architecture."
+  },
+  {
+   "question": "What is the cytoplasmic tail of a viral spike?",
+   "answer": "It is the part of a membrane protein on the inner side of the viral envelope. In some viruses it interacts with matrix or other particle components."
+  },
+  {
+   "question": "What are glycans on a viral spike?",
+   "answer": "Glycans are sugar chains attached to a protein as it is made and processed in a host cell. They can affect folding and access to the protein surface."
+  }
+ ]
 }
 ---
 ## Starting from the membrane outward
