@@ -14,6 +14,85 @@
  ],
  "visuals": [
   "multipolar-neuron-ai"
+ ],
+ "faqs": [
+  {
+   "question": "How do dendrites differ from axons?",
+   "answer": "Dendrites commonly branch and taper as they receive inputs, while an axon generally conducts signals away from its origin. Shapes and functions vary."
+  },
+  {
+   "question": "Is Nissl substance present in the axon hillock?",
+   "answer": "Nissl substance is typically absent from the axon hillock and axon but can extend into proximal dendrites."
+  },
+  {
+   "question": "What is a multipolar neuron?",
+   "answer": "A multipolar neuron has multiple dendrites and usually one axon. Many motor neurons are multipolar."
+  },
+  {
+   "question": "What is a pseudounipolar sensory neuron?",
+   "answer": "It has one process emerging from the cell body that divides into peripheral and central branches; many sensory ganglion neurons have this form."
+  },
+  {
+   "question": "Are dendrites normally myelinated?",
+   "answer": "No. Myelin surrounds certain axons, not dendrites."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "neuron-anatomy-detail",
+   "alt": "Schematic multipolar neuron with dendrites, cell body, nucleus, nucleolus, Nissl substance, axon and myelin.",
+   "caption": "Schematic of one multipolar neuron. Shapes, myelin and proportions vary between neurons; not a stained section, micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Dendrites",
+     "point": [
+      30.3,
+      33.2
+     ],
+     "label": [
+      13,
+      17
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/dendrites-axons-and-neuron-shapes/#two-kinds-of-process-built-for-opposite-jobs"
+    },
+    {
+     "name": "Cell body",
+     "point": [
+      34,
+      49
+     ],
+     "label": [
+      13,
+      38
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/dendrites-axons-and-neuron-shapes/#classification-by-process-number"
+    },
+    {
+     "name": "Axon hillock",
+     "point": [
+      50,
+      47.7
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/dendrites-axons-and-neuron-shapes/#telling-them-apart-on-a-section"
+    },
+    {
+     "name": "Axon",
+     "point": [
+      74,
+      47.7
+     ],
+     "label": [
+      87,
+      68
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/dendrites-axons-and-neuron-shapes/#two-kinds-of-process-built-for-opposite-jobs"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -23,7 +102,7 @@ A neuron has processes of two sorts, and they are not variants of one design. On
 
 **Dendrites collect.** They need surface area, because the signals reaching a neuron arrive as many small inputs spread over a wide field. Surface area is gained by branching, and branching is cheapest when each daughter branch is thinner than its parent. A dendritic tree therefore tapers as it divides, and it stays close to the cell body.
 
-**An axon delivers.** It needs to carry one signal reliably over distance, so it keeps a roughly constant calibre, branches sparsely and only near its end, and is usually wrapped in a sheath that speeds conduction. A neuron has at most one axon.
+**An axon delivers.** It needs to carry one signal reliably over distance, so it often maintains a relatively constant calibre and may be wrapped in myelin that speeds conduction. Axons can give off collateral branches along their course. A neuron has at most one axon.
 
 ## Telling them apart on a section
 

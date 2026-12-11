@@ -7,12 +7,95 @@
  "angle": "Identification on a section",
  "objective": "Use nuclear size, shape and position to narrow a glial cell to a likely type and recognise when the question cannot be settled by a routine stain.",
  "updated": "2026-12-07",
- "sources": ["seer-nervous-tissue", "statpearls-staining", "seer-cns"]
+ "sources": [
+  "seer-nervous-tissue",
+  "statpearls-staining",
+  "seer-cns"
+ ],
+ "faqs": [
+  {
+   "question": "Can glial cell types always be identified by their nuclei?",
+   "answer": "No. Nuclear size, shape and position can provide clues, but appearances overlap and additional methods are often needed."
+  },
+  {
+   "question": "How can astrocyte nuclei appear in routine sections?",
+   "answer": "They can be relatively pale and oval compared with some other glial nuclei, but this is not a definitive identification by itself."
+  },
+  {
+   "question": "Where are ependymal cells found?",
+   "answer": "They line the brain’s ventricular cavities and the central canal of the spinal cord."
+  },
+  {
+   "question": "What do satellite glial cells surround?",
+   "answer": "Satellite glial cells surround neuron cell bodies in peripheral ganglia."
+  },
+  {
+   "question": "Why is immunolabelling useful for identifying glia?",
+   "answer": "It reveals selected proteins that, together with morphology and context, can help distinguish cell populations."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "glial-cell-context",
+   "alt": "Schematic ependymal cells, astrocyte end-feet at a capillary, and a small branched microglial cell.",
+   "caption": "Schematic of selected glial relationships, not a stained section or micrograph. Cell proportions, distances and appearances are simplified and not to scale.",
+   "hotspots": [
+    {
+     "name": "Ependyma",
+     "point": [
+      41.7,
+      31.1
+     ],
+     "label": [
+      13,
+      17
+     ],
+     "href": "/histology/neuroglia/telling-the-glial-types-apart/#the-nuclear-clues-and-how-far-they-go"
+    },
+    {
+     "name": "Astrocyte",
+     "point": [
+      45,
+      55.6
+     ],
+     "label": [
+      13,
+      40
+     ],
+     "href": "/histology/neuroglia/telling-the-glial-types-apart/#the-nuclear-clues-and-how-far-they-go"
+    },
+    {
+     "name": "Microglia",
+     "point": [
+      30.5,
+      69.6
+     ],
+     "label": [
+      13,
+      65
+     ],
+     "href": "/histology/neuroglia/telling-the-glial-types-apart/#the-nuclear-clues-and-how-far-they-go"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      67.5,
+      55.6
+     ],
+     "label": [
+      87,
+      63
+     ],
+     "href": "/histology/neuroglia/telling-the-glial-types-apart/#what-a-routine-section-actually-shows"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## What a routine section actually shows
 
-Open a stained section of brain or spinal cord and the field is crowded with small nuclei. A few large pale nuclei with a single prominent nucleolus belong to neurons. Everything else, apart from the occasional nucleus in a vessel wall, is glial. The processes that give each glial type its character carry very little nucleic acid, take up almost no basic dye, and merge indistinguishably into the faint granular background.
+Open a stained section of brain or spinal cord and the field is crowded with small nuclei. A few large pale nuclei with a single prominent nucleolus belong to neurons. Many other small nuclei belong to glia, but vascular and other cell types are also present, so appearance and location require careful interpretation. The processes that give each glial type its character carry very little nucleic acid, take up almost no basic dye, and merge indistinguishably into the faint granular background.
 
 This is the central practical fact about glial histology. The cells are abundant and important, and the standard preparation reduces almost all of them to a dot. The SEER account of nervous tissue names neurons and supporting neuroglia as the two constituents of the tissue, and the second group is the one the ordinary section hides.
 
@@ -26,7 +109,7 @@ Some discrimination is possible, and it is worth attempting, because a general-p
 
 **Microglial nuclei** are the smallest, often elongated or bean-shaped rather than round, and densely stained. A small dark nucleus that is not round is a reasonable candidate.
 
-**Ependymal cells** present no difficulty at all, because their position decides the matter. They form a continuous layer along a cavity surface, their nuclei are arranged in a row, and nothing else in the central nervous system is arranged that way.
+**Ependymal cells** commonly form a layer along ventricular and central-canal surfaces. Location and morphology are useful clues, but the lining must be distinguished from other epithelia.
 
 **Schwann cells and satellite cells** are likewise identified by position rather than appearance, the first lying along a peripheral axon and the second forming a ring around a peripheral neuron cell body, as discussed in [peripheral nerve seen in cross section](/histology/nervous-tissue-and-neurons/peripheral-nerve-in-cross-section/).
 
@@ -44,7 +127,7 @@ The weakness is selectivity. Only some cells take the deposit, the proportion is
 
 Chemical dyes cannot separate two cells whose chemistry differs only in proportion. Antibody-based labelling can, because the antibody is directed at one protein and a visible marker shows where it is bound.
 
-This is the method on which modern identification of glia rests, and the reason is that the glial types differ reliably in the proteins they express even when they look identical. Each type builds its cytoskeleton from a characteristic intermediate filament protein, and each carries distinctive proteins at its surface. Labelling for one of those proteins marks out one population at a time against unlabelled tissue, so a question that a general stain cannot answer becomes straightforward.
+This is the method on which modern identification of glia rests, and the reason is that the glial types differ reliably in the proteins they express even when they look identical. Markers can help identify populations, but no single marker is necessarily exclusive or expressed by every cell in a population. Panels, controls and tissue context improve interpretation.
 
 StatPearls notes in its discussion of staining that methods are chosen for the specific component they are meant to demonstrate, and antibody labelling is that principle carried to its conclusion: the component demonstrated is a single named protein.
 
@@ -55,8 +138,8 @@ Two cautions apply. An antibody answers only the question it was chosen for, so 
 In practice the identification of glia proceeds by elimination rather than by inspection.
 
 - **Establish the region first.** Grey matter and white matter have different glial populations, so knowing which one is in view immediately changes the probabilities.
-- **Separate neurons from glia by nuclear size and nucleolus.** This is reliable and should be done before anything else.
-- **Use position.** A row along a cavity, a chain between fibre bundles, a ring around a cell body and a line along an axon each identify a type without reference to appearance.
+- **Consider nuclear size and nucleolus.** These can suggest neurons or glia, but appearances overlap.
+- **Use position.** A cavity lining, chain between fibre bundles, ring around a cell body or cell along an axon can provide useful clues.
 - **Use nuclear size and chromatin for a provisional answer**, and treat it as provisional.
 - **Accept that a specific answer needs a specific method.** For anything beyond the above, the question is not whether the observer is looking carefully enough but whether the preparation contains the information at all.
 

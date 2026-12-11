@@ -10,10 +10,78 @@
  "sources": [
   "seer-cns",
   "seer-nervous-tissue",
-  "seer-cell-structure"
+  "seer-cell-structure",
+  "ayazi-cns-fibrotic-scar"
  ],
  "visuals": [
   "astrocyte-model-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is an astrocyte end-foot?",
+   "answer": "It is an expanded end of an astrocyte process that can contact a blood vessel or another tissue boundary."
+  },
+  {
+   "question": "Do astrocytes form the tight-junction seal of the blood–brain barrier?",
+   "answer": "The tight-junction seal is formed by brain endothelial cells. Astrocytes help support and maintain barrier properties."
+  },
+  {
+   "question": "How do astrocytes help regulate the neural environment?",
+   "answer": "They participate in ion and water balance, neurotransmitter handling and metabolic support, among other functions."
+  },
+  {
+   "question": "How do fibrous and protoplasmic astrocytes differ?",
+   "answer": "Fibrous astrocytes are commonly associated with white matter, while protoplasmic astrocytes are commonly associated with grey matter and more highly branched processes."
+  },
+  {
+   "question": "What happens to astrocytes after CNS injury?",
+   "answer": "Astrocytes can become reactive, changing their morphology and protein expression; their response varies with the injury."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "glial-cell-context",
+   "alt": "Schematic ependymal cells, astrocyte end-feet at a capillary, and a small branched microglial cell.",
+   "caption": "Schematic of selected glial relationships, not a stained section or micrograph. Cell proportions, distances and appearances are simplified and not to scale.",
+   "hotspots": [
+    {
+     "name": "Astrocyte",
+     "point": [
+      45,
+      55.6
+     ],
+     "label": [
+      13,
+      40
+     ],
+     "href": "/histology/neuroglia/astrocytes-and-the-neural-environment/#a-cell-defined-by-what-it-touches"
+    },
+    {
+     "name": "End-foot",
+     "point": [
+      62.1,
+      48.7
+     ],
+     "label": [
+      87,
+      40
+     ],
+     "href": "/histology/neuroglia/astrocytes-and-the-neural-environment/#end-feet-and-the-vascular-barrier"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      67.5,
+      55.6
+     ],
+     "label": [
+      87,
+      63
+     ],
+     "href": "/histology/neuroglia/astrocytes-and-the-neural-environment/#end-feet-and-the-vascular-barrier"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -55,8 +123,8 @@ All of this depends on the ordinary machinery of a cell described in the SEER ac
 
 ## Boundary layers
 
-Astrocyte processes also form sheets at the surfaces of the central nervous system. Where nervous tissue meets the covering membranes, and around the larger vessels entering the tissue, the terminal processes of astrocytes interlock to form a continuous layer. These layers are the boundary between nervous tissue proper and the connective tissue outside it, and they are a reminder that the central nervous system contains no connective tissue of its own: the ordinary fibrous framework described in [connective tissue proper](/histology/connective-tissue-proper/) stops at this glial surface.
+Astrocyte processes also form sheets at the surfaces of the central nervous system. Where nervous tissue meets the covering membranes, and around the larger vessels entering the tissue, the terminal processes of astrocytes interlock to form a continuous layer. These layers are the boundary between nervous tissue proper and the connective tissue outside it, The arrangement differs from the connective-tissue framework in many other organs, although vessels and other CNS-associated compartments contain connective-tissue cells and matrix, and fibrotic responses can occur after injury.
 
 ## Why astrocytes dominate the response to damage
 
-Because astrocytes are numerous, branched and capable of dividing, they are the cell that reacts when nervous tissue is injured. The reaction involves enlargement of the cell body, multiplication, and a marked increase in the intermediate filaments inside the processes, which makes the cells visible in a routine section in a way that resting astrocytes are not. The resulting dense felt of processes replaces the lost tissue, and it is the nearest thing nervous tissue has to a scar. That reaction, and what it looks like, is the subject of [how glia react to injury on a section](/histology/neuroglia/glial-reactions-to-injury/).
+Because astrocytes are numerous, branched and capable of dividing, they are the cell that reacts when nervous tissue is injured. The reaction involves enlargement of the cell body, multiplication, and a marked increase in the intermediate filaments inside the processes, which makes the cells visible in a routine section in a way that resting astrocytes are not. Reactive astrocytes can form a boundary around a lesion. Depending on the injury, a fibrotic component can also develop, as discussed by Ayazi and colleagues. That reaction, and what it looks like, is the subject of [how glia react to injury on a section](/histology/neuroglia/glial-reactions-to-injury/).

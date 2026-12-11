@@ -7,7 +7,114 @@
  "angle": "Sheaths and coverings",
  "objective": "Identify the three connective tissue layers of a peripheral nerve and explain what each contributes mechanically.",
  "updated": "2026-12-07",
- "sources": ["seer-pns", "statpearls-connective", "seer-nerve-tissue"]
+ "sources": [
+  "seer-pns",
+  "statpearls-connective",
+  "seer-nerve-tissue"
+ ],
+ "faqs": [
+  {
+   "question": "What are the three connective-tissue layers of a peripheral nerve?",
+   "answer": "Endoneurium surrounds individual nerve fibres, perineurium encloses fascicles, and epineurium surrounds and supports the nerve."
+  },
+  {
+   "question": "What is a nerve fascicle?",
+   "answer": "A fascicle is a bundle of nerve fibres surrounded by perineurium."
+  },
+  {
+   "question": "What does endoneurium surround?",
+   "answer": "It is delicate connective tissue around individual nerve fibres and their associated sheath cells within a fascicle."
+  },
+  {
+   "question": "Why can myelinated axons look like clear rings in a routine section?",
+   "answer": "Processing can extract much of the lipid-rich myelin, leaving a pale space around the axon."
+  },
+  {
+   "question": "What is the node of Ranvier?",
+   "answer": "It is the short gap between adjacent myelin internodes along a myelinated axon."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "peripheral-nerve-cross-section",
+   "alt": "Schematic peripheral nerve cross-section with two fascicles, connective-tissue sheaths and representative myelinated axons.",
+   "caption": "Schematic peripheral nerve cross-section. Only selected myelinated fibres are drawn; fibres and sheath thickness vary. Not a stained section, micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Epineurium",
+     "point": [
+      50,
+      72
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/peripheral-nerve-in-cross-section/#three-layers-three-jobs"
+    },
+    {
+     "name": "Perineurium",
+     "point": [
+      38.75,
+      31.1
+     ],
+     "label": [
+      13,
+      40
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/peripheral-nerve-in-cross-section/#three-layers-three-jobs"
+    },
+    {
+     "name": "Endoneurium",
+     "point": [
+      38,
+      43
+     ],
+     "label": [
+      13,
+      60
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/peripheral-nerve-in-cross-section/#three-layers-three-jobs"
+    },
+    {
+     "name": "Fascicle",
+     "point": [
+      43,
+      45
+     ],
+     "label": [
+      87,
+      19
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/peripheral-nerve-in-cross-section/#three-layers-three-jobs"
+    },
+    {
+     "name": "Myelin",
+     "point": [
+      35.3,
+      40.6
+     ],
+     "label": [
+      87,
+      40
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/peripheral-nerve-in-cross-section/#the-axons-themselves"
+    },
+    {
+     "name": "Axon",
+     "point": [
+      34.2,
+      40.6
+     ],
+     "label": [
+      87,
+      61
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/peripheral-nerve-in-cross-section/#the-axons-themselves"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A tissue with no strength of its own

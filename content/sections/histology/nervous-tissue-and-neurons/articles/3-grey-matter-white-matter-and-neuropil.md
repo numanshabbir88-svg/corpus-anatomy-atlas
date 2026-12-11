@@ -15,6 +15,85 @@
  "visuals": [
   "multipolar-neuron-ai",
   "astrocyte-model-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is the difference between grey and white matter?",
+   "answer": "Grey matter contains many neuronal cell bodies, dendrites and synapses; white matter contains many axons, often myelinated, along with glial cells."
+  },
+  {
+   "question": "What is neuropil?",
+   "answer": "Neuropil is the dense network of neuronal and glial processes and synapses between cell bodies, especially evident in grey matter."
+  },
+  {
+   "question": "Why is fresh white matter pale?",
+   "answer": "Its many myelinated axons contain lipid-rich sheaths that contribute to its pale appearance."
+  },
+  {
+   "question": "How do a nucleus and a ganglion differ in nervous-system anatomy?",
+   "answer": "A nucleus is generally a group of neuron cell bodies within the central nervous system; a ganglion is a group outside it."
+  },
+  {
+   "question": "How does a tract differ from a nerve?",
+   "answer": "A tract is a bundle of axons in the central nervous system; a peripheral nerve contains axons outside it, supported by connective-tissue sheaths."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "neuron-anatomy-detail",
+   "alt": "Schematic multipolar neuron with dendrites, cell body, nucleus, nucleolus, Nissl substance, axon and myelin.",
+   "caption": "Schematic of one multipolar neuron. Shapes, myelin and proportions vary between neurons; not a stained section, micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cell body",
+     "point": [
+      34,
+      49
+     ],
+     "label": [
+      13,
+      38
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/grey-matter-white-matter-and-neuropil/#two-textures-one-tissue"
+    },
+    {
+     "name": "Dendrites",
+     "point": [
+      30.3,
+      33.2
+     ],
+     "label": [
+      13,
+      17
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/grey-matter-white-matter-and-neuropil/#neuropil-the-background-that-is-most-of-the-tissue"
+    },
+    {
+     "name": "Axon",
+     "point": [
+      74,
+      47.7
+     ],
+     "label": [
+      87,
+      68
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/grey-matter-white-matter-and-neuropil/#two-textures-one-tissue"
+    },
+    {
+     "name": "Myelin",
+     "point": [
+      57.5,
+      44.5
+     ],
+     "label": [
+      13,
+      30
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/grey-matter-white-matter-and-neuropil/#two-textures-one-tissue"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -26,7 +105,7 @@ Cut fresh central nervous tissue and two shades appear. The difference is not a 
 
 **White matter** is where sheathed axons travel. It contains almost no cell bodies apart from those of the sheath-forming and supporting glia, and its paleness in the fresh state comes from the lipid of the sheaths.
 
-The SEER account of the central nervous system uses this division throughout, and on a slide it is the first thing to establish, because it tells the observer whether to expect to find neurons at all.
+The SEER account of the central nervous system uses this division throughout, and on a slide it is the first thing to establish, because it helps the observer anticipate which cellular and fibre components are likely to predominate.
 
 ## What routine staining does to the distinction
 
@@ -40,7 +119,7 @@ Between the cell bodies of grey matter lies a mass of dendrites, fine axon branc
 
 Two points about the neuropil are worth holding onto.
 
-**It is where the work happens.** Synapses are in the neuropil, not in the cell bodies, so the functionally important part of grey matter is the part that cannot be resolved. Histology of the central nervous system is therefore unusually dependent on special methods, since the ordinary section shows the housing and not the circuitry.
+**It is where the work happens.** Many synapses are in the neuropil, while others contact cell bodies; individual synaptic structures generally cannot be resolved in routine light microscopy. Histology of the central nervous system is therefore unusually dependent on special methods, since the ordinary section shows the housing and not the circuitry.
 
 **Its texture varies by region.** Where dendrites run in parallel, the neuropil acquires a faint directional grain; where they run in every direction it looks isotropic. An experienced observer uses that grain, together with the size and spacing of cell bodies, to recognise a region without any label.
 
