@@ -37,6 +37,99 @@
    "question": "Why do viral envelopes differ in lipid composition?",
    "answer": "Different viruses acquire membranes from different cellular locations; host cell type and selective incorporation can also affect composition."
   }
+ ],
+ "article_renders": [
+  {
+   "image": "viral-envelope-bilayer",
+   "alt": "Schematic cross-section of a viral envelope with two phospholipid leaflets, water-facing heads, inward-facing tails, cholesterol and a viral surface protein.",
+   "caption": "Schematic cross-section of an envelope bilayer, not a micrograph or to scale. The head colours distinguish the two leaflets, not a measured difference in composition; cholesterol content and envelope proteins vary among viruses.",
+   "hotspots": [
+    {
+     "name": "Outer leaflet",
+     "point": [
+      29.2,
+      39.2
+     ],
+     "label": [
+      13,
+      22
+     ],
+     "href": "/virology/viral-envelope/lipids-of-the-viral-envelope/#leaflet-asymmetry"
+    },
+    {
+     "name": "Polar heads",
+     "point": [
+      32.5,
+      39.2
+     ],
+     "label": [
+      13,
+      38
+     ],
+     "href": "/virology/viral-envelope/lipids-of-the-viral-envelope/#amphipathic-molecules-and-spontaneous-assembly"
+    },
+    {
+     "name": "Lipid tails",
+     "point": [
+      32.5,
+      46
+     ],
+     "label": [
+      13,
+      54
+     ],
+     "href": "/virology/viral-envelope/lipids-of-the-viral-envelope/#amphipathic-molecules-and-spontaneous-assembly"
+    },
+    {
+     "name": "Inner leaflet",
+     "point": [
+      29.2,
+      61.9
+     ],
+     "label": [
+      13,
+      71
+     ],
+     "href": "/virology/viral-envelope/lipids-of-the-viral-envelope/#leaflet-asymmetry"
+    },
+    {
+     "name": "Surface protein",
+     "point": [
+      55.5,
+      24
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/virology/viral-envelope/lipids-of-the-viral-envelope/#the-sheet-itself"
+    },
+    {
+     "name": "Cholesterol",
+     "point": [
+      61.3,
+      46
+     ],
+     "label": [
+      87,
+      39
+     ],
+     "href": "/virology/viral-envelope/lipids-of-the-viral-envelope/#cholesterol"
+    },
+    {
+     "name": "Membrane anchor",
+     "point": [
+      55.5,
+      51.7
+     ],
+     "label": [
+      87,
+      56
+     ],
+     "href": "/virology/viral-envelope/lipids-of-the-viral-envelope/#the-sheet-itself"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -71,7 +164,7 @@ Cholesterol also tends to associate with certain lipids to form more ordered, so
 
 Cooper's account of plasma membrane structure notes that the two leaflets of a cell membrane differ in lipid composition, maintained by enzymes that move specific lipids between them. An envelope taken from that membrane starts out with the same asymmetry: the leaflet that faced the cell exterior becomes the outer surface of the virion, and the leaflet that faced the cytoplasm becomes the inner one.
 
-That inherited asymmetry is not actively maintained in a virion, because no virion has the enzymes to maintain anything. Over time it can decay, and lipids that normally sit on the cytoplasmic face may become exposed on the particle surface, where host defence proteins can recognize them.
+The distribution of lipids may change as a particle forms or ages. Lipids that normally occur on the cytoplasmic face can be exposed on some viral particles, where host defence proteins may recognize them.
 
 ## Why composition varies
 

@@ -334,5 +334,19 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "viral-envelope-bilayer": {
+  "method": "Original vector schematic, rasterized from content/sections/virology/viral-envelope/viral-envelope-bilayer.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "viral-budding": {
+  "method": "Original vector schematic, rasterized from content/sections/virology/viral-envelope/viral-budding.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }

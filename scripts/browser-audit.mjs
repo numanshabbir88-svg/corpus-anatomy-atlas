@@ -33,7 +33,8 @@ const pages = ['/', '/learn/heart-anatomy/', '/learn/heart-anatomy/coronary-circ
   '/histology/respiratory-tract-histology/', '/histology/neuroglia/', '/mycology/nucleus-and-organelles/', '/mycology/reproductive-structures/',
   '/histology/introduction-to-microanatomy/the-four-basic-tissues/', '/bacteriology/bacterial-cell-overview/layers-of-the-bacterial-cell/',
   '/virology/spikes-and-glycoproteins/', '/virology/spikes-and-glycoproteins/anatomy-of-a-viral-spike/', '/virology/helical-symmetry/geometry-of-a-helical-capsid/',
-  '/virology/bacteriophages/anatomy-of-a-tailed-phage/', '/virology/viral-envelope/envelope-fragility-and-disinfection/'];
+  '/virology/bacteriophages/anatomy-of-a-tailed-phage/', '/virology/viral-envelope/envelope-fragility-and-disinfection/',
+  '/virology/viral-envelope/how-virions-acquire-an-envelope/', '/virology/viral-envelope/lipids-of-the-viral-envelope/'];
 const errors = [], findings = [];
 mkdirSync('browser-audit', { recursive: true });
 let browser;
@@ -71,7 +72,7 @@ try {
       if (info.brokenImages.length) pageErrors.push(`broken images: ${info.brokenImages.join(', ')}`);
       findings.push({ path, width, ...info, errors: pageErrors });
       errors.push(...pageErrors.map(error => `${path} @${width}: ${error}`));
-      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/virology/viral-envelope/', '/mycology/nucleus-and-organelles/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/', '/virology/bacteriophages/anatomy-of-a-tailed-phage/'].includes(path)) {
+      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/virology/viral-envelope/', '/mycology/nucleus-and-organelles/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/', '/virology/bacteriophages/anatomy-of-a-tailed-phage/', '/virology/viral-envelope/how-virions-acquire-an-envelope/', '/virology/viral-envelope/lipids-of-the-viral-envelope/'].includes(path)) {
         const filename = (path === '/' ? 'home' : path.replace(/^\/+|\/+$/g, '').replaceAll('/', '-'));
         if (path !== '/') await page.locator('.render-plate').first().scrollIntoViewIfNeeded();
         await page.screenshot({ path: `browser-audit/${filename}-${width}.png` });
@@ -110,27 +111,34 @@ try {
         errors.push(`FAQ count ${path} @${width}`);
       if (!(await probe.locator('.article-faq dd').first().isVisible())) errors.push(`FAQ answer not visible ${path} @${width}`);
     }
-    // The article-specific cutaway has eight distinct linked labels and thin leader lines.
-    await probe.goto(base + '/virology/bacteriophages/anatomy-of-a-tailed-phage/', { waitUntil: 'load' });
-    const plate = probe.locator('.visual-plate').first();
-    const labels = plate.locator('.visual-label');
-    if (await labels.count() !== 8 || await plate.locator('.visual-leaders line').count() !== 8)
-      errors.push(`article cutaway annotation count @${width}`);
-    const rects = await labels.evaluateAll(els => els.map(el => {
-      const r = el.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.bottom };
-    }));
-    for (let i = 0; i < rects.length; i++) for (let j = i + 1; j < rects.length; j++) {
-      const a = rects[i], b = rects[j];
-      if (a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top)
-        errors.push(`article cutaway labels overlap @${width}: ${i + 1} and ${j + 1}`);
+    // Detailed article diagrams must remain usable on desktop, mobile and without JS.
+    for (const [path, count, keyboardHash] of [
+      ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
+      ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
+      ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
+    ]) {
+      await probe.goto(base + path, { waitUntil: 'load' });
+      const plate = probe.locator('.visual-plate').first();
+      const labels = plate.locator('.visual-label');
+      if (await labels.count() !== count || await plate.locator('.visual-leaders line').count() !== count)
+        errors.push(`article annotation count ${path} @${width}`);
+      const rects = await labels.evaluateAll(els => els.map(el => {
+        const r = el.getBoundingClientRect(); return { left: r.left, right: r.right, top: r.top, bottom: r.bottom };
+      }));
+      for (let i = 0; i < rects.length; i++) for (let j = i + 1; j < rects.length; j++) {
+        const a = rects[i], b = rects[j];
+        if (a.left < b.right && a.right > b.left && a.top < b.bottom && a.bottom > b.top)
+          errors.push(`article labels overlap ${path} @${width}: ${i + 1} and ${j + 1}`);
+      }
+      for (let i = 0; i < await labels.count(); i++) {
+        const label = labels.nth(i), destination = new URL(await label.getAttribute('href'), probe.url());
+        if (!(await probe.locator(destination.hash).count())) errors.push(`article destination missing ${path} @${width}: ${destination.hash}`);
+      }
+      const keyboardLabel = plate.locator(`.visual-label[href$="${keyboardHash}"]`).first();
+      await keyboardLabel.focus();
+      await keyboardLabel.press('Enter');
+      if (!probe.url().endsWith(keyboardHash)) errors.push(`article keyboard navigation ${path} @${width}`);
     }
-    for (let i = 0; i < await labels.count(); i++) {
-      const label = labels.nth(i), destination = new URL(await label.getAttribute('href'), probe.url());
-      if (!(await probe.locator(destination.hash).count())) errors.push(`article cutaway destination missing @${width}: ${destination.hash}`);
-    }
-    await labels.nth(2).focus();
-    await labels.nth(2).press('Enter');
-    if (!probe.url().endsWith('#the-portal-vertex')) errors.push(`article cutaway keyboard navigation @${width}`);
     await noJs.close();
     await context.close();
   }

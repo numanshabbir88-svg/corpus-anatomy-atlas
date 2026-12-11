@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+<title id="title">Schematic of an enveloped virus budding at the plasma membrane</title>
+<desc id="desc">A partially formed virus buds from a host plasma membrane. Viral glycoproteins project outward from the curved membrane, a matrix layer lines the inside, and a nucleocapsid encloses the viral genome. The membrane remains connected at a narrow neck before separation. Simplified and not to scale.</desc>
+<rect width="1200" height="900" fill="#07383b"/>
+<!-- The darker field below the host membrane represents the cytoplasmic side. -->
+<path d="M100 530 L330 530 C405 530 426 494 428 445 C389 297 469 190 600 190 C731 190 811 297 772 445 C774 494 795 530 870 530 L1100 530 L1100 900 L100 900 Z" fill="#124e4c"/>
+<!-- membrane is continuous at the neck, not an already released particle -->
+<path d="M100 530 L330 530 C405 530 426 494 428 445 C389 297 469 190 600 190 C731 190 811 297 772 445 C774 494 795 530 870 530 L1100 530" fill="none" stroke="#b7e4ce" stroke-width="26" stroke-linecap="round"/>
+<path d="M100 530 L330 530 C405 530 426 494 428 445 C389 297 469 190 600 190 C731 190 811 297 772 445 C774 494 795 530 870 530 L1100 530" fill="none" stroke="#3d987f" stroke-width="5" stroke-linecap="round"/>
+<!-- matrix lies on the inner side of the curved membrane -->
+<path d="M467 424 C435 299 496 230 600 230 C704 230 765 299 733 424" fill="none" stroke="#db9466" stroke-width="16" stroke-linecap="round"/>
+<circle cx="600" cy="348" r="90" fill="#d2ead8" stroke="#f1fff3" stroke-width="5"/>
+<circle cx="600" cy="348" r="72" fill="#174e4e" stroke="#76bba5" stroke-width="3"/>
+<path d="M552 322 C578 293 645 301 646 322 C647 343 551 331 550 351 C549 371 645 359 646 378 C647 395 589 399 571 385" fill="none" stroke="#f4cb79" stroke-width="9" stroke-linecap="round"/>
+<!-- Viral spikes, with stalks anchored in the curved host-derived membrane. -->
+<g stroke="#ffe0b8" stroke-width="5" stroke-linecap="round" fill="#d98f66">
+ <path d="M600 190 L600 158"/><circle cx="600" cy="146" r="17"/>
+ <path d="M520 210 L504 182"/><circle cx="498" cy="171" r="17"/>
+ <path d="M680 210 L696 182"/><circle cx="702" cy="171" r="17"/>
+ <path d="M457 270 L432 252"/><circle cx="421" cy="244" r="17"/>
+ <path d="M743 270 L768 252"/><circle cx="779" cy="244" r="17"/>
+ <path d="M424 355 L395 351"/><circle cx="382" cy="349" r="17"/>
+ <path d="M776 355 L805 351"/><circle cx="818" cy="349" r="17"/>
+</g>
+</svg>
