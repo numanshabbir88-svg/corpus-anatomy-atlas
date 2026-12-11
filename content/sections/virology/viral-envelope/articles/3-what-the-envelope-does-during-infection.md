@@ -15,6 +15,28 @@
  "visuals": [
   "viral-envelope-concept-ai",
   "viral-spikes-model-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What does the viral envelope contribute to infection?",
+   "answer": "The lipid envelope provides a membrane capable of fusion, while viral surface proteins contribute to host-cell recognition and entry."
+  },
+  {
+   "question": "How do enveloped viruses attach to cells?",
+   "answer": "Viral surface proteins bind particular molecules on a host cell. The receptors used differ among viruses and help determine which cells can be infected."
+  },
+  {
+   "question": "How does membrane fusion help an enveloped virus enter?",
+   "answer": "A viral fusion protein brings the viral and cellular membranes together, allowing them to merge and the viral contents to enter the cell."
+  },
+  {
+   "question": "Where can viral membrane fusion occur?",
+   "answer": "Depending on the virus, fusion may occur at the cell surface or after uptake into a cellular compartment such as an endosome."
+  },
+  {
+   "question": "Can enveloped viruses leave a cell without immediately lysing it?",
+   "answer": "Yes. Budding can release particles without immediately rupturing the cell, although the effects on the cell vary among infections."
+  }
  ]
 }
 ---

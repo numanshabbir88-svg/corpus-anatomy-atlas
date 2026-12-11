@@ -7,7 +7,37 @@
  "angle": "Differences across groups",
  "objective": "Compare how envelopment appears across virus families and identify what varies between their envelopes.",
  "updated": "2026-12-07",
- "sources": ["lefkowitz-ictv", "ictv-taxonomy", "gelderblom-virus"]
+ "sources": [
+  "lefkowitz-ictv",
+  "ictv-taxonomy",
+  "gelderblom-virus"
+ ],
+ "visuals": [
+  "viral-envelope-concept-ai",
+  "viral-spikes-model-ai"
+ ],
+ "faqs": [
+  {
+   "question": "Do all enveloped viruses belong to one family?",
+   "answer": "No. Enveloped viruses occur in several distinct groups, including viruses with DNA genomes and viruses with RNA genomes."
+  },
+  {
+   "question": "How do enveloped virus families differ?",
+   "answer": "They differ in genome, particle architecture, envelope proteins and the cellular membranes used during assembly. Details depend on the virus."
+  },
+  {
+   "question": "Do all enveloped viruses have a matrix layer?",
+   "answer": "No. Some have a matrix protein layer beneath the envelope; its presence and organization vary among viruses."
+  },
+  {
+   "question": "How do enveloped and non-enveloped viruses enter cells?",
+   "answer": "Enveloped viruses can use membrane fusion for entry. Non-enveloped viruses use other mechanisms to cross or disrupt a cellular membrane."
+  },
+  {
+   "question": "Is an envelope alone enough to classify a virus?",
+   "answer": "No. Envelopment is a useful structural characteristic, but modern classification also considers molecular and evolutionary evidence."
+  }
+ ]
 }
 ---
 ## Envelopment as a classification character
