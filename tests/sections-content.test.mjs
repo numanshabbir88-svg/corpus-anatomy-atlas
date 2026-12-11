@@ -78,3 +78,30 @@ test('illustrations have accessible text, provenance, and all responsive assets'
     }
   }
 });
+
+test('curated visual-guide labels point to real article sections and valid images', () => {
+  let count = 0;
+  for (const s of sections) for (const c of s.chapters) {
+    const file = join(secDir, s.id, c.slug, 'chapter.md');
+    if (!existsSync(file)) continue;
+    const chapter = front(file), renders = chapter.renders || [];
+    const imageNames = new Set(renders.map(r => r.image));
+    const dir = join(secDir, s.id, c.slug, 'articles');
+    const articles = readdirSync(dir).filter(f => f.endsWith('.md')).map(f => ({ file: join(dir, f), front: front(join(dir, f)) }));
+    for (const article of articles) for (const name of article.front.visuals || []) {
+      assert.ok(imageNames.has(name), `${article.file}: image not in chapter`);
+    }
+    for (const render of renders) for (const pin of render.hotspots || []) {
+      count++;
+      assert.ok(pin.name?.trim());
+      for (const coordinate of [...pin.point, ...pin.label]) assert.ok(coordinate >= 0 && coordinate <= 100);
+      const match = pin.href.match(new RegExp(`^/${s.slug}/${c.slug}/([a-z0-9-]+)/#([a-z0-9-]+)$`));
+      assert.ok(match, `${file}: invalid destination ${pin.href}`);
+      const article = articles.find(a => a.front.slug === match[1]);
+      assert.ok(article, `${file}: missing article ${match[1]}`);
+      const headings = [...readFileSync(article.file, 'utf8').matchAll(/^## (.+)$/gm)].map(m => m[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60));
+      assert.ok(headings.includes(match[2]), `${file}: missing target heading ${match[2]}`);
+    }
+  }
+  assert.ok(count > 0, 'at least one curated label should be tested');
+});

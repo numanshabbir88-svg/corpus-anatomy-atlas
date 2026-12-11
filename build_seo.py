@@ -192,7 +192,7 @@ def footer(depth=0):
 def document(title,description,path,body,depth=0,image='',extra='',keywords=''):
     root='../'*depth or './'
     full_title=title if len(title)==55 else f'{title} | Corpus'
-    head=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#125e58"><title>{E(full_title)}</title>{meta(full_title,description,path,image,keywords)}{extra}<link rel="icon" href="{root}favicon.svg"><link rel="stylesheet" href="{root}editorial.css?v=66"></head><body>'
+    head=f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#125e58"><title>{E(full_title)}</title>{meta(full_title,description,path,image,keywords)}{extra}<link rel="icon" href="{root}favicon.svg"><link rel="stylesheet" href="{root}editorial.css?v=67"></head><body>'
     return head+header(depth)+body+footer(depth)+f'<script defer src="{root}bot-loader.js?v=1"></script></body></html>'
 
 def write(path,text):

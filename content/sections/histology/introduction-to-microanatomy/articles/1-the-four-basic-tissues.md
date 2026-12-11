@@ -7,12 +7,20 @@
  "angle": "Structural overview",
  "objective": "Distinguish the four basic tissue types by their cell-to-matrix ratio, blood supply, junctions and characteristic functions.",
  "updated": "2026-12-07",
- "sources": ["statpearls-epithelial", "statpearls-connective", "statpearls-staining"]
+ "sources": [
+  "statpearls-epithelial",
+  "statpearls-connective",
+  "statpearls-staining"
+ ],
+ "visuals": [
+  "organ-wall-layers-ai",
+  "epithelial-layer-ai"
+ ]
 }
 ---
 ## Four answers to one problem
 
-Every tissue in the body is a solution to the same problem: how to arrange cells and the material between them to do a particular job. The four basic tissues are four different answers, and once the logic of each is clear, individual tissues become much easier to recognise. The arrangements are drawn side by side in the [chapter diagram](/histology/introduction-to-microanatomy/).
+Every tissue in the body is a solution to the same problem: how to arrange cells and the material between them to do a particular job. The four basic tissues are four different answers, and once the logic of each is clear, individual tissues become much easier to recognise. The [chapter visual guide](/histology/introduction-to-microanatomy/) illustrates some of these arrangements.
 
 The StatPearls account of histological staining lists these four as the basic types of human tissue, noting that they have features in common but look structurally distinct after staining.
 

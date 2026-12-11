@@ -7,7 +7,15 @@
  "angle": "Tissue organization into organs",
  "objective": "Describe the general plans by which tissues are assembled into hollow and solid organs, and use the parenchyma and stroma distinction.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "statpearls-epithelial", "statpearls-staining"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-epithelial",
+  "statpearls-staining"
+ ],
+ "visuals": [
+  "organ-wall-layers-ai",
+  "epithelial-layer-ai"
+ ]
 }
 ---
 ## Organs are combinations, not new materials
@@ -16,7 +24,7 @@ No organ is made of a special tissue of its own. Every organ in the body is asse
 
 ## Plan 1: the layered wall of a hollow organ
 
-Hollow organs, those with a lumen, follow a layered plan from the inside outward. The lower panel of the [chapter diagram](/histology/introduction-to-microanatomy/) shows the generalised version.
+Hollow organs, those with a lumen, follow a layered plan from the inside outward. The [chapter visual guide](/histology/introduction-to-microanatomy/) illustrates a simplified version of this plan.
 
 **Lining epithelium.** Facing the lumen, with a type suited to the job: a thin simple epithelium where exchange matters, a tougher stratified one where abrasion is expected.
 
