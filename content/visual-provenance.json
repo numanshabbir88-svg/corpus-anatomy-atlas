@@ -355,5 +355,19 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "gram-positive-envelope-diagram": {
+  "method": "Original vector schematic, rasterized from content/sections/bacteriology/gram-positive-cell-envelope/gram-positive-envelope-diagram.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "gram-negative-envelope-diagram": {
+  "method": "Original vector schematic, rasterized from content/sections/bacteriology/gram-negative-cell-envelope/gram-negative-envelope-diagram.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }
