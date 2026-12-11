@@ -7,7 +7,90 @@
  "angle": "Molecular organization",
  "objective": "Describe the three parts of lipopolysaccharide, explain how LPS molecules pack in the outer membrane, and outline how LPS is built and transported.",
  "updated": "2026-12-07",
- "sources": ["silhavy-envelope", "sun-outer-membrane", "baron-structure"]
+ "sources": [
+  "silhavy-envelope",
+  "sun-outer-membrane",
+  "baron-structure"
+ ],
+ "faqs": [
+  {
+   "question": "What are the three major regions of LPS?",
+   "answer": "Typical full-length lipopolysaccharide contains lipid A, a core oligosaccharide and an O-antigen polysaccharide."
+  },
+  {
+   "question": "Which part of LPS is endotoxin?",
+   "answer": "Lipid A anchors LPS in the outer membrane and is the region responsible for its endotoxin activity."
+  },
+  {
+   "question": "What is the O-antigen?",
+   "answer": "The O-antigen is a variable repeating sugar chain present on LPS of many strains. Its differences can be used in serotyping."
+  },
+  {
+   "question": "How is lipooligosaccharide different from full-length LPS?",
+   "answer": "Lipooligosaccharide contains lipid A and core sugars but lacks a long repeating O-antigen chain."
+  },
+  {
+   "question": "How does LPS reach the outer membrane?",
+   "answer": "LPS is assembled at the inner membrane and transported across the envelope to the outer membrane by dedicated machinery, including the Lpt system."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-negative-envelope-diagram",
+   "alt": "Schematic cross-section of a typical Gram-negative envelope with two membranes, periplasmic peptidoglycan, a porin and lipopolysaccharide.",
+   "caption": "Schematic of a typical Gram-negative envelope, not a micrograph or to scale. One LPS molecule is shown with an extended O-antigen; structures and surface sugars vary by bacterium.",
+   "hotspots": [
+    {
+     "name": "O-antigen",
+     "point": [
+      38.75,
+      24
+     ],
+     "label": [
+      13,
+      17
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/lipopolysaccharide-structure/#three-parts"
+    },
+    {
+     "name": "Core sugars",
+     "point": [
+      38.75,
+      33.2
+     ],
+     "label": [
+      13,
+      39
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/lipopolysaccharide-structure/#three-parts"
+    },
+    {
+     "name": "Lipid A",
+     "point": [
+      38.75,
+      35.6
+     ],
+     "label": [
+      87,
+      28
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/lipopolysaccharide-structure/#three-parts"
+    },
+    {
+     "name": "Outer membrane (LPS)",
+     "point": [
+      65,
+      40
+     ],
+     "label": [
+      87,
+      55
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/lipopolysaccharide-structure/#how-lps-packs-in-the-membrane"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A molecule found only in bacteria

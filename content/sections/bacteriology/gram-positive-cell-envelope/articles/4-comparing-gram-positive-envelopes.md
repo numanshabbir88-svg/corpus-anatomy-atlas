@@ -7,7 +7,79 @@
  "angle": "Differences across bacterial groups",
  "objective": "Compare envelope features of major Gram-positive genera and explain how corynebacteria and mycobacteria differ from typical Gram-positive bacteria.",
  "updated": "2026-12-07",
- "sources": ["brown-wta", "vollmer-peptidoglycan", "silhavy-envelope", "neuhaus-teichoic"]
+ "sources": [
+  "brown-wta",
+  "vollmer-peptidoglycan",
+  "silhavy-envelope",
+  "neuhaus-teichoic"
+ ],
+ "faqs": [
+  {
+   "question": "Do all Gram-positive bacteria have identical cell walls?",
+   "answer": "No. Peptidoglycan stem chemistry, teichoic acids, surface proteins and optional outer layers vary among groups."
+  },
+  {
+   "question": "What cross-link is characteristic of Staphylococcus aureus?",
+   "answer": "Its peptidoglycan commonly has peptide stems joined by a bridge of five glycine residues, called a pentaglycine bridge."
+  },
+  {
+   "question": "What cell-wall components are used in Lancefield grouping?",
+   "answer": "Lancefield grouping uses antigenic differences in cell-wall carbohydrates of many streptococci."
+  },
+  {
+   "question": "How does the mycobacterial envelope differ from a typical Gram-positive wall?",
+   "answer": "Mycobacteria have peptidoglycan linked to arabinogalactan and mycolic acids, producing an additional lipid-rich outer layer."
+  },
+  {
+   "question": "Can Gram-positive bacteria stain variably?",
+   "answer": "Yes. Some organisms, including older cultures of certain clostridia, can appear Gram-variable despite their underlying envelope organization."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-positive-envelope-diagram",
+   "alt": "Schematic cross-section of a typical Gram-positive envelope showing peptidoglycan, membrane, teichoic acids and a surface protein.",
+   "caption": "Schematic of a typical Gram-positive envelope, not a micrograph or to scale. Wall teichoic acid is linked to the wall; lipoteichoic acid is membrane-anchored. Surface structures vary by species.",
+   "hotspots": [
+    {
+     "name": "Wall teichoic acid",
+     "point": [
+      37.5,
+      48.3
+     ],
+     "label": [
+      13,
+      21
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/comparing-gram-positive-envelopes/#comparison-in-brief"
+    },
+    {
+     "name": "Peptidoglycan wall",
+     "point": [
+      29.2,
+      45.6
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/comparing-gram-positive-envelopes/#comparison-in-brief"
+    },
+    {
+     "name": "Surface protein",
+     "point": [
+      62.9,
+      31.7
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/comparing-gram-positive-envelopes/#staphylococci"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Variations on a common plan
@@ -49,7 +121,7 @@ Their extra layer functions somewhat like an outer membrane in limiting the entr
 
 ## Why peptide stem chemistry differs
 
-The amino acid at the third position of the peptide stem divides these groups in a way that has practical consequences. Species using L-lysine need an interpeptide bridge to reach the neighbouring stem, so they depend on enzymes that build those bridges; species using meso-diaminopimelic acid cross-link directly. The bridge is an extra target: anything that blocks its synthesis weakens the wall of lysine-type organisms but leaves DAP-type organisms unaffected. Stem chemistry also changes which peptidoglycan fragments the human NOD receptors recognize, so it influences the immune response as well as wall assembly.
+The amino acid at the third position of the peptide stem divides these groups in a way that has practical consequences. The amino acid at this position and the presence and composition of an interpeptide bridge differ among bacteria. Some species cross-link stems directly, while others use bridges made by additional enzymes; the effects of interfering with bridge synthesis depend on the organism. Stem chemistry also changes which peptidoglycan fragments the human NOD receptors recognize, so it influences the immune response as well as wall assembly.
 
 ## Comparison in brief
 

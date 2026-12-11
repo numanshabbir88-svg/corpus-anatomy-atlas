@@ -7,7 +7,114 @@
  "angle": "Structural overview",
  "objective": "Name the compartments of the Gram-negative envelope in order, describe the contents of each, and explain how they are physically linked.",
  "updated": "2026-12-07",
- "sources": ["silhavy-envelope", "sun-outer-membrane", "baron-structure"]
+ "sources": [
+  "silhavy-envelope",
+  "sun-outer-membrane",
+  "baron-structure"
+ ],
+ "faqs": [
+  {
+   "question": "What are the main compartments of a Gram-negative envelope?",
+   "answer": "From inside out, the typical plan includes an inner membrane, a periplasm containing peptidoglycan and an outer membrane."
+  },
+  {
+   "question": "What is the bacterial periplasm?",
+   "answer": "It is the compartment between the inner and outer membranes of Gram-negative bacteria, containing peptidoglycan and many proteins."
+  },
+  {
+   "question": "Where is peptidoglycan in a Gram-negative bacterium?",
+   "answer": "A relatively thin layer lies in the periplasm between the cytoplasmic and outer membranes."
+  },
+  {
+   "question": "What is special about the outer membrane of many Gram-negative bacteria?",
+   "answer": "Its outer leaflet commonly contains lipopolysaccharide, while proteins such as porins form channels through the membrane."
+  },
+  {
+   "question": "How are the Gram-negative envelope layers connected?",
+   "answer": "Some outer-membrane lipoproteins link the outer membrane to peptidoglycan, helping connect the layers."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-negative-envelope-diagram",
+   "alt": "Schematic cross-section of a typical Gram-negative envelope with two membranes, periplasmic peptidoglycan, a porin and lipopolysaccharide.",
+   "caption": "Schematic of a typical Gram-negative envelope, not a micrograph or to scale. One LPS molecule is shown with an extended O-antigen; structures and surface sugars vary by bacterium.",
+   "hotspots": [
+    {
+     "name": "LPS",
+     "point": [
+      38.75,
+      26
+     ],
+     "label": [
+      13,
+      15
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/compartments-of-the-gram-negative-envelope/#the-outer-membrane"
+    },
+    {
+     "name": "Outer membrane",
+     "point": [
+      29.2,
+      38
+     ],
+     "label": [
+      13,
+      32
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/compartments-of-the-gram-negative-envelope/#the-outer-membrane"
+    },
+    {
+     "name": "Peptidoglycan",
+     "point": [
+      35,
+      55.5
+     ],
+     "label": [
+      13,
+      51
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/compartments-of-the-gram-negative-envelope/#the-peptidoglycan-layer"
+    },
+    {
+     "name": "Inner membrane",
+     "point": [
+      29.2,
+      73.1
+     ],
+     "label": [
+      13,
+      70
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/compartments-of-the-gram-negative-envelope/#the-inner-membrane"
+    },
+    {
+     "name": "Porin",
+     "point": [
+      58,
+      39.5
+     ],
+     "label": [
+      87,
+      29
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/compartments-of-the-gram-negative-envelope/#the-outer-membrane"
+    },
+    {
+     "name": "Periplasm",
+     "point": [
+      62,
+      63
+     ],
+     "label": [
+      87,
+      56
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/compartments-of-the-gram-negative-envelope/#the-periplasm"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## An envelope with two boundaries

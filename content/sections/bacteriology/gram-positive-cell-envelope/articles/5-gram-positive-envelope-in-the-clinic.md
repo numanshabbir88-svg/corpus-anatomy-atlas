@@ -7,7 +7,79 @@
  "angle": "Clinical and biological significance",
  "objective": "Relate features of the Gram-positive envelope to staining results, antibiotic activity, resistance mechanisms and host immune responses.",
  "updated": "2026-12-07",
- "sources": ["statpearls-gram", "silhavy-envelope", "brown-wta", "vollmer-peptidoglycan"]
+ "sources": [
+  "statpearls-gram",
+  "silhavy-envelope",
+  "brown-wta",
+  "vollmer-peptidoglycan"
+ ],
+ "faqs": [
+  {
+   "question": "Why do Gram-positive bacteria usually appear purple in a Gram stain?",
+   "answer": "Their envelope generally retains the crystal violet–iodine complex during the decolorization step. Results can be affected by cell condition and technique."
+  },
+  {
+   "question": "Why can an old Gram-positive culture appear Gram-variable?",
+   "answer": "Age, cell-wall damage and staining technique can reduce retention of the initial stain, producing variable results."
+  },
+  {
+   "question": "How does PBP2a contribute to MRSA resistance?",
+   "answer": "PBP2a has low affinity for many beta-lactams and can support peptidoglycan cross-linking when other penicillin-binding proteins are inhibited."
+  },
+  {
+   "question": "How can enterococci become resistant to vancomycin?",
+   "answer": "Some resistant enterococci change the ends of wall precursors, for example from D-alanyl-D-alanine to D-alanyl-D-lactate, reducing drug binding."
+  },
+  {
+   "question": "Can Gram-positive bacteria cause sepsis without LPS?",
+   "answer": "Yes. Gram-positive infections can cause severe inflammatory responses and sepsis through mechanisms involving bacterial components and, in some cases, toxins."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-positive-envelope-diagram",
+   "alt": "Schematic cross-section of a typical Gram-positive envelope showing peptidoglycan, membrane, teichoic acids and a surface protein.",
+   "caption": "Schematic of a typical Gram-positive envelope, not a micrograph or to scale. Wall teichoic acid is linked to the wall; lipoteichoic acid is membrane-anchored. Surface structures vary by species.",
+   "hotspots": [
+    {
+     "name": "Wall teichoic acid",
+     "point": [
+      37.5,
+      48.3
+     ],
+     "label": [
+      13,
+      21
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/gram-positive-envelope-in-the-clinic/#resistance-built-into-the-envelope"
+    },
+    {
+     "name": "Peptidoglycan wall",
+     "point": [
+      29.2,
+      45.6
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/gram-positive-envelope-in-the-clinic/#staining"
+    },
+    {
+     "name": "Surface protein",
+     "point": [
+      62.9,
+      31.7
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/gram-positive-envelope-in-the-clinic/#infection-of-devices"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Why envelope anatomy matters at the bedside

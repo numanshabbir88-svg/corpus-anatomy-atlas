@@ -7,7 +7,103 @@
  "angle": "Structural overview",
  "objective": "Identify each layer of the Gram-positive envelope in order and describe how the layers are connected to one another.",
  "updated": "2026-12-07",
- "sources": ["silhavy-envelope", "brown-wta", "reichmann-lta", "baron-structure"]
+ "sources": [
+  "silhavy-envelope",
+  "brown-wta",
+  "reichmann-lta",
+  "baron-structure"
+ ],
+ "faqs": [
+  {
+   "question": "What layers make up a typical Gram-positive envelope?",
+   "answer": "A plasma membrane lies beneath a thick peptidoglycan wall that can contain teichoic acids and surface proteins. Some species also have a capsule or S-layer."
+  },
+  {
+   "question": "Does a typical Gram-positive envelope have an outer membrane?",
+   "answer": "No. The typical Gram-positive envelope has one cytoplasmic membrane and lacks the Gram-negative outer membrane."
+  },
+  {
+   "question": "Where are wall teichoic acids and lipoteichoic acids attached?",
+   "answer": "Wall teichoic acids are attached to peptidoglycan, whereas lipoteichoic acids are anchored in the cytoplasmic membrane and extend into the wall."
+  },
+  {
+   "question": "How are some Gram-positive surface proteins attached?",
+   "answer": "Sortase enzymes can link certain proteins to cell-wall precursors. Other surface proteins bind envelope components without a covalent bond."
+  },
+  {
+   "question": "Do all Gram-positive bacteria have a capsule?",
+   "answer": "No. Capsules and S-layers are optional surface structures, and their presence varies among bacteria."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-positive-envelope-diagram",
+   "alt": "Schematic cross-section of a typical Gram-positive envelope showing peptidoglycan, membrane, teichoic acids and a surface protein.",
+   "caption": "Schematic of a typical Gram-positive envelope, not a micrograph or to scale. Wall teichoic acid is linked to the wall; lipoteichoic acid is membrane-anchored. Surface structures vary by species.",
+   "hotspots": [
+    {
+     "name": "Wall teichoic acid",
+     "point": [
+      37.5,
+      48.3
+     ],
+     "label": [
+      13,
+      21
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/anatomy-of-the-gram-positive-envelope/#layer-3-the-thick-peptidoglycan-wall"
+    },
+    {
+     "name": "Peptidoglycan wall",
+     "point": [
+      29.2,
+      45.6
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/anatomy-of-the-gram-positive-envelope/#layer-3-the-thick-peptidoglycan-wall"
+    },
+    {
+     "name": "Plasma membrane",
+     "point": [
+      29.2,
+      73.1
+     ],
+     "label": [
+      13,
+      68
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/anatomy-of-the-gram-positive-envelope/#layer-1-the-plasma-membrane"
+    },
+    {
+     "name": "Surface protein",
+     "point": [
+      62.9,
+      31.7
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/anatomy-of-the-gram-positive-envelope/#layer-4-surface-proteins"
+    },
+    {
+     "name": "Lipoteichoic acid",
+     "point": [
+      52.1,
+      55
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/anatomy-of-the-gram-positive-envelope/#layer-3-the-thick-peptidoglycan-wall"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Starting from the cytoplasm

@@ -7,7 +7,91 @@
  "angle": "Differences across bacterial groups",
  "objective": "Compare envelope features of major Gram-negative groups and explain how unusual envelopes such as those of spirochetes and chlamydiae differ from the standard model.",
  "updated": "2026-12-07",
- "sources": ["silhavy-envelope", "sun-outer-membrane", "baron-structure", "statpearls-gram"]
+ "sources": [
+  "silhavy-envelope",
+  "sun-outer-membrane",
+  "baron-structure",
+  "statpearls-gram"
+ ],
+ "faqs": [
+  {
+   "question": "Are all Gram-negative envelopes identical?",
+   "answer": "No. Outer-membrane proteins, surface carbohydrates, peptidoglycan and other features vary among bacterial groups."
+  },
+  {
+   "question": "What is distinctive about the Pseudomonas aeruginosa outer membrane?",
+   "answer": "It has relatively low permeability and selective channels; together with efflux systems, these features contribute to resistance to many drugs."
+  },
+  {
+   "question": "Which bacteria can make lipooligosaccharide instead of long O-antigen LPS?",
+   "answer": "Neisseria and Haemophilus are examples that make lipooligosaccharide with short surface sugar chains rather than a long repeating O-antigen."
+  },
+  {
+   "question": "Where are spirochete flagella located?",
+   "answer": "Spirochetes have flagella in the periplasm, between their outer and inner membranes, rather than projecting freely outside the cell."
+  },
+  {
+   "question": "Do mycoplasmas have a Gram-negative outer membrane?",
+   "answer": "No. Mycoplasmas lack a peptidoglycan wall and an outer membrane; they are related by lineage to Gram-positive bacteria."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-negative-envelope-diagram",
+   "alt": "Schematic cross-section of a typical Gram-negative envelope with two membranes, periplasmic peptidoglycan, a porin and lipopolysaccharide.",
+   "caption": "Schematic of a typical Gram-negative envelope, not a micrograph or to scale. One LPS molecule is shown with an extended O-antigen; structures and surface sugars vary by bacterium.",
+   "hotspots": [
+    {
+     "name": "LPS",
+     "point": [
+      38.75,
+      26
+     ],
+     "label": [
+      13,
+      15
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/gram-negative-envelopes-compared/#enteric-bacteria"
+    },
+    {
+     "name": "Outer membrane",
+     "point": [
+      29.2,
+      38
+     ],
+     "label": [
+      13,
+      32
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/gram-negative-envelopes-compared/#comparison-with-gram-positive-bacteria"
+    },
+    {
+     "name": "Peptidoglycan",
+     "point": [
+      35,
+      55.5
+     ],
+     "label": [
+      13,
+      51
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/gram-negative-envelopes-compared/#comparison-with-gram-positive-bacteria"
+    },
+    {
+     "name": "Porin",
+     "point": [
+      58,
+      39.5
+     ],
+     "label": [
+      87,
+      29
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/gram-negative-envelopes-compared/#pseudomonas-aeruginosa"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## One plan, many versions

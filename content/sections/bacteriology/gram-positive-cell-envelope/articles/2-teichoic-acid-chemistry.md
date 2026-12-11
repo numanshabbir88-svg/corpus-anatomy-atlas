@@ -7,7 +7,67 @@
  "angle": "Molecular organization",
  "objective": "Describe the chemical structure of wall and lipoteichoic acids, explain how D-alanylation changes their charge, and outline how they are synthesized.",
  "updated": "2026-12-07",
- "sources": ["brown-wta", "neuhaus-teichoic", "reichmann-lta", "silhavy-envelope"]
+ "sources": [
+  "brown-wta",
+  "neuhaus-teichoic",
+  "reichmann-lta",
+  "silhavy-envelope"
+ ],
+ "faqs": [
+  {
+   "question": "What are teichoic acids made of?",
+   "answer": "Many teichoic acids are polymers of glycerol phosphate or ribitol phosphate. Their repeating units can carry additional sugars or D-alanine."
+  },
+  {
+   "question": "Why do teichoic acids carry a negative charge?",
+   "answer": "Phosphate groups in the polymer contribute negative charges. Chemical decorations such as D-alanine can alter the net charge."
+  },
+  {
+   "question": "How do wall teichoic acids differ from lipoteichoic acids?",
+   "answer": "Wall teichoic acids are linked to peptidoglycan; lipoteichoic acids are anchored in the membrane, commonly by a glycolipid."
+  },
+  {
+   "question": "What does D-alanine do to teichoic acid charge?",
+   "answer": "D-alanine substitutions can partly offset the negative charge of the phosphate backbone, changing properties of the bacterial surface."
+  },
+  {
+   "question": "Do all bacteria have the same teichoic acid structure?",
+   "answer": "No. Backbones, decorations and chain lengths vary by species and strain; some bacteria use other anionic wall polymers."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-positive-envelope-diagram",
+   "alt": "Schematic cross-section of a typical Gram-positive envelope showing peptidoglycan, membrane, teichoic acids and a surface protein.",
+   "caption": "Schematic of a typical Gram-positive envelope, not a micrograph or to scale. Wall teichoic acid is linked to the wall; lipoteichoic acid is membrane-anchored. Surface structures vary by species.",
+   "hotspots": [
+    {
+     "name": "Wall teichoic acid",
+     "point": [
+      37.5,
+      48.3
+     ],
+     "label": [
+      13,
+      21
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/teichoic-acid-chemistry/#wall-teichoic-acids-versus-lipoteichoic-acids"
+    },
+    {
+     "name": "Lipoteichoic acid",
+     "point": [
+      52.1,
+      55
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/teichoic-acid-chemistry/#wall-teichoic-acids-versus-lipoteichoic-acids"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Polymers that define the Gram-positive surface

@@ -7,7 +7,91 @@
  "angle": "Clinical and biological significance",
  "objective": "Explain how lipid A triggers inflammation and how outer-membrane permeability, efflux, periplasmic enzymes and LPS changes contribute to antibiotic resistance.",
  "updated": "2026-12-07",
- "sources": ["sun-outer-membrane", "silhavy-envelope", "statpearls-gram", "baron-structure"]
+ "sources": [
+  "sun-outer-membrane",
+  "silhavy-envelope",
+  "statpearls-gram",
+  "baron-structure"
+ ],
+ "faqs": [
+  {
+   "question": "How can Gram-negative lipid A trigger inflammation?",
+   "answer": "Lipid A can activate an innate immune receptor complex including TLR4 and MD-2, initiating inflammatory signalling."
+  },
+  {
+   "question": "How can porin changes contribute to antibiotic resistance?",
+   "answer": "Reduced or altered porins can limit entry of some antibiotics through the outer membrane, especially alongside other resistance mechanisms."
+  },
+  {
+   "question": "What is the role of efflux pumps in Gram-negative bacteria?",
+   "answer": "Some pumps move drugs out across the envelope, lowering the amount that reaches intracellular or envelope targets."
+  },
+  {
+   "question": "How do periplasmic beta-lactamases contribute to resistance?",
+   "answer": "These enzymes can break down susceptible beta-lactam antibiotics in the periplasm before the drugs reach their targets."
+  },
+  {
+   "question": "How can LPS modification affect polymyxin susceptibility?",
+   "answer": "Some lipid A modifications reduce binding of polymyxins and can contribute to resistance. Mechanisms vary by organism."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-negative-envelope-diagram",
+   "alt": "Schematic cross-section of a typical Gram-negative envelope with two membranes, periplasmic peptidoglycan, a porin and lipopolysaccharide.",
+   "caption": "Schematic of a typical Gram-negative envelope, not a micrograph or to scale. One LPS molecule is shown with an extended O-antigen; structures and surface sugars vary by bacterium.",
+   "hotspots": [
+    {
+     "name": "LPS",
+     "point": [
+      38.75,
+      26
+     ],
+     "label": [
+      13,
+      15
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/gram-negative-envelope-in-disease/#endotoxin-and-inflammation"
+    },
+    {
+     "name": "Outer membrane",
+     "point": [
+      29.2,
+      38
+     ],
+     "label": [
+      13,
+      32
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/gram-negative-envelope-in-disease/#barrier-based-resistance"
+    },
+    {
+     "name": "Porin",
+     "point": [
+      58,
+      39.5
+     ],
+     "label": [
+      87,
+      29
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/gram-negative-envelope-in-disease/#barrier-based-resistance"
+    },
+    {
+     "name": "Periplasm",
+     "point": [
+      62,
+      63
+     ],
+     "label": [
+      87,
+      56
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/gram-negative-envelope-in-disease/#periplasmic-enzymes"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Why Gram-negative infections are a special challenge

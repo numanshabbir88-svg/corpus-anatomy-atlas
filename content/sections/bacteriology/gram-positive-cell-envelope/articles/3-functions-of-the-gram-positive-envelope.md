@@ -7,7 +7,80 @@
  "angle": "Functions of structures",
  "objective": "Explain the main functions of the Gram-positive envelope and the specific roles of teichoic acids and anchored surface proteins.",
  "updated": "2026-12-07",
- "sources": ["brown-ribitol-wta", "brown-wta", "neuhaus-teichoic", "silhavy-envelope", "vollmer-peptidoglycan"]
+ "sources": [
+  "brown-ribitol-wta",
+  "brown-wta",
+  "neuhaus-teichoic",
+  "silhavy-envelope",
+  "vollmer-peptidoglycan"
+ ],
+ "faqs": [
+  {
+   "question": "How does the Gram-positive wall protect a cell?",
+   "answer": "Its peptidoglycan helps the cell resist internal pressure and mechanical stress while supporting cell shape."
+  },
+  {
+   "question": "How do teichoic acids interact with metal ions?",
+   "answer": "Their negatively charged phosphate groups can bind positively charged ions such as magnesium in the wall."
+  },
+  {
+   "question": "What are autolysins in Gram-positive bacteria?",
+   "answer": "Autolysins are enzymes that cut peptidoglycan during wall remodelling and cell separation. Their activity must be controlled."
+  },
+  {
+   "question": "How can Gram-positive surface proteins help adhesion?",
+   "answer": "Some wall-associated proteins act as adhesins, binding host molecules or surfaces and helping bacteria establish contact."
+  },
+  {
+   "question": "What envelope features can contribute to biofilms?",
+   "answer": "Teichoic acids, surface proteins and extracellular polymers can help bacteria attach to surfaces and to one another."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-positive-envelope-diagram",
+   "alt": "Schematic cross-section of a typical Gram-positive envelope showing peptidoglycan, membrane, teichoic acids and a surface protein.",
+   "caption": "Schematic of a typical Gram-positive envelope, not a micrograph or to scale. Wall teichoic acid is linked to the wall; lipoteichoic acid is membrane-anchored. Surface structures vary by species.",
+   "hotspots": [
+    {
+     "name": "Wall teichoic acid",
+     "point": [
+      37.5,
+      48.3
+     ],
+     "label": [
+      13,
+      21
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/functions-of-the-gram-positive-envelope/#binding-and-supplying-cations"
+    },
+    {
+     "name": "Peptidoglycan wall",
+     "point": [
+      29.2,
+      45.6
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/functions-of-the-gram-positive-envelope/#mechanical-protection"
+    },
+    {
+     "name": "Surface protein",
+     "point": [
+      62.9,
+      31.7
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/bacteriology/gram-positive-cell-envelope/functions-of-the-gram-positive-envelope/#adhesion-and-colonization"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A barrier that also works

@@ -7,7 +7,102 @@
  "angle": "Functions of structures",
  "objective": "Explain how the outer membrane, porins, periplasm and peptidoglycan work together to protect Gram-negative bacteria and support transport and secretion.",
  "updated": "2026-12-07",
- "sources": ["silhavy-envelope", "sun-outer-membrane", "baron-structure"]
+ "sources": [
+  "silhavy-envelope",
+  "sun-outer-membrane",
+  "baron-structure"
+ ],
+ "faqs": [
+  {
+   "question": "What does the Gram-negative outer membrane do?",
+   "answer": "It forms a selective barrier that slows entry of many harmful compounds while allowing passage through specific channels."
+  },
+  {
+   "question": "What are porins?",
+   "answer": "Porins are outer-membrane proteins that form channels through which certain small hydrophilic molecules can pass."
+  },
+  {
+   "question": "What functions occur in the periplasm?",
+   "answer": "The periplasm contains peptidoglycan and proteins involved in processes such as nutrient binding, protein folding and wall remodelling."
+  },
+  {
+   "question": "Which Gram-negative membrane carries respiratory machinery?",
+   "answer": "The inner, or cytoplasmic, membrane carries respiratory enzymes and ATP synthase in the typical bacteria discussed here."
+  },
+  {
+   "question": "What are outer-membrane vesicles?",
+   "answer": "They are small membrane-bound particles released by Gram-negative bacteria that can contain outer-membrane components and periplasmic material."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-negative-envelope-diagram",
+   "alt": "Schematic cross-section of a typical Gram-negative envelope with two membranes, periplasmic peptidoglycan, a porin and lipopolysaccharide.",
+   "caption": "Schematic of a typical Gram-negative envelope, not a micrograph or to scale. One LPS molecule is shown with an extended O-antigen; structures and surface sugars vary by bacterium.",
+   "hotspots": [
+    {
+     "name": "Outer membrane",
+     "point": [
+      29.2,
+      38
+     ],
+     "label": [
+      13,
+      32
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/functions-of-the-gram-negative-envelope/#the-outer-membrane-as-a-barrier"
+    },
+    {
+     "name": "Peptidoglycan",
+     "point": [
+      35,
+      55.5
+     ],
+     "label": [
+      13,
+      51
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/functions-of-the-gram-negative-envelope/#mechanical-strength"
+    },
+    {
+     "name": "Inner membrane",
+     "point": [
+      29.2,
+      73.1
+     ],
+     "label": [
+      13,
+      70
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/functions-of-the-gram-negative-envelope/#energy-and-active-transport"
+    },
+    {
+     "name": "Porin",
+     "point": [
+      58,
+      39.5
+     ],
+     "label": [
+      87,
+      29
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/functions-of-the-gram-negative-envelope/#the-outer-membrane-as-a-barrier"
+    },
+    {
+     "name": "Periplasm",
+     "point": [
+      62,
+      63
+     ],
+     "label": [
+      87,
+      56
+     ],
+     "href": "/bacteriology/gram-negative-cell-envelope/functions-of-the-gram-negative-envelope/#the-periplasm-as-a-workshop"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Division of labour across two membranes
