@@ -7,7 +7,15 @@
  "angle": "Cell junctions and electrical continuity",
  "objective": "Explain the two components of the intercalated disc and why each is necessary for the heart to work.",
  "updated": "2026-12-07",
- "sources": ["seer-heart-physiology", "seer-muscle-tissue", "seer-muscle-types"]
+ "sources": [
+  "seer-heart-physiology",
+  "seer-muscle-tissue",
+  "seer-muscle-types"
+ ],
+ "visuals": [
+  "cardiac-muscle-ai",
+  "skeletal-muscle-ai"
+ ]
 }
 ---
 ## The problem of being made of separate cells

@@ -7,7 +7,15 @@
  "angle": "Biological significance",
  "objective": "Relate the properties of a mycelial network to its roles in decomposition, symbiosis and invasive human infection.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "statpearls-staining"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "statpearls-staining"
+ ],
+ "visuals": [
+  "fungal-mycelium-ai",
+  "fungal-hyphae-ai"
+ ]
 }
 ---
 ## The same network, different settings

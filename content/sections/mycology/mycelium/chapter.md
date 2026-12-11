@@ -50,9 +50,55 @@
   {
    "image": "fungal-mycelium-ai",
    "alt": "Conceptual illustration: A stylized network of branching fungal filaments.",
-   "caption": "Conceptual illustration: A stylized network of branching fungal filaments. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A stylized network of branching fungal filaments. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Filament network",
+     "point": [
+      52,
+      49
+     ],
+     "label": [
+      16,
+      14
+     ],
+     "href": "/mycology/mycelium/hyphal-fusion-and-network-formation/#branching-alone-is-not-enough"
+    }
+   ]
+  },
+  {
+   "image": "fungal-hyphae-ai",
+   "alt": "A conceptual close view of branching, septate fungal hyphae.",
+   "caption": "Conceptual illustration of branching fungal hyphae, the filaments that form a mycelium. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Hyphal filament",
+     "point": [
+      47,
+      30
+     ],
+     "label": [
+      16,
+      15
+     ],
+     "href": "/mycology/mycelium/hyphal-fusion-and-network-formation/#branching-alone-is-not-enough"
+    },
+    {
+     "name": "Branch",
+     "point": [
+      27,
+      30
+     ],
+     "label": [
+      14,
+      83
+     ],
+     "href": "/mycology/mycelium/hyphal-fusion-and-network-formation/#branching-alone-is-not-enough"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## From a filament to a body

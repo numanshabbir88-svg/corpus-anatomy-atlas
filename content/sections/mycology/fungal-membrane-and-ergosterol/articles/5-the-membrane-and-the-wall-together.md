@@ -7,7 +7,15 @@
  "angle": "Relationship with the cell wall",
  "objective": "Explain how the plasma membrane and the cell wall depend on each other mechanically and biosynthetically.",
  "updated": "2026-12-07",
- "sources": ["gow-fungal-wall", "mcginnis-mycology", "cooper-plasma-membrane"]
+ "sources": [
+  "gow-fungal-wall",
+  "mcginnis-mycology",
+  "cooper-plasma-membrane"
+ ],
+ "visuals": [
+  "fungal-membrane-concept-ai",
+  "fungal-wall-model-ai"
+ ]
 }
 ---
 ## One surface, two layers

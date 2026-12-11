@@ -54,9 +54,55 @@
   {
    "image": "cardiac-muscle-ai",
    "alt": "Conceptual illustration: Branching striated cardiac muscle fibers.",
-   "caption": "Conceptual illustration: Branching striated cardiac muscle fibers. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: Branching striated cardiac muscle fibers. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cell nucleus",
+     "point": [
+      43,
+      48
+     ],
+     "label": [
+      14,
+      19
+     ],
+     "href": "/histology/cardiac-muscle-tissue/the-cardiac-muscle-cell/#one-nucleus-in-the-middle"
+    },
+    {
+     "name": "Intercalated disc",
+     "point": [
+      55,
+      43
+     ],
+     "label": [
+      84,
+      15
+     ],
+     "href": "/histology/cardiac-muscle-tissue/intercalated-discs/#what-the-disc-looks-like"
+    }
+   ]
+  },
+  {
+   "image": "skeletal-muscle-ai",
+   "alt": "A conceptual model of striated skeletal muscle fibers.",
+   "caption": "Conceptual illustration of skeletal muscle, shown for comparison with cardiac muscle. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Skeletal muscle",
+     "point": [
+      50,
+      45
+     ],
+     "label": [
+      15,
+      15
+     ],
+     "href": "/histology/cardiac-muscle-tissue/intercalated-discs/#the-comparison-that-makes-the-point"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## Striated, but not voluntary

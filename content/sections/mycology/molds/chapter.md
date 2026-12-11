@@ -50,9 +50,55 @@
   {
    "image": "fungal-mold-ai",
    "alt": "A stylized mold with branching filaments and spore-bearing structures.",
-   "caption": "Conceptual illustration: A stylized mold with branching filaments and spore-bearing structures. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A stylized mold with branching filaments and spore-bearing structures. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Spore cluster",
+     "point": [
+      57,
+      14
+     ],
+     "label": [
+      83,
+      13
+     ],
+     "href": "/mycology/molds/architecture-of-a-mould-colony/#the-vertical-axis"
+    },
+    {
+     "name": "Hyphal network",
+     "point": [
+      47,
+      70
+     ],
+     "label": [
+      14,
+      84
+     ],
+     "href": "/mycology/molds/architecture-of-a-mould-colony/#a-colony-is-an-organised-structure"
+    }
+   ]
+  },
+  {
+   "image": "fungal-mycelium-ai",
+   "alt": "A conceptual network of branching fungal filaments on a surface.",
+   "caption": "Conceptual illustration of a fungal filament network, shown alongside the mould colony. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Fungal filaments",
+     "point": [
+      48,
+      50
+     ],
+     "label": [
+      15,
+      18
+     ],
+     "href": "/mycology/molds/how-moulds-feed/#why-filaments-are-the-right-shape-for-it"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## What the word describes

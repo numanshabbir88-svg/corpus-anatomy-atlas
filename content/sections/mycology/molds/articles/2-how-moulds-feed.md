@@ -7,7 +7,14 @@
  "angle": "Nutrition and ecology",
  "objective": "Explain how a mould obtains nutrients by extracellular digestion and absorption, and why filamentous growth is suited to that strategy.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "cooper-membranes", "gow-fungal-wall"]
+ "sources": [
+  "mcginnis-mycology",
+  "cooper-membranes",
+  "gow-fungal-wall"
+ ],
+ "visuals": [
+  "fungal-mycelium-ai"
+ ]
 }
 ---
 ## Digestion turned inside out

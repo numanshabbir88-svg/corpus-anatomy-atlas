@@ -22,7 +22,7 @@ No article is `verified_complete`: that status needs a recorded human expert rev
 
 ## Published chapter packages
 
-- **Introduction to Microanatomy and Tissue Organization** `/histology/introduction-to-microanatomy/`: 780 w, 714 w, 715 w, 749 w, 714 w
+- **Introduction to Microanatomy and Tissue Organization** `/histology/introduction-to-microanatomy/`: 778 w, 714 w, 715 w, 749 w, 714 w
 - **Histological Methods and Staining** `/histology/histological-methods/`: 721 w, 762 w, 782 w, 779 w, 726 w
 - **Epithelial Tissue** `/histology/epithelial-tissue/`: 778 w, 722 w, 768 w, 703 w, 716 w
 - **Glands and Glandular Epithelium** `/histology/glands-and-glandular-epithelium/`: 830 w, 874 w, 893 w, 888 w, 893 w

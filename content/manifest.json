@@ -8077,7 +8077,7 @@
        "angle": "Structural overview",
        "route": "/histology/introduction-to-microanatomy/the-four-basic-tissues/",
        "source_file": "content/sections/histology/introduction-to-microanatomy/articles/1-the-four-basic-tissues.md",
-       "word_count": 780,
+       "word_count": 778,
        "content_status": "draft_complete",
        "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
        "reference_verification": "all_cited_urls_located_2026-12-07",
@@ -8162,7 +8162,7 @@
       }
      ],
      "source_file": "content/sections/histology/introduction-to-microanatomy/chapter.md",
-     "word_count": 697,
+     "word_count": 693,
      "diagram": "content/sections/histology/introduction-to-microanatomy/diagram.svg",
      "sources": [
       "statpearls-epithelial",
@@ -8175,7 +8175,7 @@
        "kind": "svg_diagram",
        "file": "content/sections/histology/introduction-to-microanatomy/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
@@ -8183,6 +8183,16 @@
        "kind": "3d_render",
        "image": "organ-wall-layers-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "epithelial-layer-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
        "integrated": true,
@@ -8576,7 +8586,7 @@
        "kind": "svg_diagram",
        "file": "content/sections/histology/glands-and-glandular-epithelium/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
@@ -8584,6 +8594,16 @@
        "kind": "3d_render",
        "image": "exocrine-gland-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "epithelial-layer-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
        "integrated": true,
@@ -8843,13 +8863,23 @@
        "kind": "svg_diagram",
        "file": "content/sections/histology/adipose-tissue/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
       {
        "kind": "3d_render",
        "image": "adipose-tissue-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "connective-tissue-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
@@ -9512,13 +9542,23 @@
        "kind": "svg_diagram",
        "file": "content/sections/histology/cardiac-muscle-tissue/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
       {
        "kind": "3d_render",
        "image": "cardiac-muscle-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "skeletal-muscle-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
@@ -9646,13 +9686,23 @@
        "kind": "svg_diagram",
        "file": "content/sections/histology/smooth-muscle-tissue/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
       {
        "kind": "3d_render",
        "image": "smooth-muscle-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "skeletal-muscle-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
@@ -9781,13 +9831,23 @@
        "kind": "svg_diagram",
        "file": "content/sections/histology/nervous-tissue-and-neurons/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
       {
        "kind": "3d_render",
        "image": "multipolar-neuron-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "astrocyte-model-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
@@ -13355,9 +13415,29 @@
        "kind": "svg_diagram",
        "file": "content/sections/virology/viral-envelope/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "viral-envelope-concept-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "viral-spikes-model-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -13365,7 +13445,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -14902,9 +14982,29 @@
        "kind": "svg_diagram",
        "file": "content/sections/mycology/fungal-membrane-and-ergosterol/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-membrane-concept-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-wall-model-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -14912,7 +15012,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -15284,13 +15384,23 @@
        "kind": "svg_diagram",
        "file": "content/sections/mycology/mycelium/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
       {
        "kind": "3d_render",
        "image": "fungal-mycelium-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-hyphae-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
@@ -15418,7 +15528,7 @@
        "kind": "svg_diagram",
        "file": "content/sections/mycology/yeasts/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
@@ -15426,6 +15536,16 @@
        "kind": "3d_render",
        "image": "yeast-budding-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-budding-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
        "integrated": true,
@@ -15552,13 +15672,23 @@
        "kind": "svg_diagram",
        "file": "content/sections/mycology/molds/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
       {
        "kind": "3d_render",
        "image": "fungal-mold-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-mycelium-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
@@ -15686,9 +15816,29 @@
        "kind": "svg_diagram",
        "file": "content/sections/mycology/dimorphic-fungi/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-growth-forms-concept-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "yeast-budding-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -15696,7 +15846,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {

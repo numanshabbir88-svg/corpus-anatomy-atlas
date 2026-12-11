@@ -292,5 +292,26 @@
   "third_party_assets": "none supplied",
   "ai_generated": true,
   "scientific_review": "pending expert review"
+ },
+ "fungal-growth-forms-concept-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review; conceptual model, not a micrograph or to scale"
+ },
+ "fungal-membrane-concept-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review; conceptual model, not a micrograph or to scale"
+ },
+ "viral-envelope-concept-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review; conceptual model, not a micrograph or to scale"
  }
 }

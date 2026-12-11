@@ -7,7 +7,15 @@
  "angle": "The cell and how to recognise it",
  "objective": "Describe the cardiac muscle cell and distinguish it from a skeletal muscle fibre on a section.",
  "updated": "2026-12-07",
- "sources": ["seer-muscle-types", "seer-muscle-tissue", "seer-heart-structure"]
+ "sources": [
+  "seer-muscle-types",
+  "seer-muscle-tissue",
+  "seer-heart-structure"
+ ],
+ "visuals": [
+  "cardiac-muscle-ai",
+  "skeletal-muscle-ai"
+ ]
 }
 ---
 ## Same machinery, different container

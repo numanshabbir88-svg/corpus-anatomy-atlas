@@ -27,7 +27,9 @@ const pages = ['/', '/learn/heart-anatomy/', '/learn/heart-anatomy/coronary-circ
   '/histology/histological-methods/', '/virology/helical-symmetry/', '/mycology/spores-and-conidia/',
   '/histology/introduction-to-microanatomy/', '/histology/introduction-to-microanatomy/building-organs-from-tissues/',
   '/histology/adipose-tissue/', '/histology/smooth-muscle-tissue/', '/histology/nervous-tissue-and-neurons/',
-  '/histology/glands-and-glandular-epithelium/', '/mycology/yeasts/budding-and-the-yeast-cell-cycle/'];
+  '/histology/glands-and-glandular-epithelium/', '/mycology/yeasts/budding-and-the-yeast-cell-cycle/',
+  '/histology/cardiac-muscle-tissue/', '/mycology/molds/', '/mycology/mycelium/', '/mycology/dimorphic-fungi/',
+  '/mycology/fungal-membrane-and-ergosterol/', '/virology/viral-envelope/'];
 const errors = [], findings = [];
 mkdirSync('browser-audit', { recursive: true });
 let browser;
@@ -65,7 +67,7 @@ try {
       if (info.brokenImages.length) pageErrors.push(`broken images: ${info.brokenImages.join(', ')}`);
       findings.push({ path, width, ...info, errors: pageErrors });
       errors.push(...pageErrors.map(error => `${path} @${width}: ${error}`));
-      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/'].includes(path)) {
+      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/virology/viral-envelope/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/'].includes(path)) {
         const filename = (path === '/' ? 'home' : path.replace(/^\/+|\/+$/g, '').replaceAll('/', '-'));
         if (path !== '/') await page.locator('.render-plate').first().scrollIntoViewIfNeeded();
         await page.screenshot({ path: `browser-audit/${filename}-${width}.png` });
@@ -80,6 +82,8 @@ try {
       ['/histology/introduction-to-microanatomy/', 5], ['/histology/adipose-tissue/', 4],
       ['/histology/smooth-muscle-tissue/', 3], ['/histology/nervous-tissue-and-neurons/', 4],
       ['/histology/glands-and-glandular-epithelium/', 3], ['/mycology/yeasts/', 5],
+      ['/histology/cardiac-muscle-tissue/', 3], ['/mycology/molds/', 3], ['/mycology/mycelium/', 3],
+      ['/mycology/dimorphic-fungi/', 3], ['/mycology/fungal-membrane-and-ergosterol/', 4], ['/virology/viral-envelope/', 4],
     ];
     for (const [path, count] of guides) {
       await probe.goto(base + path, { waitUntil: 'load' });

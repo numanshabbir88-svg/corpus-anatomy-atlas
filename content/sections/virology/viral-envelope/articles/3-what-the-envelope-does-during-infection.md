@@ -7,7 +7,15 @@
  "angle": "Function",
  "objective": "Explain what the envelope contributes at each stage of infection and which of those contributions belong to the lipid and which to the proteins in it.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "alberts-bilayer", "cooper-plasma-membrane"]
+ "sources": [
+  "gelderblom-virus",
+  "alberts-bilayer",
+  "cooper-plasma-membrane"
+ ],
+ "visuals": [
+  "viral-envelope-concept-ai",
+  "viral-spikes-model-ai"
+ ]
 }
 ---
 ## Two components, two sets of jobs
