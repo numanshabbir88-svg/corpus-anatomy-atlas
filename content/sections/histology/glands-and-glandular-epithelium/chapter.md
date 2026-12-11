@@ -53,8 +53,8 @@
  "renders": [
   {
    "image": "exocrine-gland-ai",
-   "alt": "AI-generated conceptual illustration: A stylized model of an exocrine gland opening onto a surface.",
-   "caption": "AI-generated conceptual illustration: A stylized model of an exocrine gland opening onto a surface. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A stylized model of an exocrine gland opening onto a surface.",
+   "caption": "Conceptual illustration: A stylized model of an exocrine gland opening onto a surface. Not a micrograph or to scale."
   }
  ]
 }

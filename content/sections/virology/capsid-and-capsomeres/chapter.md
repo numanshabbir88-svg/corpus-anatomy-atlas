@@ -45,8 +45,8 @@
  "renders": [
   {
    "image": "virus-capsid-ai",
-   "alt": "AI-generated conceptual illustration: A stylized protein shell of a virus; capsid forms vary.",
-   "caption": "AI-generated conceptual illustration: A stylized protein shell of a virus; capsid forms vary. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A stylized protein shell of a virus; capsid forms vary.",
+   "caption": "Conceptual illustration: A stylized protein shell of a virus; capsid forms vary. Not a micrograph or to scale."
   }
  ]
 }

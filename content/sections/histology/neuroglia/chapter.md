@@ -7,17 +7,57 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of the glial cells of the central nervous system around a neuron and a capillary, with a peripheral inset. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Astrocyte", "note": "branched cell whose end-feet cover the capillary wall and surround synapses"},
-  {"name": "Capillary", "note": "nervous tissue is separated from blood by an unbroken cellular barrier"},
-  {"name": "Neuron cell body", "note": "the cell the glia support; a minority of the cells present"},
-  {"name": "Myelin internode", "note": "one glial process wrapped many times around one stretch of axon"},
-  {"name": "Oligodendrocyte", "note": "myelinates several axons at once through separate processes"},
-  {"name": "Microglia", "note": "small cell with fine spiky processes; the resident immune cell"},
-  {"name": "Ependymal cells", "note": "ciliated epithelial-like layer lining the ventricular surface"},
-  {"name": "Schwann cell", "note": "peripheral equivalent; forms a single internode only"},
-  {"name": "Satellite cells", "note": "flattened cells encircling each neuron cell body in a peripheral ganglion"}
+  {
+   "name": "Astrocyte",
+   "note": "branched cell whose end-feet cover the capillary wall and surround synapses"
+  },
+  {
+   "name": "Capillary",
+   "note": "nervous tissue is separated from blood by an unbroken cellular barrier"
+  },
+  {
+   "name": "Neuron cell body",
+   "note": "the cell the glia support; a minority of the cells present"
+  },
+  {
+   "name": "Myelin internode",
+   "note": "one glial process wrapped many times around one stretch of axon"
+  },
+  {
+   "name": "Oligodendrocyte",
+   "note": "myelinates several axons at once through separate processes"
+  },
+  {
+   "name": "Microglia",
+   "note": "small cell with fine spiky processes; the resident immune cell"
+  },
+  {
+   "name": "Ependymal cells",
+   "note": "ciliated epithelial-like layer lining the ventricular surface"
+  },
+  {
+   "name": "Schwann cell",
+   "note": "peripheral equivalent; forms a single internode only"
+  },
+  {
+   "name": "Satellite cells",
+   "note": "flattened cells encircling each neuron cell body in a peripheral ganglion"
+  }
  ],
- "sources": ["seer-nervous-tissue", "seer-cns", "seer-pns", "statpearls-staining", "seer-cell-structure"]
+ "sources": [
+  "seer-nervous-tissue",
+  "seer-cns",
+  "seer-pns",
+  "statpearls-staining",
+  "seer-cell-structure"
+ ],
+ "renders": [
+  {
+   "image": "astrocyte-model-ai",
+   "alt": "A stylized star-shaped glial cell; glial cells occur in different forms.",
+   "caption": "Conceptual illustration: A stylized star-shaped glial cell; glial cells occur in different forms. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## A tissue that is mostly not neurons

@@ -1,6 +1,6 @@
 # Corpus content status
 
-Generated 2026-12-10 by `scripts/build_manifest.py` from the repository and the built `site/` folder. Do not edit by hand.
+Generated 2026-12-11 by `scripts/build_manifest.py` from the repository and the built `site/` folder. Do not edit by hand.
 
 | Section | Chapters | Chapters content-complete | Articles required | Articles present | Content-complete | Verified (expert) |
 |---|---|---|---|---|---|---|

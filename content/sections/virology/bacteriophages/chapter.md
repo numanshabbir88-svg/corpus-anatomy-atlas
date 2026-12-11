@@ -45,8 +45,8 @@
  "renders": [
   {
    "image": "tailed-phage-ai",
-   "alt": "AI-generated conceptual illustration: A stylized tailed bacteriophage particle; not all phages have this form.",
-   "caption": "AI-generated conceptual illustration: A stylized tailed bacteriophage particle; not all phages have this form. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A stylized tailed bacteriophage particle; not all phages have this form.",
+   "caption": "Conceptual illustration: A stylized tailed bacteriophage particle; not all phages have this form. Not a micrograph or to scale."
   }
  ]
 }

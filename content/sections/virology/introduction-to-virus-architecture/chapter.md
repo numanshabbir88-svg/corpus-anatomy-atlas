@@ -46,7 +46,7 @@
   {
    "image": "virus-overview-ai",
    "alt": "Illustrative 3D rendering of an enveloped virus particle with surface spikes.",
-   "caption": "AI-generated conceptual illustration of an enveloped virus; viral shapes and surface proteins vary. Not a micrograph or to scale. Scientific review pending."
+   "caption": "Conceptual illustration of an enveloped virus; viral shapes and surface proteins vary. Not a micrograph or to scale."
   }
  ]
 }

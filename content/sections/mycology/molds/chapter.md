@@ -7,16 +7,52 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a mould colony in section, with submerged, surface and aerial hyphae and conidiophores, and in plan view showing colony zonation. Not to scale.",
  "structures": [
-  {"name": "Substrate", "note": "the material the colony is growing on and digesting"},
-  {"name": "Submerged hyphae", "note": "penetrate the substrate, secrete digestive enzymes and absorb the products"},
-  {"name": "Surface hyphae", "note": "the spreading vegetative network on the substrate surface"},
-  {"name": "Aerial hyphae", "note": "rise clear of the substrate into the air above the colony"},
-  {"name": "Conidiophore with conidia", "note": "a specialised aerial hypha bearing asexual spores for air dispersal"},
-  {"name": "Advancing margin", "note": "the outermost tips, extending into fresh substrate; the only zone adding radius"},
-  {"name": "Sporulating centre", "note": "the oldest region in plan view, where spore production is heaviest"},
-  {"name": "Intermediate zone", "note": "vegetative mycelium that is still active but no longer extending"}
+  {
+   "name": "Substrate",
+   "note": "the material the colony is growing on and digesting"
+  },
+  {
+   "name": "Submerged hyphae",
+   "note": "penetrate the substrate, secrete digestive enzymes and absorb the products"
+  },
+  {
+   "name": "Surface hyphae",
+   "note": "the spreading vegetative network on the substrate surface"
+  },
+  {
+   "name": "Aerial hyphae",
+   "note": "rise clear of the substrate into the air above the colony"
+  },
+  {
+   "name": "Conidiophore with conidia",
+   "note": "a specialised aerial hypha bearing asexual spores for air dispersal"
+  },
+  {
+   "name": "Advancing margin",
+   "note": "the outermost tips, extending into fresh substrate; the only zone adding radius"
+  },
+  {
+   "name": "Sporulating centre",
+   "note": "the oldest region in plan view, where spore production is heaviest"
+  },
+  {
+   "name": "Intermediate zone",
+   "note": "vegetative mycelium that is still active but no longer extending"
+  }
  ],
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "baron-structure", "cooper-membranes"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "baron-structure",
+  "cooper-membranes"
+ ],
+ "renders": [
+  {
+   "image": "fungal-mold-ai",
+   "alt": "A stylized mold with branching filaments and spore-bearing structures.",
+   "caption": "Conceptual illustration: A stylized mold with branching filaments and spore-bearing structures. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## What the word describes

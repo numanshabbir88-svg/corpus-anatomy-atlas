@@ -7,18 +7,60 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a mature endospore in section, with its concentric layers labelled, drawn beside the sequence of sporulation and the stages of germination. Schematic only, not to scale, and not a micrograph.",
  "structures": [
-  {"name": "Core", "note": "the dehydrated centre holding the chromosome, ribosomes and enzymes of the future cell"},
-  {"name": "Inner membrane", "note": "the spore's own plasma membrane, which becomes strikingly impermeable in the mature spore"},
-  {"name": "Germ cell wall", "note": "a thin peptidoglycan layer that becomes the wall of the cell that emerges"},
-  {"name": "Cortex", "note": "a thick, loosely cross-linked peptidoglycan layer whose mechanical state keeps the core dehydrated"},
-  {"name": "Outer membrane", "note": "a second membrane left over from engulfment, outside the cortex"},
-  {"name": "Coat", "note": "layered protein shells that exclude large molecules and reactive chemicals"},
-  {"name": "Exosporium", "note": "an outermost loose envelope present in some species but not all"},
-  {"name": "Mother cell", "note": "the larger compartment that builds the spore and then lyses to release it"},
-  {"name": "Forespore", "note": "the smaller compartment, set aside by an asymmetric septum, that becomes the spore"},
-  {"name": "Engulfment membranes", "note": "the mother cell membranes that grow around the forespore, giving the spore two membranes"}
+  {
+   "name": "Core",
+   "note": "the dehydrated centre holding the chromosome, ribosomes and enzymes of the future cell"
+  },
+  {
+   "name": "Inner membrane",
+   "note": "the spore's own plasma membrane, which becomes strikingly impermeable in the mature spore"
+  },
+  {
+   "name": "Germ cell wall",
+   "note": "a thin peptidoglycan layer that becomes the wall of the cell that emerges"
+  },
+  {
+   "name": "Cortex",
+   "note": "a thick, loosely cross-linked peptidoglycan layer whose mechanical state keeps the core dehydrated"
+  },
+  {
+   "name": "Outer membrane",
+   "note": "a second membrane left over from engulfment, outside the cortex"
+  },
+  {
+   "name": "Coat",
+   "note": "layered protein shells that exclude large molecules and reactive chemicals"
+  },
+  {
+   "name": "Exosporium",
+   "note": "an outermost loose envelope present in some species but not all"
+  },
+  {
+   "name": "Mother cell",
+   "note": "the larger compartment that builds the spore and then lyses to release it"
+  },
+  {
+   "name": "Forespore",
+   "note": "the smaller compartment, set aside by an asymmetric septum, that becomes the spore"
+  },
+  {
+   "name": "Engulfment membranes",
+   "note": "the mother cell membranes that grow around the forespore, giving the spore two membranes"
+  }
  ],
- "sources": ["baron-structure", "vollmer-peptidoglycan", "statpearls-gram", "depedro-wall"]
+ "sources": [
+  "baron-structure",
+  "vollmer-peptidoglycan",
+  "statpearls-gram",
+  "depedro-wall"
+ ],
+ "renders": [
+  {
+   "image": "bacterial-endospore-ai",
+   "alt": "A stylized cutaway showing an endospore forming within a bacterial cell.",
+   "caption": "Conceptual illustration: A stylized cutaway showing an endospore forming within a bacterial cell. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## A survival form, not a reproductive one

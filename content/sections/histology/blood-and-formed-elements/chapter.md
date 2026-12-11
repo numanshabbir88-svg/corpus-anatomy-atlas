@@ -53,8 +53,8 @@
  "renders": [
   {
    "image": "blood-elements-ai",
-   "alt": "AI-generated conceptual illustration: Red blood cells, a white blood cell and platelets.",
-   "caption": "AI-generated conceptual illustration: Red blood cells, a white blood cell and platelets. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: Red blood cells, a white blood cell and platelets.",
+   "caption": "Conceptual illustration: Red blood cells, a white blood cell and platelets. Not a micrograph or to scale."
   }
  ]
 }

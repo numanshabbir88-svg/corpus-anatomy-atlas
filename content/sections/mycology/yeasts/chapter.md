@@ -61,8 +61,8 @@
  "renders": [
   {
    "image": "yeast-budding-ai",
-   "alt": "AI-generated conceptual illustration: A stylized group of yeast cells, including budding cells.",
-   "caption": "AI-generated conceptual illustration: A stylized group of yeast cells, including budding cells. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A stylized group of yeast cells, including budding cells.",
+   "caption": "Conceptual illustration: A stylized group of yeast cells, including budding cells. Not a micrograph or to scale."
   }
  ]
 }

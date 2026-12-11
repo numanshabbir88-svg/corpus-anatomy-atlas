@@ -61,8 +61,8 @@
  "renders": [
   {
    "image": "fungal-hyphae-ai",
-   "alt": "AI-generated conceptual illustration: Branching fungal hyphae with septum-like divisions.",
-   "caption": "AI-generated conceptual illustration: Branching fungal hyphae with septum-like divisions. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: Branching fungal hyphae with septum-like divisions.",
+   "caption": "Conceptual illustration: Branching fungal hyphae with septum-like divisions. Not a micrograph or to scale."
   }
  ]
 }

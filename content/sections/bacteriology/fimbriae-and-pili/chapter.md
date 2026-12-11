@@ -7,17 +7,56 @@
  "updated": "2026-12-07",
  "caption": "Original schematic comparing short fimbriae, a long conjugative pilus and a flagellum on one cell (left) with the assembly of a fimbria across the outer membrane (right). Not to scale.",
  "structures": [
-  {"name": "Fimbriae", "note": "numerous short straight filaments of pilin subunits, used mainly for attachment"},
-  {"name": "Tip adhesin", "note": "the protein at the end of a fimbria that recognises a specific surface molecule"},
-  {"name": "Conjugative pilus", "note": "a single long appendage that brings a donor and a recipient cell together for DNA transfer"},
-  {"name": "Flagellum", "note": "drawn for comparison; much thicker, helical and rotated by a motor"},
-  {"name": "Pilin subunits", "note": "the repeating protein units exported from the cytoplasm and added to the growing filament"},
-  {"name": "Periplasmic chaperone", "note": "binds each exported subunit and keeps it from folding or aggregating prematurely"},
-  {"name": "Outer membrane usher", "note": "the channel through which subunits are polymerised and the filament extended"},
-  {"name": "Pilus rod", "note": "the helical shaft of stacked subunits that forms the body of the appendage"},
-  {"name": "Host surface receptor", "note": "the sugar or protein on a target cell that the tip adhesin binds"}
+  {
+   "name": "Fimbriae",
+   "note": "numerous short straight filaments of pilin subunits, used mainly for attachment"
+  },
+  {
+   "name": "Tip adhesin",
+   "note": "the protein at the end of a fimbria that recognises a specific surface molecule"
+  },
+  {
+   "name": "Conjugative pilus",
+   "note": "a single long appendage that brings a donor and a recipient cell together for DNA transfer"
+  },
+  {
+   "name": "Flagellum",
+   "note": "drawn for comparison; much thicker, helical and rotated by a motor"
+  },
+  {
+   "name": "Pilin subunits",
+   "note": "the repeating protein units exported from the cytoplasm and added to the growing filament"
+  },
+  {
+   "name": "Periplasmic chaperone",
+   "note": "binds each exported subunit and keeps it from folding or aggregating prematurely"
+  },
+  {
+   "name": "Outer membrane usher",
+   "note": "the channel through which subunits are polymerised and the filament extended"
+  },
+  {
+   "name": "Pilus rod",
+   "note": "the helical shaft of stacked subunits that forms the body of the appendage"
+  },
+  {
+   "name": "Host surface receptor",
+   "note": "the sugar or protein on a target cell that the tip adhesin binds"
+  }
  ],
- "sources": ["baron-structure", "silhavy-envelope", "lloyd-plasmids", "capsules-review-2024"]
+ "sources": [
+  "baron-structure",
+  "silhavy-envelope",
+  "lloyd-plasmids",
+  "capsules-review-2024"
+ ],
+ "renders": [
+  {
+   "image": "bacterial-fimbriae-ai",
+   "alt": "A stylized bacterium with short surface filaments; their number and distribution vary.",
+   "caption": "Conceptual illustration: A stylized bacterium with short surface filaments; their number and distribution vary. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## Thin filaments with several jobs

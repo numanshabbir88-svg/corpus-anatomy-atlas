@@ -44,8 +44,8 @@
  "renders": [
   {
    "image": "hyaline-cartilage-ai",
-   "alt": "AI-generated conceptual illustration: Cartilage cells in spaces within a translucent matrix.",
-   "caption": "AI-generated conceptual illustration: Cartilage cells in spaces within a translucent matrix. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: Cartilage cells in spaces within a translucent matrix.",
+   "caption": "Conceptual illustration: Cartilage cells in spaces within a translucent matrix. Not a micrograph or to scale."
   }
  ]
 }

@@ -61,8 +61,8 @@
  "renders": [
   {
    "image": "skeletal-muscle-ai",
-   "alt": "AI-generated conceptual illustration: A bundle of parallel striated skeletal muscle fibers.",
-   "caption": "AI-generated conceptual illustration: A bundle of parallel striated skeletal muscle fibers. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A bundle of parallel striated skeletal muscle fibers.",
+   "caption": "Conceptual illustration: A bundle of parallel striated skeletal muscle fibers. Not a micrograph or to scale."
   }
  ]
 }

@@ -7,18 +7,61 @@
  "updated": "2026-12-07",
  "caption": "Original schematic showing the position of the nucleoid in a dividing cell with its origin and terminus regions (left), and the levels of DNA folding from duplex to supercoiled loop domain (right). Not to scale.",
  "structures": [
-  {"name": "Nucleoid", "note": "the folded chromosomal DNA and its bound proteins, occupying a defined central region"},
-  {"name": "Origin of replication", "note": "the single site on most bacterial chromosomes where copying begins"},
-  {"name": "Terminus region", "note": "the region opposite the origin where the two replication forks meet"},
-  {"name": "Replichore arms", "note": "the two halves of the chromosome copied by the two opposed forks"},
-  {"name": "Replication fork", "note": "the moving junction where the duplex is opened and new strands are made"},
-  {"name": "Relaxed duplex", "note": "double-stranded DNA drawn without twisting, for comparison"},
-  {"name": "Plectonemic supercoil", "note": "the duplex wrapped around itself, the main compaction step in bacteria"},
-  {"name": "Loop domain", "note": "a length of supercoiled DNA held at its base so that twisting stays local"},
-  {"name": "Bridging protein", "note": "a nucleoid-associated protein holding two DNA segments together"},
-  {"name": "Bending protein", "note": "a nucleoid-associated protein that sharply kinks the duplex"}
+  {
+   "name": "Nucleoid",
+   "note": "the folded chromosomal DNA and its bound proteins, occupying a defined central region"
+  },
+  {
+   "name": "Origin of replication",
+   "note": "the single site on most bacterial chromosomes where copying begins"
+  },
+  {
+   "name": "Terminus region",
+   "note": "the region opposite the origin where the two replication forks meet"
+  },
+  {
+   "name": "Replichore arms",
+   "note": "the two halves of the chromosome copied by the two opposed forks"
+  },
+  {
+   "name": "Replication fork",
+   "note": "the moving junction where the duplex is opened and new strands are made"
+  },
+  {
+   "name": "Relaxed duplex",
+   "note": "double-stranded DNA drawn without twisting, for comparison"
+  },
+  {
+   "name": "Plectonemic supercoil",
+   "note": "the duplex wrapped around itself, the main compaction step in bacteria"
+  },
+  {
+   "name": "Loop domain",
+   "note": "a length of supercoiled DNA held at its base so that twisting stays local"
+  },
+  {
+   "name": "Bridging protein",
+   "note": "a nucleoid-associated protein holding two DNA segments together"
+  },
+  {
+   "name": "Bending protein",
+   "note": "a nucleoid-associated protein that sharply kinks the duplex"
+  }
  ],
- "sources": ["dame-chromosome", "schwab-naps", "baron-structure", "racki-polyp", "volland-giant-bacterium"]
+ "sources": [
+  "dame-chromosome",
+  "schwab-naps",
+  "baron-structure",
+  "racki-polyp",
+  "volland-giant-bacterium"
+ ],
+ "renders": [
+  {
+   "image": "bacterial-nucleoid-ai",
+   "alt": "A stylized bacterium showing an interior DNA-containing nucleoid region.",
+   "caption": "Conceptual illustration: A stylized bacterium showing an interior DNA-containing nucleoid region. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## A genome without a nucleus

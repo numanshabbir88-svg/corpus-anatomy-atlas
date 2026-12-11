@@ -61,8 +61,8 @@
  "renders": [
   {
    "image": "bacterial-ribosome-ai",
-   "alt": "AI-generated conceptual illustration: A stylized molecular model suggesting ribosomal subunits and an RNA strand.",
-   "caption": "AI-generated conceptual illustration: A stylized molecular model suggesting ribosomal subunits and an RNA strand. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A stylized molecular model suggesting ribosomal subunits and an RNA strand.",
+   "caption": "Conceptual illustration: A stylized molecular model suggesting ribosomal subunits and an RNA strand. Not a micrograph or to scale."
   }
  ]
 }

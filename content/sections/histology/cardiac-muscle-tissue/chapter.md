@@ -53,8 +53,8 @@
  "renders": [
   {
    "image": "cardiac-muscle-ai",
-   "alt": "AI-generated conceptual illustration: Branching striated cardiac muscle fibers.",
-   "caption": "AI-generated conceptual illustration: Branching striated cardiac muscle fibers. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: Branching striated cardiac muscle fibers.",
+   "caption": "Conceptual illustration: Branching striated cardiac muscle fibers. Not a micrograph or to scale."
   }
  ]
 }

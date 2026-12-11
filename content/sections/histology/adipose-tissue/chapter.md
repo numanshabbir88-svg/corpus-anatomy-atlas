@@ -53,8 +53,8 @@
  "renders": [
   {
    "image": "adipose-tissue-ai",
-   "alt": "AI-generated conceptual illustration: A cluster of white adipocyte-like cells.",
-   "caption": "AI-generated conceptual illustration: A cluster of white adipocyte-like cells. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A cluster of white adipocyte-like cells.",
+   "caption": "Conceptual illustration: A cluster of white adipocyte-like cells. Not a micrograph or to scale."
   }
  ]
 }

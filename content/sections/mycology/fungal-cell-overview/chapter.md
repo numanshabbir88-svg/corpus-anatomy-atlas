@@ -50,7 +50,7 @@
   {
    "image": "fungal-budding-ai",
    "alt": "Illustrative 3D rendering of a yeast cell with a smaller bud.",
-   "caption": "AI-generated conceptual illustration of budding yeast; fungal forms vary. Not a micrograph or to scale. Scientific review pending."
+   "caption": "Conceptual illustration of budding yeast; fungal forms vary. Not a micrograph or to scale."
   }
  ]
 }

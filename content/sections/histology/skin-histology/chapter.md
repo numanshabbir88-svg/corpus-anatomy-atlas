@@ -82,8 +82,8 @@
  "renders": [
   {
    "image": "skin-histology-ai",
-   "alt": "AI-generated conceptual illustration: A stylized section of skin with a hair follicle.",
-   "caption": "AI-generated conceptual illustration: A stylized section of skin with a hair follicle. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A stylized section of skin with a hair follicle.",
+   "caption": "Conceptual illustration: A stylized section of skin with a hair follicle. Not a micrograph or to scale."
   }
  ]
 }

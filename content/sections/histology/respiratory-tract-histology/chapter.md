@@ -7,20 +7,69 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of the airway wall at four levels and of a single alveolar septum. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Pseudostratified ciliated epithelium", "note": "tall ciliated and mucus-producing cells; every cell reaches the basement membrane"},
-  {"name": "Submucosal glands", "note": "mucus and serous glands beneath the lining; present only in the larger airways"},
-  {"name": "Continuous cartilage", "note": "incomplete rings holding the trachea permanently open"},
-  {"name": "Cartilage plates", "note": "cartilage broken into separate islands in bronchi"},
-  {"name": "Smooth muscle", "note": "a full band inside the cartilage; proportionally thickest in bronchioles"},
-  {"name": "Bronchiolar epithelium", "note": "shorter ciliated cells with club cells among them; no glands below"},
-  {"name": "Alveolar outpouchings", "note": "air spaces opening directly off a respiratory bronchiole wall"},
-  {"name": "Type I cell", "note": "extremely thin cell covering most of the alveolar surface"},
-  {"name": "Type II cell", "note": "rounded cell bulging into the air space; produces surfactant"},
-  {"name": "Alveolar macrophage", "note": "free cell within the air space, clearing inhaled particles"},
-  {"name": "Septal capillary", "note": "runs inside the septum, with blood passing within microns of air"},
-  {"name": "Blood-air barrier", "note": "two thin cell layers with a fused basement membrane between them"}
+  {
+   "name": "Pseudostratified ciliated epithelium",
+   "note": "tall ciliated and mucus-producing cells; every cell reaches the basement membrane"
+  },
+  {
+   "name": "Submucosal glands",
+   "note": "mucus and serous glands beneath the lining; present only in the larger airways"
+  },
+  {
+   "name": "Continuous cartilage",
+   "note": "incomplete rings holding the trachea permanently open"
+  },
+  {
+   "name": "Cartilage plates",
+   "note": "cartilage broken into separate islands in bronchi"
+  },
+  {
+   "name": "Smooth muscle",
+   "note": "a full band inside the cartilage; proportionally thickest in bronchioles"
+  },
+  {
+   "name": "Bronchiolar epithelium",
+   "note": "shorter ciliated cells with club cells among them; no glands below"
+  },
+  {
+   "name": "Alveolar outpouchings",
+   "note": "air spaces opening directly off a respiratory bronchiole wall"
+  },
+  {
+   "name": "Type I cell",
+   "note": "extremely thin cell covering most of the alveolar surface"
+  },
+  {
+   "name": "Type II cell",
+   "note": "rounded cell bulging into the air space; produces surfactant"
+  },
+  {
+   "name": "Alveolar macrophage",
+   "note": "free cell within the air space, clearing inhaled particles"
+  },
+  {
+   "name": "Septal capillary",
+   "note": "runs inside the septum, with blood passing within microns of air"
+  },
+  {
+   "name": "Blood-air barrier",
+   "note": "two thin cell layers with a fused basement membrane between them"
+  }
  ],
- "sources": ["seer-larynx", "seer-bronchi", "statpearls-epithelial", "seer-epithelial", "statpearls-connective"]
+ "sources": [
+  "seer-larynx",
+  "seer-bronchi",
+  "statpearls-epithelial",
+  "seer-epithelial",
+  "statpearls-connective"
+ ],
+ "renders": [
+  {
+   "image": "respiratory-epithelium-ai",
+   "alt": "A stylized ciliated respiratory epithelial lining with mucus-secreting cells.",
+   "caption": "Conceptual illustration: A stylized ciliated respiratory epithelial lining with mucus-secreting cells. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## Two jobs that need opposite walls

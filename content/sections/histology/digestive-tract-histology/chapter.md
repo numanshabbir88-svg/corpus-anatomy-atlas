@@ -7,22 +7,77 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of the four tunics of the digestive tube with a comparison of the mucosal pattern in three regions. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Lining epithelium", "note": "faces the lumen; its type changes with the work of the region"},
-  {"name": "Lamina propria", "note": "loose connective tissue supporting the epithelium, with small vessels"},
-  {"name": "Muscularis mucosae", "note": "thin smooth muscle strip that moves the mucosa independently"},
-  {"name": "Mucosa", "note": "the three innermost layers taken together"},
-  {"name": "Submucosa", "note": "looser connective tissue carrying the larger vessels"},
-  {"name": "Submucosal plexus", "note": "nerve cell bodies in the submucosa; controls secretion and the mucosa"},
-  {"name": "Inner circular muscle", "note": "cells cut across in a longitudinal section, giving rounded profiles"},
-  {"name": "Myenteric plexus", "note": "nerve cell bodies between the two muscle layers; controls motility"},
-  {"name": "Outer longitudinal muscle", "note": "cells cut lengthwise, giving spindle profiles"},
-  {"name": "Muscularis externa", "note": "the two muscle layers and the plexus between them"},
-  {"name": "Serosa", "note": "thin connective tissue with a single layer of flat cells on its free face"},
-  {"name": "Gastric pits and glands", "note": "shallow surface pits leading into long straight glands"},
-  {"name": "Intestinal villi and crypts", "note": "finger-like projections into the lumen with short glands beneath"},
-  {"name": "Colonic crypts", "note": "deep straight glands below a flat surface, crowded with goblet cells"}
+  {
+   "name": "Lining epithelium",
+   "note": "faces the lumen; its type changes with the work of the region"
+  },
+  {
+   "name": "Lamina propria",
+   "note": "loose connective tissue supporting the epithelium, with small vessels"
+  },
+  {
+   "name": "Muscularis mucosae",
+   "note": "thin smooth muscle strip that moves the mucosa independently"
+  },
+  {
+   "name": "Mucosa",
+   "note": "the three innermost layers taken together"
+  },
+  {
+   "name": "Submucosa",
+   "note": "looser connective tissue carrying the larger vessels"
+  },
+  {
+   "name": "Submucosal plexus",
+   "note": "nerve cell bodies in the submucosa; controls secretion and the mucosa"
+  },
+  {
+   "name": "Inner circular muscle",
+   "note": "cells cut across in a longitudinal section, giving rounded profiles"
+  },
+  {
+   "name": "Myenteric plexus",
+   "note": "nerve cell bodies between the two muscle layers; controls motility"
+  },
+  {
+   "name": "Outer longitudinal muscle",
+   "note": "cells cut lengthwise, giving spindle profiles"
+  },
+  {
+   "name": "Muscularis externa",
+   "note": "the two muscle layers and the plexus between them"
+  },
+  {
+   "name": "Serosa",
+   "note": "thin connective tissue with a single layer of flat cells on its free face"
+  },
+  {
+   "name": "Gastric pits and glands",
+   "note": "shallow surface pits leading into long straight glands"
+  },
+  {
+   "name": "Intestinal villi and crypts",
+   "note": "finger-like projections into the lumen with short glands beneath"
+  },
+  {
+   "name": "Colonic crypts",
+   "note": "deep straight glands below a flat surface, crowded with goblet cells"
+  }
  ],
- "sources": ["seer-digestive-structure", "statpearls-epithelial", "statpearls-connective", "seer-epithelial", "seer-muscle-types"]
+ "sources": [
+  "seer-digestive-structure",
+  "statpearls-epithelial",
+  "statpearls-connective",
+  "seer-epithelial",
+  "seer-muscle-types"
+ ],
+ "renders": [
+  {
+   "image": "small-intestine-model-ai",
+   "alt": "A stylized intestinal wall with projecting villi; tissue details vary by region.",
+   "caption": "Conceptual illustration: A stylized intestinal wall with projecting villi; tissue details vary by region. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## A tube with a conserved wall

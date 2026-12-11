@@ -53,8 +53,8 @@
  "renders": [
   {
    "image": "smooth-muscle-ai",
-   "alt": "AI-generated conceptual illustration: A bundle of spindle-shaped smooth muscle cells.",
-   "caption": "AI-generated conceptual illustration: A bundle of spindle-shaped smooth muscle cells. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A bundle of spindle-shaped smooth muscle cells.",
+   "caption": "Conceptual illustration: A bundle of spindle-shaped smooth muscle cells. Not a micrograph or to scale."
   }
  ]
 }

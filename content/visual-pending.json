@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "note": "Diagrams and illustrations are tracked separately from scientific review. Generated conceptual illustrations are not micrographs and need expert review. See VISUALS.md and content/visual-provenance.json.",
  "chapters": [
   {
@@ -10,10 +10,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/introduction-to-microanatomy/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "organ-wall-layers-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Epithelium",
      "Basement membrane",
@@ -451,10 +457,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/neuroglia/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "astrocyte-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Astrocyte",
      "Capillary",
@@ -522,10 +534,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/digestive-tract-histology/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "small-intestine-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Lining epithelium",
      "Lamina propria",
@@ -556,10 +574,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/respiratory-tract-histology/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "respiratory-epithelium-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Pseudostratified ciliated epithelium",
      "Submucosal glands",
@@ -698,10 +722,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/bacteriology/capsule-and-glycocalyx/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-capsule-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Capsule",
      "Slime layer",
@@ -831,10 +861,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/bacteriology/cytoplasm-and-inclusions/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-cytoplasm-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Plasma membrane",
      "Cytosol",
@@ -862,10 +898,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/bacteriology/nucleoid-and-chromosome/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-nucleoid-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Nucleoid",
      "Origin of replication",
@@ -999,10 +1041,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/bacteriology/fimbriae-and-pili/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-fimbriae-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Fimbriae",
      "Tip adhesin",
@@ -1028,10 +1076,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/bacteriology/endospores/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-endospore-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Core",
      "Inner membrane",
@@ -1801,10 +1855,16 @@
     {
      "type": "svg_diagram",
      "file": "content/sections/mycology/molds/diagram.svg"
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-mold-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Substrate",
      "Submerged hyphae",

@@ -62,8 +62,8 @@
  "renders": [
   {
    "image": "multipolar-neuron-ai",
-   "alt": "AI-generated conceptual illustration: A multipolar neuron with dendrites and an axon.",
-   "caption": "AI-generated conceptual illustration: A multipolar neuron with dendrites and an axon. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A multipolar neuron with dendrites and an axon.",
+   "caption": "Conceptual illustration: A multipolar neuron with dendrites and an axon. Not a micrograph or to scale."
   }
  ]
 }

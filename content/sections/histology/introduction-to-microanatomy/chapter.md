@@ -7,14 +7,44 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of the four basic tissues and a generalised hollow organ wall containing all four. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Epithelium", "note": "sheets of closely joined cells on a basement membrane; avascular"},
-  {"name": "Basement membrane", "note": "thin extracellular layer separating epithelium from connective tissue"},
-  {"name": "Connective tissue", "note": "few cells in an abundant extracellular matrix; carries vessels and nerves"},
-  {"name": "Muscle tissue", "note": "elongated contractile cells"},
-  {"name": "Nervous tissue", "note": "neurons with long processes plus supporting glial cells"},
-  {"name": "Organ wall", "note": "lining epithelium, connective tissue layer, muscle layer and nerve supply together"}
+  {
+   "name": "Epithelium",
+   "note": "sheets of closely joined cells on a basement membrane; avascular"
+  },
+  {
+   "name": "Basement membrane",
+   "note": "thin extracellular layer separating epithelium from connective tissue"
+  },
+  {
+   "name": "Connective tissue",
+   "note": "few cells in an abundant extracellular matrix; carries vessels and nerves"
+  },
+  {
+   "name": "Muscle tissue",
+   "note": "elongated contractile cells"
+  },
+  {
+   "name": "Nervous tissue",
+   "note": "neurons with long processes plus supporting glial cells"
+  },
+  {
+   "name": "Organ wall",
+   "note": "lining epithelium, connective tissue layer, muscle layer and nerve supply together"
+  }
  ],
- "sources": ["statpearls-epithelial", "statpearls-connective", "statpearls-staining", "cooper-membranes"]
+ "sources": [
+  "statpearls-epithelial",
+  "statpearls-connective",
+  "statpearls-staining",
+  "cooper-membranes"
+ ],
+ "renders": [
+  {
+   "image": "organ-wall-layers-ai",
+   "alt": "A stylized organ wall showing a lining, connective tissue and muscle.",
+   "caption": "Conceptual illustration: A stylized organ wall showing a lining, connective tissue and muscle. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## What microanatomy is

@@ -65,8 +65,8 @@
  "renders": [
   {
    "image": "bacterial-flagella-ai",
-   "alt": "AI-generated conceptual illustration: A stylized bacterium bearing flagellar filaments; their arrangement varies.",
-   "caption": "AI-generated conceptual illustration: A stylized bacterium bearing flagellar filaments; their arrangement varies. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A stylized bacterium bearing flagellar filaments; their arrangement varies.",
+   "caption": "Conceptual illustration: A stylized bacterium bearing flagellar filaments; their arrangement varies. Not a micrograph or to scale."
   }
  ]
 }

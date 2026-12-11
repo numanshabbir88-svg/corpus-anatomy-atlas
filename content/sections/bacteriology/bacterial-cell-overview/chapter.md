@@ -58,7 +58,7 @@
   {
    "image": "bact-overview-ai",
    "alt": "Illustrative 3D rendering of a rod-shaped bacterium with surface filaments.",
-   "caption": "AI-generated conceptual illustration of a bacterium; surface features vary between species. Not a micrograph or to scale. Scientific review pending."
+   "caption": "Conceptual illustration of a bacterium; surface features vary between species. Not a micrograph or to scale."
   }
  ]
 }

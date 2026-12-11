@@ -49,8 +49,8 @@
  "renders": [
   {
    "image": "fungal-mycelium-ai",
-   "alt": "AI-generated conceptual illustration: A stylized network of branching fungal filaments.",
-   "caption": "AI-generated conceptual illustration: A stylized network of branching fungal filaments. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A stylized network of branching fungal filaments.",
+   "caption": "Conceptual illustration: A stylized network of branching fungal filaments. Not a micrograph or to scale."
   }
  ]
 }

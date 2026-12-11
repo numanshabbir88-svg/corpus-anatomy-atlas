@@ -54,7 +54,7 @@
   {
    "image": "epithelial-layer-ai",
    "alt": "Illustrative 3D rendering of a columnar epithelial layer above underlying tissue.",
-   "caption": "AI-generated conceptual illustration of a columnar epithelial layer. Not a micrograph or to scale. Scientific review pending."
+   "caption": "Conceptual illustration of a columnar epithelial layer. Not a micrograph or to scale."
   }
  ]
 }

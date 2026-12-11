@@ -57,8 +57,8 @@
  "renders": [
   {
    "image": "compact-bone-ai",
-   "alt": "AI-generated conceptual illustration: A conceptual cutaway of compact bone around a central canal.",
-   "caption": "AI-generated conceptual illustration: A conceptual cutaway of compact bone around a central canal. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A conceptual cutaway of compact bone around a central canal.",
+   "caption": "Conceptual illustration: A conceptual cutaway of compact bone around a central canal. Not a micrograph or to scale."
   }
  ]
 }

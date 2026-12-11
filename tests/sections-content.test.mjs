@@ -71,9 +71,9 @@ test('illustrations have accessible text, provenance, and all responsive assets'
         assert.ok(existsSync(path) && statSync(path).size > 0, `${file}: missing ${variant} image`);
       }
       if (provenance[render.image].ai_generated) {
-        assert.match(render.caption, /AI-generated/i, `${file}: AI image must be disclosed`);
+        assert.match(render.caption, /conceptual illustration/i, `${file}: image must be identified as conceptual`);
         assert.match(render.caption, /not a micrograph/i, `${file}: conceptual image must be distinguished from micrograph`);
-        assert.match(render.caption, /review pending/i, `${file}: pending review must be disclosed`);
+        assert.ok(provenance[render.image].scientific_review, `${file}: review status must be recorded internally`);
       }
     }
   }

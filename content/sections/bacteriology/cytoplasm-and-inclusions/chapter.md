@@ -7,19 +7,65 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a rod-shaped bacterium in section, showing the cytosol, nucleoid and ribosomes together with inclusion types that occur only in some species. Not to scale.",
  "structures": [
-  {"name": "Plasma membrane", "note": "the boundary that encloses the cytoplasm; the cytoplasm is everything inside it"},
-  {"name": "Cytosol", "note": "the concentrated aqueous phase holding proteins, RNA, metabolites and ions"},
-  {"name": "Nucleoid", "note": "the compacted chromosomal DNA, not separated by a nuclear membrane"},
-  {"name": "Ribosomes", "note": "70S particles that crowd the cytosol and carry out translation"},
-  {"name": "Carboxysome", "note": "protein-shelled microcompartment for carbon fixation; only in some autotrophs"},
-  {"name": "Magnetosome chain", "note": "membrane-bounded magnetic crystals aligned in a row; only in magnetotactic bacteria"},
-  {"name": "Polyphosphate granule", "note": "chains of inorganic phosphate stored as a dense granule; the classical volutin granule"},
-  {"name": "Glycogen granule", "note": "branched glucose polymer held as a carbon and energy reserve"},
-  {"name": "Polyhydroxybutyrate granule", "note": "lipid-like carbon store laid down when carbon is plentiful"},
-  {"name": "Sulfur globule", "note": "elemental sulfur held by bacteria that oxidise reduced sulfur compounds"},
-  {"name": "Gas vesicle", "note": "hollow protein-walled structure that lowers density and provides buoyancy"}
+  {
+   "name": "Plasma membrane",
+   "note": "the boundary that encloses the cytoplasm; the cytoplasm is everything inside it"
+  },
+  {
+   "name": "Cytosol",
+   "note": "the concentrated aqueous phase holding proteins, RNA, metabolites and ions"
+  },
+  {
+   "name": "Nucleoid",
+   "note": "the compacted chromosomal DNA, not separated by a nuclear membrane"
+  },
+  {
+   "name": "Ribosomes",
+   "note": "70S particles that crowd the cytosol and carry out translation"
+  },
+  {
+   "name": "Carboxysome",
+   "note": "protein-shelled microcompartment for carbon fixation; only in some autotrophs"
+  },
+  {
+   "name": "Magnetosome chain",
+   "note": "membrane-bounded magnetic crystals aligned in a row; only in magnetotactic bacteria"
+  },
+  {
+   "name": "Polyphosphate granule",
+   "note": "chains of inorganic phosphate stored as a dense granule; the classical volutin granule"
+  },
+  {
+   "name": "Glycogen granule",
+   "note": "branched glucose polymer held as a carbon and energy reserve"
+  },
+  {
+   "name": "Polyhydroxybutyrate granule",
+   "note": "lipid-like carbon store laid down when carbon is plentiful"
+  },
+  {
+   "name": "Sulfur globule",
+   "note": "elemental sulfur held by bacteria that oxidise reduced sulfur compounds"
+  },
+  {
+   "name": "Gas vesicle",
+   "note": "hollow protein-walled structure that lowers density and provides buoyancy"
+  }
  ],
- "sources": ["baron-structure", "racki-polyp", "henry-polyp", "dame-chromosome", "volland-giant-bacterium"]
+ "sources": [
+  "baron-structure",
+  "racki-polyp",
+  "henry-polyp",
+  "dame-chromosome",
+  "volland-giant-bacterium"
+ ],
+ "renders": [
+  {
+   "image": "bacterial-cytoplasm-ai",
+   "alt": "A stylized cutaway of a bacterial cell with interior particles and a storage inclusion.",
+   "caption": "Conceptual illustration: A stylized cutaway of a bacterial cell with interior particles and a storage inclusion. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## What counts as the cytoplasm

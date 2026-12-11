@@ -29,9 +29,9 @@ Run one with:
 
 ## Illustrations and review status (2026-12-09)
 
-Twenty-three AI-generated conceptual, 3D-style illustrations have been added across selected
-histology, bacteriology, virology and mycology chapters. They are captioned as
-AI-generated, not to scale, and not micrographs. They are not a substitute for the labelled
+Thirty-three AI-generated conceptual, 3D-style illustrations have been added across selected
+histology, bacteriology, virology and mycology chapters. Their provenance is recorded here and in the manifest. Captions describe them as
+conceptual illustrations, not to scale, and not micrographs. They are not a substitute for the labelled
 schematic and require scientific expert review before their accuracy can be relied upon.
 The existing procedural bacterial morphology rendering is retained. The remaining chapters
 still need individual images; see `content/visual-pending.json` for the current inventory.

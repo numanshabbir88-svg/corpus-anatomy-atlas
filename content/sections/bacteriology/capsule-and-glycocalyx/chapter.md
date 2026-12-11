@@ -7,14 +7,44 @@
  "updated": "2026-12-07",
  "caption": "Original schematic comparing a capsule, a slime layer and an S-layer at the cell surface, and the halo that reveals a capsule in a negative stain (not to scale).",
  "structures": [
-  {"name": "Capsule", "note": "organized, firmly attached polymer layer with a defined outer edge"},
-  {"name": "Slime layer", "note": "loosely attached, diffuse polymer that is easily washed away"},
-  {"name": "S-layer", "note": "two-dimensional lattice of protein or glycoprotein subunits"},
-  {"name": "Cell wall", "note": "peptidoglycan layer beneath the glycocalyx"},
-  {"name": "Plasma membrane", "note": "where capsule polymers are assembled and exported"},
-  {"name": "Negative-stain halo", "note": "unstained zone around a cell that shows where the capsule excludes the dye"}
+  {
+   "name": "Capsule",
+   "note": "organized, firmly attached polymer layer with a defined outer edge"
+  },
+  {
+   "name": "Slime layer",
+   "note": "loosely attached, diffuse polymer that is easily washed away"
+  },
+  {
+   "name": "S-layer",
+   "note": "two-dimensional lattice of protein or glycoprotein subunits"
+  },
+  {
+   "name": "Cell wall",
+   "note": "peptidoglycan layer beneath the glycocalyx"
+  },
+  {
+   "name": "Plasma membrane",
+   "note": "where capsule polymers are assembled and exported"
+  },
+  {
+   "name": "Negative-stain halo",
+   "note": "unstained zone around a cell that shows where the capsule excludes the dye"
+  }
  ],
- "sources": ["capsules-review-2024", "baron-structure", "silhavy-envelope", "openstax-staining"]
+ "sources": [
+  "capsules-review-2024",
+  "baron-structure",
+  "silhavy-envelope",
+  "openstax-staining"
+ ],
+ "renders": [
+  {
+   "image": "bacterial-capsule-ai",
+   "alt": "A stylized bacterium surrounded by a transparent capsule; capsules are not universal.",
+   "caption": "Conceptual illustration: A stylized bacterium surrounded by a transparent capsule; capsules are not universal. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## The glycocalyx: a sugar coat

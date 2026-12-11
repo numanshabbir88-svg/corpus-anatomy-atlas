@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "status_rules": "Every count comes from the repository and the generated site/ folder; nothing is typed in by\nhand. Run after build_seo.py (production mode) so generated-HTML checks can be evidenced.",
  "batch_evidence": {
   "responsive": "chromium 320/360/375/390/430/768/1024/1280/1440/1920 px: no horizontal overflow, no broken images (2026-12-07)",
@@ -8178,6 +8178,16 @@
        "integrated": true,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "organ-wall-layers-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -8185,7 +8195,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -9899,6 +9909,16 @@
        "integrated": true,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "astrocyte-model-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -9906,7 +9926,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -10159,6 +10179,16 @@
        "integrated": true,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "small-intestine-model-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -10166,7 +10196,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -10284,6 +10314,16 @@
        "integrated": true,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "respiratory-epithelium-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -10291,7 +10331,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -10808,6 +10848,16 @@
        "integrated": true,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "bacterial-capsule-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -10815,7 +10865,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -11434,6 +11484,16 @@
        "integrated": true,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "bacterial-cytoplasm-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -11441,7 +11501,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -11559,6 +11619,16 @@
        "integrated": true,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "bacterial-nucleoid-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -11566,7 +11636,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -12075,6 +12145,16 @@
        "integrated": true,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "bacterial-fimbriae-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -12082,7 +12162,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -12199,6 +12279,16 @@
        "integrated": true,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "bacterial-endospore-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -12206,7 +12296,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -15395,6 +15485,16 @@
        "integrated": true,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-mold-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -15402,7 +15502,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {

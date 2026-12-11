@@ -48,8 +48,8 @@
  "renders": [
   {
    "image": "connective-tissue-ai",
-   "alt": "AI-generated conceptual illustration: Loose connective tissue with cells and collagen-like fibers.",
-   "caption": "AI-generated conceptual illustration: Loose connective tissue with cells and collagen-like fibers. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: Loose connective tissue with cells and collagen-like fibers.",
+   "caption": "Conceptual illustration: Loose connective tissue with cells and collagen-like fibers. Not a micrograph or to scale."
   }
  ]
 }

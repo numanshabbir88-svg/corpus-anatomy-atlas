@@ -65,8 +65,8 @@
  "renders": [
   {
    "image": "bacterial-division-ai",
-   "alt": "AI-generated conceptual illustration: A stylized rod-shaped bacterium constricting during division.",
-   "caption": "AI-generated conceptual illustration: A stylized rod-shaped bacterium constricting during division. Not a micrograph or to scale. Scientific review pending."
+   "alt": "Conceptual illustration: A stylized rod-shaped bacterium constricting during division.",
+   "caption": "Conceptual illustration: A stylized rod-shaped bacterium constricting during division. Not a micrograph or to scale."
   }
  ]
 }
