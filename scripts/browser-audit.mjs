@@ -1,0 +1,79 @@
+// Browser smoke audit for old and new pages, run after a production-style build.
+// Screenshots and any findings are saved under browser-audit/ (CI artifact).
+import { chromium } from 'playwright';
+import { createServer } from 'node:http';
+import { createReadStream, existsSync, mkdirSync, statSync, writeFileSync } from 'node:fs';
+import { extname, join, resolve, sep } from 'node:path';
+
+const root = resolve('site');
+if (!existsSync(join(root, 'index.html'))) throw new Error('Build site/ before running the browser audit');
+const mime = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript', '.css': 'text/css', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.json': 'application/json' };
+const server = createServer((req, res) => {
+  let path;
+  try { path = resolve(root, '.' + decodeURIComponent(new URL(req.url, 'http://local').pathname)); }
+  catch { res.writeHead(400).end(); return; }
+  if (path !== root && !path.startsWith(root + sep)) { res.writeHead(403).end(); return; }
+  if (existsSync(path) && statSync(path).isDirectory()) path = join(path, 'index.html');
+  if (!existsSync(path) || !statSync(path).isFile()) { res.writeHead(404).end(); return; }
+  res.setHeader('Content-Type', mime[extname(path)] || 'application/octet-stream');
+  createReadStream(path).pipe(res);
+});
+await new Promise(resolveListen => server.listen(0, '127.0.0.1', resolveListen));
+const base = `http://127.0.0.1:${server.address().port}`;
+const pages = ['/', '/learn/heart-anatomy/', '/learn/heart-anatomy/coronary-circulation/', '/articles/',
+  '/histology/epithelial-tissue/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/',
+  '/virology/introduction-to-virus-architecture/', '/mycology/fungal-cell-overview/', '/mycology/hyphae/',
+  '/virology/bacteriophages/', '/bacteriology/flagella-and-motility/', '/mycology/yeasts/', '/histology/skin-histology/'];
+const errors = [], findings = [];
+mkdirSync('browser-audit', { recursive: true });
+let browser;
+try {
+  browser = await chromium.launch({ headless: true, channel: process.env.PLAYWRIGHT_BROWSER_CHANNEL || undefined });
+  for (const width of [390, 1440]) {
+    const context = await browser.newContext({ viewport: { width, height: 900 } });
+    // External ads/fonts are not part of the local site audit.
+    await context.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    for (const path of pages) {
+      const page = await context.newPage();
+      const pageErrors = [];
+      page.on('pageerror', error => pageErrors.push(error.message));
+      page.on('response', response => {
+        if (response.url().startsWith(base) && response.status() >= 400) pageErrors.push(`${response.status()} ${new URL(response.url()).pathname}`);
+      });
+      const response = await page.goto(base + path, { waitUntil: 'load' });
+      await page.evaluate(async () => {
+        const images = [...document.images];
+        for (const img of images) img.loading = 'eager';
+        await Promise.race([Promise.all(images.map(img => img.decode().catch(() => {}))),
+                            new Promise(resolve => setTimeout(resolve, 10000))]);
+      });
+      const info = await page.evaluate(() => ({
+        title: document.title, h1: document.querySelectorAll('h1').length,
+        scrollWidth: document.documentElement.scrollWidth, width: document.documentElement.clientWidth,
+        missingAlt: [...document.images].filter(img => !img.hasAttribute('alt')).length,
+        brokenImages: [...document.images].filter(img => img.complete && !img.naturalWidth).map(img => img.getAttribute('src')),
+        main: document.querySelectorAll('main').length,
+      }));
+      if (!response || response.status() !== 200) pageErrors.push(`page HTTP ${response?.status()}`);
+      if (!info.title || info.h1 !== 1) pageErrors.push(`title/h1 invalid (${info.h1} h1)`);
+      if (info.scrollWidth > info.width + 1) pageErrors.push(`horizontal overflow ${info.scrollWidth} > ${info.width}`);
+      if (info.missingAlt) pageErrors.push(`${info.missingAlt} images missing alt`);
+      if (info.brokenImages.length) pageErrors.push(`broken images: ${info.brokenImages.join(', ')}`);
+      findings.push({ path, width, ...info, errors: pageErrors });
+      errors.push(...pageErrors.map(error => `${path} @${width}: ${error}`));
+      if (['/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/'].includes(path)) {
+        const filename = (path === '/' ? 'home' : path.replace(/^\/+|\/+$/g, '').replaceAll('/', '-'));
+        if (path !== '/') await page.locator('.render-plate').first().scrollIntoViewIfNeeded();
+        await page.screenshot({ path: `browser-audit/${filename}-${width}.png` });
+      }
+      await page.close();
+    }
+    await context.close();
+  }
+} finally {
+  if (browser) await browser.close();
+  server.close();
+  writeFileSync('browser-audit/report.json', JSON.stringify({ findings, errors }, null, 2) + '\n');
+}
+if (errors.length) { console.error(errors.join('\n')); process.exitCode = 1; }
+else console.log(`Browser audit PASS: ${pages.length} pages at mobile and desktop widths, screenshots and report saved.`);

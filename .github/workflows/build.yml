@@ -1,0 +1,48 @@
+name: Build and verify
+on:
+  push:
+  pull_request:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: npm ci
+      - name: Netlify preview build
+        env:
+          CONTEXT: deploy-preview
+        run: bash -c "$(python3 -c 'import tomllib; print(tomllib.load(open("netlify.toml", "rb"))["build"]["command"])')"
+      - name: Netlify production build
+        env:
+          CONTEXT: production
+          URL: https://corpus-anatomy-atlas.netlify.app
+        run: bash -c "$(python3 -c 'import tomllib; print(tomllib.load(open("netlify.toml", "rb"))["build"]["command"])')"
+      - run: npm test
+      - name: Audit desktop and mobile pages
+        timeout-minutes: 6
+        env:
+          PLAYWRIGHT_BROWSER_CHANNEL: chrome
+        run: |
+          mkdir -p browser-audit
+          if node scripts/browser-audit.mjs > browser-audit/runner.log 2>&1; then
+            cat browser-audit/runner.log
+          else
+            cat browser-audit/runner.log
+            message=$(tail -n 15 browser-audit/runner.log | tr '\n' ' ' | cut -c1-1500)
+            echo "::error::$message"
+            exit 1
+          fi
+      - name: Save browser audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-audit
+          path: browser-audit/
+          if-no-files-found: ignore

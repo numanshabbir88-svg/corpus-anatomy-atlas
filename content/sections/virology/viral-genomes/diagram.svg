@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="vg-t vg-d" font-family="Arial, Helvetica, sans-serif">
+<title id="vg-t">Types of viral genome and the route each takes to messenger RNA</title>
+<desc id="vg-d">Schematic chart. Six rows show genome types: double-stranded DNA, single-stranded DNA, double-stranded RNA, positive-sense single-stranded RNA, negative-sense single-stranded RNA, and single-stranded RNA copied through DNA by reverse transcriptase. Each row shows the strands and an arrow to messenger RNA, with the number of steps needed. A panel at the lower right shows that genomes may also be linear, circular or divided into separate segments.</desc>
+<rect width="900" height="560" fill="#fbfaf6"/>
+<text x="30" y="30" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">GENOME IN THE VIRION</text>
+<text x="470" y="30" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">ROUTE TO mRNA</text>
+<g font-size="13" fill="#172b29">
+<g transform="translate(30 56)">
+<rect x="0" y="0" width="190" height="8" fill="#2f4f8f"/><rect x="0" y="12" width="190" height="8" fill="#2f4f8f"/>
+<text x="0" y="40">Double-stranded DNA</text>
+<text x="440" y="16" font-size="12" fill="#5b6b68">transcribed directly</text>
+</g>
+<g transform="translate(30 132)">
+<rect x="0" y="0" width="190" height="8" fill="#5b7fc4"/>
+<text x="0" y="40">Single-stranded DNA</text>
+<text x="440" y="16" font-size="12" fill="#5b6b68">made double-stranded first</text>
+</g>
+<g transform="translate(30 208)">
+<rect x="0" y="0" width="190" height="8" fill="#b5562f"/><rect x="0" y="12" width="190" height="8" fill="#b5562f"/>
+<text x="0" y="40">Double-stranded RNA</text>
+<text x="440" y="16" font-size="12" fill="#5b6b68">copied by the virion's own enzyme</text>
+</g>
+<g transform="translate(30 284)">
+<rect x="0" y="0" width="190" height="8" fill="#1f8a70"/>
+<text x="196" y="8" font-size="12" fill="#1f8a70">(+)</text>
+<text x="0" y="34">Positive-sense RNA</text>
+<text x="440" y="12" font-size="12" fill="#5b6b68">already readable: acts as mRNA</text>
+</g>
+<g transform="translate(30 352)">
+<rect x="0" y="0" width="190" height="8" fill="#c0574c"/>
+<text x="196" y="8" font-size="12" fill="#c0574c">(-)</text>
+<text x="0" y="34">Negative-sense RNA</text>
+<text x="440" y="12" font-size="12" fill="#5b6b68">must be copied first by a packaged enzyme</text>
+</g>
+<g transform="translate(30 420)">
+<rect x="0" y="0" width="190" height="8" fill="#8a6a2f"/>
+<text x="0" y="34">RNA copied via DNA</text>
+<text x="0" y="52" font-size="11" fill="#5b6b68">(reverse transcriptase, then integration)</text>
+<text x="440" y="12" font-size="12" fill="#5b6b68">RNA to DNA, then transcribed</text>
+</g>
+</g>
+<!-- arrows to mRNA column -->
+<g stroke="#4c5a57" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M240 64 L420 64"/><path d="M240 140 L420 140"/><path d="M240 220 L420 220"/><path d="M240 288 L420 288"/><path d="M240 356 L420 356"/><path d="M240 424 L420 424"/>
+</g>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4c5a57"/></marker></defs>
+<!-- step counts -->
+<g font-size="11" fill="#8a6a2f" text-anchor="middle">
+<text x="330" y="58">1 step</text><text x="330" y="134">2 steps</text><text x="330" y="214">1 step</text><text x="330" y="282">0 steps</text><text x="330" y="350">1 step</text><text x="330" y="418">2+ steps</text>
+</g>
+<!-- genome shape panel -->
+<g transform="translate(470 470)">
+<text x="0" y="-8" font-size="12" font-weight="bold" fill="#5b6b68" letter-spacing="1">SHAPE AND NUMBER OF PIECES</text>
+<rect x="0" y="8" width="90" height="7" fill="#4c5a57"/><text x="0" y="36" font-size="12" fill="#172b29">Linear</text>
+<circle cx="150" cy="12" r="13" fill="none" stroke="#4c5a57" stroke-width="7"/><text x="124" y="48" font-size="12" fill="#172b29">Circular</text>
+<g fill="#4c5a57"><rect x="230" y="8" width="38" height="7"/><rect x="276" y="8" width="26" height="7"/><rect x="310" y="8" width="44" height="7"/></g>
+<text x="230" y="36" font-size="12" fill="#172b29">Segmented</text>
+</g>
+<text x="30" y="538" font-size="12" fill="#5b6b68">Schematic. Every virion carries DNA or RNA, never both. Step counts are the minimum needed before viral protein can be made.</text>
+</svg>

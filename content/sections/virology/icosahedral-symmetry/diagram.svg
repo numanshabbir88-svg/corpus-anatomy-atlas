@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="ico-t ico-d" font-family="Arial, Helvetica, sans-serif">
+<title id="ico-t">Icosahedral symmetry: rotational axes, triangulation lattice and packed genome</title>
+<desc id="ico-d">Schematic, not to scale, and not a micrograph. Panel A shows an icosahedral shell in outline with its rotational axes marked: a five-fold axis through a vertex, a three-fold axis through the centre of a triangular face, and a two-fold axis through the midpoint of an edge; a note records that the solid has twenty faces, twelve vertices and thirty edges, and sixty rotations that leave it unchanged. Panel B shows a flat triangulation lattice of hexameric clusters with one pentameric cluster inserted, and a bracket showing the step counts h and k used to work out the triangulation number; a caption gives the rule that the number of subunits equals sixty times the triangulation number, and that the triangulation number equals h squared plus h times k plus k squared. Panel C is a cut-away shell showing twelve pentameric vertices marked in one colour and hexameric clusters in another, with the genome condensed inside the fixed internal volume and arrows indicating the outward pressure it exerts on the shell.</desc>
+<rect width="900" height="560" fill="#fbfaf6"/>
+<text x="30" y="30" font-size="15" font-weight="bold" fill="#172b29">A  Rotational axes</text>
+<text x="330" y="30" font-size="15" font-weight="bold" fill="#172b29">B  Triangulation lattice</text>
+<text x="30" y="310" font-size="15" font-weight="bold" fill="#172b29">C  Twelve vertices, and a genome under pressure</text>
+<!-- A -->
+<g transform="translate(160 180)">
+<polygon points="0,-104 99,-32 61,84 -61,84 -99,-32" fill="#d9ebe4" stroke="#125e58" stroke-width="2.5"/>
+<g stroke="#125e58" stroke-width="1.4" fill="none" opacity=".75">
+<path d="M0,-104 L0,0 M99,-32 L0,0 M61,84 L0,0 M-61,84 L0,0 M-99,-32 L0,0"/>
+<path d="M0,-104 L50,-68 L99,-32 M99,-32 L80,26 L61,84 M61,84 L0,52 L-61,84 M-61,84 L-80,26 L-99,-32 M-99,-32 L-50,-68 L0,-104"/>
+</g>
+<g stroke="#b5562f" stroke-width="2" fill="none"><path d="M0 -104 L0 -140"/></g>
+<polygon points="0,-152 7,-140 -7,-140" fill="#b5562f"/>
+<g stroke="#2f4f8f" stroke-width="2" fill="none"><path d="M32 -56 L84 -96"/></g>
+<circle cx="90" cy="-101" r="5" fill="#2f4f8f"/>
+<g stroke="#6b4f8a" stroke-width="2" fill="none"><path d="M-50 -68 L-104 -104"/></g>
+<rect x="-116" y="-116" width="11" height="11" fill="#6b4f8a"/>
+</g>
+<g font-size="12" fill="#172b29">
+<text x="176" y="46" fill="#b5562f">five-fold axis (vertex)</text>
+<text x="258" y="80" fill="#2f4f8f">three-fold (face)</text>
+<text x="30" y="52" fill="#6b4f8a">two-fold (edge)</text>
+<text x="30" y="292" font-size="11.5" fill="#5b6b68">20 faces, 12 vertices, 30 edges; 60 rotations leave it unchanged.</text>
+</g>
+<!-- B lattice -->
+<g transform="translate(440 70)">
+<g fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.8">
+<circle cx="40" cy="30" r="17"/><circle cx="80" cy="30" r="17"/><circle cx="120" cy="30" r="17"/><circle cx="160" cy="30" r="17"/><circle cx="200" cy="30" r="17"/>
+<circle cx="20" cy="64" r="17"/><circle cx="60" cy="64" r="17"/><circle cx="100" cy="64" r="17"/><circle cx="140" cy="64" r="17"/><circle cx="180" cy="64" r="17"/><circle cx="220" cy="64" r="17"/>
+<circle cx="40" cy="98" r="17"/><circle cx="120" cy="98" r="17"/><circle cx="160" cy="98" r="17"/><circle cx="200" cy="98" r="17"/>
+<circle cx="20" cy="132" r="17"/><circle cx="60" cy="132" r="17"/><circle cx="100" cy="132" r="17"/><circle cx="140" cy="132" r="17"/><circle cx="180" cy="132" r="17"/><circle cx="220" cy="132" r="17"/>
+</g>
+<circle cx="80" cy="98" r="17" fill="#f0c9b4" stroke="#b5562f" stroke-width="2.2"/>
+<g stroke="#6b4f8a" stroke-width="2" fill="none"><path d="M40 30 L160 30"/><path d="M160 30 L120 98"/></g>
+<g fill="#6b4f8a"><circle cx="40" cy="30" r="4"/><circle cx="160" cy="30" r="4"/><circle cx="120" cy="98" r="4"/></g>
+<text x="86" y="20" font-size="11.5" fill="#6b4f8a">h steps</text>
+<text x="156" y="72" font-size="11.5" fill="#6b4f8a">k steps</text>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="440" y="236" fill="#b5562f">Orange: a pentameric cluster inserted into a hexameric sheet</text>
+<text x="440" y="254" fill="#5b6b68">T = h² + hk + k² ; subunits = 60 × T ; allowed T: 1, 3, 4, 7, 9, 12, 13 …</text>
+<text x="440" y="272" fill="#5b6b68">A sheet of hexamers stays flat; twelve pentamers are needed to close it.</text>
+</g>
+<!-- C -->
+<g transform="translate(220 420)">
+<circle r="108" fill="none" stroke="#125e58" stroke-width="2.5"/>
+<path d="M0 -108 a108 108 0 0 1 0 216" fill="#eef5f1" stroke="none"/>
+<g fill="#f0c9b4" stroke="#b5562f" stroke-width="2">
+<circle cx="0" cy="-108" r="12"/><circle cx="92" cy="-56" r="12"/><circle cx="92" cy="56" r="12"/><circle cx="0" cy="108" r="12"/><circle cx="-92" cy="56" r="12"/><circle cx="-92" cy="-56" r="12"/>
+</g>
+<g fill="#cfe3f0" stroke="#2f4f8f" stroke-width="1.8">
+<circle cx="46" cy="-86" r="10"/><circle cx="100" cy="0" r="10"/><circle cx="46" cy="86" r="10"/><circle cx="-46" cy="86" r="10"/><circle cx="-100" cy="0" r="10"/><circle cx="-46" cy="-86" r="10"/>
+<circle cx="0" cy="-58" r="10"/><circle cx="52" cy="-28" r="10"/><circle cx="52" cy="30" r="10"/><circle cx="0" cy="58" r="10"/><circle cx="-52" cy="30" r="10"/><circle cx="-52" cy="-28" r="10"/>
+</g>
+<path d="M-30 -14 c20 -22 38 16 58 -6 c22 -24 -8 -46 -32 -32 c-30 18 -8 56 22 50" fill="none" stroke="#b5562f" stroke-width="3"/>
+<path d="M-34 24 c24 -18 42 20 62 -4" fill="none" stroke="#b5562f" stroke-width="3"/>
+<g stroke="#8a6b2f" stroke-width="1.8" fill="none">
+<path d="M14 -40 L34 -58"/><path d="M40 10 L62 14"/><path d="M-6 44 L-10 68"/>
+</g>
+<polygon points="38,-64 30,-52 44,-52" fill="#8a6b2f" transform="rotate(45 37 -58)"/>
+<polygon points="68,8 60,20 74,20" fill="#8a6b2f" transform="rotate(90 67 14)"/>
+<polygon points="-10,74 -18,62 -4,62" fill="#8a6b2f"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M352 340 L228 310"/><path d="M352 384 L280 380"/><path d="M352 430 L256 428"/><path d="M352 476 L300 470"/></g>
+<g font-size="12.5" fill="#172b29">
+<text x="358" y="344" fill="#b5562f">Pentameric vertex (always twelve)</text>
+<text x="358" y="388" fill="#2f4f8f">Hexameric clusters (number grows with T)</text>
+<text x="358" y="434" fill="#b5562f">Genome condensed inside</text>
+<text x="358" y="480" fill="#8a6b2f">Outward pressure on the shell</text>
+<text x="358" y="510" font-size="11" fill="#5b6b68">The internal volume is fixed by the geometry, so genome size is constrained.</text>
+</g>
+<text x="30" y="548" font-size="12" fill="#5b6b68">Schematic, not to scale. Cluster counts drawn here are illustrative, not those of any one virus.</text>
+</svg>

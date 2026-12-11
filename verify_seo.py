@@ -29,6 +29,7 @@ class Page(HTMLParser):
         self.h1 = 0
         self.title = ''
         self.in_title = False
+        self.in_svg = 0
         self.description = []
         self.canonical = []
         self.robots = []
@@ -51,6 +52,7 @@ class Page(HTMLParser):
         self.base_href = ''
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == 'svg': self.in_svg += 1
         if tag == 'base' and a.get('href'):
             self.base_href = a['href']
         classes = a.get('class','').split()
@@ -70,7 +72,7 @@ class Page(HTMLParser):
             if a.get('data-context-only') == 'true': self.context_preview_buttons.append(a)
         if tag == 'div' and 'qa-item' in a.get('class','').split(): self.qa_count += 1
         if tag == 'a' and 'related-card' in a.get('class','').split(): self.related.append(a.get('href',''))
-        if tag == 'title': self.in_title = True
+        if tag == 'title' and not self.in_svg: self.in_title = True  # SVG <title> is an accessible name, not the page title
         if a.get('id'): self.ids.add(a['id'])
         if tag == 'meta':
             if a.get('name') == 'description': self.description.append(a.get('content',''))
@@ -80,6 +82,7 @@ class Page(HTMLParser):
         if tag in ('img','script') and a.get('src'): self.refs.append(a['src'])
         if tag == 'img': self.images.append(a)
     def handle_endtag(self, tag):
+        if tag == 'svg' and self.in_svg: self.in_svg -= 1
         if tag == 'title': self.in_title = False
         if tag == 'div' and self.in_plate_visual: self.in_plate_visual = False
     def handle_data(self, data):
@@ -113,8 +116,15 @@ def local_target(page, reference, base_href=''):
 
 BLOG_COUNT = len(list((Path(__file__).resolve().parent / 'seo' / 'blogs').glob('*.json')))
 SPA_SECTION_COUNT = 9
-EXPECTED_PAGES = 79 + SPA_SECTION_COUNT + 2 + BLOG_COUNT
-EXPECTED_SITEMAP = 78 + SPA_SECTION_COUNT + 1 + BLOG_COUNT
+# Educational sections (content/sections): every published page is indexable and in the sitemap.
+import json as _json
+_SRC = Path(__file__).resolve().parent
+EDU_SLUGS = [_json.loads(p.read_text(encoding='utf-8'))['slug'] for p in (_SRC / 'content' / 'sections').glob('*.json')] + ['articles']
+EDU_PAGES = sum(len(list((ROOT / s).rglob('index.html'))) for s in EDU_SLUGS if (ROOT / s).is_dir())
+# articles hung off the existing /learn/ chapter pages: learn/<chapter>/<article>/index.html
+ANATOMY_ARTICLE_PAGES = len([q for q in (ROOT / 'learn').glob('*/*/index.html')]) if (ROOT / 'learn').is_dir() else 0
+EXPECTED_PAGES = 79 + SPA_SECTION_COUNT + 2 + BLOG_COUNT + EDU_PAGES + ANATOMY_ARTICLE_PAGES
+EXPECTED_SITEMAP = 78 + SPA_SECTION_COUNT + 1 + BLOG_COUNT + EDU_PAGES + ANATOMY_ARTICLE_PAGES
 if len(PAGES) != EXPECTED_PAGES: report(f'Expected {EXPECTED_PAGES} HTML files, found {len(PAGES)}')
 seen_titles = set()
 related_graph = {}
@@ -123,9 +133,12 @@ for page in PAGES:
     parser = Page()
     parser.feed(page.read_text(encoding='utf-8'))
     context_status_count += parser.context_statuses
-    name = str(page.relative_to(ROOT))
+    # as_posix() so URL paths use '/' on Windows too; str() on a Windows path
+    # yields backslashes, which breaks endswith('/index.html') and every
+    # canonical built from it. Identical to str() on POSIX.
+    name = page.relative_to(ROOT).as_posix()
     if parser.h1 != 1: report(f'{name}: {parser.h1} h1 headings')
-    if name.startswith('learn/') and name != 'learn/index.html':
+    if name.startswith('learn/') and name.count('/') == 1 and name != 'learn/index.html':
         if parser.qa_count != 5: report(f'{name}: expected 5 visible question-answer blocks, got {parser.qa_count}')
         if parser.part_count < 20: report(f'{name}: expected at least 20 documented structures')
         if parser.plate_visuals != 1 or parser.plate_images != 1:
@@ -199,7 +212,7 @@ if BASE:
                 if not address or not address.startswith(BASE + '/'): report(f'Sitemap URL has incorrect origin: {address}'); continue
                 path = urlparse(address).path
                 if not local_target(ROOT / 'index.html', path).is_file(): report(f'Sitemap URL has no page: {address}')
-            expected = {BASE + '/' if p.name == 'index.html' and p.parent == ROOT else BASE + '/' + str(p.relative_to(ROOT)).replace('index.html','') if p.name == 'index.html' else BASE + '/' + str(p.relative_to(ROOT)) for p in PAGES if p.name not in ('404.html', 'blog-studio.html')}
+            expected = {BASE + '/' if p.name == 'index.html' and p.parent == ROOT else BASE + '/' + p.relative_to(ROOT).as_posix().replace('index.html','') if p.name == 'index.html' else BASE + '/' + p.relative_to(ROOT).as_posix() for p in PAGES if p.name not in ('404.html', 'blog-studio.html')}
             if set(urls) != expected: report('Sitemap does not match indexable pages')
         except ET.ParseError as exc: report(f'Sitemap XML invalid: {exc}')
     if f'Sitemap: {BASE}/sitemap.xml' not in robots: report('robots.txt sitemap directive missing')

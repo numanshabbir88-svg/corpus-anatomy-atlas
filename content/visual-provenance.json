@@ -1,0 +1,240 @@
+{
+ "bact-morphology-3d": {
+  "method": "procedural 3D ray-marched render (scripts/render3d.py)",
+  "scene": "morphology",
+  "generated": "2026-12-07",
+  "third_party_assets": "none",
+  "ai_generated": false
+ },
+ "bact-overview-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "virus-overview-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "fungal-budding-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "epithelial-layer-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "connective-tissue-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "adipose-tissue-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "hyaline-cartilage-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "compact-bone-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "blood-elements-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "skeletal-muscle-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "cardiac-muscle-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "smooth-muscle-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "multipolar-neuron-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "fungal-hyphae-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "tailed-phage-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "virus-capsid-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "bacterial-division-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "bacterial-flagella-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "bacterial-ribosome-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "fungal-mycelium-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "yeast-budding-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "skin-histology-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "exocrine-gland-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "bacterial-capsule-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "bacterial-fimbriae-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "bacterial-endospore-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "bacterial-cytoplasm-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "bacterial-nucleoid-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "fungal-mold-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "astrocyte-model-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "small-intestine-model-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "respiratory-epithelium-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ },
+ "organ-wall-layers-ai": {
+  "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+  "generated": "2026-12-09",
+  "third_party_assets": "none supplied",
+  "ai_generated": true,
+  "scientific_review": "pending expert review"
+ }
+}

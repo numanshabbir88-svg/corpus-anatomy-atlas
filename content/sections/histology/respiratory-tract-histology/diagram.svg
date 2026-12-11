@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="rs-t rs-d" font-family="Arial, Helvetica, sans-serif">
+<title id="rs-t">The airway wall at four levels, and the structure of an alveolar septum</title>
+<desc id="rs-d">Schematic drawing, not to scale and not a micrograph. The upper panel shows four horizontal strips, each a slice of airway wall with the lumen at the top of the strip, arranged from the largest airway at the top to the smallest at the bottom and named on the left. The tracheal strip has a tall pseudostratified ciliated epithelium, a layer of smooth muscle, rounded submucosal glands and a thick pale plate of cartilage. The bronchial strip is similar but its cartilage is broken into separate plates with gaps between them and a complete band of smooth muscle lies inside them. The bronchiolar strip has a shorter epithelium, no cartilage and no glands, and a proportionally thick band of smooth muscle. The respiratory bronchiolar strip has a thin cuboidal lining and rounded alveolar pouches opening directly off its wall. The lower panel enlarges a single alveolar septum between two air spaces: a capillary containing red cells runs inside the septum, extremely thin type one cells line both of its faces, a rounded type two cell bulges into the upper air space, and a macrophage lies free in that space. Labels mark the thin two-cell blood-air barrier where the lining cell, a fused basement membrane and the capillary lining lie back to back.</desc>
+<rect width="900" height="600" fill="#fbfaf6"/>
+<text x="30" y="30" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">THE AIRWAY WALL AT FOUR LEVELS — LUMEN AT THE TOP OF EACH STRIP</text>
+
+<!-- trachea -->
+<rect x="200" y="60" width="424" height="16" fill="#cfe3f0" stroke="#3f6a86" stroke-width="1.4"/>
+<g stroke="#2f5a76" stroke-width="1"><path d="M212 60 v16M226 60 v16M240 60 v16M254 60 v16M268 60 v16M282 60 v16M296 60 v16M310 60 v16M324 60 v16M338 60 v16M352 60 v16M366 60 v16M380 60 v16M394 60 v16M408 60 v16M422 60 v16M436 60 v16M450 60 v16M464 60 v16M478 60 v16M492 60 v16M506 60 v16M520 60 v16M534 60 v16M548 60 v16M562 60 v16M576 60 v16M590 60 v16M604 60 v16"/></g>
+<g stroke="#125e58" stroke-width="1.4" fill="none"><path d="M206 60 q3 -8 7 -10M220 60 q3 -8 7 -10M234 60 q3 -8 7 -10M248 60 q3 -8 7 -10M262 60 q3 -8 7 -10M276 60 q3 -8 7 -10M290 60 q3 -8 7 -10M304 60 q3 -8 7 -10M318 60 q3 -8 7 -10M332 60 q3 -8 7 -10M346 60 q3 -8 7 -10M360 60 q3 -8 7 -10M374 60 q3 -8 7 -10M388 60 q3 -8 7 -10M402 60 q3 -8 7 -10M416 60 q3 -8 7 -10M430 60 q3 -8 7 -10M444 60 q3 -8 7 -10M458 60 q3 -8 7 -10M472 60 q3 -8 7 -10M486 60 q3 -8 7 -10M500 60 q3 -8 7 -10M514 60 q3 -8 7 -10M528 60 q3 -8 7 -10M542 60 q3 -8 7 -10M556 60 q3 -8 7 -10M570 60 q3 -8 7 -10M584 60 q3 -8 7 -10M598 60 q3 -8 7 -10M612 60 q3 -8 7 -10"/></g>
+<rect x="200" y="76" width="424" height="12" fill="#f6e4df" stroke="#a96f62" stroke-width="1.3"/>
+<rect x="200" y="88" width="424" height="8" fill="#e6dcf0" stroke="#6b5a8a" stroke-width="1.3"/>
+<rect x="200" y="96" width="424" height="18" fill="#f1e8d4" stroke="#9a8a6a" stroke-width="1.3"/>
+<g fill="#fdf3d6" stroke="#b39a46" stroke-width="1.4"><circle cx="232" cy="105" r="7"/><circle cx="256" cy="105" r="7"/><circle cx="330" cy="105" r="7"/><circle cx="354" cy="105" r="7"/><circle cx="446" cy="105" r="7"/><circle cx="470" cy="105" r="7"/><circle cx="556" cy="105" r="7"/><circle cx="580" cy="105" r="7"/></g>
+<rect x="200" y="114" width="424" height="18" fill="#dfe9e6" stroke="#3f7f86" stroke-width="2"/>
+<rect x="200" y="132" width="424" height="8" fill="#f1e8d4" stroke="#9a8a6a" stroke-width="1.2"/>
+
+<!-- bronchus -->
+<rect x="200" y="162" width="424" height="14" fill="#cfe3f0" stroke="#3f6a86" stroke-width="1.4"/>
+<g stroke="#2f5a76" stroke-width="1"><path d="M214 162 v14M230 162 v14M246 162 v14M262 162 v14M278 162 v14M294 162 v14M310 162 v14M326 162 v14M342 162 v14M358 162 v14M374 162 v14M390 162 v14M406 162 v14M422 162 v14M438 162 v14M454 162 v14M470 162 v14M486 162 v14M502 162 v14M518 162 v14M534 162 v14M550 162 v14M566 162 v14M582 162 v14M598 162 v14M614 162 v14"/></g>
+<rect x="200" y="176" width="424" height="10" fill="#f6e4df" stroke="#a96f62" stroke-width="1.3"/>
+<rect x="200" y="186" width="424" height="10" fill="#ded0ea" stroke="#6b5a8a" stroke-width="1.5"/>
+<rect x="200" y="196" width="424" height="16" fill="#f1e8d4" stroke="#9a8a6a" stroke-width="1.3"/>
+<g fill="#fdf3d6" stroke="#b39a46" stroke-width="1.4"><circle cx="250" cy="204" r="6"/><circle cx="352" cy="204" r="6"/><circle cx="462" cy="204" r="6"/><circle cx="566" cy="204" r="6"/></g>
+<g fill="#dfe9e6" stroke="#3f7f86" stroke-width="2"><rect x="206" y="212" width="94" height="16" rx="6"/><rect x="318" y="212" width="94" height="16" rx="6"/><rect x="430" y="212" width="94" height="16" rx="6"/><rect x="536" y="212" width="82" height="16" rx="6"/></g>
+
+<!-- bronchiole -->
+<rect x="200" y="258" width="424" height="11" fill="#cfe3f0" stroke="#3f6a86" stroke-width="1.4"/>
+<g stroke="#2f5a76" stroke-width="1"><path d="M216 258 v11M234 258 v11M252 258 v11M270 258 v11M288 258 v11M306 258 v11M324 258 v11M342 258 v11M360 258 v11M378 258 v11M396 258 v11M414 258 v11M432 258 v11M450 258 v11M468 258 v11M486 258 v11M504 258 v11M522 258 v11M540 258 v11M558 258 v11M576 258 v11M594 258 v11M612 258 v11"/></g>
+<rect x="200" y="269" width="424" height="8" fill="#f6e4df" stroke="#a96f62" stroke-width="1.3"/>
+<rect x="200" y="277" width="424" height="18" fill="#ded0ea" stroke="#6b5a8a" stroke-width="2"/>
+<rect x="200" y="295" width="424" height="9" fill="#f1e8d4" stroke="#9a8a6a" stroke-width="1.2"/>
+
+<!-- respiratory bronchiole -->
+<rect x="200" y="336" width="424" height="8" fill="#cfe3f0" stroke="#3f6a86" stroke-width="1.4"/>
+<g fill="#eef5fa" stroke="#3f6a86" stroke-width="1.6">
+<path d="M212 344 a26 24 0 0 0 52 0 z"/><path d="M276 344 a26 24 0 0 0 52 0 z"/><path d="M340 344 a26 24 0 0 0 52 0 z"/><path d="M404 344 a26 24 0 0 0 52 0 z"/><path d="M468 344 a26 24 0 0 0 52 0 z"/><path d="M532 344 a26 24 0 0 0 52 0 z"/>
+</g>
+
+<!-- level names -->
+<g font-size="13" font-weight="bold" fill="#172b29">
+<text x="30" y="100">TRACHEA</text>
+<text x="30" y="196">BRONCHUS</text>
+<text x="30" y="282">BRONCHIOLE</text>
+<text x="30" y="344">RESPIRATORY</text><text x="30" y="360">BRONCHIOLE</text>
+</g>
+<!-- right labels -->
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M636 96 L628 108"/><path d="M636 190 L628 204"/><path d="M636 278 L628 284"/><path d="M636 352 L628 352"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="640" y="92" font-weight="bold">Pseudostratified ciliated epithelium</text><text x="640" y="108" fill="#5b6b68">continuous C-shaped cartilage, glands</text>
+<text x="640" y="186" font-weight="bold">Cartilage broken into plates</text><text x="640" y="202" fill="#5b6b68">glands present; muscle a full band</text>
+<text x="640" y="274" font-weight="bold">No cartilage, no glands</text><text x="640" y="290" fill="#5b6b68">muscle proportionally thickest here</text>
+<text x="640" y="348" font-weight="bold">Alveoli open off the wall</text><text x="640" y="364" fill="#5b6b68">lining thins to simple cuboidal</text>
+</g>
+
+<!-- panel B -->
+<line x1="30" y1="386" x2="870" y2="386" stroke="#cfc8b4" stroke-width="1.5"/>
+<text x="30" y="408" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">THE ALVEOLAR SEPTUM</text>
+<rect x="60" y="420" width="470" height="52" fill="#f7fbfd" stroke="none"/>
+<rect x="60" y="500" width="470" height="56" fill="#f7fbfd" stroke="none"/>
+<text x="68" y="434" font-size="10.5" fill="#8a9a97">AIR SPACE</text>
+<text x="68" y="552" font-size="10.5" fill="#8a9a97">AIR SPACE</text>
+<!-- septum -->
+<rect x="60" y="472" width="470" height="28" fill="#f6e4df" stroke="#a96f62" stroke-width="1.4"/>
+<g fill="#f6dede" stroke="#9e3b3b" stroke-width="1.6"><path d="M250 478 h230 a10 10 0 0 1 0 16 h-230 a10 10 0 0 1 0 -16 z"/></g>
+<g fill="#c45b5b"><ellipse cx="300" cy="486" rx="12" ry="6"/><ellipse cx="350" cy="486" rx="12" ry="6"/><ellipse cx="420" cy="486" rx="12" ry="6"/></g>
+<rect x="60" y="470" width="470" height="4" fill="#7fb0cf"/>
+<rect x="60" y="498" width="470" height="4" fill="#7fb0cf"/>
+<path d="M196 472 a22 16 0 0 1 36 0 z" fill="#b9d4e8" stroke="#2f5a76" stroke-width="1.8"/>
+<circle cx="214" cy="466" r="5" fill="#2f5a76"/>
+<g stroke="#b5562f" stroke-width="1.8" fill="none"><path d="M120 432 L120 420"/><path d="M110 440 L98 444"/><path d="M130 440 L142 444"/><path d="M120 450 L120 460"/></g>
+<circle cx="120" cy="441" r="11" fill="#f0d6c8" stroke="#b5562f" stroke-width="2"/>
+<circle cx="120" cy="441" r="4" fill="#b5562f"/>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M556 424 L300 470"/><path d="M556 464 L234 466"/><path d="M556 504 L440 490"/><path d="M556 544 L500 502"/><path d="M90 424 L112 432"/>
+</g>
+<g font-size="12" fill="#172b29">
+<text x="560" y="420" font-weight="bold">Type I cell</text><text x="560" y="436" font-size="10.5" fill="#5b6b68">extremely thin; covers most of the surface</text>
+<text x="560" y="460" font-weight="bold">Type II cell</text><text x="560" y="476" font-size="10.5" fill="#5b6b68">rounded, bulging; makes surfactant</text>
+<text x="560" y="500" font-weight="bold">Septal capillary</text><text x="560" y="516" font-size="10.5" fill="#5b6b68">red cells pass within microns of air</text>
+<text x="560" y="540" font-weight="bold">Blood-air barrier</text><text x="560" y="556" font-size="10.5" fill="#5b6b68">two thin cells and one fused basement membrane</text>
+<text x="30" y="420" font-weight="bold">Alveolar macrophage</text>
+</g>
+<text x="30" y="586" font-size="11" fill="#5b6b68">Schematic, not to scale, and not a micrograph.</text>
+</svg>

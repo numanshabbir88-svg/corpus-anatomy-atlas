@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="cyt-t cyt-d" font-family="Arial, Helvetica, sans-serif">
+<title id="cyt-t">The bacterial cytoplasm and its inclusion bodies</title>
+<desc id="cyt-d">Schematic, not to scale. A rod-shaped bacterium is drawn in section. The plasma membrane forms the outline and encloses the cytosol. A folded nucleoid occupies the left-centre of the cell and small ribosome particles crowd the surrounding cytosol. Inside the cell are a hexagonal carboxysome and a chain of small square magnetosomes, both labelled from below. A key at the right lists five species-dependent inclusion types shown as coloured bodies inside the cell: a dark polyphosphate granule, a glycogen granule, a polyhydroxybutyrate granule, a sulfur globule and a lens-shaped gas vesicle.</desc>
+<rect width="900" height="520" fill="#fbfaf6"/>
+<text x="24" y="34" font-size="15" font-weight="bold" fill="#172b29">A rod-shaped bacterium in section: cytoplasm and inclusions</text>
+<text x="24" y="54" font-size="11.5" fill="#5b6b68">The cytosol, nucleoid and ribosomes are present in all bacteria. The bodies in the key occur only in some species.</text>
+
+<!-- cell body -->
+<rect x="120" y="170" width="560" height="200" rx="100" fill="#eef6f2" stroke="#c0574c" stroke-width="5"/>
+
+<!-- nucleoid -->
+<path d="M205 258 C205 216 240 200 275 206 C310 212 322 196 352 208 C382 220 376 252 360 268 C344 284 348 310 316 318 C284 326 252 312 232 300 C212 288 205 278 205 258 Z" fill="#dcd2ea" stroke="#6b4f8a" stroke-width="2.5"/>
+<path d="M232 250 C256 232 288 244 304 232 C320 220 344 232 348 250" fill="none" stroke="#6b4f8a" stroke-width="1.5" opacity=".6"/>
+<path d="M240 286 C268 278 292 292 320 282" fill="none" stroke="#6b4f8a" stroke-width="1.5" opacity=".6"/>
+
+<!-- ribosomes -->
+<g fill="#2f4f8f" opacity=".75">
+<circle cx="408" cy="212" r="4"/><circle cx="430" cy="238" r="4"/><circle cx="398" cy="256" r="4"/><circle cx="424" cy="282" r="4"/>
+<circle cx="396" cy="306" r="4"/><circle cx="452" cy="206" r="4"/><circle cx="462" cy="256" r="4"/><circle cx="440" cy="322" r="4"/>
+<circle cx="488" cy="232" r="4"/><circle cx="502" cy="286" r="4"/><circle cx="524" cy="216" r="4"/><circle cx="546" cy="252" r="4"/>
+<circle cx="560" cy="300" r="4"/><circle cx="586" cy="222" r="4"/><circle cx="604" cy="266" r="4"/><circle cx="628" cy="238" r="4"/>
+<circle cx="640" cy="288" r="4"/><circle cx="180" cy="236" r="4"/><circle cx="174" cy="296" r="4"/><circle cx="200" cy="330" r="4"/>
+<circle cx="268" cy="196" r="4"/><circle cx="336" cy="334" r="4"/><circle cx="378" cy="196" r="4"/><circle cx="512" cy="330" r="4"/>
+</g>
+
+<!-- inclusions inside the cell -->
+<circle cx="476" cy="200" r="19" fill="#4a3f6b" stroke="#2b2342" stroke-width="2"/>
+<circle cx="560" cy="330" r="15" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/>
+<circle cx="618" cy="208" r="21" fill="#f3e2c4" stroke="#8a6a2f" stroke-width="2"/>
+<circle cx="648" cy="320" r="16" fill="#f6e59a" stroke="#a88a52" stroke-width="2"/>
+<g fill="#ffffff" stroke="#4c5a57" stroke-width="2">
+<ellipse cx="420" cy="346" rx="20" ry="9"/><ellipse cx="462" cy="332" rx="16" ry="8"/>
+</g>
+
+<!-- carboxysome -->
+<polygon points="300,332 318,342 318,362 300,372 282,362 282,342" fill="#d9ebe4" stroke="#125e58" stroke-width="2.5"/>
+<!-- magnetosome chain -->
+<g fill="#5b6b68" stroke="#2b3634" stroke-width="1.5">
+<rect x="520" y="182" width="13" height="13"/><rect x="537" y="182" width="13" height="13"/><rect x="554" y="182" width="13" height="13"/><rect x="571" y="182" width="13" height="13"/>
+</g>
+
+<!-- leader lines -->
+<g stroke="#4c5a57" stroke-width="1.2" fill="none">
+<path d="M126 122 L172 168"/>
+<path d="M300 126 L290 202"/>
+<path d="M452 126 L436 204"/>
+<path d="M548 164 L548 178"/>
+<path d="M180 400 L196 340"/>
+<path d="M300 400 L300 376"/>
+</g>
+
+<!-- labels -->
+<g font-size="12.5" fill="#172b29">
+<text x="60" y="116">Plasma membrane</text>
+<text x="252" y="120">Nucleoid</text>
+<text x="243" y="136" font-size="11" fill="#5b6b68">(folded chromosome)</text>
+<text x="420" y="120">Ribosomes</text>
+<text x="500" y="160">Magnetosome chain</text>
+<text x="150" y="414">Cytosol</text>
+<text x="258" y="414">Carboxysome</text>
+<text x="243" y="430" font-size="11" fill="#5b6b68">(protein shell, not a membrane)</text>
+</g>
+
+<!-- key -->
+<text x="700" y="160" font-size="12.5" font-weight="bold" fill="#172b29">Inclusions</text>
+<text x="700" y="176" font-size="11" fill="#5b6b68">(species-dependent)</text>
+<g font-size="11.5" fill="#172b29">
+<circle cx="710" cy="200" r="9" fill="#4a3f6b" stroke="#2b2342" stroke-width="2"/><text x="726" y="204">Polyphosphate</text>
+<circle cx="710" cy="232" r="9" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/><text x="726" y="236">Glycogen granule</text>
+<circle cx="710" cy="264" r="9" fill="#f3e2c4" stroke="#8a6a2f" stroke-width="2"/><text x="726" y="268">PHB granule</text>
+<circle cx="710" cy="296" r="9" fill="#f6e59a" stroke="#a88a52" stroke-width="2"/><text x="726" y="300">Sulfur globule</text>
+<ellipse cx="710" cy="328" rx="11" ry="6" fill="#ffffff" stroke="#4c5a57" stroke-width="2"/><text x="726" y="332">Gas vesicle</text>
+</g>
+<text x="24" y="470" font-size="12" fill="#5b6b68">No membrane separates the nucleoid from the cytosol, so transcription and translation occur side by side.</text>
+<text x="24" y="494" font-size="12" fill="#5b6b68">Schematic, not to scale. No single bacterium carries all of the inclusions drawn here.</text>
+</svg>

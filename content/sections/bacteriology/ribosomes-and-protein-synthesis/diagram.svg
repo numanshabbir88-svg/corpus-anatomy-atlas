@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="rib-t rib-d" font-family="Arial, Helvetica, sans-serif">
+<title id="rib-t">The bacterial 70S ribosome and ribosomes translating a transcript still being made</title>
+<desc id="rib-d">Schematic, not to scale. Panel A, left: a 70S ribosome drawn in section. The large 50S subunit sits above and the small 30S subunit below, with a messenger RNA threaded through the channel between them. Three transfer RNAs occupy the A, P and E positions at the subunit interface, labelled in that order. The peptidyl transferase centre is marked inside the large subunit and a dashed exit tunnel runs from it to the top of the subunit, where a nascent polypeptide chain emerges. Panel B, right: a stretch of DNA with an RNA polymerase transcribing it; the new messenger RNA extends from the polymerase and carries three ribosomes in a row, forming a polysome, each with a short polypeptide chain emerging, showing that translation begins before transcription has finished.</desc>
+<rect width="900" height="520" fill="#fbfaf6"/>
+<text x="24" y="30" font-size="14.5" font-weight="bold" fill="#172b29">A  A 70S ribosome in section</text>
+<text x="530" y="30" font-size="14.5" font-weight="bold" fill="#172b29">B  Translation starts before transcription ends</text>
+
+<!-- Panel A: 50S -->
+<path d="M110 250 C110 170 170 118 262 118 C354 118 414 170 414 250 Z" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2.5"/>
+<text x="262" y="166" font-size="13" font-weight="bold" text-anchor="middle" fill="#2f4f8f">50S subunit</text>
+<text x="262" y="184" font-size="10.5" text-anchor="middle" fill="#5b6b68">23S + 5S rRNA, ~30 proteins</text>
+<!-- peptidyl transferase centre -->
+<circle cx="262" cy="222" r="11" fill="#f6dcd7" stroke="#c0574c" stroke-width="2"/>
+<!-- exit tunnel -->
+<path d="M262 212 C262 180 240 150 236 120" fill="none" stroke="#c0574c" stroke-width="2.5" stroke-dasharray="5 4"/>
+<!-- nascent chain -->
+<path d="M236 118 C228 100 246 90 234 76 C224 64 242 56 232 44" fill="none" stroke="#6b4f8a" stroke-width="3"/>
+
+<!-- 30S -->
+<path d="M110 278 C110 348 170 390 262 390 C354 390 414 348 414 278 Z" fill="#f6dcd7" stroke="#c0574c" stroke-width="2.5"/>
+<text x="262" y="344" font-size="13" font-weight="bold" text-anchor="middle" fill="#c0574c">30S subunit</text>
+<text x="262" y="362" font-size="10.5" text-anchor="middle" fill="#5b6b68">16S rRNA, ~20 proteins</text>
+
+<!-- mRNA through the channel -->
+<line x1="86" y1="264" x2="440" y2="264" stroke="#125e58" stroke-width="4"/>
+<text x="80" y="256" font-size="11" text-anchor="end" fill="#125e58">5'</text>
+<text x="446" y="256" font-size="11" fill="#125e58">3'</text>
+
+<!-- tRNAs at E, P, A -->
+<g stroke="#8a6a2f" stroke-width="2" fill="#e9dcc0">
+<polygon points="178,214 206,214 198,258 186,258"/>
+<polygon points="248,206 276,206 268,258 256,258"/>
+<polygon points="318,214 346,214 338,258 326,258"/>
+</g>
+<g font-size="11.5" font-weight="bold" fill="#5a4418" text-anchor="middle">
+<text x="192" y="240">E</text><text x="262" y="240">P</text><text x="332" y="240">A</text>
+</g>
+
+<!-- Panel A labels -->
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M300 222 L276 222"/>
+<path d="M196 106 L228 118"/>
+<path d="M196 60 L228 68"/>
+<path d="M460 286 L432 268"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="304" y="218">Peptidyl transferase centre</text>
+<text x="304" y="233" font-size="10.5" fill="#5b6b68">(catalysis by rRNA)</text>
+<text x="192" y="102" text-anchor="end">Exit tunnel</text>
+<text x="192" y="56" text-anchor="end">Nascent polypeptide</text>
+<text x="464" y="290">Messenger RNA</text>
+<text x="86" y="420" font-size="11.5" fill="#5b6b68">tRNAs pass through the A site, then P, then E. A = acceptor, P = peptidyl, E = exit.</text>
+<text x="86" y="440" font-size="11.5" fill="#5b6b68">The two subunits join on a message and separate again when it is finished.</text>
+</g>
+
+<!-- Panel B -->
+<line x1="530" y1="96" x2="876" y2="96" stroke="#2f4f8f" stroke-width="4"/>
+<line x1="530" y1="106" x2="876" y2="106" stroke="#2f4f8f" stroke-width="4"/>
+<text x="530" y="82" font-size="11.5" fill="#2f4f8f">Gene on the chromosome</text>
+<!-- polymerase -->
+<rect x="742" y="84" width="46" height="34" rx="12" fill="#d9ebe4" stroke="#125e58" stroke-width="2.5"/>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none"><path d="M790 70 L776 82"/></g>
+<text x="794" y="68" font-size="11.5" fill="#172b29">RNA polymerase</text>
+<!-- mRNA from polymerase -->
+<path d="M748 118 C720 150 700 180 660 196 C620 212 580 214 548 214" fill="none" stroke="#125e58" stroke-width="3.5"/>
+<text x="700" y="156" font-size="11" fill="#125e58">new mRNA</text>
+<!-- three ribosomes on the mRNA -->
+<g>
+<circle cx="640" cy="200" r="19" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/><circle cx="640" cy="216" r="13" fill="#f6dcd7" stroke="#c0574c" stroke-width="2"/>
+<circle cx="592" cy="208" r="19" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/><circle cx="592" cy="224" r="13" fill="#f6dcd7" stroke="#c0574c" stroke-width="2"/>
+<circle cx="546" cy="210" r="19" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/><circle cx="546" cy="226" r="13" fill="#f6dcd7" stroke="#c0574c" stroke-width="2"/>
+</g>
+<g fill="none" stroke="#6b4f8a" stroke-width="2.5">
+<path d="M640 181 C636 166 650 160 642 148"/>
+<path d="M592 189 C588 172 602 166 594 150"/>
+<path d="M546 191 C542 172 556 164 548 146"/>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none"><path d="M600 272 L592 240"/><path d="M660 140 L646 146"/></g>
+<g font-size="11.5" fill="#172b29">
+<text x="596" y="288" text-anchor="middle">Polysome: several ribosomes</text>
+<text x="596" y="303" text-anchor="middle" font-size="10.5" fill="#5b6b68">reading one message at once</text>
+<text x="664" y="138">Polypeptide chains</text>
+</g>
+<text x="530" y="344" font-size="11.5" fill="#5b6b68">No nuclear envelope separates the two processes, so one transcript can carry several genes.</text>
+<text x="24" y="492" font-size="12" fill="#5b6b68">Schematic, not to scale. Subunit shapes are simplified; the real particle is irregular and mostly ribosomal RNA.</text>
+</svg>

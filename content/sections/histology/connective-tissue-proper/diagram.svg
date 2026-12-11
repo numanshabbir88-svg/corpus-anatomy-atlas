@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" role="img" aria-labelledby="ct-t ct-d" font-family="Arial, Helvetica, sans-serif">
+<title id="ct-t">Components of connective tissue proper and its loose and dense forms</title>
+<desc id="ct-d">Schematic, not to scale. The upper panel shows loose connective tissue: scattered fibroblasts, a macrophage, a mast cell and a plasma cell lying among loosely woven collagen fibres and finer elastic fibres, with a capillary running through and ground substance filling the spaces. Three lower panels compare loose connective tissue with dense irregular connective tissue, in which thick collagen bundles run in many directions, and dense regular connective tissue, in which bundles run in parallel with rows of fibroblast nuclei between them.</desc>
+<rect width="900" height="580" fill="#fbfaf6"/>
+<text x="30" y="28" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">CELLS AND MATRIX OF LOOSE CONNECTIVE TISSUE</text>
+<rect x="30" y="40" width="590" height="230" rx="8" fill="#fdfcf8" stroke="#dedbd1"/>
+<g stroke="#d8b98a" stroke-width="3.4" fill="none" stroke-linecap="round">
+<path d="M46 86 q70 24 140 -6 t140 14 t140 -10 t116 12"/>
+<path d="M46 142 q80 -22 150 10 t140 -14 t150 16 t106 -8"/>
+<path d="M46 206 q70 20 140 -8 t150 12 t130 -14 t116 10"/>
+<path d="M60 250 q90 -18 170 8 t160 -12 t160 14"/></g>
+<g stroke="#9b8fc0" stroke-width="1.5" fill="none">
+<path d="M50 112 q60 18 120 -10 t130 12 t140 -8 t120 10"/>
+<path d="M50 178 q70 -16 140 10 t140 -12 t150 14 t106 -6"/></g>
+<g><rect x="200" y="112" width="250" height="20" rx="10" fill="#f6dcd7" stroke="#c0574c" stroke-width="1.6"/>
+<circle cx="236" cy="122" r="6" fill="#c0574c"/><circle cx="276" cy="122" r="6" fill="#c0574c"/><circle cx="316" cy="122" r="6" fill="#c0574c"/><circle cx="356" cy="122" r="6" fill="#c0574c"/><circle cx="400" cy="122" r="6" fill="#c0574c"/></g>
+<g fill="#f2cfc8" stroke="#b5562f" stroke-width="1.8"><ellipse cx="92" cy="166" rx="24" ry="9" transform="rotate(-14 92 166)"/><ellipse cx="300" cy="228" rx="24" ry="9" transform="rotate(10 300 228)"/><ellipse cx="500" cy="170" rx="24" ry="9" transform="rotate(-8 500 170)"/></g>
+<g fill="#b5562f"><ellipse cx="92" cy="166" rx="7" ry="4"/><ellipse cx="300" cy="228" rx="7" ry="4"/><ellipse cx="500" cy="170" rx="7" ry="4"/></g>
+<g><circle cx="168" cy="196" r="17" fill="#d9ebe4" stroke="#125e58" stroke-width="2"/><circle cx="168" cy="196" r="6" fill="#125e58"/>
+<circle cx="420" cy="76" r="16" fill="#e9d2e4" stroke="#7a3f6d" stroke-width="2"/><g fill="#7a3f6d"><circle cx="414" cy="72" r="2.6"/><circle cx="424" cy="78" r="2.6"/><circle cx="418" cy="82" r="2.6"/><circle cx="426" cy="69" r="2.6"/></g>
+<circle cx="546" cy="232" r="15" fill="#cfe3f0" stroke="#2f4f8f" stroke-width="2"/><circle cx="541" cy="232" r="7" fill="#2f4f8f"/></g>
+<g stroke="#4c5a57" stroke-width="1.2" fill="none"><path d="M660 76 L438 76"/><path d="M660 122 L456 122"/><path d="M660 168 L524 170"/><path d="M660 196 L186 196"/><path d="M660 232 L562 232"/><path d="M660 262 L470 256"/><path d="M660 110 L636 110"/></g>
+<g font-size="12.5" fill="#172b29">
+<text x="666" y="80" fill="#7a3f6d">Mast cell</text><text x="666" y="96" font-size="11" fill="#5b6b68">granules; local inflammatory signals</text>
+<text x="666" y="114" fill="#8a6a2f">Collagen fibres</text>
+<text x="666" y="172" fill="#b5562f">Fibroblasts</text><text x="666" y="188" font-size="11" fill="#5b6b68">make and maintain the matrix</text>
+<text x="666" y="200" fill="#125e58">Macrophage</text>
+<text x="666" y="236" fill="#2f4f8f">Plasma cell</text>
+<text x="666" y="266" fill="#9b8fc0">Elastic fibres</text><text x="666" y="282" font-size="11" fill="#5b6b68">thinner; allow recoil</text>
+</g>
+<text x="206" y="150" font-size="11" fill="#c0574c">capillary</text>
+<text x="40" y="60" font-size="11" fill="#5b6b68">Ground substance fills every space between fibres and cells.</text>
+<!-- three comparison panels -->
+<text x="30" y="306" font-size="13" font-weight="bold" fill="#5b6b68" letter-spacing="1">LOOSE AND DENSE FORMS COMPARED</text>
+<g>
+<rect x="30" y="320" width="270" height="180" rx="8" fill="#fdfcf8" stroke="#dedbd1"/>
+<g stroke="#d8b98a" stroke-width="3" fill="none" stroke-linecap="round"><path d="M44 356 q60 20 120 -8 t120 10"/><path d="M44 400 q70 -16 130 10 t110 -10"/><path d="M44 444 q60 18 120 -10 t120 12"/><path d="M44 478 q80 -14 140 8 t100 -8"/></g>
+<g fill="#f2cfc8" stroke="#b5562f" stroke-width="1.6"><ellipse cx="110" cy="380" rx="18" ry="7"/><ellipse cx="210" cy="430" rx="18" ry="7"/></g>
+<text x="44" y="344" font-size="12" font-weight="bold" fill="#172b29">Loose (areolar)</text>
+</g>
+<g>
+<rect x="312" y="320" width="270" height="180" rx="8" fill="#fdfcf8" stroke="#dedbd1"/>
+<g stroke="#c9a46b" stroke-width="8" fill="none" stroke-linecap="round" opacity=".95">
+<path d="M330 460 q50 -70 110 -100"/><path d="M330 392 q70 30 150 70"/><path d="M400 478 q40 -80 130 -110"/><path d="M340 346 q90 50 160 40"/><path d="M460 480 q10 -70 90 -110"/><path d="M326 428 q90 -10 130 -70"/></g>
+<g fill="#f2cfc8" stroke="#b5562f" stroke-width="1.4"><ellipse cx="420" cy="420" rx="13" ry="5" transform="rotate(30 420 420)"/><ellipse cx="500" cy="380" rx="13" ry="5" transform="rotate(-20 500 380)"/></g>
+<text x="326" y="344" font-size="12" font-weight="bold" fill="#172b29">Dense irregular</text>
+</g>
+<g>
+<rect x="594" y="320" width="276" height="180" rx="8" fill="#fdfcf8" stroke="#dedbd1"/>
+<g stroke="#c9a46b" stroke-width="9" stroke-linecap="round"><path d="M612 364 H852"/><path d="M612 394 H852"/><path d="M612 424 H852"/><path d="M612 454 H852"/><path d="M612 482 H852"/></g>
+<g fill="#b5562f"><ellipse cx="660" cy="379" rx="12" ry="4"/><ellipse cx="760" cy="379" rx="12" ry="4"/><ellipse cx="700" cy="409" rx="12" ry="4"/><ellipse cx="810" cy="409" rx="12" ry="4"/><ellipse cx="664" cy="439" rx="12" ry="4"/><ellipse cx="780" cy="439" rx="12" ry="4"/><ellipse cx="720" cy="468" rx="12" ry="4"/></g>
+<text x="608" y="344" font-size="12" font-weight="bold" fill="#172b29">Dense regular</text>
+</g>
+<g font-size="11" fill="#5b6b68">
+<text x="44" y="520">many cells, few fibres,</text><text x="44" y="534">much ground substance</text>
+<text x="326" y="520">thick bundles in many directions;</text><text x="326" y="534">resists pull from any angle</text>
+<text x="608" y="520">parallel bundles with rows of</text><text x="608" y="534">fibroblast nuclei between them</text>
+</g>
+<text x="30" y="566" font-size="11" fill="#5b6b68">Schematic, not to scale, and not a micrograph. Cell types are shown together for comparison, not at their true relative numbers.</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="asr-t asr-d" font-family="Arial, Helvetica, sans-serif">
+<title id="asr-t">Capsid assembly in four steps, budding through a host membrane, and release by lysis</title>
+<desc id="asr-d">Schematic, not a micrograph, and not to scale. Panel A, across the top: four steps of capsid assembly joined by arrows. Step one, scattered small triangles stand for identical subunits made in bulk. Step two, a partly formed hexagonal shell with a dashed circle inside it labelled scaffold. Step three, a closed hexagonal shell with a small ring at its lower vertex labelled portal. Step four, the same closed shell with a coiled line inside it standing for the genome, and an arrow entering through the portal to show the genome being pumped in. Panel B, lower left: a host membrane drawn in section as a line running left to right, with short projections above it standing for inserted viral glycoproteins. At the left, a coiled nucleocapsid with a matrix layer gathers beneath the membrane. In the middle the membrane bulges outwards around the assembling particle. At the right a finished enveloped particle has pinched off above the membrane, which has closed behind it. Panel C, lower right: a rod-shaped bacterial cell whose wall is drawn as a broken dashed outline, labelled as digested from within, with small particles inside it and several escaping outwards through the gaps.</desc>
+<rect width="900" height="600" fill="#fbfaf6"/>
+<text x="24" y="28" font-size="14.5" font-weight="bold" fill="#172b29">A  Building a capsid, then filling it</text>
+
+<!-- step 1 subunits -->
+<g fill="#2f4f8f">
+<polygon points="60,120 76,120 68,106"/><polygon points="92,136 108,136 100,122"/><polygon points="66,160 82,160 74,146"/>
+<polygon points="104,104 120,104 112,90"/><polygon points="110,166 126,166 118,152"/><polygon points="84,98 100,98 92,84"/>
+</g>
+<!-- step 2 partial shell with scaffold -->
+<path d="M290 82 L333 107 L333 157 L290 182 L247 157" fill="none" stroke="#2f4f8f" stroke-width="4"/>
+<circle cx="290" cy="132" r="26" fill="none" stroke="#8a6a2f" stroke-width="2.5" stroke-dasharray="6 5"/>
+<path d="M290 106 L290 60" stroke="#4c5a57" stroke-width="1.1" fill="none"/>
+<text x="290" y="52" font-size="11" text-anchor="middle" fill="#172b29">Scaffold</text>
+<!-- step 3 closed shell with portal -->
+<polygon points="490,82 533,107 533,157 490,182 447,157 447,107" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="4"/>
+<rect x="480" y="180" width="20" height="10" rx="3" fill="#8a6a2f"/>
+<path d="M502 188 L540 198" stroke="#4c5a57" stroke-width="1.1" fill="none"/>
+<text x="544" y="202" font-size="11" fill="#172b29">Portal</text>
+<!-- step 4 genome in -->
+<polygon points="700,82 743,107 743,157 700,182 657,157 657,107" fill="#eaf0f7" stroke="#2f4f8f" stroke-width="4"/>
+<rect x="690" y="180" width="20" height="10" rx="3" fill="#8a6a2f"/>
+<path d="M674 140 C686 120 702 152 716 128 C726 112 734 134 728 146" fill="none" stroke="#6b4f8a" stroke-width="2.6"/>
+<path d="M700 216 L700 194" stroke="#6b4f8a" stroke-width="2.4" fill="none"/>
+<polygon points="700,194 695,206 705,206" fill="#6b4f8a"/>
+<text x="700" y="232" font-size="11" text-anchor="middle" fill="#6b4f8a">Genome</text>
+
+<g stroke="#4c5a57" stroke-width="2" fill="none">
+<path d="M150 132 L220 132"/><path d="M350 132 L420 132"/><path d="M550 132 L620 132"/>
+</g>
+<g fill="#4c5a57">
+<polygon points="220,132 210,127 210,137"/><polygon points="420,132 410,127 410,137"/><polygon points="620,132 610,127 610,137"/>
+</g>
+<g font-size="11.5" fill="#172b29">
+<text x="94" y="206" text-anchor="middle">1  Subunits</text>
+<text x="290" y="206" text-anchor="middle">2  Shell forms</text>
+<text x="490" y="206" text-anchor="middle">3  Closed shell</text>
+<text x="700" y="252" text-anchor="middle">4  Genome pumped in</text>
+</g>
+
+<!-- Panel B -->
+<text x="24" y="296" font-size="14.5" font-weight="bold" fill="#172b29">B  Budding through a host membrane</text>
+<path d="M40 404 L186 404 C214 404 218 356 254 356 C290 356 294 404 322 404 L510 404" fill="none" stroke="#6b4f8a" stroke-width="5"/>
+<g stroke="#8a6a2f" stroke-width="3" fill="none">
+<path d="M60 404 L60 386"/><path d="M84 404 L84 386"/><path d="M108 404 L108 386"/>
+<path d="M214 378 L200 364"/><path d="M254 356 L254 336"/><path d="M296 378 L310 364"/>
+<path d="M352 404 L352 386"/><path d="M376 404 L376 386"/>
+</g>
+<path d="M62 436 C74 418 92 448 108 426 C118 414 126 434 120 444" fill="none" stroke="#125e58" stroke-width="2.6"/>
+<path d="M50 418 L130 418" stroke="#c0574c" stroke-width="2.4" fill="none"/>
+<path d="M234 388 C244 374 258 394 272 380" fill="none" stroke="#125e58" stroke-width="2.6"/>
+<circle cx="440" cy="352" r="30" fill="#f3ece6" stroke="#6b4f8a" stroke-width="4"/>
+<g stroke="#8a6a2f" stroke-width="3" fill="none">
+<path d="M440 322 L440 306"/><path d="M413 338 L399 328"/><path d="M467 338 L481 328"/><path d="M440 382 L440 396"/>
+</g>
+<path d="M424 356 C434 342 448 362 462 348" fill="none" stroke="#125e58" stroke-width="2.6"/>
+<g font-size="11" fill="#172b29">
+<text x="40" y="330">Glycoproteins inserted</text>
+<text x="40" y="470">Nucleocapsid and matrix</text>
+<text x="196" y="330">Membrane bulges</text>
+<text x="392" y="306">Released particle</text>
+</g>
+<g stroke="#4c5a57" stroke-width="1.1" fill="none">
+<path d="M84 334 L84 382"/><path d="M96 458 L108 434"/><path d="M254 334 L254 340"/>
+</g>
+
+<!-- Panel C -->
+<text x="550" y="296" font-size="14.5" font-weight="bold" fill="#172b29">C  Release by lysis</text>
+<rect x="580" y="344" width="250" height="96" rx="48" fill="#eef6f2" stroke="#c0574c" stroke-width="4" stroke-dasharray="14 10"/>
+<g fill="#2f4f8f">
+<circle cx="632" cy="376" r="9"/><circle cx="676" cy="404" r="9"/><circle cx="724" cy="372" r="9"/><circle cx="772" cy="406" r="9"/><circle cx="700" cy="340" r="9"/>
+<circle cx="596" cy="312" r="9"/><circle cx="846" cy="324" r="9"/><circle cx="816" cy="466" r="9"/><circle cx="604" cy="470" r="9"/>
+</g>
+<g stroke="#c0574c" stroke-width="2" fill="none">
+<path d="M612 350 L598 328"/><path d="M826 350 L842 336"/><path d="M800 440 L814 456"/><path d="M620 438 L606 456"/>
+</g>
+<text x="550" y="498" font-size="11" fill="#172b29">Wall digested from within, so the cell bursts</text>
+<text x="550" y="516" font-size="11" fill="#172b29">and the particles are released together</text>
+
+<text x="24" y="552" font-size="10.5" fill="#5b6b68">Budding leaves the cell able to go on producing; lysis ends it. Not every virus uses both, and no virus uses them at once.</text>
+<text x="24" y="574" font-size="10.5" fill="#5b6b68">Schematic, not a micrograph. Not to scale, and the steps are drawn apart for clarity rather than to show real spacing.</text>
+</svg>

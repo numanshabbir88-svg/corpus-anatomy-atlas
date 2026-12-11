@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-labelledby="bco-t bco-d" font-family="Arial, Helvetica, sans-serif">
+<title id="bco-t">Generalized rod-shaped bacterial cell</title>
+<desc id="bco-d">Schematic, not to scale. A rod-shaped bacterium with an outer capsule drawn dashed because only some species make one, a cell wall, a plasma membrane, cytoplasm containing a looped nucleoid, ribosomes, a small circular plasmid and a storage inclusion, plus pili and a single polar flagellum, which also occur only in some species.</desc>
+<rect width="900" height="470" fill="#fbfaf6"/>
+<!-- pili (optional) -->
+<g stroke="#7a6a4f" stroke-width="2" stroke-linecap="round">
+<path d="M330 128 L322 96"/><path d="M380 122 L378 88"/><path d="M430 120 L432 86"/><path d="M480 120 L486 86"/><path d="M530 122 L540 90"/><path d="M380 338 L376 370"/><path d="M450 340 L452 374"/><path d="M520 338 L528 370"/>
+</g>
+<!-- capsule (optional) -->
+<rect x="215" y="120" width="470" height="220" rx="110" fill="#efe6d2" stroke="#a88a52" stroke-width="2" stroke-dasharray="8 6"/>
+<!-- flagellum (optional) -->
+<path d="M672 230 C700 205 720 255 748 230 S796 205 824 230 S860 255 880 238" fill="none" stroke="#6b4f8a" stroke-width="3" stroke-linecap="round"/>
+<!-- cell wall -->
+<rect x="245" y="148" width="410" height="164" rx="82" fill="#d9ebe4" stroke="#125e58" stroke-width="7"/>
+<!-- plasma membrane -->
+<rect x="258" y="161" width="384" height="138" rx="69" fill="#eef6f2" stroke="#c0574c" stroke-width="3"/>
+<!-- nucleoid -->
+<path d="M395 205 C420 180 455 215 470 195 S520 200 505 225 S470 262 440 250 S385 250 400 230 S380 215 395 205 Z" fill="none" stroke="#2f4f8f" stroke-width="2.5"/>
+<path d="M412 214 C440 205 455 238 485 222" fill="none" stroke="#2f4f8f" stroke-width="2"/>
+<!-- ribosomes -->
+<g fill="#3d3d3d"><circle cx="300" cy="200" r="3.5"/><circle cx="318" cy="222" r="3.5"/><circle cx="345" cy="190" r="3.5"/><circle cx="352" cy="270" r="3.5"/><circle cx="540" cy="190" r="3.5"/><circle cx="560" cy="215" r="3.5"/><circle cx="590" cy="200" r="3.5"/><circle cx="600" cy="240" r="3.5"/><circle cx="470" cy="280" r="3.5"/><circle cx="420" cy="182" r="3.5"/><circle cx="510" cy="270" r="3.5"/></g>
+<!-- plasmid -->
+<circle cx="572" cy="262" r="13" fill="none" stroke="#b5562f" stroke-width="3"/>
+<!-- inclusion -->
+<ellipse cx="320" cy="255" rx="22" ry="15" fill="#f2d49b" stroke="#a5782f" stroke-width="2"/>
+<!-- leader lines -->
+<g stroke="#4c5a57" stroke-width="1.2" fill="none">
+<path d="M190 110 L300 135"/><path d="M190 178 L251 200"/><path d="M190 246 L262 232"/><path d="M190 314 L300 262"/><path d="M190 62 L322 98"/>
+<path d="M710 120 L488 205"/><path d="M710 178 L594 200"/><path d="M710 300 L583 268"/><path d="M710 372 L800 222"/><path d="M710 420 L455 288"/>
+</g>
+<g font-size="15" fill="#172b29">
+<text x="20" y="66">Pili (some species)</text>
+<text x="20" y="114">Capsule (some species)</text>
+<text x="20" y="182">Cell wall</text>
+<text x="20" y="250">Plasma membrane</text>
+<text x="20" y="318">Inclusion (storage)</text>
+<text x="716" y="124">Nucleoid (DNA)</text>
+<text x="716" y="182">Ribosomes (70S)</text>
+<text x="716" y="296">Plasmid</text>
+<text x="716" y="312" font-size="12" fill="#5b6b68">(present in some cells)</text>
+<text x="716" y="376">Flagellum</text>
+<text x="716" y="392" font-size="12" fill="#5b6b68">(some species)</text>
+<text x="716" y="424">Cytoplasm</text>
+</g>
+<text x="20" y="455" font-size="12" fill="#5b6b68">Schematic, not to scale. Dashed outline = structure absent in many bacteria.</text>
+</svg>
