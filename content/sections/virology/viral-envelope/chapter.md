@@ -7,14 +7,102 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of an enveloped virion in cross-section, with a close-up of the bilayer and a budding particle; schematic only, not to scale and not a micrograph.",
  "structures": [
-  {"name": "Envelope", "note": "lipid bilayer derived from a host cell membrane, acquired during budding"},
-  {"name": "Phospholipid bilayer", "note": "two leaflets of lipid with their water-fearing tails facing each other"},
-  {"name": "Viral glycoprotein", "note": "virus-encoded transmembrane protein anchored in the envelope; binds receptors and drives fusion"},
-  {"name": "Matrix layer", "note": "virus-encoded protein film on the inner face of the envelope in many families"},
-  {"name": "Nucleocapsid", "note": "the capsid together with the genome it encloses, sitting inside the envelope"},
-  {"name": "Host membrane", "note": "the cellular membrane from which the bilayer is taken as the particle buds"}
+  {
+   "name": "Envelope",
+   "note": "lipid bilayer derived from a host cell membrane, acquired during budding"
+  },
+  {
+   "name": "Phospholipid bilayer",
+   "note": "two leaflets of lipid with their water-fearing tails facing each other"
+  },
+  {
+   "name": "Viral glycoprotein",
+   "note": "virus-encoded transmembrane protein anchored in the envelope; binds receptors and drives fusion"
+  },
+  {
+   "name": "Matrix layer",
+   "note": "virus-encoded protein film on the inner face of the envelope in many families"
+  },
+  {
+   "name": "Nucleocapsid",
+   "note": "the capsid together with the genome it encloses, sitting inside the envelope"
+  },
+  {
+   "name": "Host membrane",
+   "note": "the cellular membrane from which the bilayer is taken as the particle buds"
+  }
  ],
- "sources": ["gelderblom-virus", "alberts-bilayer", "cooper-membranes", "lefkowitz-ictv"]
+ "sources": [
+  "gelderblom-virus",
+  "alberts-bilayer",
+  "cooper-membranes",
+  "lefkowitz-ictv"
+ ],
+ "visual_layout": "interactive",
+ "renders": [
+  {
+   "image": "viral-envelope-concept-ai",
+   "alt": "A conceptual spherical enveloped virus particle with projections on its surface.",
+   "caption": "Conceptual illustration of an enveloped virus particle, not a specific virus. Internal details are simplified; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Envelope",
+     "point": [
+      30,
+      50
+     ],
+     "label": [
+      13,
+      17
+     ],
+     "href": "/virology/viral-envelope/what-the-envelope-does-during-infection/#two-components-two-sets-of-jobs"
+    },
+    {
+     "name": "Surface spikes",
+     "point": [
+      44,
+      14
+     ],
+     "label": [
+      84,
+      15
+     ],
+     "href": "/virology/viral-envelope/what-the-envelope-does-during-infection/#attachment"
+    }
+   ]
+  },
+  {
+   "image": "viral-spikes-model-ai",
+   "alt": "A conceptual close view of projections embedded in a lipid envelope.",
+   "caption": "Conceptual illustration of viral surface projections in a lipid envelope. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Lipid envelope",
+     "point": [
+      53,
+      43
+     ],
+     "label": [
+      15,
+      80
+     ],
+     "href": "/virology/viral-envelope/lipids-of-the-viral-envelope/#the-sheet-itself"
+    },
+    {
+     "name": "Surface protein",
+     "point": [
+      53,
+      20
+     ],
+     "label": [
+      82,
+      15
+     ],
+     "href": "/virology/viral-envelope/what-the-envelope-does-during-infection/#attachment"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A borrowed membrane, not a cell membrane

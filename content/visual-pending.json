@@ -6,15 +6,23 @@
    "id": "histology/introduction-to-microanatomy",
    "route": "/histology/introduction-to-microanatomy/",
    "title": "Introduction to Microanatomy and Tissue Organization",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/introduction-to-microanatomy/diagram.svg"
+     "file": "content/sections/histology/introduction-to-microanatomy/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "organ-wall-layers-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "epithelial-layer-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
      "ai_generated": true
     }
    ],
@@ -38,14 +46,22 @@
    "id": "histology/histological-methods",
    "route": "/histology/histological-methods/",
    "title": "Histological Methods and Staining",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/histological-methods/diagram.svg"
+     "file": "content/sections/histology/histological-methods/diagram.svg",
+     "shown_on_chapter": true
+    },
+    {
+     "type": "3d_render",
+     "image": "histology-microtome-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Fixation",
      "Processing",
@@ -66,10 +82,12 @@
    "id": "histology/epithelial-tissue",
    "route": "/histology/epithelial-tissue/",
    "title": "Epithelial Tissue",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/epithelial-tissue/diagram.svg"
+     "file": "content/sections/histology/epithelial-tissue/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -101,15 +119,23 @@
    "id": "histology/glands-and-glandular-epithelium",
    "route": "/histology/glands-and-glandular-epithelium/",
    "title": "Glands and Glandular Epithelium",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/glands-and-glandular-epithelium/diagram.svg"
+     "file": "content/sections/histology/glands-and-glandular-epithelium/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "exocrine-gland-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "epithelial-layer-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
      "ai_generated": true
     }
    ],
@@ -136,10 +162,12 @@
    "id": "histology/connective-tissue-proper",
    "route": "/histology/connective-tissue-proper/",
    "title": "Connective Tissue Proper: Loose and Dense",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/connective-tissue-proper/diagram.svg"
+     "file": "content/sections/histology/connective-tissue-proper/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -170,14 +198,22 @@
    "id": "histology/adipose-tissue",
    "route": "/histology/adipose-tissue/",
    "title": "Adipose Tissue",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/adipose-tissue/diagram.svg"
+     "file": "content/sections/histology/adipose-tissue/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "adipose-tissue-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "connective-tissue-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
@@ -205,10 +241,12 @@
    "id": "histology/cartilage",
    "route": "/histology/cartilage/",
    "title": "Cartilage",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/cartilage/diagram.svg"
+     "file": "content/sections/histology/cartilage/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -238,10 +276,12 @@
    "id": "histology/bone-tissue",
    "route": "/histology/bone-tissue/",
    "title": "Bone Tissue",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/bone-tissue/diagram.svg"
+     "file": "content/sections/histology/bone-tissue/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -274,10 +314,12 @@
    "id": "histology/blood-and-formed-elements",
    "route": "/histology/blood-and-formed-elements/",
    "title": "Blood and Formed Elements",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/blood-and-formed-elements/diagram.svg"
+     "file": "content/sections/histology/blood-and-formed-elements/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -309,10 +351,12 @@
    "id": "histology/skeletal-muscle-tissue",
    "route": "/histology/skeletal-muscle-tissue/",
    "title": "Skeletal Muscle Tissue",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/skeletal-muscle-tissue/diagram.svg"
+     "file": "content/sections/histology/skeletal-muscle-tissue/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -346,14 +390,22 @@
    "id": "histology/cardiac-muscle-tissue",
    "route": "/histology/cardiac-muscle-tissue/",
    "title": "Cardiac Muscle Tissue",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/cardiac-muscle-tissue/diagram.svg"
+     "file": "content/sections/histology/cardiac-muscle-tissue/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "cardiac-muscle-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "skeletal-muscle-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
@@ -381,14 +433,22 @@
    "id": "histology/smooth-muscle-tissue",
    "route": "/histology/smooth-muscle-tissue/",
    "title": "Smooth Muscle Tissue",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/smooth-muscle-tissue/diagram.svg"
+     "file": "content/sections/histology/smooth-muscle-tissue/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "smooth-muscle-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "skeletal-muscle-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
@@ -416,14 +476,22 @@
    "id": "histology/nervous-tissue-and-neurons",
    "route": "/histology/nervous-tissue-and-neurons/",
    "title": "Nervous Tissue and Neurons",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/nervous-tissue-and-neurons/diagram.svg"
+     "file": "content/sections/histology/nervous-tissue-and-neurons/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "multipolar-neuron-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "astrocyte-model-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
@@ -453,14 +521,22 @@
    "id": "histology/neuroglia",
    "route": "/histology/neuroglia/",
    "title": "Neuroglia",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/neuroglia/diagram.svg"
+     "file": "content/sections/histology/neuroglia/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "astrocyte-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "multipolar-neuron-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
@@ -488,14 +564,22 @@
    "id": "histology/skin-histology",
    "route": "/histology/skin-histology/",
    "title": "Skin Histology",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/skin-histology/diagram.svg"
+     "file": "content/sections/histology/skin-histology/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "skin-histology-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "adipose-tissue-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
@@ -530,10 +614,12 @@
    "id": "histology/digestive-tract-histology",
    "route": "/histology/digestive-tract-histology/",
    "title": "Digestive Tract Histology",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/digestive-tract-histology/diagram.svg"
+     "file": "content/sections/histology/digestive-tract-histology/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -570,15 +656,23 @@
    "id": "histology/respiratory-tract-histology",
    "route": "/histology/respiratory-tract-histology/",
    "title": "Respiratory Tract Histology",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/respiratory-tract-histology/diagram.svg"
+     "file": "content/sections/histology/respiratory-tract-histology/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "respiratory-epithelium-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "epithelial-layer-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
      "ai_generated": true
     }
    ],
@@ -608,14 +702,22 @@
    "id": "histology/lymphoid-organ-histology",
    "route": "/histology/lymphoid-organ-histology/",
    "title": "Lymphoid Organ Histology",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/histology/lymphoid-organ-histology/diagram.svg"
+     "file": "content/sections/histology/lymphoid-organ-histology/diagram.svg",
+     "shown_on_chapter": true
+    },
+    {
+     "type": "3d_render",
+     "image": "lymph-node-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Capsule",
      "Subcapsular sinus",
@@ -646,10 +748,12 @@
    "id": "bacteriology/bacterial-cell-overview",
    "route": "/bacteriology/bacterial-cell-overview/",
    "title": "Bacterial Cell Overview",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/bacterial-cell-overview/diagram.svg"
+     "file": "content/sections/bacteriology/bacterial-cell-overview/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -682,10 +786,12 @@
    "id": "bacteriology/bacterial-morphology-and-arrangements",
    "route": "/bacteriology/bacterial-morphology-and-arrangements/",
    "title": "Bacterial Morphology and Arrangements",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/bacterial-morphology-and-arrangements/diagram.svg"
+     "file": "content/sections/bacteriology/bacterial-morphology-and-arrangements/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -718,10 +824,12 @@
    "id": "bacteriology/capsule-and-glycocalyx",
    "route": "/bacteriology/capsule-and-glycocalyx/",
    "title": "Capsule and Glycocalyx",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/capsule-and-glycocalyx/diagram.svg"
+     "file": "content/sections/bacteriology/capsule-and-glycocalyx/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -750,14 +858,22 @@
    "id": "bacteriology/bacterial-cell-wall",
    "route": "/bacteriology/bacterial-cell-wall/",
    "title": "Bacterial Cell Wall and Peptidoglycan",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/bacterial-cell-wall/diagram.svg"
+     "file": "content/sections/bacteriology/bacterial-cell-wall/diagram.svg",
+     "shown_on_chapter": true
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-wall-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "N-acetylglucosamine (G)",
      "N-acetylmuramic acid (M)",
@@ -778,14 +894,22 @@
    "id": "bacteriology/bacterial-plasma-membrane",
    "route": "/bacteriology/bacterial-plasma-membrane/",
    "title": "Bacterial Plasma Membrane",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/bacterial-plasma-membrane/diagram.svg"
+     "file": "content/sections/bacteriology/bacterial-plasma-membrane/diagram.svg",
+     "shown_on_chapter": true
+    },
+    {
+     "type": "3d_render",
+     "image": "bacterial-membrane-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Phospholipid bilayer",
      "Transport protein",
@@ -804,10 +928,12 @@
    "id": "bacteriology/gram-positive-cell-envelope",
    "route": "/bacteriology/gram-positive-cell-envelope/",
    "title": "Gram-Positive Cell Envelope",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/gram-positive-cell-envelope/diagram.svg"
+     "file": "content/sections/bacteriology/gram-positive-cell-envelope/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -830,10 +956,12 @@
    "id": "bacteriology/gram-negative-cell-envelope",
    "route": "/bacteriology/gram-negative-cell-envelope/",
    "title": "Gram-Negative Cell Envelope",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/gram-negative-cell-envelope/diagram.svg"
+     "file": "content/sections/bacteriology/gram-negative-cell-envelope/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -857,10 +985,12 @@
    "id": "bacteriology/cytoplasm-and-inclusions",
    "route": "/bacteriology/cytoplasm-and-inclusions/",
    "title": "Bacterial Cytoplasm and Inclusions",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/cytoplasm-and-inclusions/diagram.svg"
+     "file": "content/sections/bacteriology/cytoplasm-and-inclusions/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -894,10 +1024,12 @@
    "id": "bacteriology/nucleoid-and-chromosome",
    "route": "/bacteriology/nucleoid-and-chromosome/",
    "title": "Nucleoid and Bacterial Chromosome",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/nucleoid-and-chromosome/diagram.svg"
+     "file": "content/sections/bacteriology/nucleoid-and-chromosome/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -930,10 +1062,12 @@
    "id": "bacteriology/plasmids",
    "route": "/bacteriology/plasmids/",
    "title": "Plasmids",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/plasmids/diagram.svg"
+     "file": "content/sections/bacteriology/plasmids/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -962,10 +1096,12 @@
    "id": "bacteriology/ribosomes-and-protein-synthesis",
    "route": "/bacteriology/ribosomes-and-protein-synthesis/",
    "title": "Bacterial Ribosomes and Protein Synthesis",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/ribosomes-and-protein-synthesis/diagram.svg"
+     "file": "content/sections/bacteriology/ribosomes-and-protein-synthesis/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -999,10 +1135,12 @@
    "id": "bacteriology/flagella-and-motility",
    "route": "/bacteriology/flagella-and-motility/",
    "title": "Flagella and Bacterial Motility",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/flagella-and-motility/diagram.svg"
+     "file": "content/sections/bacteriology/flagella-and-motility/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -1037,10 +1175,12 @@
    "id": "bacteriology/fimbriae-and-pili",
    "route": "/bacteriology/fimbriae-and-pili/",
    "title": "Fimbriae and Pili",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/fimbriae-and-pili/diagram.svg"
+     "file": "content/sections/bacteriology/fimbriae-and-pili/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -1072,10 +1212,12 @@
    "id": "bacteriology/endospores",
    "route": "/bacteriology/endospores/",
    "title": "Endospores",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/endospores/diagram.svg"
+     "file": "content/sections/bacteriology/endospores/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -1108,10 +1250,12 @@
    "id": "bacteriology/bacterial-growth-and-reproduction",
    "route": "/bacteriology/bacterial-growth-and-reproduction/",
    "title": "Bacterial Growth and Reproduction",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/bacterial-growth-and-reproduction/diagram.svg"
+     "file": "content/sections/bacteriology/bacterial-growth-and-reproduction/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -1146,10 +1290,12 @@
    "id": "bacteriology/bacterial-metabolism",
    "route": "/bacteriology/bacterial-metabolism/",
    "title": "Bacterial Metabolism",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/bacterial-metabolism/diagram.svg"
+     "file": "content/sections/bacteriology/bacterial-metabolism/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -1179,10 +1325,12 @@
    "id": "bacteriology/transport-and-energy-generation",
    "route": "/bacteriology/transport-and-energy-generation/",
    "title": "Membrane Transport and Energy Generation",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/bacteriology/transport-and-energy-generation/diagram.svg"
+     "file": "content/sections/bacteriology/transport-and-energy-generation/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -1211,10 +1359,12 @@
    "id": "virology/introduction-to-virus-architecture",
    "route": "/virology/introduction-to-virus-architecture/",
    "title": "Introduction to Virus Architecture",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/introduction-to-virus-architecture/diagram.svg"
+     "file": "content/sections/virology/introduction-to-virus-architecture/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -1244,10 +1394,12 @@
    "id": "virology/viral-genomes",
    "route": "/virology/viral-genomes/",
    "title": "Viral Genomes: DNA and RNA Viruses",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/viral-genomes/diagram.svg"
+     "file": "content/sections/virology/viral-genomes/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -1271,10 +1423,12 @@
    "id": "virology/capsid-and-capsomeres",
    "route": "/virology/capsid-and-capsomeres/",
    "title": "Capsid and Capsomeres",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/capsid-and-capsomeres/diagram.svg"
+     "file": "content/sections/virology/capsid-and-capsomeres/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -1304,10 +1458,12 @@
    "id": "virology/nucleocapsid-and-matrix-proteins",
    "route": "/virology/nucleocapsid-and-matrix-proteins/",
    "title": "Nucleocapsid and Matrix Proteins",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/nucleocapsid-and-matrix-proteins/diagram.svg"
+     "file": "content/sections/virology/nucleocapsid-and-matrix-proteins/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -1330,14 +1486,28 @@
    "id": "virology/viral-envelope",
    "route": "/virology/viral-envelope/",
    "title": "The Viral Envelope",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/viral-envelope/diagram.svg"
+     "file": "content/sections/virology/viral-envelope/diagram.svg",
+     "shown_on_chapter": false
+    },
+    {
+     "type": "3d_render",
+     "image": "viral-envelope-concept-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "viral-spikes-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Envelope",
      "Phospholipid bilayer",
@@ -1356,14 +1526,28 @@
    "id": "virology/spikes-and-glycoproteins",
    "route": "/virology/spikes-and-glycoproteins/",
    "title": "Surface Spikes and Viral Glycoproteins",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/spikes-and-glycoproteins/diagram.svg"
+     "file": "content/sections/virology/spikes-and-glycoproteins/diagram.svg",
+     "shown_on_chapter": false
+    },
+    {
+     "type": "3d_render",
+     "image": "viral-spikes-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "viral-envelope-concept-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Spike",
      "Receptor-binding domain",
@@ -1383,14 +1567,34 @@
    "id": "virology/helical-symmetry",
    "route": "/virology/helical-symmetry/",
    "title": "Helical Symmetry",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/helical-symmetry/diagram.svg"
+     "file": "content/sections/virology/helical-symmetry/diagram.svg",
+     "shown_on_chapter": false
+    },
+    {
+     "type": "3d_render",
+     "image": "helical-virus-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "tailed-phage-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "viral-envelope-concept-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Protein subunit",
      "Genome strand",
@@ -1409,10 +1613,12 @@
    "id": "virology/icosahedral-symmetry",
    "route": "/virology/icosahedral-symmetry/",
    "title": "Icosahedral Symmetry",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/icosahedral-symmetry/diagram.svg"
+     "file": "content/sections/virology/icosahedral-symmetry/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -1436,10 +1642,12 @@
    "id": "virology/complex-viral-architecture",
    "route": "/virology/complex-viral-architecture/",
    "title": "Complex Viral Architecture",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/complex-viral-architecture/diagram.svg"
+     "file": "content/sections/virology/complex-viral-architecture/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -1469,10 +1677,12 @@
    "id": "virology/bacteriophages",
    "route": "/virology/bacteriophages/",
    "title": "Bacteriophages",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/bacteriophages/diagram.svg"
+     "file": "content/sections/virology/bacteriophages/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -1502,10 +1712,12 @@
    "id": "virology/attachment-and-entry",
    "route": "/virology/attachment-and-entry/",
    "title": "Viral Attachment and Entry",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/attachment-and-entry/diagram.svg"
+     "file": "content/sections/virology/attachment-and-entry/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -1528,10 +1740,12 @@
    "id": "virology/replication-cycles",
    "route": "/virology/replication-cycles/",
    "title": "Viral Replication Cycles",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/replication-cycles/diagram.svg"
+     "file": "content/sections/virology/replication-cycles/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -1562,10 +1776,12 @@
    "id": "virology/assembly-and-release",
    "route": "/virology/assembly-and-release/",
    "title": "Viral Assembly and Release",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/assembly-and-release/diagram.svg"
+     "file": "content/sections/virology/assembly-and-release/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -1593,10 +1809,12 @@
    "id": "virology/structural-comparisons",
    "route": "/virology/structural-comparisons/",
    "title": "Structural Comparisons Across Virus Families",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/virology/structural-comparisons/diagram.svg"
+     "file": "content/sections/virology/structural-comparisons/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -1622,10 +1840,12 @@
    "id": "mycology/fungal-cell-overview",
    "route": "/mycology/fungal-cell-overview/",
    "title": "Fungal Cell Overview",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/fungal-cell-overview/diagram.svg"
+     "file": "content/sections/mycology/fungal-cell-overview/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -1656,14 +1876,22 @@
    "id": "mycology/fungal-cell-wall",
    "route": "/mycology/fungal-cell-wall/",
    "title": "Fungal Cell Wall",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/fungal-cell-wall/diagram.svg"
+     "file": "content/sections/mycology/fungal-cell-wall/diagram.svg",
+     "shown_on_chapter": true
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-wall-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Chitin microfibrils",
      "Beta-1,3-glucan",
@@ -1683,14 +1911,28 @@
    "id": "mycology/fungal-membrane-and-ergosterol",
    "route": "/mycology/fungal-membrane-and-ergosterol/",
    "title": "Fungal Cell Membrane and Ergosterol",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/fungal-membrane-and-ergosterol/diagram.svg"
+     "file": "content/sections/mycology/fungal-membrane-and-ergosterol/diagram.svg",
+     "shown_on_chapter": false
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-membrane-concept-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-wall-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Outer-leaflet head groups",
      "Inner-leaflet head groups",
@@ -1712,14 +1954,28 @@
    "id": "mycology/nucleus-and-organelles",
    "route": "/mycology/nucleus-and-organelles/",
    "title": "Fungal Nucleus and Organelles",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/nucleus-and-organelles/diagram.svg"
+     "file": "content/sections/mycology/nucleus-and-organelles/diagram.svg",
+     "shown_on_chapter": false
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-organelles-concept-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-wall-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Cell wall",
      "Plasma membrane",
@@ -1743,10 +1999,12 @@
    "id": "mycology/hyphae",
    "route": "/mycology/hyphae/",
    "title": "Hyphae: Septate and Non-Septate",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/hyphae/diagram.svg"
+     "file": "content/sections/mycology/hyphae/diagram.svg",
+     "shown_on_chapter": true
     },
     {
      "type": "3d_render",
@@ -1780,14 +2038,22 @@
    "id": "mycology/mycelium",
    "route": "/mycology/mycelium/",
    "title": "Mycelium",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/mycelium/diagram.svg"
+     "file": "content/sections/mycology/mycelium/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "fungal-mycelium-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-hyphae-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
@@ -1814,15 +2080,23 @@
    "id": "mycology/yeasts",
    "route": "/mycology/yeasts/",
    "title": "Yeasts",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/yeasts/diagram.svg"
+     "file": "content/sections/mycology/yeasts/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "yeast-budding-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-budding-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
      "ai_generated": true
     }
    ],
@@ -1851,14 +2125,22 @@
    "id": "mycology/molds",
    "route": "/mycology/molds/",
    "title": "Molds",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/molds/diagram.svg"
+     "file": "content/sections/mycology/molds/diagram.svg",
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "fungal-mold-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-mycelium-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
@@ -1885,14 +2167,28 @@
    "id": "mycology/dimorphic-fungi",
    "route": "/mycology/dimorphic-fungi/",
    "title": "Dimorphic Fungi",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/dimorphic-fungi/diagram.svg"
+     "file": "content/sections/mycology/dimorphic-fungi/diagram.svg",
+     "shown_on_chapter": false
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-growth-forms-concept-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "yeast-budding-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Mould form",
      "Conidiophore with conidia",
@@ -1911,14 +2207,22 @@
    "id": "mycology/spores-and-conidia",
    "route": "/mycology/spores-and-conidia/",
    "title": "Fungal Spores and Conidia",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/spores-and-conidia/diagram.svg"
+     "file": "content/sections/mycology/spores-and-conidia/diagram.svg",
+     "shown_on_chapter": true
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-conidia-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Phialide",
      "Blastic conidia",
@@ -1941,14 +2245,28 @@
    "id": "mycology/reproductive-structures",
    "route": "/mycology/reproductive-structures/",
    "title": "Fungal Reproductive Structures",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/reproductive-structures/diagram.svg"
+     "file": "content/sections/mycology/reproductive-structures/diagram.svg",
+     "shown_on_chapter": false
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-reproduction-concept-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-conidia-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Sporangiophore",
      "Sporangium",
@@ -1974,10 +2292,12 @@
    "id": "mycology/fungal-morphology",
    "route": "/mycology/fungal-morphology/",
    "title": "Fungal Morphology in Identification",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/fungal-morphology/diagram.svg"
+     "file": "content/sections/mycology/fungal-morphology/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {
@@ -2007,10 +2327,12 @@
    "id": "mycology/fungal-classification",
    "route": "/mycology/fungal-classification/",
    "title": "Fungal Classification",
+   "visual_layout": "diagram",
    "have": [
     {
      "type": "svg_diagram",
-     "file": "content/sections/mycology/fungal-classification/diagram.svg"
+     "file": "content/sections/mycology/fungal-classification/diagram.svg",
+     "shown_on_chapter": true
     }
    ],
    "wants_3d_render": {

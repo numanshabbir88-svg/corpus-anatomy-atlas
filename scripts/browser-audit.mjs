@@ -23,7 +23,16 @@ const base = `http://127.0.0.1:${server.address().port}`;
 const pages = ['/', '/learn/heart-anatomy/', '/learn/heart-anatomy/coronary-circulation/', '/articles/',
   '/histology/epithelial-tissue/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/',
   '/virology/introduction-to-virus-architecture/', '/mycology/fungal-cell-overview/', '/mycology/hyphae/',
-  '/virology/bacteriophages/', '/bacteriology/flagella-and-motility/', '/mycology/yeasts/', '/histology/skin-histology/'];
+  '/virology/bacteriophages/', '/bacteriology/flagella-and-motility/', '/mycology/yeasts/', '/histology/skin-histology/',
+  '/histology/histological-methods/', '/virology/helical-symmetry/', '/mycology/spores-and-conidia/',
+  '/histology/introduction-to-microanatomy/', '/histology/introduction-to-microanatomy/building-organs-from-tissues/',
+  '/histology/adipose-tissue/', '/histology/smooth-muscle-tissue/', '/histology/nervous-tissue-and-neurons/',
+  '/histology/glands-and-glandular-epithelium/', '/mycology/yeasts/budding-and-the-yeast-cell-cycle/',
+  '/histology/cardiac-muscle-tissue/', '/mycology/molds/', '/mycology/mycelium/', '/mycology/dimorphic-fungi/',
+  '/mycology/fungal-membrane-and-ergosterol/', '/virology/viral-envelope/',
+  '/histology/respiratory-tract-histology/', '/histology/neuroglia/', '/mycology/nucleus-and-organelles/', '/mycology/reproductive-structures/',
+  '/histology/introduction-to-microanatomy/the-four-basic-tissues/', '/bacteriology/bacterial-cell-overview/layers-of-the-bacterial-cell/',
+  '/virology/spikes-and-glycoproteins/', '/virology/spikes-and-glycoproteins/anatomy-of-a-viral-spike/', '/virology/helical-symmetry/geometry-of-a-helical-capsid/'];
 const errors = [], findings = [];
 mkdirSync('browser-audit', { recursive: true });
 let browser;
@@ -61,13 +70,46 @@ try {
       if (info.brokenImages.length) pageErrors.push(`broken images: ${info.brokenImages.join(', ')}`);
       findings.push({ path, width, ...info, errors: pageErrors });
       errors.push(...pageErrors.map(error => `${path} @${width}: ${error}`));
-      if (['/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/'].includes(path)) {
+      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/virology/viral-envelope/', '/mycology/nucleus-and-organelles/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/'].includes(path)) {
         const filename = (path === '/' ? 'home' : path.replace(/^\/+|\/+$/g, '').replaceAll('/', '-'));
         if (path !== '/') await page.locator('.render-plate').first().scrollIntoViewIfNeeded();
         await page.screenshot({ path: `browser-audit/${filename}-${width}.png` });
       }
       await page.close();
     }
+    // Curated labels must lead to real headings even with scripts disabled.
+    const noJs = await browser.newContext({ viewport: { width, height: 900 }, javaScriptEnabled: false });
+    await noJs.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    const probe = await noJs.newPage();
+    const guides = [
+      ['/histology/introduction-to-microanatomy/', 5], ['/histology/adipose-tissue/', 4],
+      ['/histology/smooth-muscle-tissue/', 3], ['/histology/nervous-tissue-and-neurons/', 4],
+      ['/histology/glands-and-glandular-epithelium/', 3], ['/mycology/yeasts/', 5],
+      ['/histology/cardiac-muscle-tissue/', 3], ['/mycology/molds/', 3], ['/mycology/mycelium/', 3],
+      ['/mycology/dimorphic-fungi/', 3], ['/mycology/fungal-membrane-and-ergosterol/', 4], ['/virology/viral-envelope/', 4],
+      ['/histology/respiratory-tract-histology/', 3], ['/histology/neuroglia/', 3], ['/histology/skin-histology/', 4],
+      ['/mycology/nucleus-and-organelles/', 4], ['/mycology/reproductive-structures/', 5],
+      ['/virology/helical-symmetry/', 5], ['/virology/spikes-and-glycoproteins/', 4],
+    ];
+    for (const [path, count] of guides) {
+      await probe.goto(base + path, { waitUntil: 'load' });
+      const labels = probe.locator('.visual-label');
+      if (await labels.count() !== count || await probe.locator('.diagram-plate').count() !== 0) errors.push(`visual guide structure ${path} @${width}`);
+      const first = labels.first();
+      const href = await first.getAttribute('href');
+      const destination = new URL(href, probe.url());
+      await first.focus();
+      if (!(await first.evaluate(el => el === document.activeElement))) errors.push(`visual label not keyboard focusable ${path} @${width}`);
+      await first.press('Enter');
+      if (probe.url() !== destination.href || !(await probe.locator(destination.hash).count())) errors.push(`visual label destination ${path} @${width}`);
+    }
+    for (const path of ['/histology/introduction-to-microanatomy/the-four-basic-tissues/', '/bacteriology/bacterial-cell-overview/layers-of-the-bacterial-cell/', '/virology/spikes-and-glycoproteins/anatomy-of-a-viral-spike/', '/virology/helical-symmetry/geometry-of-a-helical-capsid/']) {
+      await probe.goto(base + path, { waitUntil: 'load' });
+      if (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5)
+        errors.push(`FAQ count ${path} @${width}`);
+      if (!(await probe.locator('.article-faq dd').first().isVisible())) errors.push(`FAQ answer not visible ${path} @${width}`);
+    }
+    await noJs.close();
     await context.close();
   }
 } finally {

@@ -7,7 +7,14 @@
  "angle": "Connective tissue organisation",
  "objective": "Distinguish papillary from reticular dermis on a section and explain what each arrangement of collagen achieves.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "seer-connective", "seer-epithelial"]
+ "sources": [
+  "statpearls-connective",
+  "seer-connective",
+  "seer-epithelial"
+ ],
+ "visuals": [
+  "skin-histology-ai"
+ ]
 }
 ---
 ## Why the dermis is not uniform

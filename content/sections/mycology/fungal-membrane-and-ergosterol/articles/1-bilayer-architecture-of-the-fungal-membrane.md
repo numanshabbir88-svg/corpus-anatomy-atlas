@@ -7,7 +7,15 @@
  "angle": "Structural overview",
  "objective": "Explain why a phospholipid bilayer forms and what properties the arrangement gives the fungal membrane.",
  "updated": "2026-12-07",
- "sources": ["cooper-plasma-membrane", "alberts-bilayer", "mcginnis-mycology"]
+ "sources": [
+  "cooper-plasma-membrane",
+  "alberts-bilayer",
+  "mcginnis-mycology"
+ ],
+ "visuals": [
+  "fungal-membrane-concept-ai",
+  "fungal-wall-model-ai"
+ ]
 }
 ---
 ## Why lipids build a sheet two molecules thick

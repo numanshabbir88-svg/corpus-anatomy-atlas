@@ -230,7 +230,7 @@ def main():
             visuals = []
             if (cdir / 'diagram.svg').is_file():
                 visuals.append({'kind': 'svg_diagram', 'file': str((cdir / 'diagram.svg').relative_to(ROOT)),
-                                'generated': 'hand-authored SVG (original)', 'integrated': chap_html == 'pass',
+                                'generated': 'hand-authored SVG (original)', 'integrated': chap_html == 'pass' and front.get('visual_layout') != 'interactive',
                                 'accessible': 'role=img with title and desc (enforced by tests/sections-content.test.mjs)',
                                 'visual_accuracy': 'rendered in chromium and label/leader positions checked 2026-12-07'})
             for r in front.get('renders', []):

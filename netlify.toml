@@ -3,7 +3,7 @@
   # curated seo/chapters/*.json FAQ (and hardens its injection loop), so the
   # interactive chapter pages and the /learn/ study guides always show the
   # same five Q&A per chapter.
-  command = "python3 scripts/sync_spa_faq.py && python3 build_seo.py && python3 build_ai_knowledge.py && python3 verify_seo.py && python3 scripts/check_sources.py && python3 scripts/check_claims.py && python3 scripts/audit_links.py && python3 scripts/build_visual_pending.py && python3 scripts/build_manifest.py"
+  command = "python3 scripts/sync_spa_faq.py && python3 build_seo.py && python3 build_ai_knowledge.py && python3 verify_seo.py && python3 scripts/check_sources.py && python3 scripts/check_claims.py && python3 scripts/audit_links.py && python3 scripts/build_visual_pending.py && python3 scripts/build_manifest.py && python3 scripts/audit_article_faqs.py"
   publish = "site"
 
 [build.environment]

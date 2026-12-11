@@ -7,7 +7,15 @@
  "angle": "Molecular organization",
  "objective": "Explain the chemical and physical properties of the lipid sheet that forms a viral envelope and why its composition is set by the host.",
  "updated": "2026-12-07",
- "sources": ["alberts-bilayer", "cooper-plasma-membrane", "gelderblom-virus"]
+ "sources": [
+  "alberts-bilayer",
+  "cooper-plasma-membrane",
+  "gelderblom-virus"
+ ],
+ "visuals": [
+  "viral-envelope-concept-ai",
+  "viral-spikes-model-ai"
+ ]
 }
 ---
 ## The sheet itself

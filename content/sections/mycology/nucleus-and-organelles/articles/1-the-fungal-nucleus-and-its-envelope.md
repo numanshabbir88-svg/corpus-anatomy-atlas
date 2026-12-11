@@ -7,7 +7,15 @@
  "angle": "Nuclear structure",
  "objective": "Describe the parts of the fungal nucleus and explain why nuclear number varies between growth forms.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "seer-cell-structure", "seer-cell-function"]
+ "sources": [
+  "mcginnis-mycology",
+  "seer-cell-structure",
+  "seer-cell-function"
+ ],
+ "visuals": [
+  "fungal-organelles-concept-ai",
+  "fungal-wall-model-ai"
+ ]
 }
 ---
 ## A compartment with a double boundary

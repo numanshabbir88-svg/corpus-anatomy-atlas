@@ -7,12 +7,42 @@
  "angle": "Structural overview",
  "objective": "Distinguish the four basic tissue types by their cell-to-matrix ratio, blood supply, junctions and characteristic functions.",
  "updated": "2026-12-07",
- "sources": ["statpearls-epithelial", "statpearls-connective", "statpearls-staining"]
+ "sources": [
+  "statpearls-epithelial",
+  "statpearls-connective",
+  "statpearls-staining"
+ ],
+ "visuals": [
+  "organ-wall-layers-ai",
+  "epithelial-layer-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What are the four basic tissue types?",
+   "answer": "The four basic types are epithelial, connective, muscle and nervous tissue. They differ in how their cells and extracellular material are arranged and in the functions they perform."
+  },
+  {
+   "question": "How does epithelium differ from connective tissue?",
+   "answer": "Epithelium is made of closely packed cells that form sheets. Connective tissue generally has fewer cells spread through abundant extracellular matrix."
+  },
+  {
+   "question": "Does epithelial tissue contain blood vessels?",
+   "answer": "Epithelium is avascular. Its cells receive oxygen and nutrients by diffusion from vessels in the underlying connective tissue."
+  },
+  {
+   "question": "What are the three types of muscle tissue?",
+   "answer": "Skeletal, cardiac and smooth muscle differ in cell shape, the presence of striations and whether their activity is under voluntary control."
+  },
+  {
+   "question": "What are the main components of nervous tissue?",
+   "answer": "Nervous tissue contains neurons that carry signals and glial cells that support neurons, maintain their environment and help insulate their processes."
+  }
+ ]
 }
 ---
 ## Four answers to one problem
 
-Every tissue in the body is a solution to the same problem: how to arrange cells and the material between them to do a particular job. The four basic tissues are four different answers, and once the logic of each is clear, individual tissues become much easier to recognise. The arrangements are drawn side by side in the [chapter diagram](/histology/introduction-to-microanatomy/).
+Every tissue in the body is a solution to the same problem: how to arrange cells and the material between them to do a particular job. The four basic tissues are four different answers, and once the logic of each is clear, individual tissues become much easier to recognise. The [chapter visual guide](/histology/introduction-to-microanatomy/) illustrates some of these arrangements.
 
 The StatPearls account of histological staining lists these four as the basic types of human tissue, noting that they have features in common but look structurally distinct after staining.
 

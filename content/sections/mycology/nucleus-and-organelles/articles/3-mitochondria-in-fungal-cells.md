@@ -7,7 +7,14 @@
  "angle": "Energy organelles",
  "objective": "Explain what fungal mitochondria contribute and why their position within the cell matters.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "seer-cell-function", "seer-cell-structure"]
+ "sources": [
+  "mcginnis-mycology",
+  "seer-cell-function",
+  "seer-cell-structure"
+ ],
+ "visuals": [
+  "fungal-organelles-concept-ai"
+ ]
 }
 ---
 ## An organelle with its own genetic material

@@ -196,6 +196,26 @@ def _read_articles(root, st, art_files, where, route_prefix):
             raise SystemExit(f'{aw}: {n} words; a finished article needs at least {MIN_ARTICLE_WORDS}')
         if body.count('\n## ') + body.startswith('## ') < 3:
             raise SystemExit(f'{aw}: needs at least three H2 sections')
+        faqs = front.get('faqs')
+        if faqs is not None:
+            if not isinstance(faqs, list) or len(faqs) != 5:
+                raise SystemExit(f'{aw}: FAQs must contain exactly five question-answer pairs')
+            seen = set()
+            for item in faqs:
+                if not isinstance(item, dict):
+                    raise SystemExit(f'{aw}: invalid FAQ item')
+                q, answer = item.get('question'), item.get('answer')
+                if (not isinstance(q, str) or not isinstance(answer, str) or
+                    not 10 <= len(q.strip()) <= 200 or not q.strip().endswith('?') or
+                    not 20 <= len(answer.strip()) <= 600 or '<' in q + answer or '>' in q + answer):
+                    raise SystemExit(f'{aw}: invalid FAQ question or answer')
+                key = ' '.join(q.lower().split())
+                if key in seen:
+                    raise SystemExit(f'{aw}: duplicate FAQ question')
+                seen.add(key)
+            if any(slugify(line[3:].strip())[:60] == 'frequently-asked-questions'
+                   for line in body.splitlines() if line.startswith('## ')):
+                raise SystemExit(f'{aw}: FAQ heading is reserved')
         _check_meta(st, aw, front['title'], front['description'])
         _check_paragraphs(st, aw, body)
         out.append(dict(front=front, body=body, words=n, file=str(af.relative_to(root)),
@@ -269,6 +289,46 @@ def build(root, h):
         return {'@context': 'https://schema.org', '@type': 'BreadcrumbList',
                 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': url(p)} for i, (n, p) in enumerate(items)]}
 
+    def faq_html(front):
+        faqs = front.get('faqs', [])
+        if not faqs:
+            return ''
+        pairs = ''.join(f'<dt>{E(item["question"])}</dt><dd>{E(item["answer"])}</dd>' for item in faqs)
+        return f'<section id="frequently-asked-questions" class="content-section article-faq"><div class="eyebrow">Quick review</div><h2>Frequently asked questions</h2><dl>{pairs}</dl></section>'
+
+    def faq_schema(front):
+        faqs = front.get('faqs', [])
+        if not faqs:
+            return []
+        return [{'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+            {'@type': 'Question', 'name': item['question'],
+             'acceptedAnswer': {'@type': 'Answer', 'text': item['answer']}} for item in faqs]}]
+
+    def visual_plate(render, depth):
+        """A conceptual image; curated links remain usable without JavaScript."""
+        prefix = '../' * depth
+        image = render['image']
+        marks, lines = [], []
+        for spot in render.get('hotspots', []):
+            x, y = spot['point']
+            lx, ly = spot['label']
+            if not all(isinstance(v, (int, float)) and 0 <= v <= 100 for v in (x, y, lx, ly)):
+                raise SystemExit(f'{image}: invalid hotspot coordinates')
+            target = spot['href']
+            if not re.fullmatch(r'/[a-z0-9/-]+(?:#[a-z0-9-]+)?', target):
+                raise SystemExit(f'{image}: invalid hotspot destination {target}')
+            lines.append(f'<line x1="{lx}" y1="{ly}" x2="{x}" y2="{y}"/><circle cx="{x}" cy="{y}" r="0.8"/>')
+            marks.append(f'<a class="visual-label" href="{E(prefix + target.lstrip("/"))}" '
+                         f'style="left:{lx}%;top:{ly}%">{E(spot["name"])}</a>')
+        overlay = ('<svg class="visual-leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'
+                   + ''.join(lines) + '</svg>' + ''.join(marks)) if marks else ''
+        hint = '<span class="visual-hint">Select a label to explore the topic.</span>' if marks else ''
+        return (f'<figure class="plate render-plate visual-plate"><div class="visual-frame">'
+                f'<img src="{prefix}img/medium/{E(image)}.webp" '
+                f'srcset="{prefix}img/thumb/{E(image)}.webp 480w, {prefix}img/medium/{E(image)}.webp 1024w, {prefix}img/webp/{E(image)}.webp 1200w" '
+                f'sizes="(max-width: 900px) 100vw, 860px" {h["dims"]("medium/" + image + ".webp")} alt="{E(render["alt"])}" loading="lazy" decoding="async">'
+                f'{overlay}</div><figcaption>{E(render["caption"])} {hint}</figcaption></figure>')
+
     for sec in sections:
         sid = sec['slug']
         sdir = content / 'sections' / sec['id']
@@ -314,9 +374,14 @@ def build(root, h):
                 f'srcset="../../img/thumb/{E(r["image"])}.webp 480w, ../../img/medium/{E(r["image"])}.webp 1024w, ../../img/webp/{E(r["image"])}.webp 1200w" '
                 f'sizes="(max-width: 900px) 100vw, 860px" {h["dims"]("medium/" + r["image"] + ".webp")} alt="{E(r["alt"])}" loading="lazy" decoding="async">'
                 f'<figcaption>{E(r["caption"])}</figcaption></figure>' for r in f.get('renders', []))
-            figure = (f'<figure class="plate diagram-plate" id="diagram"><div class="diagram-visual">{chap["svg"]}</div>'
-                      f'<figcaption>{E(f["caption"])}</figcaption></figure>'
-                      f'<section class="diagram-key" aria-labelledby="key-h"><h2 id="key-h">Structures shown in the diagram</h2><ul>{structures}</ul></section>' + renders)
+            if f.get('visual_layout') == 'interactive':
+                figure = ('<section id="diagram" class="visual-gallery" aria-label="Conceptual illustrations">'
+                          '<div class="eyebrow">Visual guide</div><h2>Explore the illustrations</h2>'
+                          + ''.join(visual_plate(r, 2) for r in f.get('renders', [])) + '</section>')
+            else:
+                figure = (f'<figure class="plate diagram-plate" id="diagram"><div class="diagram-visual">{chap["svg"]}</div>'
+                          f'<figcaption>{E(f["caption"])}</figcaption></figure>'
+                          f'<section class="diagram-key" aria-labelledby="key-h"><h2 id="key-h">Structures shown in the diagram</h2><ul>{structures}</ul></section>' + renders)
             cards = ''.join(
                 f'<a class="article-card" href="{E(a["front"]["slug"])}/"><small>Article {n} · {E(a["front"]["angle"])} · {max(3, round(a["words"] / 220))} min read</small>'
                 f'<strong>{E(a["front"]["h1"])}</strong><em>{E(a["front"]["description"])}</em></a>'
@@ -327,7 +392,7 @@ def build(root, h):
             pager = '<nav class="chapter-pager" aria-label="Chapter navigation">' + (
                 f'<a href="../{E(prev_c["slug"])}/"><small>Previous chapter</small>{E(prev_c["title"])}</a>' if prev_c else '<span></span>') + (
                 f'<a class="next" href="../{E(next_c["slug"])}/"><small>Next chapter</small>{E(next_c["title"])}</a>' if next_c else '<span></span>') + '</nav>'
-            toc_html = '<a href="#diagram">Diagram</a>' + ''.join(f'<a href="#{t}">{E(hd)}</a>' for t, hd in toc) + '<a href="#explore">Explore this chapter</a><a href="#sources">References</a>'
+            toc_html = ('<a href="#diagram">Visual guide</a>' if f.get('visual_layout') == 'interactive' else '<a href="#diagram">Diagram</a>') + ''.join(f'<a href="#{t}">{E(hd)}</a>' for t, hd in toc) + '<a href="#explore">Explore this chapter</a><a href="#sources">References</a>'
             side = f'<aside class="sidebar" aria-label="On this page"><div class="side-card"><h2>On this page</h2>{toc_html}</div><div class="side-card"><div class="count">{len(published)}</div><p>published chapters in {E(sec["label"])}. <a href="../">All chapters →</a></p></div></aside>'
             hero = (f'<section class="shell hero"><div class="eyebrow">{E(sec["label"])} · Chapter {sec["chapters"].index(chap) + 1}</div>'
                     f'<h1>{E(f["h1"])}</h1><p>{E(f["lead"])}</p><p class="byline">Corpus editorial reference · Updated {E(f["updated"])}</p></section>')
@@ -349,20 +414,26 @@ def build(root, h):
                     raise SystemExit(f'{aroute}: article needs at least one natural internal link')
                 siblings = ''.join(f'<li><a href="../{E(o["front"]["slug"])}/">{E(o["front"]["h1"])}</a></li>' for o in chap['articles'] if o is not a)
                 more = (f'<section id="more" class="content-section"><div class="eyebrow">Continue the chapter</div><h2>More in {E(chap["title"])}</h2>'
-                        f'<ul class="more-list">{siblings}</ul><p><a class="button alt" href="../">Back to the chapter and diagram →</a></p></section>')
+                        f'<ul class="more-list">{siblings}</ul><p><a class="button alt" href="../">Back to the chapter →</a></p></section>')
                 objective = f'<div class="note objective"><strong>Learning objective.</strong> {E(af["objective"])}</div>'
                 a_side = '<aside class="sidebar" aria-label="On this page"><div class="side-card"><h2>In this article</h2>' + ''.join(
-                    f'<a href="#{t}">{E(hd)}</a>' for t, hd in a_toc) + '<a href="#sources">References</a><a href="#more">More in this chapter</a></div></aside>'
+                    f'<a href="#{t}">{E(hd)}</a>' for t, hd in a_toc) + ('<a href="#frequently-asked-questions">Frequently asked questions</a>' if af.get('faqs') else '') + '<a href="#sources">References</a><a href="#more">More in this chapter</a></div></aside>'
                 a_hero = (f'<section class="shell hero article-hero"><div class="eyebrow">{E(sec["label"])} · {E(chap["title"])} · {max(3, round(a["words"] / 220))} min read</div>'
                           f'<h1>{E(af["h1"])}</h1><p>{E(af["description"])}</p><p class="byline">Corpus editorial reference · Updated {E(af["updated"])}</p></section>')
-                a_main = f'<main id="content">{objective}{a_html}{refs_html(a["srcs"], af["updated"], rel4)}{more}</main>'
+                selected = af.get('visuals', [])
+                available = {r['image']: r for r in f.get('renders', [])}
+                if any(image not in available for image in selected):
+                    raise SystemExit(f'{aroute}: unknown chapter illustration')
+                article_visuals = ('<section class="visual-gallery" aria-label="Conceptual illustrations"><div class="eyebrow">Visual guide</div><h2>Explore the illustrations</h2>'
+                                   + ''.join(visual_plate(available[image], 3) for image in selected) + '</section>') if selected else ''
+                a_main = f'<main id="content">{objective}{article_visuals}{a_html}{faq_html(af)}{refs_html(a["srcs"], af["updated"], rel4)}{more}</main>'
                 a_page = ('<div class="reading-track" aria-hidden="true"><span id="reading-progress"></span></div>' + crumbs_html([(n, rel4(p)) for n, p in a_crumbs])
                           + a_hero + f'<div class="shell article-grid">{a_main}{a_side}</div>')
                 a_extra = ld([{'@context': 'https://schema.org', '@type': 'Article', 'headline': af['h1'], 'description': af['description'],
                                'datePublished': af['updated'], 'dateModified': af['updated'], 'url': url(aroute), 'wordCount': a['words'],
                                'author': {'@type': 'Organization', 'name': 'Corpus Anatomy Atlas'},
                                'publisher': {'@type': 'Organization', 'name': 'Corpus Anatomy Atlas'},
-                               'isPartOf': {'@type': 'WebPage', 'url': url(route)}}, crumb_ld(a_crumbs)])
+                               'isPartOf': {'@type': 'WebPage', 'url': url(route)}}, crumb_ld(a_crumbs)] + faq_schema(af))
                 html = document(af['title'], af['description'], aroute, a_page, depth=3, extra=a_extra)
                 html = html.replace('<script defer src="../../../bot-loader.js?v=1"></script></body>',
                                     '<script defer src="../../../reading.js?v=33"></script><script defer src="../../../bot-loader.js?v=1"></script></body>')
@@ -420,11 +491,11 @@ def build(root, h):
                 objective = f'<div class="note objective"><strong>Learning objective.</strong> {E(af["objective"])}</div>'
                 a_side = ('<aside class="sidebar" aria-label="On this page"><div class="side-card"><h2>In this article</h2>'
                           + ''.join(f'<a href="#{t_}">{E(hd)}</a>' for t_, hd in a_toc)
-                          + '<a href="#sources">References</a><a href="#more">More in this chapter</a></div></aside>')
+                          + ('<a href="#frequently-asked-questions">Frequently asked questions</a>' if af.get('faqs') else '') + '<a href="#sources">References</a><a href="#more">More in this chapter</a></div></aside>')
                 a_hero = (f'<section class="shell hero article-hero"><div class="eyebrow">Human Anatomy · {E(chap_meta["title"])} · '
                           f'{max(3, round(a["words"] / 220))} min read</div><h1>{E(af["h1"])}</h1><p>{E(af["description"])}</p>'
                           f'<p class="byline">Corpus editorial reference · Updated {E(af["updated"])}</p></section>')
-                a_main = f'<main id="content">{objective}{a_html}{refs_html(a["srcs"], af["updated"], rel4)}{more}</main>'
+                a_main = f'<main id="content">{objective}{a_html}{faq_html(af)}{refs_html(a["srcs"], af["updated"], rel4)}{more}</main>'
                 a_page = ('<div class="reading-track" aria-hidden="true"><span id="reading-progress"></span></div>'
                           + crumbs_html([(n, rel4(pth)) for n, pth in a_crumbs]) + a_hero
                           + f'<div class="shell article-grid">{a_main}{a_side}</div>')
@@ -433,7 +504,7 @@ def build(root, h):
                                'dateModified': af['updated'], 'url': url(aroute), 'wordCount': a['words'],
                                'author': {'@type': 'Organization', 'name': 'Corpus Anatomy Atlas'},
                                'publisher': {'@type': 'Organization', 'name': 'Corpus Anatomy Atlas'},
-                               'isPartOf': {'@type': 'WebPage', 'url': url(croute)}}, crumb_ld(a_crumbs)])
+                               'isPartOf': {'@type': 'WebPage', 'url': url(croute)}}, crumb_ld(a_crumbs)] + faq_schema(af))
                 html = document(af['title'], af['description'], aroute, a_page, depth=3, extra=a_extra)
                 html = html.replace('<script defer src="../../../bot-loader.js?v=1"></script></body>',
                                     '<script defer src="../../../reading.js?v=33"></script><script defer src="../../../bot-loader.js?v=1"></script></body>')

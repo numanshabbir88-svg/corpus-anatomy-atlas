@@ -7,7 +7,37 @@
  "angle": "Function in enveloped families",
  "objective": "Explain what a helical nucleocapsid contributes inside an enveloped particle and why the two features so often occur together.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "baron-structure", "alberts-membrane-proteins"]
+ "sources": [
+  "gelderblom-virus",
+  "baron-structure",
+  "alberts-membrane-proteins"
+ ],
+ "visuals": [
+  "helical-virus-model-ai",
+  "viral-envelope-concept-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is a helical nucleocapsid?",
+   "answer": "A helical nucleocapsid is viral nucleic acid associated with proteins in a repeating helical arrangement. In some enveloped viruses it is enclosed by a lipid envelope."
+  },
+  {
+   "question": "What can the envelope contribute to an enveloped virus?",
+   "answer": "The envelope supplies an outer lipid membrane and carries viral surface proteins. These proteins can participate in attachment and entry into a host cell."
+  },
+  {
+   "question": "What does a viral matrix protein do?",
+   "answer": "In many enveloped viruses, matrix proteins help connect the nucleocapsid with the inner side of the envelope and other viral components during particle formation."
+  },
+  {
+   "question": "Can an enveloped virus package more than one genome segment?",
+   "answer": "Yes. Some viruses have segmented genomes; their individual segments can be associated with nucleoprotein and packaged together in an enveloped particle."
+  },
+  {
+   "question": "What does pleomorphism mean in viral particles?",
+   "answer": "Pleomorphism means that particles of the same virus can vary in shape or size. It is a descriptive feature and does not by itself mean a particle is damaged."
+  }
+ ]
 }
 ---
 ## An association that needs explaining

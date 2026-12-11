@@ -7,7 +7,14 @@
  "angle": "Large airway wall construction",
  "objective": "Describe the layers of a large airway wall and explain the mechanical purpose of each.",
  "updated": "2026-12-07",
- "sources": ["seer-larynx", "seer-bronchi", "statpearls-connective"]
+ "sources": [
+  "seer-larynx",
+  "seer-bronchi",
+  "statpearls-connective"
+ ],
+ "visuals": [
+  "respiratory-epithelium-ai"
+ ]
 }
 ---
 ## A tube that must never collapse

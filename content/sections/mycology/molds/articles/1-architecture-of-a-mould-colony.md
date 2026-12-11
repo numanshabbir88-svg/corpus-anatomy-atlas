@@ -7,7 +7,15 @@
  "angle": "Colony architecture",
  "objective": "Describe the differentiated regions of a mould colony and explain how each contributes to the colony's visible appearance.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "baron-structure"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "baron-structure"
+ ],
+ "visuals": [
+  "fungal-mold-ai",
+  "fungal-mycelium-ai"
+ ]
 }
 ---
 ## A colony is an organised structure

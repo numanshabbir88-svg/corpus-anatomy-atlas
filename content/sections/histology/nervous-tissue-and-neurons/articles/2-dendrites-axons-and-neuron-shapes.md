@@ -7,7 +7,14 @@
  "angle": "Processes and classification",
  "objective": "Distinguish dendrites from axons in a section and classify a neuron by the number of processes leaving its cell body.",
  "updated": "2026-12-07",
- "sources": ["seer-nerve-tissue", "seer-nervous-tissue", "seer-cell-structure"]
+ "sources": [
+  "seer-nerve-tissue",
+  "seer-nervous-tissue",
+  "seer-cell-structure"
+ ],
+ "visuals": [
+  "multipolar-neuron-ai"
+ ]
 }
 ---
 ## Two kinds of process, built for opposite jobs

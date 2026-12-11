@@ -7,7 +7,34 @@
  "angle": "Biological significance",
  "objective": "Explain the typical size range of bacteria, the surface-area-to-volume principle and how cell size and shape influence nutrient uptake and growth.",
  "updated": "2026-12-07",
- "sources": ["young-shape", "baron-structure", "volland-giant-bacterium", "cooper-plasma-membrane"]
+ "sources": [
+  "young-shape",
+  "baron-structure",
+  "volland-giant-bacterium",
+  "cooper-plasma-membrane"
+ ],
+ "faqs": [
+  {
+   "question": "How large is a typical bacterial cell?",
+   "answer": "Many common rod-shaped bacteria are roughly one micrometre wide and a few micrometres long, although bacterial sizes vary considerably."
+  },
+  {
+   "question": "Why does small size increase surface area relative to volume?",
+   "answer": "As a cell becomes smaller, its surface area decreases more slowly than its volume. This gives more membrane area per unit of cytoplasm."
+  },
+  {
+   "question": "How can small size help bacterial cells exchange materials?",
+   "answer": "A high surface-area-to-volume ratio provides relatively more membrane for transport, and short distances allow small molecules to diffuse across the cell quickly."
+  },
+  {
+   "question": "Can a light microscope show bacterial ribosomes?",
+   "answer": "An ordinary light microscope can show the overall shape and arrangement of many bacteria, especially after staining. Ribosomes and fine envelope layers require higher-resolution methods."
+  },
+  {
+   "question": "Are all bacteria too small to see without a microscope?",
+   "answer": "No. Most bacteria are microscopic, but a few exceptionally large species are visible without a microscope. These are exceptions to the usual size range."
+  }
+ ]
 }
 ---
 ## How small is a bacterium?

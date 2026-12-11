@@ -7,7 +7,33 @@
  "angle": "Scale and methods context",
  "objective": "Place histology on the scale between gross anatomy and cell biology and match each level of structure to the instrument that reveals it.",
  "updated": "2026-12-07",
- "sources": ["statpearls-staining", "cooper-membranes", "alberts-bilayer"]
+ "sources": [
+  "statpearls-staining",
+  "cooper-membranes",
+  "alberts-bilayer"
+ ],
+ "faqs": [
+  {
+   "question": "What does histology study?",
+   "answer": "Histology studies tissues and how cells are arranged within them and combined into organs. It connects the organ-scale view of gross anatomy with cell biology."
+  },
+  {
+   "question": "What is a micrometre?",
+   "answer": "A micrometre is one thousandth of a millimetre. Histological structures are often described at this scale, while smaller details may be measured in nanometres."
+  },
+  {
+   "question": "What can a light microscope show in a tissue section?",
+   "answer": "A light microscope can reveal tissue layers, cells, nuclei and some larger cytoplasmic features. Its resolution does not reveal individual organelle membranes in routine sections."
+  },
+  {
+   "question": "How do transmission and scanning electron microscopy differ?",
+   "answer": "Transmission electron microscopy shows internal ultrastructure, while scanning electron microscopy is used to examine surface features."
+  },
+  {
+   "question": "What does immunohistochemistry add to tissue examination?",
+   "answer": "Immunohistochemistry uses antibodies to locate particular proteins in tissue. This can help distinguish cells that look similar by their appearance alone."
+  }
+ ]
 }
 ---
 ## One body, several scales

@@ -54,9 +54,55 @@
   {
    "image": "smooth-muscle-ai",
    "alt": "Conceptual illustration: A bundle of spindle-shaped smooth muscle cells.",
-   "caption": "Conceptual illustration: A bundle of spindle-shaped smooth muscle cells. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A bundle of spindle-shaped smooth muscle cells. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Smooth muscle cell",
+     "point": [
+      49,
+      48
+     ],
+     "label": [
+      15,
+      19
+     ],
+     "href": "/histology/smooth-muscle-tissue/the-smooth-muscle-cell/#a-modest-cell"
+    },
+    {
+     "name": "Cell nucleus",
+     "point": [
+      38,
+      43
+     ],
+     "label": [
+      14,
+      75
+     ],
+     "href": "/histology/smooth-muscle-tissue/the-smooth-muscle-cell/#what-is-inside-the-cell"
+    }
+   ]
+  },
+  {
+   "image": "skeletal-muscle-ai",
+   "alt": "A conceptual model of striated skeletal muscle fibers.",
+   "caption": "Conceptual illustration of skeletal muscle for comparison with smooth muscle. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Skeletal muscle",
+     "point": [
+      50,
+      46
+     ],
+     "label": [
+      16,
+      18
+     ],
+     "href": "/histology/smooth-muscle-tissue/why-smooth-muscle-has-no-striations/#the-comparison-in-one-place"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## The third kind of muscle

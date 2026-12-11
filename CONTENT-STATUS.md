@@ -22,7 +22,7 @@ No article is `verified_complete`: that status needs a recorded human expert rev
 
 ## Published chapter packages
 
-- **Introduction to Microanatomy and Tissue Organization** `/histology/introduction-to-microanatomy/`: 780 w, 714 w, 715 w, 749 w, 714 w
+- **Introduction to Microanatomy and Tissue Organization** `/histology/introduction-to-microanatomy/`: 778 w, 714 w, 715 w, 749 w, 714 w
 - **Histological Methods and Staining** `/histology/histological-methods/`: 721 w, 762 w, 782 w, 779 w, 726 w
 - **Epithelial Tissue** `/histology/epithelial-tissue/`: 778 w, 722 w, 768 w, 703 w, 716 w
 - **Glands and Glandular Epithelium** `/histology/glands-and-glandular-epithelium/`: 830 w, 874 w, 893 w, 888 w, 893 w
@@ -81,6 +81,6 @@ No article is `verified_complete`: that status needs a recorded human expert rev
 - **Molds** `/mycology/molds/`: 916 w, 925 w, 918 w, 877 w, 937 w
 - **Dimorphic Fungi** `/mycology/dimorphic-fungi/`: 953 w, 875 w, 901 w, 862 w, 913 w
 - **Fungal Spores and Conidia** `/mycology/spores-and-conidia/`: 921 w, 889 w, 963 w, 917 w, 961 w
-- **Fungal Reproductive Structures** `/mycology/reproductive-structures/`: 849 w, 888 w, 870 w, 870 w, 883 w
+- **Fungal Reproductive Structures** `/mycology/reproductive-structures/`: 849 w, 888 w, 865 w, 870 w, 883 w
 - **Fungal Morphology in Identification** `/mycology/fungal-morphology/`: 853 w, 802 w, 832 w, 893 w, 894 w
 - **Fungal Classification** `/mycology/fungal-classification/`: 780 w, 790 w, 907 w, 838 w, 829 w

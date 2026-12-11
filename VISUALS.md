@@ -29,13 +29,17 @@ Run one with:
 
 ## Illustrations and review status (2026-12-09)
 
-Thirty-three AI-generated conceptual, 3D-style illustrations have been added across selected
+AI-generated conceptual, 3D-style illustrations have been added across selected
 histology, bacteriology, virology and mycology chapters. Their provenance is recorded here and in the manifest. Captions describe them as
-conceptual illustrations, not to scale, and not micrographs. They are not a substitute for the labelled
-schematic and require scientific expert review before their accuracy can be relied upon.
+conceptual illustrations, not to scale, and not micrographs. Some chapters now use curated clickable visual guides in place of their earlier SVG diagrams.
+The illustrations are simplified and require scientific expert review before their accuracy can be relied upon.
 The existing procedural bacterial morphology rendering is retained. The remaining chapters
 still need individual images; see `content/visual-pending.json` for the current inventory.
 
 The earlier full-size image download limitation was specific to the previous session and is
 not a current build dependency. Every generated image and its provenance is recorded in
 `content/visual-provenance.json`; responsive WebP variants are included in the repository.
+
+## Interactive visual guide rollout
+
+Interactive chapter pages display conceptual illustrations with curated, keyboard-accessible links to relevant article sections. Their underlying SVG files remain in the source package, but are not displayed on converted chapter pages. See `content/visual-pending.json` for each page’s current layout and illustrations. Images and label locations still require expert review.

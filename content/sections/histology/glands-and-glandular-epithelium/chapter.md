@@ -54,9 +54,55 @@
   {
    "image": "exocrine-gland-ai",
    "alt": "Conceptual illustration: A stylized model of an exocrine gland opening onto a surface.",
-   "caption": "Conceptual illustration: A stylized model of an exocrine gland opening onto a surface. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A stylized model of an exocrine gland opening onto a surface. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Duct",
+     "point": [
+      50,
+      34
+     ],
+     "label": [
+      16,
+      19
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/ducts-and-secretory-units/#why-the-duct-question-is-the-structural-one"
+    },
+    {
+     "name": "Secretory unit",
+     "point": [
+      34,
+      56
+     ],
+     "label": [
+      15,
+      78
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/ducts-and-secretory-units/#why-the-shape-question-is-the-functional-one"
+    }
+   ]
+  },
+  {
+   "image": "epithelial-layer-ai",
+   "alt": "A conceptual layer of columnar epithelial cells and supporting tissue.",
+   "caption": "Conceptual illustration of an epithelial layer, shown for context alongside the gland. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Epithelium",
+     "point": [
+      53,
+      40
+     ],
+     "label": [
+      17,
+      16
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/exocrine-and-endocrine-glands/#why-glandular-epithelium-is-still-epithelium"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## What makes a gland a gland

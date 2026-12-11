@@ -42,9 +42,79 @@
   {
    "image": "organ-wall-layers-ai",
    "alt": "A stylized organ wall showing a lining, connective tissue and muscle.",
-   "caption": "Conceptual illustration: A stylized organ wall showing a lining, connective tissue and muscle. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A stylized organ wall showing a lining, connective tissue and muscle. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Epithelium",
+     "point": [
+      57,
+      35
+     ],
+     "label": [
+      13,
+      19
+     ],
+     "href": "/histology/introduction-to-microanatomy/the-four-basic-tissues/#epithelium"
+    },
+    {
+     "name": "Connective tissue",
+     "point": [
+      56,
+      48
+     ],
+     "label": [
+      15,
+      45
+     ],
+     "href": "/histology/introduction-to-microanatomy/the-four-basic-tissues/#connective-tissue"
+    },
+    {
+     "name": "Muscle tissue",
+     "point": [
+      56,
+      64
+     ],
+     "label": [
+      15,
+      76
+     ],
+     "href": "/histology/introduction-to-microanatomy/the-four-basic-tissues/#muscle"
+    }
+   ]
+  },
+  {
+   "image": "epithelial-layer-ai",
+   "alt": "A conceptual layer of columnar epithelial cells with supporting tissue underneath.",
+   "caption": "Conceptual illustration of a columnar epithelial layer and its underlying tissue. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Epithelial cells",
+     "point": [
+      55,
+      42
+     ],
+     "label": [
+      17,
+      16
+     ],
+     "href": "/histology/introduction-to-microanatomy/the-four-basic-tissues/#epithelium"
+    },
+    {
+     "name": "Supporting tissue",
+     "point": [
+      52,
+      72
+     ],
+     "label": [
+      16,
+      87
+     ],
+     "href": "/histology/introduction-to-microanatomy/the-four-basic-tissues/#connective-tissue"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## What microanatomy is
@@ -77,7 +147,7 @@ Nervous tissue consists of neurons, which carry electrical signals along long pr
 
 ## From tissues to organs
 
-An organ is a working combination of these four tissues. The lower panel of the diagram shows the generalised pattern of a hollow organ: a lining epithelium facing the lumen, a connective tissue layer carrying vessels and nerves, one or more muscle layers, and a nerve supply running through them. The gut, the airways, the ureters and blood vessels all follow versions of this plan.
+An organ is a working combination of these four tissues. A generalised hollow organ has a lining epithelium facing the lumen, a connective tissue layer carrying vessels and nerves, and one or more muscle layers. The illustration simplifies this arrangement and does not show every structure. The gut, the airways, the ureters and blood vessels all follow versions of this plan.
 
 Recognising the plan is more useful than memorising individual slides, because it tells you what to look for: find the epithelium, decide what kind it is, then work outward through the layers.
 

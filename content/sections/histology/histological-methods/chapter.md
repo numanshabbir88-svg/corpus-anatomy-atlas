@@ -7,16 +7,51 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of the six steps from fresh specimen to finished slide, with a panel on the two routine dyes. Not to scale and not a micrograph.",
  "structures": [
-  {"name": "Fixation", "note": "formalin preserves structure and hardens the tissue"},
-  {"name": "Processing", "note": "water replaced by alcohol, then by a clearing agent"},
-  {"name": "Embedding", "note": "specimen set in paraffin wax to give a firm block"},
-  {"name": "Sectioning", "note": "microtome cuts sections a few micrometres thick"},
-  {"name": "Staining", "note": "dyes provide contrast in otherwise colourless tissue"},
-  {"name": "Mounting", "note": "coverslip protects the section and clears it optically"},
-  {"name": "Hematoxylin", "note": "basic dye binding acidic components; nuclei blue-purple"},
-  {"name": "Eosin", "note": "acidic dye binding basic components; cytoplasm and matrix pink"}
+  {
+   "name": "Fixation",
+   "note": "formalin preserves structure and hardens the tissue"
+  },
+  {
+   "name": "Processing",
+   "note": "water replaced by alcohol, then by a clearing agent"
+  },
+  {
+   "name": "Embedding",
+   "note": "specimen set in paraffin wax to give a firm block"
+  },
+  {
+   "name": "Sectioning",
+   "note": "microtome cuts sections a few micrometres thick"
+  },
+  {
+   "name": "Staining",
+   "note": "dyes provide contrast in otherwise colourless tissue"
+  },
+  {
+   "name": "Mounting",
+   "note": "coverslip protects the section and clears it optically"
+  },
+  {
+   "name": "Hematoxylin",
+   "note": "basic dye binding acidic components; nuclei blue-purple"
+  },
+  {
+   "name": "Eosin",
+   "note": "acidic dye binding basic components; cytoplasm and matrix pink"
+  }
  ],
- "sources": ["statpearls-staining", "statpearls-epithelial", "cooper-membranes"]
+ "sources": [
+  "statpearls-staining",
+  "statpearls-epithelial",
+  "cooper-membranes"
+ ],
+ "renders": [
+  {
+   "image": "histology-microtome-ai",
+   "alt": "A conceptual view of a microtome sectioning a tissue block for a slide.",
+   "caption": "Conceptual illustration: A conceptual view of a microtome sectioning a tissue block for a slide. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## Why tissue needs preparing

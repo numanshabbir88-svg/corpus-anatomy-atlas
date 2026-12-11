@@ -62,9 +62,79 @@
   {
    "image": "yeast-budding-ai",
    "alt": "Conceptual illustration: A stylized group of yeast cells, including budding cells.",
-   "caption": "Conceptual illustration: A stylized group of yeast cells, including budding cells. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A stylized group of yeast cells, including budding cells. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Yeast cell",
+     "point": [
+      48,
+      52
+     ],
+     "label": [
+      14,
+      17
+     ],
+     "href": "/mycology/yeasts/budding-and-the-yeast-cell-cycle/#one-cell-becomes-two-by-addition"
+    },
+    {
+     "name": "Bud",
+     "point": [
+      58,
+      35
+     ],
+     "label": [
+      84,
+      17
+     ],
+     "href": "/mycology/yeasts/budding-and-the-yeast-cell-cycle/#building-the-bud"
+    }
+   ]
+  },
+  {
+   "image": "fungal-budding-ai",
+   "alt": "A conceptual budding fungal cell with a smaller daughter bud.",
+   "caption": "Conceptual illustration: close-up of a budding fungal cell. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Parent cell",
+     "point": [
+      45,
+      50
+     ],
+     "label": [
+      14,
+      16
+     ],
+     "href": "/mycology/yeasts/budding-and-the-yeast-cell-cycle/#one-cell-becomes-two-by-addition"
+    },
+    {
+     "name": "Bud",
+     "point": [
+      76,
+      42
+     ],
+     "label": [
+      86,
+      17
+     ],
+     "href": "/mycology/yeasts/budding-and-the-yeast-cell-cycle/#building-the-bud"
+    },
+    {
+     "name": "Bud neck",
+     "point": [
+      66,
+      46
+     ],
+     "label": [
+      84,
+      81
+     ],
+     "href": "/mycology/yeasts/budding-and-the-yeast-cell-cycle/#nuclear-division-and-the-neck"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## A growth form, not a taxonomic group

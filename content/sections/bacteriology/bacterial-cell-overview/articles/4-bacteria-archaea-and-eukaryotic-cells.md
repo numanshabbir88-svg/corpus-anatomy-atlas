@@ -7,7 +7,34 @@
  "angle": "Comparisons across cell types",
  "objective": "Compare the cell organization of bacteria, archaea and eukaryotes, and explain why the differences matter for antimicrobial treatment.",
  "updated": "2026-12-07",
- "sources": ["baron-structure", "cooper-plasma-membrane", "alberts-bilayer", "silhavy-envelope"]
+ "sources": [
+  "baron-structure",
+  "cooper-plasma-membrane",
+  "alberts-bilayer",
+  "silhavy-envelope"
+ ],
+ "faqs": [
+  {
+   "question": "What are the three domains of cellular life?",
+   "answer": "The three domains are Bacteria, Archaea and Eukarya. Bacteria and archaea lack a membrane-bound nucleus, while eukaryotic cells have one."
+  },
+  {
+   "question": "Do bacteria and archaea have a nucleus?",
+   "answer": "Neither bacteria nor archaea encloses its chromosome in a membrane-bound nucleus. Their genetic material occupies a region of the cell called the nucleoid."
+  },
+  {
+   "question": "How do bacterial and eukaryotic cytoplasmic ribosomes differ?",
+   "answer": "Bacterial ribosomes are generally described as 70S, while ribosomes in the eukaryotic cytoplasm are 80S. Their molecular components also differ."
+  },
+  {
+   "question": "Do human cells have peptidoglycan cell walls?",
+   "answer": "No. Human cells do not have cell walls or peptidoglycan. Peptidoglycan is a characteristic component of most bacterial walls."
+  },
+  {
+   "question": "How do bacterial and eukaryotic flagella move?",
+   "answer": "Bacterial flagella rotate using a motor in the cell envelope. Eukaryotic flagella bend using a microtubule-based arrangement and motor proteins."
+  }
+ ]
 }
 ---
 ## Three kinds of cellular life

@@ -78,3 +78,59 @@ test('illustrations have accessible text, provenance, and all responsive assets'
     }
   }
 });
+
+test('curated visual-guide labels point to real article sections and valid images', () => {
+  let count = 0;
+  for (const s of sections) for (const c of s.chapters) {
+    const file = join(secDir, s.id, c.slug, 'chapter.md');
+    if (!existsSync(file)) continue;
+    const chapter = front(file), renders = chapter.renders || [];
+    const imageNames = new Set(renders.map(r => r.image));
+    if (chapter.visual_layout === 'interactive') {
+      assert.ok(renders.length >= 2, `${file}: interactive guide needs two curated illustrations`);
+      assert.ok(renders.every(r => r.hotspots?.length), `${file}: each illustration needs curated labels`);
+    }
+    const dir = join(secDir, s.id, c.slug, 'articles');
+    const articles = readdirSync(dir).filter(f => f.endsWith('.md')).map(f => ({ file: join(dir, f), front: front(join(dir, f)) }));
+    for (const article of articles) for (const name of article.front.visuals || []) {
+      assert.ok(imageNames.has(name), `${article.file}: image not in chapter`);
+    }
+    for (const render of renders) for (const pin of render.hotspots || []) {
+      count++;
+      assert.ok(pin.name?.trim());
+      for (const coordinate of [...pin.point, ...pin.label]) assert.ok(coordinate >= 0 && coordinate <= 100);
+      const match = pin.href.match(new RegExp(`^/${s.slug}/${c.slug}/([a-z0-9-]+)/#([a-z0-9-]+)$`));
+      assert.ok(match, `${file}: invalid destination ${pin.href}`);
+      const article = articles.find(a => a.front.slug === match[1]);
+      assert.ok(article, `${file}: missing article ${match[1]}`);
+      const headings = [...readFileSync(article.file, 'utf8').matchAll(/^## (.+)$/gm)].map(m => m[1].toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60));
+      assert.ok(headings.includes(match[2]), `${file}: missing target heading ${match[2]}`);
+    }
+  }
+  assert.ok(count > 0, 'at least one curated label should be tested');
+});
+
+test('curated article FAQs have exactly five distinct useful question-answer pairs', () => {
+  let curated = 0;
+  for (const section of readdirSync(secDir)) {
+    const sectionPath = join(secDir, section);
+    if (!statSync(sectionPath).isDirectory()) continue;
+    for (const chapter of readdirSync(sectionPath)) {
+      const articles = join(sectionPath, chapter, 'articles');
+      if (!existsSync(articles)) continue;
+      for (const name of readdirSync(articles).filter(n => n.endsWith('.md'))) {
+        const file = join(articles, name), faqs = front(file).faqs;
+        if (faqs === undefined) continue;
+        curated++;
+        assert.equal(faqs.length, 5, `${file}: requires five FAQs`);
+        assert.equal(new Set(faqs.map(f => f.question.trim().toLowerCase())).size, 5, `${file}: duplicate questions`);
+        for (const { question, answer } of faqs) {
+          assert.ok(question.trim().endsWith('?') && question.trim().length >= 10 && question.length <= 200, file);
+          assert.ok(answer.trim().length >= 20 && answer.length <= 600, file);
+          assert.doesNotMatch(question + answer, /[<>]/, `${file}: FAQ must be plain text`);
+        }
+      }
+    }
+  }
+  assert.ok(curated >= 10, 'expected at least the initial ten curated articles');
+});

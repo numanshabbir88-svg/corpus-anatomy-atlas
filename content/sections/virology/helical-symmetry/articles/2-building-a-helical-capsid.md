@@ -7,7 +7,36 @@
  "angle": "Assembly and disassembly",
  "objective": "Describe how a helical capsid nucleates, elongates and later comes apart, and what controls each step.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "baron-structure", "alberts-bilayer"]
+ "sources": [
+  "gelderblom-virus",
+  "baron-structure",
+  "alberts-bilayer"
+ ],
+ "visuals": [
+  "helical-virus-model-ai"
+ ],
+ "faqs": [
+  {
+   "question": "How does a helical capsid begin to assemble?",
+   "answer": "Assembly begins with nucleation: a small number of coat proteins associate in the correct arrangement, often at a particular region of the viral genome."
+  },
+  {
+   "question": "What is cooperative elongation?",
+   "answer": "After nucleation, additional subunits bind to the growing structure. Contacts with both the genome and neighbouring subunits favour continued assembly."
+  },
+  {
+   "question": "How can a genome determine helical particle length?",
+   "answer": "When protein is added along the genome, assembly can stop when the available nucleic acid has been coated. The exact control mechanism varies between viruses."
+  },
+  {
+   "question": "Can genome synthesis and coating occur together?",
+   "answer": "Yes. In some viruses, nucleoprotein associates with the emerging genome as it is made, so replication and formation of the coated genome are coupled."
+  },
+  {
+   "question": "Why must a viral coat also disassemble?",
+   "answer": "The coat protects the genome, but the infection process also requires access to it. Disassembly or rearrangement therefore needs to occur at the appropriate stage."
+  }
+ ]
 }
 ---
 ## Self-assembly with a starting point

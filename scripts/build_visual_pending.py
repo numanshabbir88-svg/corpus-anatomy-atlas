@@ -38,7 +38,8 @@ def main():
             f = front(cdir / 'chapter.md')
             have = []
             if (cdir / 'diagram.svg').is_file():
-                have.append({'type': 'svg_diagram', 'file': str((cdir / 'diagram.svg').relative_to(ROOT))})
+                have.append({'type': 'svg_diagram', 'file': str((cdir / 'diagram.svg').relative_to(ROOT)),
+                             'shown_on_chapter': f.get('visual_layout') != 'interactive'})
             for r in f.get('renders', []):
                 have.append({'type': '3d_render', 'image': r['image'],
                              'method': PROV.get(r['image'], {}).get('method', 'unknown'),
@@ -47,6 +48,7 @@ def main():
                 'id': f'{sec["id"]}/{ch["slug"]}',
                 'route': f'/{sec["slug"]}/{ch["slug"]}/',
                 'title': ch['title'],
+                'visual_layout': f.get('visual_layout', 'diagram'),
                 'have': have,
                 'wants_3d_render': {
                     'status': 'illustration_present_review_pending' if any(h['type'] == '3d_render' for h in have) else 'pending',
@@ -60,7 +62,8 @@ def main():
     (ROOT / 'content' / 'visual-pending.json').write_text(json.dumps(out, indent=1, ensure_ascii=False) + '\n')
     pend = sum(1 for c in out['chapters'] if not any(h['type'] == '3d_render' for h in c['have']))
     print(f'Visual-pending: {len(out["chapters"])} published chapters, '
-          f'{len(out["chapters"]) - pend} with a 3D render, {pend} awaiting one (diagrams already shipped).')
+          f'{len(out["chapters"]) - pend} with a 3D render, {pend} awaiting one; '
+          f'{sum(c["visual_layout"] == "interactive" for c in out["chapters"])} interactive visual guides.')
 
 
 if __name__ == '__main__':

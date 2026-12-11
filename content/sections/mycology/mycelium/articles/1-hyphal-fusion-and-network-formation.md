@@ -7,7 +7,15 @@
  "angle": "Network formation",
  "objective": "Describe the steps of hyphal anastomosis and explain how fusion converts a branching tree of hyphae into a resilient network.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "cooper-membranes"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "cooper-membranes"
+ ],
+ "visuals": [
+  "fungal-mycelium-ai",
+  "fungal-hyphae-ai"
+ ]
 }
 ---
 ## Branching alone is not enough

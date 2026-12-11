@@ -7,7 +7,15 @@
  "angle": "Pathogenic significance",
  "objective": "Trace the course of a dimorphic fungal infection from inhalation to containment or dissemination and explain the role of each growth form.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "cooper-membranes"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "cooper-membranes"
+ ],
+ "visuals": [
+  "fungal-growth-forms-concept-ai",
+  "yeast-budding-ai"
+ ]
 }
 ---
 ## Two forms, two jobs

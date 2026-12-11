@@ -83,9 +83,67 @@
   {
    "image": "skin-histology-ai",
    "alt": "Conceptual illustration: A stylized section of skin with a hair follicle.",
-   "caption": "Conceptual illustration: A stylized section of skin with a hair follicle. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A stylized section of skin with a hair follicle. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Epidermis",
+     "point": [
+      38,
+      30
+     ],
+     "label": [
+      15,
+      14
+     ],
+     "href": "/histology/skin-histology/the-strata-of-the-epidermis/#one-cell-type-five-appearances"
+    },
+    {
+     "name": "Dermis",
+     "point": [
+      38,
+      55
+     ],
+     "label": [
+      15,
+      78
+     ],
+     "href": "/histology/skin-histology/papillary-and-reticular-dermis/#why-the-dermis-is-not-uniform"
+    },
+    {
+     "name": "Hair follicle",
+     "point": [
+      50,
+      60
+     ],
+     "label": [
+      84,
+      17
+     ],
+     "href": "/histology/skin-histology/appendages-and-thick-versus-thin-skin/#the-hair-follicle"
+    }
+   ]
+  },
+  {
+   "image": "adipose-tissue-ai",
+   "alt": "A conceptual cluster of fat cells with lipid droplets.",
+   "caption": "Conceptual illustration of adipose tissue, the tissue found in the hypodermis beneath the skin. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Adipose tissue",
+     "point": [
+      51,
+      42
+     ],
+     "label": [
+      16,
+      15
+     ],
+     "href": "/histology/skin-histology/appendages-and-thick-versus-thin-skin/#the-sweat-gland"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## Two tissues, stacked

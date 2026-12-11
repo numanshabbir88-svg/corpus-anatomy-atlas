@@ -7,7 +7,37 @@
  "angle": "Immune evasion and variation",
  "objective": "Explain the structural basis of antibody evasion by spike glycoproteins and the constraints that limit it.",
  "updated": "2026-12-07",
- "sources": ["cooper-plasma-membrane", "gelderblom-virus", "alberts-membrane-proteins"]
+ "sources": [
+  "cooper-plasma-membrane",
+  "gelderblom-virus",
+  "alberts-membrane-proteins"
+ ],
+ "visuals": [
+  "viral-spikes-model-ai",
+  "viral-envelope-concept-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is a glycan shield?",
+   "answer": "A glycan shield is a covering of sugar chains on a viral surface protein that can make parts of the protein less accessible to antibodies."
+  },
+  {
+   "question": "Where do glycans on viral proteins come from?",
+   "answer": "The host cell attaches and processes sugar chains on viral glycoproteins during protein synthesis and transport through its secretory system."
+  },
+  {
+   "question": "What is antigenic variation?",
+   "answer": "Antigenic variation is change in features recognised by the immune system. Changes in an exposed viral protein can reduce binding by some existing antibodies."
+  },
+  {
+   "question": "Why can some viral spike regions be more conserved than others?",
+   "answer": "Regions needed for essential functions, such as receptor binding or maintaining protein structure, may be less able to tolerate change."
+  },
+  {
+   "question": "Does a glycan shield make a virus invisible to all antibodies?",
+   "answer": "No. Glycans can limit access to some surfaces, but antibodies may recognise exposed protein regions or particular arrangements of glycans."
+  }
+ ]
 }
 ---
 ## The most exposed part is the most attacked

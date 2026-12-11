@@ -63,9 +63,67 @@
   {
    "image": "multipolar-neuron-ai",
    "alt": "Conceptual illustration: A multipolar neuron with dendrites and an axon.",
-   "caption": "Conceptual illustration: A multipolar neuron with dendrites and an axon. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A multipolar neuron with dendrites and an axon. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cell body",
+     "point": [
+      27,
+      47
+     ],
+     "label": [
+      12,
+      13
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/reading-the-neuron-cell-body/#three-features-that-identify-the-cell-body"
+    },
+    {
+     "name": "Dendrites",
+     "point": [
+      15,
+      32
+     ],
+     "label": [
+      11,
+      75
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/dendrites-axons-and-neuron-shapes/#two-kinds-of-process-built-for-opposite-jobs"
+    },
+    {
+     "name": "Axon",
+     "point": [
+      61,
+      53
+     ],
+     "label": [
+      77,
+      18
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/dendrites-axons-and-neuron-shapes/#two-kinds-of-process-built-for-opposite-jobs"
+    }
+   ]
+  },
+  {
+   "image": "astrocyte-model-ai",
+   "alt": "A conceptual star-shaped glial cell with branching processes.",
+   "caption": "Conceptual illustration of a glial cell, shown alongside a neuron for comparison. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Glial cell",
+     "point": [
+      50,
+      48
+     ],
+     "label": [
+      17,
+      13
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/grey-matter-white-matter-and-neuropil/#two-textures-one-tissue"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## Why nervous tissue looks the way it does

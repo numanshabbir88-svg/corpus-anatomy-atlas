@@ -7,7 +7,14 @@
  "angle": "The storage cell itself",
  "objective": "Describe the unilocular adipocyte and explain how each of its features follows from bulk lipid storage.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "seer-connective", "statpearls-staining"]
+ "sources": [
+  "statpearls-connective",
+  "seer-connective",
+  "statpearls-staining"
+ ],
+ "visuals": [
+  "adipose-tissue-ai"
+ ]
 }
 ---
 ## A cell reduced to a container

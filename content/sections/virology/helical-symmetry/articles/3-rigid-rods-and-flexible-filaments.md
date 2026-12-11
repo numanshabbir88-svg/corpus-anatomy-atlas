@@ -7,7 +7,36 @@
  "angle": "Differences across groups",
  "objective": "Explain the structural basis of stiffness in helical particles and why rods and filaments are found in different hosts and settings.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "ictv-taxonomy", "lefkowitz-ictv"]
+ "sources": [
+  "gelderblom-virus",
+  "ictv-taxonomy",
+  "lefkowitz-ictv"
+ ],
+ "visuals": [
+  "helical-virus-model-ai"
+ ],
+ "faqs": [
+  {
+   "question": "Can helical viral structures be rigid or flexible?",
+   "answer": "Yes. Helical symmetry describes the arrangement of subunits, not a single mechanical behaviour. Different protein contacts can produce stiff rods or flexible filaments."
+  },
+  {
+   "question": "What helps make a helical coat stiff?",
+   "answer": "Extensive contacts between subunits, including contacts across neighbouring turns, can limit movement and make a helical coat more rigid."
+  },
+  {
+   "question": "What allows a helical nucleocapsid to bend?",
+   "answer": "Greater freedom at subunit contacts can allow neighbouring turns to move relative to one another, giving the assembled filament flexibility."
+  },
+  {
+   "question": "How can an envelope affect a flexible nucleocapsid?",
+   "answer": "An envelope can provide an outer surface around a flexible coated genome. Many enveloped viruses show variable particle shapes, although this is not a universal rule."
+  },
+  {
+   "question": "Why are rods and flexible filaments described with the same symmetry?",
+   "answer": "Both contain repeating subunits arranged helically. They differ in their mechanical properties because the subunits and contacts between them differ."
+  }
+ ]
 }
 ---
 ## The same symmetry, two mechanical behaviours

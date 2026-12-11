@@ -7,17 +7,115 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of the fungal plasma membrane in cross-section, with ergosterol among the lipid tails, three classes of membrane protein, and the final step of the sterol route. Schematic, not a micrograph, and not to scale.",
  "structures": [
-  {"name": "Outer-leaflet head groups", "note": "polar phospholipid heads facing the cell wall"},
-  {"name": "Inner-leaflet head groups", "note": "polar heads facing the cytoplasm"},
-  {"name": "Hydrophobic core", "note": "paired hydrocarbon tails that form the permeability barrier"},
-  {"name": "Ergosterol", "note": "the fungal sterol that slots between the tails; cholesterol fills this role in mammalian cells"},
-  {"name": "Transporter", "note": "membrane protein carrying nutrients and other solutes into the cell"},
-  {"name": "Proton pump", "note": "exports protons and sets up the gradient that drives much of fungal uptake"},
-  {"name": "Efflux pump", "note": "membrane protein that removes drugs and other foreign compounds from the cell"},
-  {"name": "Lanosterol", "note": "sterol precursor standing immediately before the demethylation step"},
-  {"name": "14-alpha-demethylase", "note": "cytochrome P450 enzyme of the sterol route; the step azole agents interfere with"}
+  {
+   "name": "Outer-leaflet head groups",
+   "note": "polar phospholipid heads facing the cell wall"
+  },
+  {
+   "name": "Inner-leaflet head groups",
+   "note": "polar heads facing the cytoplasm"
+  },
+  {
+   "name": "Hydrophobic core",
+   "note": "paired hydrocarbon tails that form the permeability barrier"
+  },
+  {
+   "name": "Ergosterol",
+   "note": "the fungal sterol that slots between the tails; cholesterol fills this role in mammalian cells"
+  },
+  {
+   "name": "Transporter",
+   "note": "membrane protein carrying nutrients and other solutes into the cell"
+  },
+  {
+   "name": "Proton pump",
+   "note": "exports protons and sets up the gradient that drives much of fungal uptake"
+  },
+  {
+   "name": "Efflux pump",
+   "note": "membrane protein that removes drugs and other foreign compounds from the cell"
+  },
+  {
+   "name": "Lanosterol",
+   "note": "sterol precursor standing immediately before the demethylation step"
+  },
+  {
+   "name": "14-alpha-demethylase",
+   "note": "cytochrome P450 enzyme of the sterol route; the step azole agents interfere with"
+  }
  ],
- "sources": ["mcginnis-mycology", "cooper-plasma-membrane", "alberts-bilayer", "alberts-membrane-proteins", "gow-fungal-wall"]
+ "sources": [
+  "mcginnis-mycology",
+  "cooper-plasma-membrane",
+  "alberts-bilayer",
+  "alberts-membrane-proteins",
+  "gow-fungal-wall"
+ ],
+ "visual_layout": "interactive",
+ "renders": [
+  {
+   "image": "fungal-membrane-concept-ai",
+   "alt": "A conceptual lipid bilayer with embedded proteins and small sterol-like molecules.",
+   "caption": "Conceptual illustration of a lipid bilayer with proteins and sterol-like molecules. Molecular forms are simplified; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Lipid bilayer",
+     "point": [
+      48,
+      45
+     ],
+     "label": [
+      15,
+      14
+     ],
+     "href": "/mycology/fungal-membrane-and-ergosterol/bilayer-architecture-of-the-fungal-membrane/#why-lipids-build-a-sheet-two-molecules-thick"
+    },
+    {
+     "name": "Membrane protein",
+     "point": [
+      68,
+      43
+     ],
+     "label": [
+      86,
+      15
+     ],
+     "href": "/mycology/fungal-membrane-and-ergosterol/membrane-proteins-of-the-fungal-cell/#how-a-protein-stays-in-a-membrane"
+    }
+   ]
+  },
+  {
+   "image": "fungal-wall-model-ai",
+   "alt": "A conceptual cutaway of a fungal cell with an outer wall and an inner membrane.",
+   "caption": "Conceptual illustration of a fungal cell boundary, shown for context. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cell wall",
+     "point": [
+      25,
+      53
+     ],
+     "label": [
+      13,
+      16
+     ],
+     "href": "/mycology/fungal-membrane-and-ergosterol/the-membrane-and-the-wall-together/#one-surface-two-layers"
+    },
+    {
+     "name": "Membrane",
+     "point": [
+      50,
+      67
+     ],
+     "label": [
+      14,
+      83
+     ],
+     "href": "/mycology/fungal-membrane-and-ergosterol/the-membrane-and-the-wall-together/#one-surface-two-layers"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A familiar structure with one unfamiliar ingredient

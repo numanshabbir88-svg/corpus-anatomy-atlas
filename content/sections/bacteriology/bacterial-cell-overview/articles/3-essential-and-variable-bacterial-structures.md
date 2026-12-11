@@ -7,7 +7,33 @@
  "angle": "Functions of structures",
  "objective": "Distinguish structures required for bacterial life from structures that occur only in certain species or conditions, and state the function of each.",
  "updated": "2026-12-07",
- "sources": ["baron-structure", "silhavy-envelope", "capsules-review-2024"]
+ "sources": [
+  "baron-structure",
+  "silhavy-envelope",
+  "capsules-review-2024"
+ ],
+ "faqs": [
+  {
+   "question": "What structures form the basic bacterial cell core?",
+   "answer": "The basic core includes a plasma membrane, cytoplasm, ribosomes and genetic material in a nucleoid region. Other structures vary among bacteria."
+  },
+  {
+   "question": "Do all bacteria have a cell wall?",
+   "answer": "No. A wall is common in bacteria, but mycoplasmas are an important example of bacteria that lack one."
+  },
+  {
+   "question": "Are capsules and flagella found in every bacterium?",
+   "answer": "No. Capsules and flagella are variable structures. A capsule can help protect or attach a cell, while flagella can provide motility in species that have them."
+  },
+  {
+   "question": "What can bacterial pili and fimbriae do?",
+   "answer": "Fimbriae commonly help cells attach to surfaces. Different kinds of pili can participate in processes such as DNA transfer or twitching motility."
+  },
+  {
+   "question": "Is an endospore a way for bacteria to multiply?",
+   "answer": "No. An endospore is a resistant dormant form produced by certain bacteria in response to adverse conditions, rather than a routine reproductive structure."
+  }
+ ]
 }
 ---
 ## Why the distinction matters

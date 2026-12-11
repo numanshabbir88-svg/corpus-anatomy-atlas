@@ -7,16 +7,53 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of the peptidoglycan building pattern (left) and the position of the wall in Gram-positive and Gram-negative envelopes (right). Not to scale.",
  "structures": [
-  {"name": "N-acetylglucosamine (G)", "note": "one of the two alternating sugars of the glycan strand"},
-  {"name": "N-acetylmuramic acid (M)", "note": "the sugar that carries the peptide stem; unique to bacterial peptidoglycan"},
-  {"name": "β-1,4 glycosidic bond", "note": "links the sugars; the bond cleaved by lysozyme"},
-  {"name": "Peptide stem", "note": "short peptide containing D-amino acids attached to each M"},
-  {"name": "Cross-link", "note": "bond between stems on neighbouring strands, formed by transpeptidases (penicillin-binding proteins)"},
-  {"name": "Teichoic acids", "note": "anionic polymers threading through the Gram-positive wall"},
-  {"name": "Periplasm", "note": "compartment between the two Gram-negative membranes that contains the thin wall"},
-  {"name": "Outer membrane and LPS", "note": "Gram-negative outer barrier; not part of the wall itself"}
+  {
+   "name": "N-acetylglucosamine (G)",
+   "note": "one of the two alternating sugars of the glycan strand"
+  },
+  {
+   "name": "N-acetylmuramic acid (M)",
+   "note": "the sugar that carries the peptide stem; unique to bacterial peptidoglycan"
+  },
+  {
+   "name": "β-1,4 glycosidic bond",
+   "note": "links the sugars; the bond cleaved by lysozyme"
+  },
+  {
+   "name": "Peptide stem",
+   "note": "short peptide containing D-amino acids attached to each M"
+  },
+  {
+   "name": "Cross-link",
+   "note": "bond between stems on neighbouring strands, formed by transpeptidases (penicillin-binding proteins)"
+  },
+  {
+   "name": "Teichoic acids",
+   "note": "anionic polymers threading through the Gram-positive wall"
+  },
+  {
+   "name": "Periplasm",
+   "note": "compartment between the two Gram-negative membranes that contains the thin wall"
+  },
+  {
+   "name": "Outer membrane and LPS",
+   "note": "Gram-negative outer barrier; not part of the wall itself"
+  }
  ],
- "sources": ["vollmer-peptidoglycan", "silhavy-envelope", "depedro-wall", "baron-structure", "statpearls-gram"]
+ "sources": [
+  "vollmer-peptidoglycan",
+  "silhavy-envelope",
+  "depedro-wall",
+  "baron-structure",
+  "statpearls-gram"
+ ],
+ "renders": [
+  {
+   "image": "bacterial-wall-model-ai",
+   "alt": "A stylized view of a bacterial cell wall surrounding a membrane; wall structure varies.",
+   "caption": "Conceptual illustration: A stylized view of a bacterial cell wall surrounding a membrane; wall structure varies. Not a micrograph or to scale."
+  }
+ ]
 }
 ---
 ## What the cell wall is

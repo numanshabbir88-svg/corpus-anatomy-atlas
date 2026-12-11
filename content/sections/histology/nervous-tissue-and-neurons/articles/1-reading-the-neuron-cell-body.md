@@ -7,7 +7,14 @@
  "angle": "Structural identification",
  "objective": "Identify a neuron cell body in a stained section from its nucleus, its basophilic cytoplasm and the pale cone where the axon leaves.",
  "updated": "2026-12-07",
- "sources": ["seer-nervous-tissue", "seer-cell-structure", "statpearls-staining"]
+ "sources": [
+  "seer-nervous-tissue",
+  "seer-cell-structure",
+  "statpearls-staining"
+ ],
+ "visuals": [
+  "multipolar-neuron-ai"
+ ]
 }
 ---
 ## The cell with the biggest workload

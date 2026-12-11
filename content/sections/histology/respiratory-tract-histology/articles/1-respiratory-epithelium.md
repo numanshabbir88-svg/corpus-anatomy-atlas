@@ -7,7 +7,15 @@
  "angle": "Epithelial structure and clearance",
  "objective": "Describe the cell types of respiratory epithelium and explain how the mucociliary apparatus removes inhaled material.",
  "updated": "2026-12-07",
- "sources": ["statpearls-epithelial", "seer-larynx", "seer-epithelial"]
+ "sources": [
+  "statpearls-epithelial",
+  "seer-larynx",
+  "seer-epithelial"
+ ],
+ "visuals": [
+  "respiratory-epithelium-ai",
+  "epithelial-layer-ai"
+ ]
 }
 ---
 ## The epithelium that looks layered and is not

@@ -7,7 +7,15 @@
  "angle": "Tissue organisation",
  "objective": "Explain the microscopic basis of the grey and white matter distinction and use the terms nucleus, ganglion, tract and nerve correctly.",
  "updated": "2026-12-07",
- "sources": ["seer-cns", "seer-pns", "seer-nervous-tissue"]
+ "sources": [
+  "seer-cns",
+  "seer-pns",
+  "seer-nervous-tissue"
+ ],
+ "visuals": [
+  "multipolar-neuron-ai",
+  "astrocyte-model-ai"
+ ]
 }
 ---
 ## Two textures, one tissue

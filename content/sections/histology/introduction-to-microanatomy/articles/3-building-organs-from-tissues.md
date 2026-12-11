@@ -7,7 +7,37 @@
  "angle": "Tissue organization into organs",
  "objective": "Describe the general plans by which tissues are assembled into hollow and solid organs, and use the parenchyma and stroma distinction.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "statpearls-epithelial", "statpearls-staining"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-epithelial",
+  "statpearls-staining"
+ ],
+ "visuals": [
+  "organ-wall-layers-ai",
+  "epithelial-layer-ai"
+ ],
+ "faqs": [
+  {
+   "question": "How are organs built from tissues?",
+   "answer": "Organs combine the four basic tissue types in different arrangements and proportions. Their architecture depends on how those tissues support the organ’s work."
+  },
+  {
+   "question": "What is the general plan of a hollow organ wall?",
+   "answer": "A common simplified plan has a lining epithelium, supporting connective tissue, muscle and an outer covering. The layers and their thickness vary among organs."
+  },
+  {
+   "question": "What is the difference between parenchyma and stroma?",
+   "answer": "Parenchyma performs an organ’s characteristic work. Stroma is its supporting framework, including connective tissue, vessels and nerves."
+  },
+  {
+   "question": "What are an organ capsule and septa?",
+   "answer": "A capsule is a connective tissue covering around many solid organs. Septa extend inward from it, subdividing tissue and carrying vessels and nerves."
+  },
+  {
+   "question": "How do mucous and serous membranes differ?",
+   "answer": "Mucous membranes line passages that open to the outside. Serous membranes line closed body cavities and cover organs, helping surfaces slide against one another."
+  }
+ ]
 }
 ---
 ## Organs are combinations, not new materials
@@ -16,7 +46,7 @@ No organ is made of a special tissue of its own. Every organ in the body is asse
 
 ## Plan 1: the layered wall of a hollow organ
 
-Hollow organs, those with a lumen, follow a layered plan from the inside outward. The lower panel of the [chapter diagram](/histology/introduction-to-microanatomy/) shows the generalised version.
+Hollow organs, those with a lumen, follow a layered plan from the inside outward. The [chapter visual guide](/histology/introduction-to-microanatomy/) illustrates a simplified version of this plan.
 
 **Lining epithelium.** Facing the lumen, with a type suited to the job: a thin simple epithelium where exchange matters, a tougher stratified one where abrasion is expected.
 

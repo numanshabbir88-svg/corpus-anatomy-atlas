@@ -7,21 +7,141 @@
  "updated": "2026-12-07",
  "caption": "Original schematic comparison of five fungal spore-bearing structures drawn side by side for contrast. Schematic, not a micrograph, and not to scale.",
  "structures": [
-  {"name": "Sporangiophore", "note": "upright stalk that raises a sporangium above the substrate"},
-  {"name": "Sporangium", "note": "sac-like cell in which asexual spores form by cleavage of the cytoplasm"},
-  {"name": "Sporangiospores", "note": "the asexual spores held inside a sporangium"},
-  {"name": "Ascus", "note": "sac-like cell within which sexual spores are produced"},
-  {"name": "Ascospores", "note": "sexual spores formed inside an ascus, often in a single row"},
-  {"name": "Basidium", "note": "club-shaped cell that bears sexual spores on its outer surface"},
-  {"name": "Sterigmata", "note": "short pegs on a basidium, each carrying one basidiospore"},
-  {"name": "Basidiospores", "note": "sexual spores borne externally on a basidium"},
-  {"name": "Zygosporangium", "note": "thick-walled body formed where two compatible branches meet"},
-  {"name": "Suspensor hyphae", "note": "the two branches that meet to form a zygosporangium"},
-  {"name": "Conidiophore", "note": "upright stalk carrying the cells that produce conidia"},
-  {"name": "Conidiogenous cells", "note": "cells on a conidiophore from which conidia are produced"},
-  {"name": "Conidia", "note": "asexual spores formed without cleavage of the cytoplasm"}
+  {
+   "name": "Sporangiophore",
+   "note": "upright stalk that raises a sporangium above the substrate"
+  },
+  {
+   "name": "Sporangium",
+   "note": "sac-like cell in which asexual spores form by cleavage of the cytoplasm"
+  },
+  {
+   "name": "Sporangiospores",
+   "note": "the asexual spores held inside a sporangium"
+  },
+  {
+   "name": "Ascus",
+   "note": "sac-like cell within which sexual spores are produced"
+  },
+  {
+   "name": "Ascospores",
+   "note": "sexual spores formed inside an ascus, often in a single row"
+  },
+  {
+   "name": "Basidium",
+   "note": "club-shaped cell that bears sexual spores on its outer surface"
+  },
+  {
+   "name": "Sterigmata",
+   "note": "short pegs on a basidium, each carrying one basidiospore"
+  },
+  {
+   "name": "Basidiospores",
+   "note": "sexual spores borne externally on a basidium"
+  },
+  {
+   "name": "Zygosporangium",
+   "note": "thick-walled body formed where two compatible branches meet"
+  },
+  {
+   "name": "Suspensor hyphae",
+   "note": "the two branches that meet to form a zygosporangium"
+  },
+  {
+   "name": "Conidiophore",
+   "note": "upright stalk carrying the cells that produce conidia"
+  },
+  {
+   "name": "Conidiogenous cells",
+   "note": "cells on a conidiophore from which conidia are produced"
+  },
+  {
+   "name": "Conidia",
+   "note": "asexual spores formed without cleavage of the cytoplasm"
+  }
  ],
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "seer-cell-function"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "seer-cell-function"
+ ],
+ "visual_layout": "interactive",
+ "renders": [
+  {
+   "image": "fungal-reproduction-concept-ai",
+   "alt": "A conceptual branching fungal filament bearing a raised cluster of spores.",
+   "caption": "Conceptual illustration of a spore-bearing fungal filament; structures differ among fungi. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Spore cluster",
+     "point": [
+      50,
+      14
+     ],
+     "label": [
+      84,
+      14
+     ],
+     "href": "/mycology/reproductive-structures/conidiophores-and-conidiogenous-cells/#the-parts-of-the-apparatus"
+    },
+    {
+     "name": "Supporting stalk",
+     "point": [
+      49,
+      35
+     ],
+     "label": [
+      15,
+      16
+     ],
+     "href": "/mycology/reproductive-structures/conidiophores-and-conidiogenous-cells/#the-parts-of-the-apparatus"
+    },
+    {
+     "name": "Hypha",
+     "point": [
+      61,
+      64
+     ],
+     "label": [
+      84,
+      84
+     ],
+     "href": "/mycology/reproductive-structures/conidiophores-and-conidiogenous-cells/#the-structure-most-often-examined"
+    }
+   ]
+  },
+  {
+   "image": "fungal-conidia-model-ai",
+   "alt": "A conceptual raised fungal stalk with a cluster of spores.",
+   "caption": "Conceptual illustration of a raised fungal spore-bearing structure. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Spore cluster",
+     "point": [
+      55,
+      22
+     ],
+     "label": [
+      84,
+      14
+     ],
+     "href": "/mycology/reproductive-structures/conidiophores-and-conidiogenous-cells/#the-parts-of-the-apparatus"
+    },
+    {
+     "name": "Stalk",
+     "point": [
+      42,
+      63
+     ],
+     "label": [
+      15,
+      83
+     ],
+     "href": "/mycology/reproductive-structures/conidiophores-and-conidiogenous-cells/#the-parts-of-the-apparatus"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Why the container matters more than the contents

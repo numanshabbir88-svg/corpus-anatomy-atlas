@@ -67,9 +67,55 @@
   {
    "image": "respiratory-epithelium-ai",
    "alt": "A stylized ciliated respiratory epithelial lining with mucus-secreting cells.",
-   "caption": "Conceptual illustration: A stylized ciliated respiratory epithelial lining with mucus-secreting cells. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A stylized ciliated respiratory epithelial lining with mucus-secreting cells. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cilia",
+     "point": [
+      55,
+      25
+     ],
+     "label": [
+      15,
+      15
+     ],
+     "href": "/histology/respiratory-tract-histology/respiratory-epithelium/#the-cells-present-and-what-each-contributes"
+    },
+    {
+     "name": "Goblet cell",
+     "point": [
+      62,
+      44
+     ],
+     "label": [
+      84,
+      17
+     ],
+     "href": "/histology/respiratory-tract-histology/respiratory-epithelium/#the-cells-present-and-what-each-contributes"
+    }
+   ]
+  },
+  {
+   "image": "epithelial-layer-ai",
+   "alt": "A conceptual single layer of columnar epithelial cells on underlying tissue.",
+   "caption": "Conceptual illustration of a columnar epithelial layer, shown for comparison with respiratory epithelium. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Columnar cells",
+     "point": [
+      53,
+      40
+     ],
+     "label": [
+      15,
+      16
+     ],
+     "href": "/histology/respiratory-tract-histology/respiratory-epithelium/#changes-along-the-tract-and-at-the-start-of-it"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## Two jobs that need opposite walls

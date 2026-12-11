@@ -7,15 +7,106 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a surface spike: a glycoprotein with receptor-binding head, stalk, membrane anchor and sugar chains, shown singly, as an oligomer and in a two-protein system; schematic only, not to scale.",
  "structures": [
-  {"name": "Spike", "note": "a projection on the virion surface formed by one or more glycoprotein molecules"},
-  {"name": "Receptor-binding domain", "note": "the part of the head that fits a molecule on the host cell"},
-  {"name": "Stalk", "note": "the elongated region linking head to membrane anchor"},
-  {"name": "Transmembrane anchor", "note": "hydrophobic segment holding the glycoprotein in the envelope"},
-  {"name": "Cytoplasmic tail", "note": "short internal segment that contacts matrix or capsid during assembly"},
-  {"name": "Glycan", "note": "host-added sugar chain on the external surface of the protein"},
-  {"name": "Fusion peptide", "note": "hydrophobic segment, hidden until triggered, that inserts into the target membrane"}
+  {
+   "name": "Spike",
+   "note": "a projection on the virion surface formed by one or more glycoprotein molecules"
+  },
+  {
+   "name": "Receptor-binding domain",
+   "note": "the part of the head that fits a molecule on the host cell"
+  },
+  {
+   "name": "Stalk",
+   "note": "the elongated region linking head to membrane anchor"
+  },
+  {
+   "name": "Transmembrane anchor",
+   "note": "hydrophobic segment holding the glycoprotein in the envelope"
+  },
+  {
+   "name": "Cytoplasmic tail",
+   "note": "short internal segment that contacts matrix or capsid during assembly"
+  },
+  {
+   "name": "Glycan",
+   "note": "host-added sugar chain on the external surface of the protein"
+  },
+  {
+   "name": "Fusion peptide",
+   "note": "hydrophobic segment, hidden until triggered, that inserts into the target membrane"
+  }
  ],
- "sources": ["gelderblom-virus", "alberts-membrane-proteins", "cooper-plasma-membrane", "lefkowitz-ictv"]
+ "sources": [
+  "gelderblom-virus",
+  "alberts-membrane-proteins",
+  "cooper-plasma-membrane",
+  "lefkowitz-ictv"
+ ],
+ "renders": [
+  {
+   "image": "viral-spikes-model-ai",
+   "alt": "A conceptual close view of viral surface projections in a lipid bilayer.",
+   "caption": "Conceptual illustration of viral surface proteins embedded in a lipid envelope. The shape varies between viruses; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Spike head",
+     "point": [
+      53,
+      19
+     ],
+     "label": [
+      84,
+      14
+     ],
+     "href": "/virology/spikes-and-glycoproteins/anatomy-of-a-viral-spike/#the-head"
+    },
+    {
+     "name": "Lipid bilayer",
+     "point": [
+      53,
+      44
+     ],
+     "label": [
+      15,
+      84
+     ],
+     "href": "/virology/spikes-and-glycoproteins/anatomy-of-a-viral-spike/#the-transmembrane-anchor"
+    }
+   ]
+  },
+  {
+   "image": "viral-envelope-concept-ai",
+   "alt": "A conceptual enveloped virus particle with projections on its surface.",
+   "caption": "Conceptual illustration of a generic enveloped virus and its surface projections. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Surface spikes",
+     "point": [
+      44,
+      14
+     ],
+     "label": [
+      84,
+      15
+     ],
+     "href": "/virology/spikes-and-glycoproteins/receptor-binding-and-tropism/#infection-begins-with-a-fit"
+    },
+    {
+     "name": "Envelope",
+     "point": [
+      30,
+      50
+     ],
+     "label": [
+      15,
+      83
+     ],
+     "href": "/virology/spikes-and-glycoproteins/how-fusion-proteins-merge-membranes/#the-problem-fusion-solves"
+    }
+   ]
+  }
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## What a spike is

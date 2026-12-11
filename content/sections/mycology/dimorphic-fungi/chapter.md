@@ -7,14 +7,90 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of thermal dimorphism: the mould form at environmental temperature, the budding tissue form at body temperature, and the spherule formed by Coccidioides. Not to scale.",
  "structures": [
-  {"name": "Mould form", "note": "septate hyphae with conidia, the growth form in the environment and in culture at about 25 degrees Celsius"},
-  {"name": "Conidiophore with conidia", "note": "the airborne asexual spores produced by the mould form; usually the infectious particles"},
-  {"name": "Warming arrow", "note": "conversion to the tissue form on reaching body temperature"},
-  {"name": "Cooling arrow", "note": "reversion to the mould form at environmental temperature; the switch is reversible"},
-  {"name": "Tissue form", "note": "budding yeast cells, each with a nucleus, as seen in tissue in most dimorphic pathogens"},
-  {"name": "Spherule with endospores", "note": "the tissue form of Coccidioides: a thick-walled sphere filled with endospores, not a yeast"}
+  {
+   "name": "Mould form",
+   "note": "septate hyphae with conidia, the growth form in the environment and in culture at about 25 degrees Celsius"
+  },
+  {
+   "name": "Conidiophore with conidia",
+   "note": "the airborne asexual spores produced by the mould form; usually the infectious particles"
+  },
+  {
+   "name": "Warming arrow",
+   "note": "conversion to the tissue form on reaching body temperature"
+  },
+  {
+   "name": "Cooling arrow",
+   "note": "reversion to the mould form at environmental temperature; the switch is reversible"
+  },
+  {
+   "name": "Tissue form",
+   "note": "budding yeast cells, each with a nucleus, as seen in tissue in most dimorphic pathogens"
+  },
+  {
+   "name": "Spherule with endospores",
+   "note": "the tissue form of Coccidioides: a thick-walled sphere filled with endospores, not a yeast"
+  }
  ],
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "cooper-membranes", "baron-structure"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "cooper-membranes",
+  "baron-structure"
+ ],
+ "visual_layout": "interactive",
+ "renders": [
+  {
+   "image": "fungal-growth-forms-concept-ai",
+   "alt": "A budding yeast-like cell beside a branching fungal filament.",
+   "caption": "Conceptual illustration of yeast-like and filamentous fungal growth forms. Forms and transitions vary by species; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Yeast-like form",
+     "point": [
+      19,
+      52
+     ],
+     "label": [
+      15,
+      15
+     ],
+     "href": "/mycology/dimorphic-fungi/the-thermal-switch/#a-switch-not-a-tolerance"
+    },
+    {
+     "name": "Filamentous form",
+     "point": [
+      68,
+      50
+     ],
+     "label": [
+      83,
+      15
+     ],
+     "href": "/mycology/dimorphic-fungi/the-thermal-switch/#a-switch-not-a-tolerance"
+    }
+   ]
+  },
+  {
+   "image": "yeast-budding-ai",
+   "alt": "Conceptual illustration of yeast cells, some with buds.",
+   "caption": "Conceptual illustration of budding yeast-like cells, for comparison with filamentous growth. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Budding cell",
+     "point": [
+      47,
+      51
+     ],
+     "label": [
+      15,
+      17
+     ],
+     "href": "/mycology/dimorphic-fungi/dimorphism-and-infection/#two-forms-two-jobs"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## What dimorphism means

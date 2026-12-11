@@ -7,7 +7,15 @@
  "angle": "Mechanism of conversion",
  "objective": "Explain how a change in temperature is sensed and converted into a change of growth form in a dimorphic fungus.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "cooper-membranes", "gow-fungal-wall"]
+ "sources": [
+  "mcginnis-mycology",
+  "cooper-membranes",
+  "gow-fungal-wall"
+ ],
+ "visuals": [
+  "fungal-growth-forms-concept-ai",
+  "yeast-budding-ai"
+ ]
 }
 ---
 ## A switch, not a tolerance
