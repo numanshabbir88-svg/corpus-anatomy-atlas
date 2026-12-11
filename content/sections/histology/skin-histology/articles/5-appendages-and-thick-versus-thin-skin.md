@@ -7,7 +7,15 @@
  "angle": "Recognising profiles and regions",
  "objective": "Interpret the epithelial profiles scattered through the dermis and decide whether a section is thick or thin skin.",
  "updated": "2026-12-07",
- "sources": ["seer-epithelial", "statpearls-connective", "seer-membranes"]
+ "sources": [
+  "seer-epithelial",
+  "statpearls-connective",
+  "seer-membranes"
+ ],
+ "visuals": [
+  "skin-histology-ai",
+  "adipose-tissue-ai"
+ ]
 }
 ---
 ## Everything in the dermis began as epidermis

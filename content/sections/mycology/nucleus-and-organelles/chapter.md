@@ -7,19 +7,122 @@
  "updated": "2026-12-07",
  "caption": "Original schematic of a fungal cell cut open to show the nucleus and the main organelles, with the chitin-making vesicles near the membrane. Schematic, not a micrograph, and not to scale.",
  "structures": [
-  {"name": "Cell wall", "note": "outer layer of chitin microfibrils embedded in a polysaccharide matrix"},
-  {"name": "Plasma membrane", "note": "bilayer carrying ergosterol, lying immediately inside the wall"},
-  {"name": "Nucleus", "note": "bounded by a double nuclear envelope and containing chromatin"},
-  {"name": "Nuclear pores", "note": "gaps through the envelope that connect nucleus and cytoplasm"},
-  {"name": "Nucleolus", "note": "dense body within the nucleus"},
-  {"name": "Chromatin", "note": "the nuclear genetic material, drawn as irregular threads"},
-  {"name": "Mitochondrion", "note": "carries a small share of the cell's genetic material"},
-  {"name": "Vacuole", "note": "large compartment used for storage and for degradation"},
-  {"name": "Ribosomes", "note": "complexes of RNA and protein that are the sites of protein synthesis"},
-  {"name": "Microtubules", "note": "hollow cylinders that move organelles and form spindle fibres"},
-  {"name": "Chitosomes", "note": "cytosolic organelles in which chitin is made before it reaches the wall"}
+  {
+   "name": "Cell wall",
+   "note": "outer layer of chitin microfibrils embedded in a polysaccharide matrix"
+  },
+  {
+   "name": "Plasma membrane",
+   "note": "bilayer carrying ergosterol, lying immediately inside the wall"
+  },
+  {
+   "name": "Nucleus",
+   "note": "bounded by a double nuclear envelope and containing chromatin"
+  },
+  {
+   "name": "Nuclear pores",
+   "note": "gaps through the envelope that connect nucleus and cytoplasm"
+  },
+  {
+   "name": "Nucleolus",
+   "note": "dense body within the nucleus"
+  },
+  {
+   "name": "Chromatin",
+   "note": "the nuclear genetic material, drawn as irregular threads"
+  },
+  {
+   "name": "Mitochondrion",
+   "note": "carries a small share of the cell's genetic material"
+  },
+  {
+   "name": "Vacuole",
+   "note": "large compartment used for storage and for degradation"
+  },
+  {
+   "name": "Ribosomes",
+   "note": "complexes of RNA and protein that are the sites of protein synthesis"
+  },
+  {
+   "name": "Microtubules",
+   "note": "hollow cylinders that move organelles and form spindle fibres"
+  },
+  {
+   "name": "Chitosomes",
+   "note": "cytosolic organelles in which chitin is made before it reaches the wall"
+  }
  ],
- "sources": ["mcginnis-mycology", "seer-cell-structure", "seer-cell-function", "gow-fungal-wall"]
+ "sources": [
+  "mcginnis-mycology",
+  "seer-cell-structure",
+  "seer-cell-function",
+  "gow-fungal-wall"
+ ],
+ "visual_layout": "interactive",
+ "renders": [
+  {
+   "image": "fungal-organelles-concept-ai",
+   "alt": "A conceptual fungal cell cutaway showing a central nucleus and several mitochondrion-like structures.",
+   "caption": "Conceptual illustration of a fungal cell and selected organelles. Internal detail is simplified; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Nucleus",
+     "point": [
+      56,
+      40
+     ],
+     "label": [
+      15,
+      15
+     ],
+     "href": "/mycology/nucleus-and-organelles/the-fungal-nucleus-and-its-envelope/#a-compartment-with-a-double-boundary"
+    },
+    {
+     "name": "Mitochondrion",
+     "point": [
+      53,
+      20
+     ],
+     "label": [
+      85,
+      15
+     ],
+     "href": "/mycology/nucleus-and-organelles/mitochondria-in-fungal-cells/#an-organelle-with-its-own-genetic-material"
+    }
+   ]
+  },
+  {
+   "image": "fungal-wall-model-ai",
+   "alt": "A conceptual cutaway of a fungal cell showing the wall and nucleus.",
+   "caption": "Conceptual illustration of a fungal cell boundary and nucleus, shown for comparison. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Nucleus",
+     "point": [
+      50,
+      47
+     ],
+     "label": [
+      15,
+      14
+     ],
+     "href": "/mycology/nucleus-and-organelles/the-fungal-nucleus-and-its-envelope/#the-nucleus-as-part-of-a-working-cell"
+    },
+    {
+     "name": "Cell wall",
+     "point": [
+      25,
+      53
+     ],
+     "label": [
+      15,
+      82
+     ],
+     "href": "/mycology/nucleus-and-organelles/microtubules-chitosomes-and-cell-traffic/#transport-as-the-cause-of-fungal-form"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Why the interior is worth studying separately

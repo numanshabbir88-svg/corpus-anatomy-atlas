@@ -55,9 +55,55 @@
   {
    "image": "astrocyte-model-ai",
    "alt": "A stylized star-shaped glial cell; glial cells occur in different forms.",
-   "caption": "Conceptual illustration: A stylized star-shaped glial cell; glial cells occur in different forms. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A stylized star-shaped glial cell; glial cells occur in different forms. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Astrocyte",
+     "point": [
+      50,
+      48
+     ],
+     "label": [
+      15,
+      14
+     ],
+     "href": "/histology/neuroglia/astrocytes-and-the-neural-environment/#a-cell-defined-by-what-it-touches"
+    },
+    {
+     "name": "Cell processes",
+     "point": [
+      62,
+      37
+     ],
+     "label": [
+      84,
+      14
+     ],
+     "href": "/histology/neuroglia/astrocytes-and-the-neural-environment/#two-morphological-types-matched-to-two-territories"
+    }
+   ]
+  },
+  {
+   "image": "multipolar-neuron-ai",
+   "alt": "A conceptual neuron with branching dendrites and a myelinated axon.",
+   "caption": "Conceptual illustration of a neuron with a myelinated axon, for context alongside the glial cell. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Myelin sheath",
+     "point": [
+      62,
+      53
+     ],
+     "label": [
+      84,
+      15
+     ],
+     "href": "/histology/neuroglia/myelinating-glia-and-the-sheath/#the-sheath-is-a-cell-wrapped"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## A tissue that is mostly not neurons

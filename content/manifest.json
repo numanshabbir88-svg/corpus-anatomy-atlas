@@ -9976,13 +9976,23 @@
        "kind": "svg_diagram",
        "file": "content/sections/histology/neuroglia/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
       {
        "kind": "3d_render",
        "image": "astrocyte-model-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "multipolar-neuron-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
@@ -10111,13 +10121,23 @@
        "kind": "svg_diagram",
        "file": "content/sections/histology/skin-histology/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
       {
        "kind": "3d_render",
        "image": "skin-histology-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "adipose-tissue-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
@@ -10381,7 +10401,7 @@
        "kind": "svg_diagram",
        "file": "content/sections/histology/respiratory-tract-histology/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
       },
@@ -10389,6 +10409,16 @@
        "kind": "3d_render",
        "image": "respiratory-epithelium-ai",
        "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "epithelial-layer-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
        "ai_generated": true,
        "variants_present": true,
        "integrated": true,
@@ -15126,9 +15156,29 @@
        "kind": "svg_diagram",
        "file": "content/sections/mycology/nucleus-and-organelles/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-organelles-concept-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-wall-model-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -15136,7 +15186,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {
@@ -16032,7 +16082,7 @@
        "angle": "External and fusion structures",
        "route": "/mycology/reproductive-structures/basidia-and-zygosporangia-compared/",
        "source_file": "content/sections/mycology/reproductive-structures/articles/3-basidia-and-zygosporangia-compared.md",
-       "word_count": 870,
+       "word_count": 865,
        "content_status": "draft_complete",
        "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
        "reference_verification": "all_cited_urls_located_2026-12-07",
@@ -16093,9 +16143,29 @@
        "kind": "svg_diagram",
        "file": "content/sections/mycology/reproductive-structures/diagram.svg",
        "generated": "hand-authored SVG (original)",
-       "integrated": true,
+       "integrated": false,
        "accessible": "role=img with title and desc (enforced by tests/sections-content.test.mjs)",
        "visual_accuracy": "rendered in chromium and label/leader positions checked 2026-12-07"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-reproduction-concept-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
+      },
+      {
+       "kind": "3d_render",
+       "image": "fungal-conidia-model-ai",
+       "generated": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+       "ai_generated": true,
+       "variants_present": true,
+       "integrated": true,
+       "alt_text": true,
+       "visual_accuracy": "pending expert review"
       }
      ],
      "articles_present": 5,
@@ -16103,7 +16173,7 @@
      "content_status": "integrated",
      "scientific_review": "ai_checked_against_cited_sources_pending_expert_review",
      "diagram_review": "rendered_and_label_checked_2026-12-07",
-     "visual_status": "visual_pending",
+     "visual_status": "has_3d_render",
      "final_status": "content_complete"
     },
     {

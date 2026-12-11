@@ -7,7 +7,14 @@
  "angle": "Structure and function of one cell type",
  "objective": "Relate the shape and position of an astrocyte to its roles in barrier formation, ion handling and synaptic isolation.",
  "updated": "2026-12-07",
- "sources": ["seer-cns", "seer-nervous-tissue", "seer-cell-structure"]
+ "sources": [
+  "seer-cns",
+  "seer-nervous-tissue",
+  "seer-cell-structure"
+ ],
+ "visuals": [
+  "astrocyte-model-ai"
+ ]
 }
 ---
 ## A cell defined by what it touches

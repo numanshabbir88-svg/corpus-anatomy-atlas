@@ -7,7 +7,11 @@
  "angle": "External and fusion structures",
  "objective": "Contrast external spore formation on a basidium with the fusion structure of a zygosporangium.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "seer-cell-function"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "seer-cell-function"
+ ]
 }
 ---
 ## Two structures with little in common beyond meiosis
@@ -32,7 +36,7 @@ Because the spores are presented on the outside, basidia are usually arranged in
 
 ## The zygosporangium: a structure built by two partners meeting
 
-A zygosporangium forms where two compatible hyphal branches grow towards one another and make contact. The branches, drawn as suspensor hyphae in the chapter diagram, remain attached on either side, and a rounded body develops between them.
+A zygosporangium forms where two compatible hyphal branches grow towards one another and make contact. These branches, called suspensor hyphae, remain attached on either side, and a rounded body develops between them.
 
 What distinguishes it is the wall. Gow, Latgé and Munro describe the fungal wall as a dynamic structure whose composition is regulated according to conditions, and here the regulation produces something far heavier than an ordinary hyphal wall: thickened, often irregular in outline and commonly pigmented. The structure is built to last rather than to release.
 

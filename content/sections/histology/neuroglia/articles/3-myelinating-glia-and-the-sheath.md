@@ -7,7 +7,15 @@
  "angle": "Sheath construction",
  "objective": "Explain how a glial process forms an internode and contrast the central and peripheral arrangements.",
  "updated": "2026-12-07",
- "sources": ["seer-nervous-tissue", "seer-pns", "seer-cell-structure"]
+ "sources": [
+  "seer-nervous-tissue",
+  "seer-pns",
+  "seer-cell-structure"
+ ],
+ "visuals": [
+  "astrocyte-model-ai",
+  "multipolar-neuron-ai"
+ ]
 }
 ---
 ## The sheath is a cell, wrapped

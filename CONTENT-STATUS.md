@@ -81,6 +81,6 @@ No article is `verified_complete`: that status needs a recorded human expert rev
 - **Molds** `/mycology/molds/`: 916 w, 925 w, 918 w, 877 w, 937 w
 - **Dimorphic Fungi** `/mycology/dimorphic-fungi/`: 953 w, 875 w, 901 w, 862 w, 913 w
 - **Fungal Spores and Conidia** `/mycology/spores-and-conidia/`: 921 w, 889 w, 963 w, 917 w, 961 w
-- **Fungal Reproductive Structures** `/mycology/reproductive-structures/`: 849 w, 888 w, 870 w, 870 w, 883 w
+- **Fungal Reproductive Structures** `/mycology/reproductive-structures/`: 849 w, 888 w, 865 w, 870 w, 883 w
 - **Fungal Morphology in Identification** `/mycology/fungal-morphology/`: 853 w, 802 w, 832 w, 893 w, 894 w
 - **Fungal Classification** `/mycology/fungal-classification/`: 780 w, 790 w, 907 w, 838 w, 829 w

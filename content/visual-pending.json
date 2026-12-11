@@ -521,16 +521,22 @@
    "id": "histology/neuroglia",
    "route": "/histology/neuroglia/",
    "title": "Neuroglia",
-   "visual_layout": "diagram",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/neuroglia/diagram.svg",
-     "shown_on_chapter": true
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "astrocyte-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "multipolar-neuron-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
@@ -558,16 +564,22 @@
    "id": "histology/skin-histology",
    "route": "/histology/skin-histology/",
    "title": "Skin Histology",
-   "visual_layout": "diagram",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/skin-histology/diagram.svg",
-     "shown_on_chapter": true
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "skin-histology-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "adipose-tissue-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
@@ -644,17 +656,23 @@
    "id": "histology/respiratory-tract-histology",
    "route": "/histology/respiratory-tract-histology/",
    "title": "Respiratory Tract Histology",
-   "visual_layout": "diagram",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
      "file": "content/sections/histology/respiratory-tract-histology/diagram.svg",
-     "shown_on_chapter": true
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "respiratory-epithelium-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "epithelial-layer-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
      "ai_generated": true
     }
    ],
@@ -1918,16 +1936,28 @@
    "id": "mycology/nucleus-and-organelles",
    "route": "/mycology/nucleus-and-organelles/",
    "title": "Fungal Nucleus and Organelles",
-   "visual_layout": "diagram",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
      "file": "content/sections/mycology/nucleus-and-organelles/diagram.svg",
-     "shown_on_chapter": true
+     "shown_on_chapter": false
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-organelles-concept-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-wall-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Cell wall",
      "Plasma membrane",
@@ -2197,16 +2227,28 @@
    "id": "mycology/reproductive-structures",
    "route": "/mycology/reproductive-structures/",
    "title": "Fungal Reproductive Structures",
-   "visual_layout": "diagram",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
      "file": "content/sections/mycology/reproductive-structures/diagram.svg",
-     "shown_on_chapter": true
+     "shown_on_chapter": false
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-reproduction-concept-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "fungal-conidia-model-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
     }
    ],
    "wants_3d_render": {
-    "status": "pending",
+    "status": "illustration_present_review_pending",
     "must_show": [
      "Sporangiophore",
      "Sporangium",

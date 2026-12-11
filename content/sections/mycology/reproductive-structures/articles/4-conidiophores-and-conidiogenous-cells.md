@@ -7,7 +7,15 @@
  "angle": "Asexual apparatus",
  "objective": "Describe the parts of a conidiophore and explain why its features are the basis of mould identification.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "seer-cell-structure"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "seer-cell-structure"
+ ],
+ "visuals": [
+  "fungal-reproduction-concept-ai",
+  "fungal-conidia-model-ai"
+ ]
 }
 ---
 ## The structure most often examined
