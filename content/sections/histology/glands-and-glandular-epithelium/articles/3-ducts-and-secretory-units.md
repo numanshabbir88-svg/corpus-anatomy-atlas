@@ -7,7 +7,14 @@
  "angle": "Architecture and classification by shape",
  "objective": "Classify a multicellular exocrine gland from the branching of its duct and the shape of its secretory units.",
  "updated": "2026-12-07",
- "sources": ["seer-epithelial", "statpearls-epithelial", "statpearls-staining"]
+ "sources": [
+  "seer-epithelial",
+  "statpearls-epithelial",
+  "statpearls-staining"
+ ],
+ "visuals": [
+  "exocrine-gland-ai"
+ ]
 }
 ---
 ## Two independent observations

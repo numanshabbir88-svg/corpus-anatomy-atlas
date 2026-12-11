@@ -86,6 +86,10 @@ test('curated visual-guide labels point to real article sections and valid image
     if (!existsSync(file)) continue;
     const chapter = front(file), renders = chapter.renders || [];
     const imageNames = new Set(renders.map(r => r.image));
+    if (chapter.visual_layout === 'interactive') {
+      assert.ok(renders.length >= 2, `${file}: interactive guide needs two curated illustrations`);
+      assert.ok(renders.every(r => r.hotspots?.length), `${file}: each illustration needs curated labels`);
+    }
     const dir = join(secDir, s.id, c.slug, 'articles');
     const articles = readdirSync(dir).filter(f => f.endsWith('.md')).map(f => ({ file: join(dir, f), front: front(join(dir, f)) }));
     for (const article of articles) for (const name of article.front.visuals || []) {

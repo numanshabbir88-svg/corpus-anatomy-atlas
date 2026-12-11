@@ -7,7 +7,15 @@
  "angle": "The exocrine and endocrine division",
  "objective": "Explain how the presence or absence of a duct determines the structure, quantity and reach of a gland's secretion.",
  "updated": "2026-12-07",
- "sources": ["seer-epithelial", "seer-hormones", "statpearls-epithelial"]
+ "sources": [
+  "seer-epithelial",
+  "seer-hormones",
+  "statpearls-epithelial"
+ ],
+ "visuals": [
+  "exocrine-gland-ai",
+  "epithelial-layer-ai"
+ ]
 }
 ---
 ## One question divides every gland

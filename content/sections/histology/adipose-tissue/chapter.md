@@ -54,9 +54,67 @@
   {
    "image": "adipose-tissue-ai",
    "alt": "Conceptual illustration: A cluster of white adipocyte-like cells.",
-   "caption": "Conceptual illustration: A cluster of white adipocyte-like cells. Not a micrograph or to scale."
+   "caption": "Conceptual illustration: A cluster of white adipocyte-like cells. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Lipid droplet",
+     "point": [
+      51,
+      42
+     ],
+     "label": [
+      13,
+      19
+     ],
+     "href": "/histology/adipose-tissue/the-white-adipocyte/#a-cell-reduced-to-a-container"
+    },
+    {
+     "name": "Displaced nucleus",
+     "point": [
+      49,
+      54
+     ],
+     "label": [
+      14,
+      76
+     ],
+     "href": "/histology/adipose-tissue/the-white-adipocyte/#the-consequences-of-one-large-droplet"
+    },
+    {
+     "name": "Small vessel",
+     "point": [
+      64,
+      25
+     ],
+     "label": [
+      87,
+      15
+     ],
+     "href": "/histology/adipose-tissue/organisation-and-blood-supply/#why-the-blood-supply-is-so-generous"
+    }
+   ]
+  },
+  {
+   "image": "connective-tissue-ai",
+   "alt": "A conceptual illustration of loose connective tissue with fibers and cells.",
+   "caption": "Conceptual illustration of loose connective tissue, shown for comparison with adipose tissue. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Connective tissue",
+     "point": [
+      51,
+      51
+     ],
+     "label": [
+      14,
+      15
+     ],
+     "href": "/histology/adipose-tissue/organisation-and-blood-supply/#fat-has-an-architecture"
+    }
+   ]
   }
- ]
+ ],
+ "visual_layout": "interactive"
 }
 ---
 ## A specialised connective tissue

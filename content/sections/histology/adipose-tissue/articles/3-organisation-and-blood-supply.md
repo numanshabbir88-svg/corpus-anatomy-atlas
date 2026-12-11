@@ -7,7 +7,15 @@
  "angle": "Tissue architecture and vascular supply",
  "objective": "Describe the connective tissue framework and vascular supply of adipose tissue and explain why both are necessary.",
  "updated": "2026-12-07",
- "sources": ["seer-connective", "statpearls-connective", "seer-vessels"]
+ "sources": [
+  "seer-connective",
+  "statpearls-connective",
+  "seer-vessels"
+ ],
+ "visuals": [
+  "adipose-tissue-ai",
+  "connective-tissue-ai"
+ ]
 }
 ---
 ## Fat has an architecture

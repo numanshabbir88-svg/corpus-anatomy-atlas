@@ -7,7 +7,14 @@
  "angle": "The cell and the plane of section",
  "objective": "Describe the smooth muscle cell and explain how its shape produces the characteristic appearance of a section.",
  "updated": "2026-12-07",
- "sources": ["seer-muscle-types", "seer-muscle-tissue", "statpearls-connective"]
+ "sources": [
+  "seer-muscle-types",
+  "seer-muscle-tissue",
+  "statpearls-connective"
+ ],
+ "visuals": [
+  "smooth-muscle-ai"
+ ]
 }
 ---
 ## A modest cell

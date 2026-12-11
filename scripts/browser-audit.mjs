@@ -25,7 +25,9 @@ const pages = ['/', '/learn/heart-anatomy/', '/learn/heart-anatomy/coronary-circ
   '/virology/introduction-to-virus-architecture/', '/mycology/fungal-cell-overview/', '/mycology/hyphae/',
   '/virology/bacteriophages/', '/bacteriology/flagella-and-motility/', '/mycology/yeasts/', '/histology/skin-histology/',
   '/histology/histological-methods/', '/virology/helical-symmetry/', '/mycology/spores-and-conidia/',
-  '/histology/introduction-to-microanatomy/', '/histology/introduction-to-microanatomy/building-organs-from-tissues/'];
+  '/histology/introduction-to-microanatomy/', '/histology/introduction-to-microanatomy/building-organs-from-tissues/',
+  '/histology/adipose-tissue/', '/histology/smooth-muscle-tissue/', '/histology/nervous-tissue-and-neurons/',
+  '/histology/glands-and-glandular-epithelium/', '/mycology/yeasts/budding-and-the-yeast-cell-cycle/'];
 const errors = [], findings = [];
 mkdirSync('browser-audit', { recursive: true });
 let browser;
@@ -63,7 +65,7 @@ try {
       if (info.brokenImages.length) pageErrors.push(`broken images: ${info.brokenImages.join(', ')}`);
       findings.push({ path, width, ...info, errors: pageErrors });
       errors.push(...pageErrors.map(error => `${path} @${width}: ${error}`));
-      if (['/', '/histology/introduction-to-microanatomy/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/'].includes(path)) {
+      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/'].includes(path)) {
         const filename = (path === '/' ? 'home' : path.replace(/^\/+|\/+$/g, '').replaceAll('/', '-'));
         if (path !== '/') await page.locator('.render-plate').first().scrollIntoViewIfNeeded();
         await page.screenshot({ path: `browser-audit/${filename}-${width}.png` });
@@ -74,14 +76,23 @@ try {
     const noJs = await browser.newContext({ viewport: { width, height: 900 }, javaScriptEnabled: false });
     await noJs.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
     const probe = await noJs.newPage();
-    await probe.goto(base + '/histology/introduction-to-microanatomy/', { waitUntil: 'load' });
-    const labels = probe.locator('.visual-label');
-    if (await labels.count() !== 5 || await probe.locator('.diagram-plate').count() !== 0) errors.push(`visual guide structure @${width}`);
-    const first = labels.first();
-    await first.focus();
-    if (!(await first.evaluate(el => el === document.activeElement))) errors.push(`visual label not keyboard focusable @${width}`);
-    await first.press('Enter');
-    if (!probe.url().endsWith('/the-four-basic-tissues/#epithelium') || !(await probe.locator('#epithelium').count())) errors.push(`visual label destination @${width}`);
+    const guides = [
+      ['/histology/introduction-to-microanatomy/', 5], ['/histology/adipose-tissue/', 4],
+      ['/histology/smooth-muscle-tissue/', 3], ['/histology/nervous-tissue-and-neurons/', 4],
+      ['/histology/glands-and-glandular-epithelium/', 3], ['/mycology/yeasts/', 5],
+    ];
+    for (const [path, count] of guides) {
+      await probe.goto(base + path, { waitUntil: 'load' });
+      const labels = probe.locator('.visual-label');
+      if (await labels.count() !== count || await probe.locator('.diagram-plate').count() !== 0) errors.push(`visual guide structure ${path} @${width}`);
+      const first = labels.first();
+      const href = await first.getAttribute('href');
+      const destination = new URL(href, probe.url());
+      await first.focus();
+      if (!(await first.evaluate(el => el === document.activeElement))) errors.push(`visual label not keyboard focusable ${path} @${width}`);
+      await first.press('Enter');
+      if (probe.url() !== destination.href || !(await probe.locator(destination.hash).count())) errors.push(`visual label destination ${path} @${width}`);
+    }
     await noJs.close();
     await context.close();
   }

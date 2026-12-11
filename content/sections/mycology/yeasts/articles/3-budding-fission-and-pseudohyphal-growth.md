@@ -7,7 +7,15 @@
  "angle": "Modes of division",
  "objective": "Distinguish budding, fission, pseudohyphal and true hyphal growth and explain how each is recognised and what triggers it.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "baron-structure"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "baron-structure"
+ ],
+ "visuals": [
+  "yeast-budding-ai",
+  "fungal-budding-ai"
+ ]
 }
 ---
 ## Why the distinctions are worth making

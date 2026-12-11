@@ -7,7 +7,15 @@
  "angle": "Growth mechanics",
  "objective": "Describe the stages of the budding cycle and explain how a transient polarity axis distinguishes budding from hyphal tip growth.",
  "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "cooper-membranes"]
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "cooper-membranes"
+ ],
+ "visuals": [
+  "yeast-budding-ai",
+  "fungal-budding-ai"
+ ]
 }
 ---
 ## One cell becomes two by addition

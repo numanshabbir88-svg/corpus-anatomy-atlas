@@ -287,7 +287,7 @@ def build(root, h):
                          f'style="left:{lx}%;top:{ly}%">{E(spot["name"])}</a>')
         overlay = ('<svg class="visual-leaders" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'
                    + ''.join(lines) + '</svg>' + ''.join(marks)) if marks else ''
-        hint = '<span class="visual-hint">Select a label to explore the tissue.</span>' if marks else ''
+        hint = '<span class="visual-hint">Select a label to explore the topic.</span>' if marks else ''
         return (f'<figure class="plate render-plate visual-plate"><div class="visual-frame">'
                 f'<img src="{prefix}img/medium/{E(image)}.webp" '
                 f'srcset="{prefix}img/thumb/{E(image)}.webp 480w, {prefix}img/medium/{E(image)}.webp 1024w, {prefix}img/webp/{E(image)}.webp 1200w" '
@@ -341,7 +341,7 @@ def build(root, h):
                 f'<figcaption>{E(r["caption"])}</figcaption></figure>' for r in f.get('renders', []))
             if f.get('visual_layout') == 'interactive':
                 figure = ('<section id="diagram" class="visual-gallery" aria-label="Conceptual illustrations">'
-                          '<div class="eyebrow">Visual guide</div><h2>Explore the tissues</h2>'
+                          '<div class="eyebrow">Visual guide</div><h2>Explore the illustrations</h2>'
                           + ''.join(visual_plate(r, 2) for r in f.get('renders', [])) + '</section>')
             else:
                 figure = (f'<figure class="plate diagram-plate" id="diagram"><div class="diagram-visual">{chap["svg"]}</div>'
@@ -389,7 +389,7 @@ def build(root, h):
                 available = {r['image']: r for r in f.get('renders', [])}
                 if any(image not in available for image in selected):
                     raise SystemExit(f'{aroute}: unknown chapter illustration')
-                article_visuals = ('<section class="visual-gallery" aria-label="Conceptual illustrations"><div class="eyebrow">Visual guide</div><h2>Explore the tissues</h2>'
+                article_visuals = ('<section class="visual-gallery" aria-label="Conceptual illustrations"><div class="eyebrow">Visual guide</div><h2>Explore the illustrations</h2>'
                                    + ''.join(visual_plate(available[image], 3) for image in selected) + '</section>') if selected else ''
                 a_main = f'<main id="content">{objective}{article_visuals}{a_html}{refs_html(a["srcs"], af["updated"], rel4)}{more}</main>'
                 a_page = ('<div class="reading-track" aria-hidden="true"><span id="reading-progress"></span></div>' + crumbs_html([(n, rel4(p)) for n, p in a_crumbs])
@@ -460,13 +460,7 @@ def build(root, h):
                 a_hero = (f'<section class="shell hero article-hero"><div class="eyebrow">Human Anatomy · {E(chap_meta["title"])} · '
                           f'{max(3, round(a["words"] / 220))} min read</div><h1>{E(af["h1"])}</h1><p>{E(af["description"])}</p>'
                           f'<p class="byline">Corpus editorial reference · Updated {E(af["updated"])}</p></section>')
-                selected = af.get('visuals', [])
-                available = {r['image']: r for r in f.get('renders', [])}
-                if any(image not in available for image in selected):
-                    raise SystemExit(f'{aroute}: unknown chapter illustration')
-                article_visuals = ('<section class="visual-gallery" aria-label="Conceptual illustrations"><div class="eyebrow">Visual guide</div><h2>Explore the tissues</h2>'
-                                   + ''.join(visual_plate(available[image], 3) for image in selected) + '</section>') if selected else ''
-                a_main = f'<main id="content">{objective}{article_visuals}{a_html}{refs_html(a["srcs"], af["updated"], rel4)}{more}</main>'
+                a_main = f'<main id="content">{objective}{a_html}{refs_html(a["srcs"], af["updated"], rel4)}{more}</main>'
                 a_page = ('<div class="reading-track" aria-hidden="true"><span id="reading-progress"></span></div>'
                           + crumbs_html([(n, rel4(pth)) for n, pth in a_crumbs]) + a_hero
                           + f'<div class="shell article-grid">{a_main}{a_side}</div>')

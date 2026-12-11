@@ -7,7 +7,15 @@
  "angle": "Contractile mechanism and its consequences",
  "objective": "Explain how smooth muscle contracts without sarcomeres and what that arrangement gains and loses.",
  "updated": "2026-12-07",
- "sources": ["seer-muscle-tissue", "seer-muscle-types", "seer-vessels"]
+ "sources": [
+  "seer-muscle-tissue",
+  "seer-muscle-types",
+  "seer-vessels"
+ ],
+ "visuals": [
+  "smooth-muscle-ai",
+  "skeletal-muscle-ai"
+ ]
 }
 ---
 ## The same proteins, arranged differently
