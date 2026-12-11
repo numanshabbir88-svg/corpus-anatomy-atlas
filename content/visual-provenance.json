@@ -327,5 +327,12 @@
   "third_party_assets": "none supplied",
   "ai_generated": true,
   "scientific_review": "pending expert review; conceptual model, not a micrograph or to scale"
+ },
+ "phage-anatomy-cutaway": {
+  "method": "Original vector schematic, rasterized from content/sections/virology/bacteriophages/tailed-phage-cutaway.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }

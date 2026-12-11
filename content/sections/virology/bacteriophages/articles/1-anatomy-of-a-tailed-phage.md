@@ -37,6 +37,111 @@
    "question": "Is a phage tail the same as a bacterial flagellum?",
    "answer": "No. A phage tail is part of a viral particle used in genome delivery; a bacterial flagellum is a motility structure of a bacterium."
   }
+ ],
+ "article_renders": [
+  {
+   "image": "phage-anatomy-cutaway",
+   "alt": "Schematic cutaway of a contractile-tailed bacteriophage showing the head, genome, portal, collar, tail sheath and tube, baseplate and fibres.",
+   "caption": "Schematic cutaway of one contractile-tailed phage. The head and tail are opened to show internal structures; genome packing and proportions are simplified and not to scale. Not a micrograph. Other phages differ in structure.",
+   "hotspots": [
+    {
+     "name": "Capsid (head)",
+     "point": [
+      39,
+      23
+     ],
+     "label": [
+      14,
+      14
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-head"
+    },
+    {
+     "name": "Viral genome",
+     "point": [
+      54,
+      22
+     ],
+     "label": [
+      86,
+      16
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-head"
+    },
+    {
+     "name": "Portal",
+     "point": [
+      50,
+      38.7
+     ],
+     "label": [
+      13,
+      35
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-portal-vertex"
+    },
+    {
+     "name": "Collar",
+     "point": [
+      50,
+      41.5
+     ],
+     "label": [
+      86,
+      38
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-collar-and-connector-region"
+    },
+    {
+     "name": "Tail sheath",
+     "point": [
+      46,
+      55
+     ],
+     "label": [
+      14,
+      55
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-tail"
+    },
+    {
+     "name": "Tail tube",
+     "point": [
+      50,
+      63
+     ],
+     "label": [
+      86,
+      61
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-tail"
+    },
+    {
+     "name": "Baseplate",
+     "point": [
+      48,
+      80
+     ],
+     "label": [
+      14,
+      78
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-baseplate"
+    },
+    {
+     "name": "Tail fibres",
+     "point": [
+      59,
+      87
+     ],
+     "label": [
+      85,
+      86
+     ],
+     "href": "/virology/bacteriophages/anatomy-of-a-tailed-phage/#the-fibres"
+    }
+   ]
+  }
  ]
 }
 ---
