@@ -7,7 +7,37 @@
  "angle": "Entry mechanism",
  "objective": "Explain how a phage recognizes a bacterial surface and moves its genome across a layered, walled envelope.",
  "updated": "2026-12-07",
- "sources": ["silhavy-envelope", "statpearls-gram", "gelderblom-virus"]
+ "sources": [
+  "silhavy-envelope",
+  "statpearls-gram",
+  "gelderblom-virus"
+ ],
+ "visuals": [
+  "tailed-phage-ai",
+  "bact-overview-ai"
+ ],
+ "faqs": [
+  {
+   "question": "How does a phage recognize a bacterial host?",
+   "answer": "A phage binds particular bacterial surface molecules, which may include proteins, sugars or surface appendages depending on the phage."
+  },
+  {
+   "question": "What is reversible phage attachment?",
+   "answer": "In reversible attachment, a phage can bind a bacterial surface and then detach again. Some phages subsequently commit irreversibly to genome delivery."
+  },
+  {
+   "question": "Why must a phage cross the bacterial envelope?",
+   "answer": "To infect the cell, a phage must deliver its genetic material past the barriers surrounding the bacterial cytoplasm, including the cell wall where present."
+  },
+  {
+   "question": "How do some phages make an opening in the cell wall?",
+   "answer": "Some phages carry enzymes that locally degrade wall material, helping the delivery apparatus cross the envelope without immediately lysing the cell."
+  },
+  {
+   "question": "Does the whole tailed phage enter the bacterial cytoplasm?",
+   "answer": "In the typical tailed-phage entry described here, the genome passes through the tail into the cell while the protein particle remains outside."
+  }
+ ]
 }
 ---
 ## The barrier to be crossed

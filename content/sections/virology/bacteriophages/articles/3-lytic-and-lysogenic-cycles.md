@@ -7,7 +7,37 @@
  "angle": "Replication strategies",
  "objective": "Compare the lytic and lysogenic cycles and explain what determines which one a phage genome follows.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "silhavy-envelope", "ictv-taxonomy"]
+ "sources": [
+  "gelderblom-virus",
+  "silhavy-envelope",
+  "ictv-taxonomy"
+ ],
+ "visuals": [
+  "tailed-phage-ai",
+  "bact-overview-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What happens during a lytic phage cycle?",
+   "answer": "The phage genome directs production of new viral components, particles are assembled, and the host cell is lysed to release progeny."
+  },
+  {
+   "question": "What is lysogeny?",
+   "answer": "Lysogeny is a state in which a phage genome is maintained in a bacterial host without immediately producing a lytic infection."
+  },
+  {
+   "question": "What is a prophage?",
+   "answer": "A prophage is a phage genome maintained in a bacterial cell, commonly integrated into the bacterial chromosome during lysogeny."
+  },
+  {
+   "question": "What is prophage induction?",
+   "answer": "Induction is the transition in which a maintained phage genome begins a productive cycle, often in response to conditions that stress the host cell."
+  },
+  {
+   "question": "Can all bacteriophages establish lysogeny?",
+   "answer": "No. Phages differ in their life cycles; a strictly lytic phage does not establish the lysogenic state described for temperate phages."
+  }
+ ]
 }
 ---
 ## One genome, two futures

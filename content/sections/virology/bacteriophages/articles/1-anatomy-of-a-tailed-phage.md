@@ -7,7 +7,37 @@
  "angle": "Structural overview",
  "objective": "Name and describe each structural component of a tailed bacteriophage and explain what it contributes.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "silhavy-envelope", "ictv-taxonomy"]
+ "sources": [
+  "gelderblom-virus",
+  "silhavy-envelope",
+  "ictv-taxonomy"
+ ],
+ "visuals": [
+  "tailed-phage-ai",
+  "bact-overview-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is a bacteriophage?",
+   "answer": "A bacteriophage, or phage, is a virus that infects bacteria. Tailed phages have a protein head and a tail involved in delivering the genome."
+  },
+  {
+   "question": "What does the head of a tailed phage contain?",
+   "answer": "The head is a protein shell that holds the viral genome. Its shape and the details of its assembly vary among phages."
+  },
+  {
+   "question": "What is the function of a phage tail?",
+   "answer": "The tail helps deliver the genome across the bacterial surface. Different phages have contractile, non-contractile or short tails."
+  },
+  {
+   "question": "What do phage tail fibres recognize?",
+   "answer": "Tail fibres can bind particular molecules on a bacterial surface. Which molecules are recognized depends on the phage and its host."
+  },
+  {
+   "question": "Is a phage tail the same as a bacterial flagellum?",
+   "answer": "No. A phage tail is part of a viral particle used in genome delivery; a bacterial flagellum is a motility structure of a bacterium."
+  }
+ ]
 }
 ---
 ## A particle of two symmetries

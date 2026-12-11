@@ -7,7 +7,37 @@
  "angle": "Applied significance",
  "objective": "Explain the practical uses of bacteriophages and the structural properties that make each use possible.",
  "updated": "2026-12-07",
- "sources": ["gelderblom-virus", "silhavy-envelope", "statpearls-gram"]
+ "sources": [
+  "gelderblom-virus",
+  "silhavy-envelope",
+  "statpearls-gram"
+ ],
+ "visuals": [
+  "tailed-phage-ai",
+  "bact-overview-ai"
+ ],
+ "faqs": [
+  {
+   "question": "Why are bacteriophages useful in research?",
+   "answer": "Phages can be studied with bacterial hosts and have been valuable tools for investigating genetics, gene regulation and molecular biology."
+  },
+  {
+   "question": "What is phage display?",
+   "answer": "Phage display presents a peptide or protein on a phage surface while the particle carries the genetic sequence for it, allowing libraries to be screened."
+  },
+  {
+   "question": "What is phage typing?",
+   "answer": "Phage typing distinguishes bacterial isolates by testing their susceptibility to a set of phages. It uses differences in phage host range."
+  },
+  {
+   "question": "What is phage therapy?",
+   "answer": "Phage therapy is the use of bacteriophages against bacterial infections. Selection, safety, effectiveness and availability depend on the clinical setting and local oversight."
+  },
+  {
+   "question": "Why can choosing a phage for therapy be challenging?",
+   "answer": "A phage may infect only a limited range of bacterial strains, and bacteria can develop resistance. Phage selection and safety require specialist assessment."
+  }
+ ]
 }
 ---
 ## Why phages became so useful

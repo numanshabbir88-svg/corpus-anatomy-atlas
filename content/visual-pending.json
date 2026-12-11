@@ -1677,16 +1677,28 @@
    "id": "virology/bacteriophages",
    "route": "/virology/bacteriophages/",
    "title": "Bacteriophages",
-   "visual_layout": "diagram",
+   "visual_layout": "interactive",
    "have": [
     {
      "type": "svg_diagram",
      "file": "content/sections/virology/bacteriophages/diagram.svg",
-     "shown_on_chapter": true
+     "shown_on_chapter": false
     },
     {
      "type": "3d_render",
      "image": "tailed-phage-ai",
+     "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "bact-overview-ai",
+     "method": "AI-generated conceptual 3D-style illustration; manually selected for visual clarity",
+     "ai_generated": true
+    },
+    {
+     "type": "3d_render",
+     "image": "helical-virus-model-ai",
      "method": "AI-generated conceptual 3D-style illustration; selected for visual clarity",
      "ai_generated": true
     }
