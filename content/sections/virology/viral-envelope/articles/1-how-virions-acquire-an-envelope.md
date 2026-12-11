@@ -37,18 +37,111 @@
    "question": "What is viral maturation after budding?",
    "answer": "Maturation refers to changes in viral components that produce an infectious particle. The timing and mechanism depend on the virus."
   }
+ ],
+ "article_renders": [
+  {
+   "image": "viral-budding",
+   "alt": "Diagram of a virus budding at a host cell membrane, with viral glycoproteins, an inner matrix layer and a nucleocapsid holding the genome.",
+   "caption": "Schematic of one enveloped virus budding at the plasma membrane before the membrane neck separates. Not a micrograph or to scale; budding sites and the presence of a matrix layer vary between viruses.",
+   "hotspots": [
+    {
+     "name": "Viral glycoprotein",
+     "point": [
+      35.1,
+      27.1
+     ],
+     "label": [
+      13,
+      16
+     ],
+     "href": "/virology/viral-envelope/how-virions-acquire-an-envelope/#step-one-viral-glycoproteins-enter-a-host-membrane"
+    },
+    {
+     "name": "Matrix layer",
+     "point": [
+      38.1,
+      39
+     ],
+     "label": [
+      13,
+      38
+     ],
+     "href": "/virology/viral-envelope/how-virions-acquire-an-envelope/#step-three-the-nucleocapsid-is-recruited"
+    },
+    {
+     "name": "Host membrane",
+     "point": [
+      23.3,
+      58.9
+     ],
+     "label": [
+      13,
+      65
+     ],
+     "href": "/virology/viral-envelope/how-virions-acquire-an-envelope/#where-budding-happens"
+    },
+    {
+     "name": "Curved envelope",
+     "point": [
+      65.2,
+      34.5
+     ],
+     "label": [
+      87,
+      12
+     ],
+     "href": "/virology/viral-envelope/how-virions-acquire-an-envelope/#step-four-curvature-and-pinching-off"
+    },
+    {
+     "name": "Viral genome",
+     "point": [
+      52.8,
+      35.8
+     ],
+     "label": [
+      87,
+      28
+     ],
+     "href": "/virology/viral-envelope/how-virions-acquire-an-envelope/#step-three-the-nucleocapsid-is-recruited"
+    },
+    {
+     "name": "Nucleocapsid",
+     "point": [
+      56.8,
+      38.7
+     ],
+     "label": [
+      87,
+      46
+     ],
+     "href": "/virology/viral-envelope/how-virions-acquire-an-envelope/#step-three-the-nucleocapsid-is-recruited"
+    },
+    {
+     "name": "Budding neck",
+     "point": [
+      64.4,
+      49.5
+     ],
+     "label": [
+      87,
+      65
+     ],
+     "href": "/virology/viral-envelope/how-virions-acquire-an-envelope/#step-four-curvature-and-pinching-off"
+    }
+   ]
+  }
  ]
 }
 ---
 ## An envelope is taken, never made
 
-No virus synthesizes lipid. A virus has no metabolism of its own, so the bilayer around an enveloped particle must come ready-made from the cell it infected. The whole of envelopment is therefore a problem of selection and pinching off: choose a stretch of host membrane, fill it with viral protein, press a nucleocapsid against it, and separate.
+The lipid bilayer around an enveloped particle is acquired from a membrane of the infected cell. A virus particle depends on the host cell for the resources needed to assemble its envelope. The whole of envelopment is therefore a problem of selection and pinching off: choose a stretch of host membrane, fill it with viral protein, press a nucleocapsid against it, and separate.
 
 This article follows those steps in order. The parent chapter, [the viral envelope](/virology/viral-envelope/), sets out what the finished structure contains.
 
 ## Step one: viral glycoproteins enter a host membrane
 
-The first visible sign of envelopment is viral protein appearing in a cellular membrane. Envelope glycoproteins are made on ribosomes bound to the endoplasmic reticulum and threaded into that membrane as they are synthesized. Alberts and colleagues describe how a transmembrane protein is anchored by a hydrophobic stretch of amino acids that sits in the greasy interior of the bilayer, with distinct portions left on either side. Viral glycoproteins use exactly this arrangement: an external domain that will become the spike, a single membrane-spanning segment, and a short internal tail.
+The first visible sign of envelopment is viral protein appearing in a cellular membrane. Envelope glycoproteins are made on ribosomes bound to the endoplasmic reticulum and threaded into that membrane as they are synthesized. Alberts and colleagues describe how a transmembrane protein is anchored by a hydrophobic stretch of amino acids that sits in the greasy interior of the bilayer, with distinct portions left on either side. Many viral glycoproteins have an external domain that forms part of a spike, one or more membrane-spanning segments, and an internal portion; their arrangements vary among viruses.
 
 Two host activities finish the job. Sugars are added in the endoplasmic reticulum and then modified in the Golgi apparatus, which is why these proteins are glycoproteins. Many are also cut by host proteases into the forms present in the mature particle. Every one of these steps belongs to the cell; the virus supplies only the instructions.
 
