@@ -7,7 +7,79 @@
  "angle": "Differences across groups",
  "objective": "Compare the composition and functions of bacterial, archaeal and eukaryotic membranes, and distinguish the Gram-negative inner and outer membranes.",
  "updated": "2026-12-07",
- "sources": ["sun-outer-membrane", "silhavy-envelope", "cooper-membranes", "alberts-bilayer"]
+ "sources": [
+  "sun-outer-membrane",
+  "silhavy-envelope",
+  "cooper-membranes",
+  "alberts-bilayer"
+ ],
+ "faqs": [
+  {
+   "question": "How do Gram-negative inner and outer membranes differ?",
+   "answer": "The inner membrane is the cytoplasmic membrane. The outer membrane is a distinct barrier that typically has lipopolysaccharide in its outer leaflet."
+  },
+  {
+   "question": "How do archaeal membrane lipids differ from bacterial lipids?",
+   "answer": "Archaeal membrane lipids commonly have ether-linked isoprenoid chains, whereas bacterial lipids generally have ester-linked fatty acids."
+  },
+  {
+   "question": "Do bacteria and human cells both have lipid bilayers?",
+   "answer": "Yes. Both have lipid membranes, but their lipid composition and membrane-associated functions differ."
+  },
+  {
+   "question": "How do bacterial and human membranes differ in sterols?",
+   "answer": "Human plasma membranes contain cholesterol. Most bacterial membranes lack sterols, although exceptions such as mycoplasmas exist."
+  },
+  {
+   "question": "Why is the mitochondrial inner membrane compared with a bacterial membrane?",
+   "answer": "Both contain machinery for electron transport and ATP synthesis, consistent with the bacterial ancestry of mitochondria."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "bacterial-membrane-detail",
+   "alt": "Schematic bacterial plasma membrane showing phospholipid heads and tails, a transmembrane channel and a peripheral protein.",
+   "caption": "Schematic of a bacterial plasma membrane, not a micrograph or to scale. The colours distinguish the two leaflets; lipid and protein composition varies between bacteria.",
+   "hotspots": [
+    {
+     "name": "Polar heads",
+     "point": [
+      29.2,
+      38.9
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/comparing-bacterial-and-other-membranes/#bacterial-versus-eukaryotic-membranes"
+    },
+    {
+     "name": "Lipid tails",
+     "point": [
+      29.2,
+      46.7
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/comparing-bacterial-and-other-membranes/#bacterial-versus-archaeal-membranes"
+    },
+    {
+     "name": "Channel protein",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      87,
+      22
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/comparing-bacterial-and-other-membranes/#inner-and-outer-membranes-of-gram-negative-bacteria"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## One idea, several versions
@@ -20,7 +92,7 @@ Gram-negative bacteria have two membranes, and they are very different.
 
 ### The inner membrane
 
-The inner membrane is the true plasma membrane. It is a symmetric phospholipid bilayer rich in proteins, carrying the respiratory chain, ATP synthase, most active transporters and the protein-export machinery.
+The inner membrane is the true plasma membrane. It is a phospholipid bilayer rich in proteins, carrying the respiratory chain, ATP synthase, many active transporters and protein-export machinery. Its leaflets need not have identical compositions.
 
 ### The outer membrane
 

@@ -7,7 +7,102 @@
  "angle": "Gram-negative extra layers",
  "objective": "Explain how the outer membrane and periplasm change the transport problem for Gram-negative bacteria.",
  "updated": "2026-12-07",
- "sources": ["sun-outer-membrane", "silhavy-envelope", "alberts-membrane-proteins"]
+ "sources": [
+  "sun-outer-membrane",
+  "silhavy-envelope",
+  "alberts-membrane-proteins"
+ ],
+ "faqs": [
+  {
+   "question": "Why is transport more complex in Gram-negative bacteria?",
+   "answer": "A substance may need to cross an outer membrane, pass through the periplasm and then cross the inner membrane to reach the cytoplasm."
+  },
+  {
+   "question": "How do small hydrophilic solutes cross the outer membrane?",
+   "answer": "Many pass through outer-membrane porin channels, subject to the channels’ size and selectivity."
+  },
+  {
+   "question": "How are some scarce or bulky nutrients taken across the outer membrane?",
+   "answer": "Specific high-affinity transport systems can capture them; some are energized by machinery linked to the inner membrane."
+  },
+  {
+   "question": "What do periplasmic binding proteins do?",
+   "answer": "Some bind nutrients in the periplasm and deliver them to inner-membrane transporters for uptake."
+  },
+  {
+   "question": "How can the outer membrane affect antibiotic entry?",
+   "answer": "It slows entry of many compounds, and differences in porins or other permeability pathways can alter susceptibility."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gram-negative-envelope-diagram",
+   "alt": "Schematic of a typical Gram-negative envelope with two membranes, periplasm, peptidoglycan and a porin.",
+   "caption": "Schematic of a typical Gram-negative envelope, not a micrograph or to scale. The structure and transport proteins vary between bacteria.",
+   "hotspots": [
+    {
+     "name": "Outer membrane",
+     "point": [
+      29.2,
+      38
+     ],
+     "label": [
+      13,
+      25
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/getting-past-the-outer-membrane/#the-outer-membrane-is-not-an-ordinary-bilayer"
+    },
+    {
+     "name": "Peptidoglycan",
+     "point": [
+      35,
+      55.5
+     ],
+     "label": [
+      13,
+      47
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/getting-past-the-outer-membrane/#an-extra-barrier-and-an-extra-compartment"
+    },
+    {
+     "name": "Inner membrane",
+     "point": [
+      29.2,
+      73.1
+     ],
+     "label": [
+      13,
+      69
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/getting-past-the-outer-membrane/#across-the-plasma-membrane-finally"
+    },
+    {
+     "name": "Porin",
+     "point": [
+      58,
+      39.5
+     ],
+     "label": [
+      87,
+      27
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/getting-past-the-outer-membrane/#channels-and-their-size-limit"
+    },
+    {
+     "name": "Periplasm",
+     "point": [
+      62,
+      63
+     ],
+     "label": [
+      87,
+      57
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/getting-past-the-outer-membrane/#the-periplasm-as-a-working-compartment"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## An extra barrier, and an extra compartment

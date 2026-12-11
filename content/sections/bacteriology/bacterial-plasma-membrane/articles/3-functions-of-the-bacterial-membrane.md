@@ -7,7 +7,67 @@
  "angle": "Functions of structures",
  "objective": "Explain the major functions of the bacterial plasma membrane and describe how the proton motive force links respiration, ATP synthesis, transport and motility.",
  "updated": "2026-12-07",
- "sources": ["cooper-plasma-membrane", "alberts-membrane-proteins", "silhavy-envelope", "baron-structure"]
+ "sources": [
+  "cooper-plasma-membrane",
+  "alberts-membrane-proteins",
+  "silhavy-envelope",
+  "baron-structure"
+ ],
+ "faqs": [
+  {
+   "question": "What does the bacterial plasma membrane do?",
+   "answer": "It forms a selective boundary and contains proteins involved in transport, energy conversion, biosynthesis, export and signalling."
+  },
+  {
+   "question": "How do bacteria transport nutrients across the membrane?",
+   "answer": "Different transport proteins use passive movement, ATP, ion gradients or group translocation, depending on the substance and system."
+  },
+  {
+   "question": "Where does bacterial respiration occur?",
+   "answer": "In bacteria that respire, electron-transport components are located in the plasma membrane and can generate an ion gradient."
+  },
+  {
+   "question": "How does ATP synthase use a proton gradient?",
+   "answer": "In many bacteria, proton flow through ATP synthase is coupled to the formation of ATP from ADP and phosphate."
+  },
+  {
+   "question": "How do bacterial proteins cross the plasma membrane?",
+   "answer": "Export pathways include the Sec system, which commonly moves unfolded proteins, and the Tat system, which can transport certain folded proteins."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "bacterial-membrane-detail",
+   "alt": "Schematic bacterial plasma membrane showing phospholipid heads and tails, a transmembrane channel and a peripheral protein.",
+   "caption": "Schematic of a bacterial plasma membrane, not a micrograph or to scale. The colours distinguish the two leaflets; lipid and protein composition varies between bacteria.",
+   "hotspots": [
+    {
+     "name": "Lipid tails",
+     "point": [
+      29.2,
+      46.7
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/functions-of-the-bacterial-membrane/#a-selective-barrier"
+    },
+    {
+     "name": "Channel protein",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      87,
+      22
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/functions-of-the-bacterial-membrane/#transport"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A membrane that does many jobs
@@ -27,7 +87,7 @@ Because the bilayer blocks most nutrients, the membrane contains transport prote
 - **ABC transporters:** these use ATP hydrolysis to pump substances across the membrane, either into or out of the cell.
 - **Group translocation:** the phosphotransferase system, found in many bacteria, chemically modifies sugars as it imports them, adding a phosphate group so that the sugar is trapped inside.
 
-These mechanisms are described in more detail in the chapter on transport and energy generation, which is in preparation.
+These mechanisms are described in more detail in the [transport and energy generation chapter](/bacteriology/transport-and-energy-generation/).
 
 ## Energy conversion
 

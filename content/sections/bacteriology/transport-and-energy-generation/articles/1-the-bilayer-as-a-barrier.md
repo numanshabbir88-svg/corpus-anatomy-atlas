@@ -7,7 +7,90 @@
  "angle": "Permeability",
  "objective": "Explain which solutes cross a bilayer unaided and why impermeability is necessary rather than merely inconvenient.",
  "updated": "2026-12-07",
- "sources": ["alberts-bilayer", "cooper-plasma-membrane", "cooper-membranes"]
+ "sources": [
+  "alberts-bilayer",
+  "cooper-plasma-membrane",
+  "cooper-membranes"
+ ],
+ "faqs": [
+  {
+   "question": "Why do ions cross a lipid bilayer poorly?",
+   "answer": "Their charge and surrounding water make entry into the hydrophobic interior energetically unfavourable, so they generally need a protein pathway."
+  },
+  {
+   "question": "What can cross a lipid bilayer without a transporter?",
+   "answer": "Some small uncharged molecules, including oxygen and carbon dioxide, diffuse across. Water can cross too, though channels may increase its movement."
+  },
+  {
+   "question": "Why is a low proton permeability useful?",
+   "answer": "It helps a cell maintain a proton electrochemical gradient across the membrane, which can be used to perform cellular work."
+  },
+  {
+   "question": "Can a membrane be fluid and still be a barrier?",
+   "answer": "Yes. Lipids can move sideways within a fluid membrane while the hydrophobic interior limits passage of many solutes across it."
+  },
+  {
+   "question": "Are the two membrane leaflets always identical?",
+   "answer": "No. Their lipid compositions can differ, and membrane proteins generally have a defined orientation."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "bacterial-membrane-detail",
+   "alt": "Schematic bacterial plasma membrane showing phospholipid heads and tails, a transmembrane channel and a peripheral protein.",
+   "caption": "Schematic of a bacterial plasma membrane, not a micrograph or to scale. The colours distinguish the two leaflets; lipid and protein composition varies between bacteria.",
+   "hotspots": [
+    {
+     "name": "Polar heads",
+     "point": [
+      29.2,
+      38.9
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/the-bilayer-as-a-barrier/#what-a-bilayer-is-made-of"
+    },
+    {
+     "name": "Lipid tails",
+     "point": [
+      29.2,
+      46.7
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/the-bilayer-as-a-barrier/#why-ions-cannot-cross"
+    },
+    {
+     "name": "Inner leaflet",
+     "point": [
+      32.5,
+      61.1
+     ],
+     "label": [
+      87,
+      68
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/the-bilayer-as-a-barrier/#asymmetry"
+    },
+    {
+     "name": "Channel protein",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      87,
+      22
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/the-bilayer-as-a-barrier/#what-follows-for-the-cell"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## What a bilayer is made of
@@ -48,7 +131,7 @@ The most extreme example of membrane asymmetry in bacteria is the outer membrane
 
 Three practical conclusions follow from the bilayer's properties, and they organise the rest of the subject.
 
-- **Everything the cell needs requires a protein to get in.** Nutrient uptake is therefore a matter of which transporters the cell makes, not of what is available outside.
+- **Many nutrients require transport proteins.** Uptake depends on the transporters present and the availability of the substance; some small molecules, such as oxygen, can diffuse across unaided.
 - **Concentration is possible but must be paid for.** Moving a solute against its gradient costs energy, whether taken from ATP or from an existing ion gradient.
 - **The membrane can store energy.** Because it holds a gradient, work done to move protons out can be recovered when they come back in.
 

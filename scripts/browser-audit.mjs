@@ -48,7 +48,20 @@ const gramArticles = [
   ['/bacteriology/gram-negative-cell-envelope/gram-negative-envelopes-compared/', 4, '#pseudomonas-aeruginosa'],
   ['/bacteriology/gram-negative-cell-envelope/gram-negative-envelope-in-disease/', 4, '#periplasmic-enzymes'],
 ];
+const membraneArticles = [
+  ['/bacteriology/bacterial-plasma-membrane/structure-of-the-bacterial-membrane/', 6, '#proteins-in-the-membrane'],
+  ['/bacteriology/bacterial-plasma-membrane/bacterial-membrane-lipids-and-proteins/', 4, '#membrane-proteins'],
+  ['/bacteriology/bacterial-plasma-membrane/functions-of-the-bacterial-membrane/', 2, '#transport'],
+  ['/bacteriology/bacterial-plasma-membrane/comparing-bacterial-and-other-membranes/', 3, '#bacterial-versus-archaeal-membranes'],
+  ['/bacteriology/bacterial-plasma-membrane/the-membrane-as-a-drug-target/', 2, '#why-target-the-membrane'],
+  ['/bacteriology/transport-and-energy-generation/the-bilayer-as-a-barrier/', 4, '#why-ions-cannot-cross'],
+  ['/bacteriology/transport-and-energy-generation/channels-carriers-and-pumps/', 2, '#channels-an-open-route'],
+  ['/bacteriology/transport-and-energy-generation/the-proton-motive-force/', 5, '#how-the-gradient-is-made'],
+  ['/bacteriology/transport-and-energy-generation/spending-the-gradient/', 5, '#making-atp'],
+  ['/bacteriology/transport-and-energy-generation/getting-past-the-outer-membrane/', 5, '#the-periplasm-as-a-working-compartment'],
+];
 pages.push(...gramArticles.map(([path]) => path));
+pages.push(...membraneArticles.map(([path]) => path));
 const errors = [], findings = [];
 mkdirSync('browser-audit', { recursive: true });
 let browser;
@@ -86,7 +99,7 @@ try {
       if (info.brokenImages.length) pageErrors.push(`broken images: ${info.brokenImages.join(', ')}`);
       findings.push({ path, width, ...info, errors: pageErrors });
       errors.push(...pageErrors.map(error => `${path} @${width}: ${error}`));
-      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/virology/viral-envelope/', '/mycology/nucleus-and-organelles/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/', '/virology/bacteriophages/anatomy-of-a-tailed-phage/', '/virology/viral-envelope/how-virions-acquire-an-envelope/', '/virology/viral-envelope/lipids-of-the-viral-envelope/', '/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', '/bacteriology/gram-positive-cell-envelope/anatomy-of-the-gram-positive-envelope/', '/bacteriology/gram-negative-cell-envelope/compartments-of-the-gram-negative-envelope/'].includes(path)) {
+      if (['/', '/histology/introduction-to-microanatomy/', '/histology/nervous-tissue-and-neurons/', '/mycology/yeasts/', '/virology/viral-envelope/', '/mycology/nucleus-and-organelles/', '/histology/bone-tissue/', '/bacteriology/bacterial-cell-overview/', '/mycology/hyphae/', '/virology/bacteriophages/', '/virology/bacteriophages/anatomy-of-a-tailed-phage/', '/virology/viral-envelope/how-virions-acquire-an-envelope/', '/virology/viral-envelope/lipids-of-the-viral-envelope/', '/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', '/bacteriology/gram-positive-cell-envelope/anatomy-of-the-gram-positive-envelope/', '/bacteriology/gram-negative-cell-envelope/compartments-of-the-gram-negative-envelope/', '/bacteriology/bacterial-plasma-membrane/structure-of-the-bacterial-membrane/', '/bacteriology/transport-and-energy-generation/the-proton-motive-force/'].includes(path)) {
         const filename = (path === '/' ? 'home' : path.replace(/^\/+|\/+$/g, '').replaceAll('/', '-'));
         if (path !== '/') await page.locator('.render-plate').first().scrollIntoViewIfNeeded();
         await page.screenshot({ path: `browser-audit/${filename}-${width}.png` });
@@ -128,6 +141,7 @@ try {
     // Detailed article diagrams must remain usable on desktop, mobile and without JS.
     for (const [path, count, keyboardHash] of [
       ...gramArticles,
+      ...membraneArticles,
       ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
       ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
       ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
@@ -135,9 +149,9 @@ try {
       ['/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', 6, '#the-peptide-stem'],
     ]) {
       await probe.goto(base + path, { waitUntil: 'load' });
-      if (gramArticles.some(([articlePath]) => articlePath === path) &&
+      if ([...gramArticles, ...membraneArticles].some(([articlePath]) => articlePath === path) &&
           (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5))
-        errors.push(`Gram article FAQ count ${path} @${width}`);
+        errors.push(`Article FAQ count ${path} @${width}`);
       const plate = probe.locator('.visual-plate').first();
       const labels = plate.locator('.visual-label');
       if (await labels.count() !== count || await plate.locator('.visual-leaders line').count() !== count)

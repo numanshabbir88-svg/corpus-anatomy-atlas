@@ -7,7 +7,102 @@
  "angle": "Uses of the gradient",
  "objective": "Describe the main processes powered by the proton gradient and explain why they compete with one another.",
  "updated": "2026-12-07",
- "sources": ["cooper-membranes", "alberts-membrane-proteins", "baron-structure"]
+ "sources": [
+  "cooper-membranes",
+  "alberts-membrane-proteins",
+  "baron-structure"
+ ],
+ "faqs": [
+  {
+   "question": "How is a proton gradient used to make ATP?",
+   "answer": "In many bacteria, protons flow through ATP synthase and drive rotation coupled to ATP formation."
+  },
+  {
+   "question": "Can ATP synthase operate in reverse?",
+   "answer": "Some ATP synthases are reversible and can hydrolyse ATP to help pump ions across a membrane under suitable conditions."
+  },
+  {
+   "question": "Does every bacterial flagellum use protons for rotation?",
+   "answer": "No. Many motors use a proton gradient, while some bacterial flagellar motors use sodium ions."
+  },
+  {
+   "question": "How can a proton gradient drive nutrient transport?",
+   "answer": "A transporter can couple proton movement down its gradient to uptake of another substance against its gradient."
+  },
+  {
+   "question": "Why do bacterial processes compete for a proton gradient?",
+   "answer": "ATP synthesis, ion-coupled transport and some motors can draw on the same electrochemical energy store."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "proton-gradient-diagram",
+   "alt": "Schematic respiratory complex moving protons out and ATP synthase allowing proton flow in across a bacterial plasma membrane.",
+   "caption": "Schematic of one respiratory arrangement: proton movement out by a respiratory complex and return through ATP synthase. Mechanisms and ion use vary between bacteria; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Protons outside",
+     "point": [
+      42.5,
+      27.2
+     ],
+     "label": [
+      13,
+      18
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/spending-the-gradient/#a-general-purpose-store"
+    },
+    {
+     "name": "Respiratory complex",
+     "point": [
+      39.2,
+      51
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/spending-the-gradient/#competition-between-uses"
+    },
+    {
+     "name": "Plasma membrane",
+     "point": [
+      29.2,
+      43.3
+     ],
+     "label": [
+      13,
+      68
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/spending-the-gradient/#why-this-arrangement-suits-a-bacterium"
+    },
+    {
+     "name": "ATP synthase",
+     "point": [
+      58.3,
+      49
+     ],
+     "label": [
+      87,
+      23
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/spending-the-gradient/#making-atp"
+    },
+    {
+     "name": "Catalytic domain",
+     "point": [
+      58.3,
+      70.2
+     ],
+     "label": [
+      87,
+      53
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/spending-the-gradient/#making-atp"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A general-purpose store
@@ -20,15 +115,15 @@ Cooper's account of cell membranes describes the membrane as the site at which s
 
 The best known use is ATP synthesis. An enzyme in the membrane provides a controlled route for protons to return to the cytoplasm, and it couples their passage to the joining of ADP and phosphate.
 
-Two features of this enzyme are worth noting. It is rotary: part of it turns as protons pass, and the rotation drives the chemistry at a separate part of the complex. And it is reversible, so a cell with plenty of ATP and a weak gradient can run it the other way, hydrolysing ATP to pump protons out. The direction it runs in is set by the balance between the gradient and the cell's ATP status rather than by regulation of the enzyme itself.
+Two features of this enzyme are worth noting. It is rotary: part of it turns as protons pass, and the rotation drives the chemistry at a separate part of the complex. And it is reversible, so a cell with plenty of ATP and a weak gradient can run it the other way, hydrolysing ATP to pump protons out. The direction depends on the gradient, the cell’s ATP status and the regulation of the enzyme.
 
-The reversibility explains how fermenting bacteria, which make their ATP in the cytoplasm, maintain a gradient at all: they spend ATP to build one, because they need a gradient for transport and motility even though they do not need it for ATP.
+Some fermenting bacteria use this reversibility to maintain a gradient by spending ATP made in the cytoplasm; the gradient can then support other cellular processes.
 
 ## Turning the flagellar motor
 
-The motor at the base of a bacterial flagellum is driven by protons returning across the membrane, not by ATP hydrolysis at the motor. This is the clearest demonstration available that the gradient is a currency in its own right rather than merely an intermediate on the way to ATP.
+Many bacterial flagellar motors are driven by protons moving across the membrane rather than by ATP hydrolysis at the motor. Some bacterial motors use sodium ions instead. This is the clearest demonstration available that the gradient is a currency in its own right rather than merely an intermediate on the way to ATP.
 
-The mechanism is rotary. Proteins anchored in the membrane around the rotor allow protons through and convert their passage into torque, which turns the filament as a propeller. Reversal of direction, used in changing course, is a matter of switching the rotor rather than of reversing the proton flow.
+The mechanism is rotary. In proton-driven motors, proteins anchored in the membrane around the rotor allow protons through and convert their passage into torque, which turns the filament as a propeller. Reversal of direction, used in changing course, is a matter of switching the rotor rather than of reversing the proton flow.
 
 Structural accounts of the bacterial cell, such as Salton and Kim's chapter in Baron's *Medical Microbiology*, describe the flagellum as an appendage anchored through the envelope, and the anchorage matters here: a motor that generates torque must be held against the load-bearing layers of the cell, or the cell body would simply turn with it. The structure is described in [flagella and bacterial motility](/bacteriology/flagella-and-motility/).
 

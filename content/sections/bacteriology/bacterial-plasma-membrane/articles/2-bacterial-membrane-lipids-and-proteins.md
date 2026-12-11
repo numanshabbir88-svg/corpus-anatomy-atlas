@@ -7,7 +7,91 @@
  "angle": "Molecular organization",
  "objective": "Identify the main lipid and protein components of the bacterial plasma membrane and explain how they differ from those of human cell membranes.",
  "updated": "2026-12-07",
- "sources": ["cooper-membranes", "alberts-bilayer", "alberts-membrane-proteins", "baron-structure"]
+ "sources": [
+  "cooper-membranes",
+  "alberts-bilayer",
+  "alberts-membrane-proteins",
+  "baron-structure"
+ ],
+ "faqs": [
+  {
+   "question": "Which lipids are common in bacterial membranes?",
+   "answer": "Phosphatidylethanolamine, phosphatidylglycerol and cardiolipin occur in bacterial membranes, although their proportions vary by species."
+  },
+  {
+   "question": "Do all bacterial membranes lack sterols?",
+   "answer": "No. Most bacteria lack sterols, but mycoplasmas can incorporate sterols obtained from their surroundings."
+  },
+  {
+   "question": "What are bacterial hopanoids?",
+   "answer": "Hopanoids are membrane-associated molecules made by some bacteria that can influence membrane organization and stability."
+  },
+  {
+   "question": "How do integral and peripheral membrane proteins differ?",
+   "answer": "Integral proteins are embedded in the membrane; peripheral proteins associate with its surface or with other membrane components."
+  },
+  {
+   "question": "What are bacterial lipoproteins?",
+   "answer": "They are proteins attached to lipid groups that anchor them to a membrane. Their functions and locations vary among bacteria."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "bacterial-membrane-detail",
+   "alt": "Schematic bacterial plasma membrane showing phospholipid heads and tails, a transmembrane channel and a peripheral protein.",
+   "caption": "Schematic of a bacterial plasma membrane, not a micrograph or to scale. The colours distinguish the two leaflets; lipid and protein composition varies between bacteria.",
+   "hotspots": [
+    {
+     "name": "Polar heads",
+     "point": [
+      29.2,
+      38.9
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/bacterial-membrane-lipids-and-proteins/#phospholipids"
+    },
+    {
+     "name": "Lipid tails",
+     "point": [
+      29.2,
+      46.7
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/bacterial-membrane-lipids-and-proteins/#phospholipids"
+    },
+    {
+     "name": "Channel protein",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      87,
+      22
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/bacterial-membrane-lipids-and-proteins/#membrane-proteins"
+    },
+    {
+     "name": "Peripheral protein",
+     "point": [
+      56.7,
+      65.8
+     ],
+     "label": [
+      87,
+      45
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/bacterial-membrane-lipids-and-proteins/#membrane-proteins"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A membrane described by its molecules
