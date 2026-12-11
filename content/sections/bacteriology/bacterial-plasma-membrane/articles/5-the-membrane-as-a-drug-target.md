@@ -7,7 +7,67 @@
  "angle": "Clinical and biological significance",
  "objective": "Explain how membrane-active antimicrobials work, why selective toxicity is harder to achieve at the membrane, and how bacteria resist these agents.",
  "updated": "2026-12-07",
- "sources": ["sun-outer-membrane", "silhavy-envelope", "cooper-membranes", "baron-structure"]
+ "sources": [
+  "sun-outer-membrane",
+  "silhavy-envelope",
+  "cooper-membranes",
+  "baron-structure"
+ ],
+ "faqs": [
+  {
+   "question": "Why can bacterial membranes be antimicrobial targets?",
+   "answer": "Disrupting an essential membrane can impair its barrier and energy functions. Selective action is important because human cells also have membranes."
+  },
+  {
+   "question": "How do polymyxins affect Gram-negative bacteria?",
+   "answer": "Polymyxins bind lipopolysaccharide and disrupt the outer membrane; they can also damage the inner membrane in susceptible bacteria."
+  },
+  {
+   "question": "How can bacteria resist polymyxins?",
+   "answer": "Some modify lipid A in ways that reduce polymyxin binding. Resistance mechanisms vary among organisms."
+  },
+  {
+   "question": "How do some antiseptics affect membranes?",
+   "answer": "Some antiseptics and disinfectants disrupt membrane organization or denature proteins. Effects depend on the agent and conditions of use."
+  },
+  {
+   "question": "How can membrane transporters contribute to drug resistance?",
+   "answer": "Efflux transporters can remove some drugs from bacterial cells, reducing the amount that reaches their targets."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "bacterial-membrane-detail",
+   "alt": "Schematic bacterial plasma membrane showing phospholipid heads and tails, a transmembrane channel and a peripheral protein.",
+   "caption": "Schematic of a bacterial plasma membrane, not a micrograph or to scale. The colours distinguish the two leaflets; lipid and protein composition varies between bacteria.",
+   "hotspots": [
+    {
+     "name": "Polar heads",
+     "point": [
+      29.2,
+      38.9
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/the-membrane-as-a-drug-target/#why-target-the-membrane"
+    },
+    {
+     "name": "Lipid tails",
+     "point": [
+      29.2,
+      46.7
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/the-membrane-as-a-drug-target/#why-target-the-membrane"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Why target the membrane?

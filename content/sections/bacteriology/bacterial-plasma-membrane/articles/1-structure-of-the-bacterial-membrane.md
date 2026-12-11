@@ -7,7 +7,114 @@
  "angle": "Structural overview",
  "objective": "Describe the organization of the bacterial plasma membrane, explain why lipids form a bilayer, and locate the membrane within Gram-positive and Gram-negative envelopes.",
  "updated": "2026-12-07",
- "sources": ["alberts-bilayer", "cooper-plasma-membrane", "silhavy-envelope"]
+ "sources": [
+  "alberts-bilayer",
+  "cooper-plasma-membrane",
+  "silhavy-envelope"
+ ],
+ "faqs": [
+  {
+   "question": "What is the bacterial plasma membrane made of?",
+   "answer": "It is primarily a phospholipid bilayer containing embedded and associated proteins. Its composition varies among bacteria."
+  },
+  {
+   "question": "Why do phospholipids form a bilayer?",
+   "answer": "Their water-attracting heads face the surrounding water, while their water-avoiding tails are shielded within the membrane."
+  },
+  {
+   "question": "What are the two leaflets of the bacterial membrane?",
+   "answer": "They are the two layers of lipids forming the bilayer: one faces the cytoplasm and the other faces the outside of the cytoplasm."
+  },
+  {
+   "question": "What does membrane fluidity mean?",
+   "answer": "Lipids and many proteins can move sideways within the membrane. Fluidity depends on lipid composition and temperature."
+  },
+  {
+   "question": "Where is the plasma membrane in a Gram-negative bacterium?",
+   "answer": "It is the inner membrane, beneath the periplasm and outer membrane."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "bacterial-membrane-detail",
+   "alt": "Schematic bacterial plasma membrane showing phospholipid heads and tails, a transmembrane channel and a peripheral protein.",
+   "caption": "Schematic of a bacterial plasma membrane, not a micrograph or to scale. The colours distinguish the two leaflets; lipid and protein composition varies between bacteria.",
+   "hotspots": [
+    {
+     "name": "Polar heads",
+     "point": [
+      29.2,
+      38.9
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/structure-of-the-bacterial-membrane/#why-lipids-form-a-bilayer"
+    },
+    {
+     "name": "Lipid tails",
+     "point": [
+      29.2,
+      46.7
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/structure-of-the-bacterial-membrane/#why-lipids-form-a-bilayer"
+    },
+    {
+     "name": "Outer leaflet",
+     "point": [
+      32.5,
+      38.9
+     ],
+     "label": [
+      13,
+      65
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/structure-of-the-bacterial-membrane/#two-leaflets"
+    },
+    {
+     "name": "Inner leaflet",
+     "point": [
+      32.5,
+      61.1
+     ],
+     "label": [
+      87,
+      68
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/structure-of-the-bacterial-membrane/#two-leaflets"
+    },
+    {
+     "name": "Channel protein",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      87,
+      22
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/structure-of-the-bacterial-membrane/#proteins-in-the-membrane"
+    },
+    {
+     "name": "Peripheral protein",
+     "point": [
+      56.7,
+      65.8
+     ],
+     "label": [
+      87,
+      45
+     ],
+     "href": "/bacteriology/bacterial-plasma-membrane/structure-of-the-bacterial-membrane/#proteins-in-the-membrane"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The essential boundary

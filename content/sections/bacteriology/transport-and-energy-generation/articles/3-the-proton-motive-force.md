@@ -7,7 +7,102 @@
  "angle": "Chemiosmotic energy",
  "objective": "Explain how electron transport generates a proton gradient and what the two components of that gradient contribute.",
  "updated": "2026-12-07",
- "sources": ["cooper-membranes", "alberts-membrane-proteins", "cooper-plasma-membrane"]
+ "sources": [
+  "cooper-membranes",
+  "alberts-membrane-proteins",
+  "cooper-plasma-membrane"
+ ],
+ "faqs": [
+  {
+   "question": "What is the bacterial proton motive force?",
+   "answer": "It is an electrochemical driving force across a membrane with contributions from the electrical potential and the proton concentration difference."
+  },
+  {
+   "question": "How can bacterial electron transport generate a proton motive force?",
+   "answer": "Energy released by electron transfer can drive proton movement across the membrane, directly or through coupled chemical reactions."
+  },
+  {
+   "question": "Why must the membrane limit proton leakage?",
+   "answer": "Uncontrolled proton leakage dissipates the electrochemical gradient and reduces energy available for gradient-dependent work."
+  },
+  {
+   "question": "Do all bacteria have the same respiratory chain?",
+   "answer": "No. Electron carriers, proton-translocating steps and terminal electron acceptors vary among bacteria and conditions."
+  },
+  {
+   "question": "Can fermentation support a proton gradient?",
+   "answer": "Some fermenting bacteria use ATP hydrolysis by a reversible ATPase to help establish a proton gradient."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "proton-gradient-diagram",
+   "alt": "Schematic respiratory complex moving protons out and ATP synthase allowing proton flow in across a bacterial plasma membrane.",
+   "caption": "Schematic of one respiratory arrangement: proton movement out by a respiratory complex and return through ATP synthase. Mechanisms and ion use vary between bacteria; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Protons outside",
+     "point": [
+      42.5,
+      27.2
+     ],
+     "label": [
+      13,
+      18
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/the-proton-motive-force/#two-components-of-one-force"
+    },
+    {
+     "name": "Respiratory complex",
+     "point": [
+      39.2,
+      51
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/the-proton-motive-force/#how-the-gradient-is-made"
+    },
+    {
+     "name": "Plasma membrane",
+     "point": [
+      29.2,
+      43.3
+     ],
+     "label": [
+      13,
+      68
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/the-proton-motive-force/#why-the-bilayer-must-be-tight"
+    },
+    {
+     "name": "ATP synthase",
+     "point": [
+      58.3,
+      49
+     ],
+     "label": [
+      87,
+      23
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/the-proton-motive-force/#fermenting-cells-also-need-a-gradient"
+    },
+    {
+     "name": "Catalytic domain",
+     "point": [
+      58.3,
+      70.2
+     ],
+     "label": [
+      87,
+      53
+     ],
+     "href": "/bacteriology/transport-and-energy-generation/the-proton-motive-force/#fermenting-cells-also-need-a-gradient"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Energy stored as a separation, not a molecule
@@ -20,7 +115,7 @@ This is worth dwelling on because it makes several otherwise strange facts intel
 
 Cooper's account of cell membranes describes the membrane as the site of electron transport and of the generation of a transmembrane gradient. The mechanism depends on the arrangement of protein complexes within the bilayer.
 
-Electrons enter the chain from a reduced carrier produced by catabolism and are passed from one complex to the next. Each transfer is to a carrier that holds electrons more tightly, so energy is released at each step. Some of the complexes are arranged so that this released energy drives protons from the cytoplasm to the outside, either by pumping them directly or by taking up protons on one side during a reaction and releasing them on the other.
+Electrons enter the chain from a reduced carrier produced by catabolism and are passed from one complex to the next. Electron transfer through the chain can release energy, with the details depending on the carriers and reactions involved. Some of the complexes are arranged so that this released energy drives protons from the cytoplasm to the outside, either by pumping them directly or by taking up protons on one side during a reaction and releasing them on the other.
 
 Alberts and colleagues, surveying membrane proteins, describe how proteins that span a bilayer in a fixed orientation can conduct such vectorial processes: because the protein has a defined inside and outside, a chemical event can be made to move something in one particular direction. Without that, electron transport would release energy as heat and nothing would be conserved.
 
@@ -50,7 +145,7 @@ Two consequences follow. The amount of gradient generated per pair of electrons 
 
 A cell that ferments obtains its ATP in the cytoplasm rather than from a gradient. But it still needs a gradient, because transport and motility depend on one, and the membrane potential is involved in other processes too.
 
-Such cells generate the gradient the other way round: they run the ATP-synthesising enzyme backwards, hydrolysing ATP to pump protons out. The enzyme is reversible, and which direction it runs depends on the balance between the gradient and the cell's ATP status. This is a good illustration of the gradient and ATP being interconvertible currencies rather than one being derived from the other.
+Some fermenting cells can generate the gradient by running a reversible ATPase in the opposite direction, hydrolysing ATP to pump protons out. The enzyme is reversible, and which direction it runs depends on the balance between the gradient and the cell's ATP status. This is a good illustration of the gradient and ATP being interconvertible currencies rather than one being derived from the other.
 
 ## Where the surface area comes from
 

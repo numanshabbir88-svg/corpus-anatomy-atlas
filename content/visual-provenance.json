@@ -369,5 +369,19 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "bacterial-membrane-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/bacteriology/bacterial-plasma-membrane/bacterial-membrane-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "proton-gradient-diagram": {
+  "method": "Original vector schematic, rasterized from content/sections/bacteriology/transport-and-energy-generation/proton-gradient-diagram.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }
