@@ -59,8 +59,8 @@
     {
      "name": "Viral genome",
      "point": [
-      54,
-      22
+      52,
+      21.2
      ],
      "label": [
       86,
@@ -131,7 +131,7 @@
     {
      "name": "Tail fibres",
      "point": [
-      59,
+      60.2,
       87
      ],
      "label": [
