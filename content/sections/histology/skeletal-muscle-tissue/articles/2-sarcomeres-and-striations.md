@@ -3,7 +3,7 @@
  "slug": "sarcomeres-and-striations",
  "title": "Sarcomeres and the Cross Striations",
  "h1": "The Sarcomere: Striations and Muscle Shortening",
- "description": "How aligned sarcomeres produce cross striations and how their thick and thin filaments slide during shortening.",
+ "description": "Explore how aligned sarcomeres produce cross striations and how thick and thin filaments slide past one another during muscle shortening.",
  "angle": "The contractile unit and the banding",
  "objective": "Explain how the arrangement of filaments in a sarcomere produces visible banding and how shortening occurs.",
  "updated": "2026-12-07",

@@ -3,7 +3,7 @@
  "slug": "intercalated-discs",
  "title": "Intercalated Discs and the Working Syncytium",
  "h1": "The Intercalated Disc: Mechanical and Electrical Junctions",
- "description": "How fascia adherens, desmosomal components and gap junctions connect cardiac muscle cells mechanically and electrically.",
+ "description": "Explore how fascia adherens, desmosomal components and gap junctions connect cardiac muscle cells mechanically and electrically.",
  "angle": "Cell junctions and electrical continuity",
  "objective": "Describe the major junctional complexes of the intercalated disc and their roles in cardiac muscle.",
  "updated": "2026-12-07",
