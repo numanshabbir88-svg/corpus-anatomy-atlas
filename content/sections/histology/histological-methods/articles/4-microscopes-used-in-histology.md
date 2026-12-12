@@ -6,8 +6,91 @@
  "description": "The microscopes histology depends on: bright-field, phase contrast, polarised light, fluorescence and confocal, electron microscopy and digital slide scanning.",
  "angle": "Instruments and resolution",
  "objective": "Match each microscope type to the structures it can resolve and explain why resolution, not magnification, sets the limit.",
- "updated": "2026-12-07",
- "sources": ["statpearls-epithelial", "statpearls-staining", "alberts-membrane-proteins"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-epithelial",
+  "statpearls-staining",
+  "alberts-membrane-proteins"
+ ],
+ "faqs": [
+  {
+   "question": "What is the difference between magnification and resolution?",
+   "answer": "Magnification enlarges an image; resolution is the ability to distinguish close details as separate."
+  },
+  {
+   "question": "What does bright-field microscopy use?",
+   "answer": "It passes visible light through a specimen, commonly a stained tissue section."
+  },
+  {
+   "question": "How does fluorescence microscopy work?",
+   "answer": "Excitation light stimulates fluorophores, and emitted light is collected through suitable filters."
+  },
+  {
+   "question": "What does transmission electron microscopy show?",
+   "answer": "Electrons pass through ultrathin specimens to reveal internal ultrastructure at much higher resolution than routine light microscopy."
+  },
+  {
+   "question": "What is digital pathology?",
+   "answer": "It uses digitised slide images for viewing and related workflows; image quality and validation are important."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "microscope-detail",
+   "alt": "Simplified bright-field microscope; fluorescence and electron instruments are not depicted.",
+   "caption": "Simplified bright-field microscope; fluorescence and electron instruments are not depicted. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Eyepiece",
+     "point": [
+      36,
+      34
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/histological-methods/microscopes-used-in-histology/#the-bright-field-light-microscope"
+    },
+    {
+     "name": "Objective",
+     "point": [
+      45,
+      46
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/histological-methods/microscopes-used-in-histology/#the-bright-field-light-microscope"
+    },
+    {
+     "name": "Stage",
+     "point": [
+      47,
+      59
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/histological-methods/microscopes-used-in-histology/#the-bright-field-light-microscope"
+    },
+    {
+     "name": "Base",
+     "point": [
+      60,
+      74
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/histological-methods/microscopes-used-in-histology/#matching-instrument-to-question"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Magnification is not the limit
@@ -42,7 +125,7 @@ Objectives of increasing power are used in sequence, and the practical disciplin
 
 Electron microscopy uses a beam of electrons, whose much shorter wavelength allows far finer resolution.
 
-**Transmission electron microscopy (TEM)** passes electrons through an extremely thin section and shows internal ultrastructure. StatPearls notes that electron microscopy allows visualisation of ultrastructural features including tight junctions, adherens junctions, desmosomes, hemidesmosomes, gap junctions and the basal lamina. It is the only routine method that shows membranes directly, which matters because the bilayer that Alberts and colleagues describe as the universal basis of membrane structure is far too thin for light microscopy.
+**Transmission electron microscopy (TEM)** passes electrons through an ultrathin section and can show internal ultrastructure, including junctions and cellular membranes. Routine light microscopy cannot resolve individual lipid bilayers; electron microscopy and specialised imaging methods provide different levels of ultrastructural detail.
 
 **Scanning electron microscopy (SEM)** scans a beam across a specimen's surface and builds an image from what is emitted, giving a three-dimensional view of surfaces such as the microvillous border of an intestinal lining.
 

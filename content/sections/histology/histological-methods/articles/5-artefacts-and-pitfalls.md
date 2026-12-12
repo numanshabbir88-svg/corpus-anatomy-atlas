@@ -6,13 +6,96 @@
  "description": "The artefacts every histology slide carries: shrinkage, dissolved fat, folds, knife marks, ice crystals and stain deposits, and how to spot them.",
  "angle": "Practical pitfalls",
  "objective": "Recognise the common artefacts of tissue preparation and distinguish them from genuine structural features.",
- "updated": "2026-12-07",
- "sources": ["statpearls-staining", "statpearls-connective", "statpearls-epithelial"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-staining",
+  "statpearls-connective",
+  "statpearls-epithelial"
+ ],
+ "faqs": [
+  {
+   "question": "What is a histological artefact?",
+   "answer": "It is an alteration introduced by collection, preparation or imaging rather than a feature of the tissue in life."
+  },
+  {
+   "question": "What can delayed fixation cause?",
+   "answer": "It can permit autolysis and blur cellular detail, with severity depending on the tissue and delay."
+  },
+  {
+   "question": "What does a tissue fold look like?",
+   "answer": "Overlapping material can form a dark or distorted band where the section is folded over itself."
+  },
+  {
+   "question": "Why can frozen sections show clear spaces?",
+   "answer": "Ice-crystal formation can disrupt tissue and leave spaces; the appearance depends on how the specimen was frozen."
+  },
+  {
+   "question": "How can an artefact be distinguished from a lesion?",
+   "answer": "Assess anatomy, adjacent sections, preparation and other findings; no single visual clue is conclusive."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "section-artefact-detail",
+   "alt": "Abstract examples of a fold, tear and bubble; not a diagnostic image.",
+   "caption": "Abstract examples of a fold, tear and bubble; not a diagnostic image. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Tissue",
+     "point": [
+      30,
+      38
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/histological-methods/artefacts-and-pitfalls/#every-slide-is-a-processed-object"
+    },
+    {
+     "name": "Fold",
+     "point": [
+      37,
+      54
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/histological-methods/artefacts-and-pitfalls/#artefacts-of-sectioning"
+    },
+    {
+     "name": "Tear",
+     "point": [
+      57,
+      50
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/histological-methods/artefacts-and-pitfalls/#artefacts-of-sectioning"
+    },
+    {
+     "name": "Bubble",
+     "point": [
+      64,
+      43
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/histological-methods/artefacts-and-pitfalls/#artefacts-of-staining-and-mounting"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Every slide is a processed object
 
-No histological section shows tissue as it was in life. The specimen has been cross-linked by a fixative, stripped of its water, soaked in solvent, set in wax, sliced, dyed and covered. Each of those steps leaves marks, and a reader who cannot tell a mark from a structure will eventually describe a processing fault as a finding.
+No histological section shows tissue exactly as it was in life. Routine paraffin sections are typically fixed, dehydrated, cleared, embedded and stained, while frozen and other preparations use different steps. Any method can introduce artefacts.
 
 This article catalogues the artefacts produced by the sequence set out in [fixation, processing and sectioning](/histology/histological-methods/fixation-processing-and-sectioning/), and gives the reasoning that separates them from biology.
 
@@ -40,7 +123,7 @@ This article catalogues the artefacts produced by the sequence set out in [fixat
 - **Chatter:** regular fine bands across the section from vibration.
 - **Compression:** a section squashed in the cutting direction, so round profiles appear oval.
 
-The decisive test for all of these is whether the feature respects anatomy. Genuine structures follow tissue boundaries; mechanical artefacts run straight across whatever happens to lie in their path.
+Features that cross anatomical boundaries can suggest a mechanical artefact, but no single rule is decisive. Compare neighbouring sections, staining and tissue context when distinguishing artefact from genuine change.
 
 ## Artefacts of staining and mounting
 

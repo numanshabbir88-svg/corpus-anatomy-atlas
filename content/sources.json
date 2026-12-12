@@ -781,5 +781,35 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/11851832/",
   "verified": "2026-12-09",
   "use": "cite"
+ },
+ "columbia-thymus-histology": {
+  "title": "Columbia University Histology Laboratory. Thymus",
+  "url": "https://histologylab.ctl.columbia.edu/lab08/thymus/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "steiniger-splenic-microcirculation": {
+  "title": "Steiniger B et al. The open microcirculation in human spleens: a three-dimensional approach",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3201190/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "dermnet-epidermis": {
+  "title": "DermNet. Structure of the epidermis",
+  "url": "https://dermnetnz.org/cme/principles/structure-of-the-epidermis",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "shalin-pas-gms": {
+  "title": "Shalin SC et al. PAS and GMS utility in dermatopathology: review of the current medical literature",
+  "url": "https://onlinelibrary.wiley.com/doi/10.1111/cup.13769",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "atsumycology-overview": {
+  "title": "A.T. Still University. Fungi: basic morphology and antifungal agents",
+  "url": "https://www.atsu.edu/faculty/chamberlain/website/lects/fungi.htm",
+  "verified": "2026-12-09",
+  "use": "cite"
  }
 }

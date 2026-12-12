@@ -6,8 +6,91 @@
  "description": "When routine staining is not enough: special stains for collagen, elastic fibres, glycogen and organisms, plus antibody-based immunohistochemistry.",
  "angle": "Methods beyond the routine stain",
  "objective": "Choose an appropriate special stain or antibody method for a given question and explain how immunohistochemistry localises a protein.",
- "updated": "2026-12-07",
- "sources": ["statpearls-staining", "statpearls-connective", "statpearls-epithelial"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-staining",
+  "statpearls-connective",
+  "statpearls-epithelial"
+ ],
+ "faqs": [
+  {
+   "question": "Why use a special stain?",
+   "answer": "It can highlight constituents or organisms that are difficult to see or distinguish on routine H&E."
+  },
+  {
+   "question": "What can PAS highlight?",
+   "answer": "PAS can demonstrate several carbohydrate-rich structures, including glycogen, some mucins, basement membranes and fungal walls."
+  },
+  {
+   "question": "What does immunohistochemistry detect?",
+   "answer": "It uses antibodies to demonstrate selected antigens in tissue, with a visible detection system."
+  },
+  {
+   "question": "Why are immunostain controls important?",
+   "answer": "Positive and negative controls help assess whether a run worked and whether background staining could mislead interpretation."
+  },
+  {
+   "question": "Does a positive stain alone establish a diagnosis?",
+   "answer": "Not always. Specificity, morphology, controls and other clinical or laboratory findings all matter."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "stained-tissue-detail",
+   "alt": "Generic stained field used for orientation; particular special stains and antibody targets are not depicted.",
+   "caption": "Generic stained field used for orientation; particular special stains and antibody targets are not depicted. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Nucleus",
+     "point": [
+      36,
+      49
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/histological-methods/special-stains-and-immunohistochemistry/#immunohistochemistry"
+    },
+    {
+     "name": "Cytoplasm",
+     "point": [
+      31,
+      40
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/histological-methods/special-stains-and-immunohistochemistry/#when-the-routine-stain-runs-out"
+    },
+    {
+     "name": "Nucleolus",
+     "point": [
+      63,
+      49
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/histological-methods/special-stains-and-immunohistochemistry/#controls-and-why-they-are-not-optional"
+    },
+    {
+     "name": "Extracellular material",
+     "point": [
+      52,
+      62
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/histological-methods/special-stains-and-immunohistochemistry/#histochemical-stains"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## When the routine stain runs out

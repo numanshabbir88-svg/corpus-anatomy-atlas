@@ -6,19 +6,103 @@
  "description": "Why the thymus has no follicles: an epithelial framework, a dark cortex and pale medulla, thymic corpuscles and the changes with age.",
  "angle": "Development and the odd organ out",
  "objective": "Explain how the thymus differs structurally from the filtering lymphoid organs and identify its cortex, medulla and corpuscles.",
- "updated": "2026-12-07",
- "sources": ["seer-thymus", "statpearls-epithelial", "statpearls-connective"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-thymus",
+  "statpearls-epithelial",
+  "statpearls-connective",
+  "columbia-thymus-histology"
+ ],
+ "faqs": [
+  {
+   "question": "What is the main role of the thymus?",
+   "answer": "It supports the development and selection of T lymphocytes."
+  },
+  {
+   "question": "Why is thymic cortex darker than medulla?",
+   "answer": "The cortex generally contains more densely packed thymocytes, whose nuclei stain strongly."
+  },
+  {
+   "question": "What are Hassall corpuscles?",
+   "answer": "They are concentric structures formed by thymic epithelial cells in the medulla."
+  },
+  {
+   "question": "What is the blood–thymus barrier?",
+   "answer": "It is a selective cortical barrier that restricts access of many blood-borne macromolecules to developing thymocytes."
+  },
+  {
+   "question": "What is thymic involution?",
+   "answer": "It is the age-associated reduction in functional thymic tissue with increasing adipose tissue, although residual tissue can persist."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "thymus-lobules-detail",
+   "alt": "Simplified thymic lobules; incomplete septa and connected medullae vary by section plane.",
+   "caption": "Simplified thymic lobules; incomplete septa and connected medullae vary by section plane. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cortex",
+     "point": [
+      28,
+      40
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/lymphoid-organ-histology/thymus-cortex-and-medulla/#lobules-cortex-and-medulla"
+    },
+    {
+     "name": "Medulla",
+     "point": [
+      37,
+      50
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/lymphoid-organ-histology/thymus-cortex-and-medulla/#lobules-cortex-and-medulla"
+    },
+    {
+     "name": "Corpuscle",
+     "point": [
+      62.5,
+      51
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/lymphoid-organ-histology/thymus-cortex-and-medulla/#thymic-corpuscles"
+    },
+    {
+     "name": "Septum",
+     "point": [
+      50,
+      38
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/lymphoid-organ-histology/thymus-cortex-and-medulla/#lobules-cortex-and-medulla"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The organ that filters nothing
 
-Every other lymphoid organ is a filter placed in a stream, and its architecture is organised around that stream. The thymus is not. It is the site at which one class of lymphocyte develops, and what it processes is cells rather than fluid. The SEER account of the thymus describes it as the organ in which a population of lymphocytes matures, and that difference in purpose produces a difference in structure at every level.
+The thymus supports development and selection of T cells rather than filtering lymph like a lymph node. It has a blood supply and receives cell precursors from the circulation.
 
 Three features follow directly, and they are the quickest way to recognise the organ.
 
-**No follicles.** Follicles are where a response to arriving material is generated, and nothing arrives here to respond to. In the normal thymus there are no follicles and no germinal centres.
+**No prominent follicles in normal thymic parenchyma.** Lymphoid follicles can occur in some pathological settings, so interpret this feature with the overall architecture.
 
-**No channels of flow through the tissue.** There is no sinus system, because there is nothing to pass through one.
+**No lymph-node-like sinus system.** The thymus is vascular and has lymphatic drainage, but it is not interposed in the lymphatic stream like a node.
 
 **An epithelial framework rather than a purely reticular one.** This is the most important structural difference and the one that explains the rest.
 
@@ -54,9 +138,9 @@ Their size and number vary, they are larger in older specimens, and they are bes
 
 ## No barrier to cross in the medulla
 
-One further structural point distinguishes the two zones. In the cortex, the capillaries are closely invested by the epithelial framework, so that the developing cells are shielded from material carried in the blood. In the medulla, that investment is absent and the vessels are ordinary.
+The cortical blood–thymus barrier restricts access of many blood-borne macromolecules to developing thymocytes. It is selective rather than an absolute barrier; vascular access differs in the medulla and corticomedullary region.
 
-This explains the direction of movement through the organ. The early stages take place in an environment protected from circulating material; the later stages, and the exit of the finished cells into the blood, take place where the vessels are freely accessible. Position within the organ and stage of development are therefore the same thing, which is why the two zones look so different.
+Developing thymocytes interact with epithelial and other cells as they mature. Cortical and medullary environments differ, but the location of any cell alone does not fully specify its developmental state.
 
 ## Changes with age
 

@@ -6,25 +6,109 @@
  "description": "A practical order of observations for identifying lymphoid sections, including the mucosal aggregates and the tonsils, with the usual traps.",
  "angle": "Comparison and identification",
  "objective": "Assign an unlabelled lymphoid section to its organ using a small ordered set of observations.",
- "updated": "2026-12-07",
- "sources": ["seer-tonsils", "seer-thymus", "seer-lymph-nodes"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-tonsils",
+  "seer-thymus",
+  "seer-lymph-nodes",
+  "columbia-thymus-histology"
+ ],
+ "faqs": [
+  {
+   "question": "What features suggest a lymph node?",
+   "answer": "A capsule, subcapsular sinus, peripheral follicles and medullary cords can support identification, depending on sectioning."
+  },
+  {
+   "question": "What features suggest spleen?",
+   "answer": "White pulp associated with arterioles is distributed among blood-rich red pulp."
+  },
+  {
+   "question": "What features suggest thymus?",
+   "answer": "Lobules with dark cortex, paler medulla and Hassall corpuscles are useful clues."
+  },
+  {
+   "question": "How can mucosal lymphoid tissue be recognised?",
+   "answer": "Its relationship to a mucosal surface and surrounding organ wall is a useful clue."
+  },
+  {
+   "question": "Can one missing feature identify a lymphoid organ?",
+   "answer": "No. A section can miss a structure, and disease or age can change architecture; combine findings."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "lymph-node-detail",
+   "alt": "Lymph-node example only; spleen, thymus and mucosa are not shown.",
+   "caption": "Lymph-node example only; spleen, thymus and mucosa are not shown. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Capsule",
+     "point": [
+      30,
+      34
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/lymphoid-organ-histology/telling-lymphoid-organs-apart/#the-decision-sequence"
+    },
+    {
+     "name": "Follicle",
+     "point": [
+      34,
+      38
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/lymphoid-organ-histology/telling-lymphoid-organs-apart/#the-decision-sequence"
+    },
+    {
+     "name": "Medulla",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/lymphoid-organ-histology/telling-lymphoid-organs-apart/#the-decision-sequence"
+    },
+    {
+     "name": "Hilum",
+     "point": [
+      73,
+      50
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/lymphoid-organ-histology/telling-lymphoid-organs-apart/#traps"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Why these sections are confusing, and why they need not be
 
 Every lymphoid section presents the same initial impression: a dense field of small dark nuclei. Because that impression is identical in all of them, any attempt to identify the organ by looking at the cells fails immediately, and the natural response — to increase magnification — makes matters worse, since at high power every lymphoid organ looks the same.
 
-The way through is to work at the lowest magnification available and to ask about arrangement rather than about cells. Four or five observations about arrangement separate all of these organs reliably.
+Begin at low magnification and assess arrangement, then use cellular and staining details and the specimen context. Overlap and incomplete sampling can make identification uncertain.
 
 ## The decision sequence
 
 **1. Is there an epithelium on one surface of the tissue?** If lymphoid tissue lies directly beneath a lining epithelium, the specimen is mucosal lymphoid tissue or a tonsil, and not a node, spleen or thymus. None of the three discrete organs has an epithelium on its surface; all three have a connective tissue capsule.
 
-**2. Are there follicles?** If there are no follicles anywhere in the section, and the tissue is divided into lobules each with a dark rim and a pale centre, the specimen is thymus. The absence of follicles is the single most informative negative finding in lymphoid histology.
+**2. Are there follicles?** A lobulated organ with dark cortex, paler medulla and thymic corpuscles suggests thymus. Follicles are generally absent in normal thymic parenchyma, but a negative finding in one section is not definitive.
 
-**3. Is there a concentric pale space just inside the capsule, running all the way round?** That subcapsular sinus is found in a lymph node and nowhere else.
+**3. Is there a pale space beneath the capsule?** A subcapsular sinus supports a lymph-node identification, but it may be missed or incomplete in a section.
 
-**4. Is there a small arterial profile inside each rounded lymphoid aggregate?** A vessel at the centre of the aggregate means spleen. No vessel inside the follicles means node.
+**4. Is there a small artery within white pulp?** Lymphoid sheaths associated with central arterioles and surrounding red pulp support spleen. A vessel may be missed in the plane of section.
 
 **5. What lies between the lymphoid aggregates?** Blood-filled tissue, with the blood apparently outside any vessel, means spleen. Cellular lymphoid tissue means node or mucosal aggregate.
 
@@ -40,7 +124,7 @@ Lymphoid tissue in the wall of a hollow organ is distinguished by its relationsh
 
 **Large aggregates.** Many follicles are gathered together into a mass that bulges into the submucosa. These are large enough to be recognised at the lowest magnification, and they have a characteristic layout: the epithelium above them, a dome of diffuse lymphoid tissue beneath it, and the follicles below that. Where such a mass crosses from the mucosa into the submucosa, the thin muscle layer of the mucosa is interrupted, and that interruption is a reliable sign that a large aggregate rather than an incidental follicle is present. The relationship to the gut wall is set out in [digestive tract histology](/histology/digestive-tract-histology/).
 
-**Tonsils** are the largest of the mucosal aggregates, and the SEER account treats them as masses of lymphoid tissue in the wall of the upper part of the tract. They are identified by their epithelium and by its arrangement: the surface is thrown into deep narrow invaginations, so that a section shows clefts lined by epithelium running down into the lymphoid mass, with follicles crowded along their sides. The epithelium lining those clefts is often heavily infiltrated with lymphocytes, to the point where it becomes hard to see as a continuous layer, and that infiltration is itself characteristic.
+**Tonsils** are mucosal lymphoid structures in the pharynx. Palatine tonsils have branching epithelial crypts; other tonsils have different surface architecture. The epithelium can be infiltrated by lymphocytes.
 
 The reason for the invaginations is the same reason the gut has villi: a given volume of tissue can only sample what reaches its surface, and folding the surface inward multiplies the area of contact without increasing the volume.
 

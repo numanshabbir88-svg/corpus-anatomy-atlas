@@ -6,15 +6,99 @@
  "description": "The minority populations of the epidermis: how each is recognised on a section, where each sits and why each looks pale in routine preparations.",
  "angle": "Minority cell populations",
  "objective": "Locate and recognise melanocytes, Langerhans cells and Merkel cells, and explain the clear-cell appearance each produces.",
- "updated": "2026-12-07",
- "sources": ["statpearls-epithelial", "seer-epithelial", "statpearls-staining"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-epithelial",
+  "seer-epithelial",
+  "statpearls-staining",
+  "dermnet-epidermis"
+ ],
+ "faqs": [
+  {
+   "question": "What do melanocytes produce?",
+   "answer": "They synthesise melanin in melanosomes that can be transferred to keratinocytes."
+  },
+  {
+   "question": "What do Langerhans cells do?",
+   "answer": "They are antigen-presenting immune cells found within the epidermis, especially the suprabasal layers."
+  },
+  {
+   "question": "What are Merkel cells associated with?",
+   "answer": "They associate with sensory nerve endings and contribute to touch perception."
+  },
+  {
+   "question": "Can a clear epidermal cell be identified by H&E alone?",
+   "answer": "Often not. Preparation affects appearance, and immunostains or other methods may be needed."
+  },
+  {
+   "question": "Where are melanocytes commonly found?",
+   "answer": "They are generally located in the basal layer, with processes extending between keratinocytes."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "epidermal-cells-detail",
+   "alt": "Conceptual positions of three epidermal cell types and a nerve ending; cells and connections are simplified.",
+   "caption": "Conceptual positions of three epidermal cell types and a nerve ending; cells and connections are simplified. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Melanocyte",
+     "point": [
+      37,
+      63
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/skin-histology/melanocytes-and-other-epidermal-cells/#melanocytes"
+    },
+    {
+     "name": "Langerhans cell",
+     "point": [
+      50,
+      48
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/skin-histology/melanocytes-and-other-epidermal-cells/#langerhans-cells"
+    },
+    {
+     "name": "Merkel cell",
+     "point": [
+      62.5,
+      64
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/skin-histology/melanocytes-and-other-epidermal-cells/#merkel-cells"
+    },
+    {
+     "name": "Nerve ending",
+     "point": [
+      65,
+      76
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/skin-histology/melanocytes-and-other-epidermal-cells/#merkel-cells"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Three guests in a moving tissue
 
 The epidermis is a conveyor. Cells enter at the base, move outward and are shed, as described in [keratinocyte differentiation and the barrier](/histology/skin-histology/keratinocyte-differentiation/). Any cell that needs to stay at a particular level has to resist that movement, and the three non-keratinocyte populations of the epidermis each solve the problem differently.
 
-All three share a characteristic that matters for identification: in a routine preparation each tends to appear as a pale or clear cell among the stained keratinocytes. The reason is mechanical rather than chemical. These cells have no keratin network tying them to their neighbours, so during fixation they shrink away from the surrounding cells, leaving a clear halo. A clear cell in the epidermis is therefore a prompt to ask which of the three it is.
+Melanocytes and Langerhans cells may appear pale in routine sections, but appearances vary with preparation. Merkel cells are difficult to recognise reliably on H&E. A clear cell alone does not establish a cell type; targeted markers and context can help.
 
 ## Melanocytes
 
@@ -51,7 +135,7 @@ They are rarely identifiable with confidence on a routine section. A pale basal 
 A short decision sequence covers most cases.
 
 - **Where is the cell?** Basal row narrows the choice to melanocyte or Merkel cell; suprabasal makes Langerhans cell much the most likely.
-- **Is it attached to its neighbours?** A basal clear cell with a halo and no attachments suggests a melanocyte; a basal cell joined to its neighbours and not retracted suggests a Merkel cell.
+- **Can junctions distinguish them on H&E?** Not reliably. Merkel cells have desmosomal connections to keratinocytes, but morphology alone is insufficient for identification.
 - **Is pigment visible?** Granules in the cell and in the keratinocytes above it settle the matter for the melanocyte.
 - **What shape is the nucleus?** A pale, indented nucleus in the spinous layer supports a Langerhans cell.
 - **Is routine staining enough?** For anything beyond a provisional answer, it is not. StatPearls notes that epithelia are identified by the arrangement and shape of their cells, and these three cells are precisely the ones whose identity does not follow from arrangement and shape alone.

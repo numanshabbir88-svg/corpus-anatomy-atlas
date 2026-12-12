@@ -6,14 +6,94 @@
  "description": "The dermis at tissue level: fine fibres and capillary loops above, thick interwoven collagen below, and why the junction is ridged.",
  "angle": "Connective tissue organisation",
  "objective": "Distinguish papillary from reticular dermis on a section and explain what each arrangement of collagen achieves.",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "sources": [
   "statpearls-connective",
   "seer-connective",
-  "seer-epithelial"
+  "seer-epithelial",
+  "dermnet-epidermis"
  ],
  "visuals": [
   "skin-histology-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is the papillary dermis?",
+   "answer": "It is the superficial dermis, generally composed of looser connective tissue forming dermal papillae."
+  },
+  {
+   "question": "What is the reticular dermis?",
+   "answer": "It is the deeper dermis with thicker, interwoven collagen bundles and elastic fibres."
+  },
+  {
+   "question": "Does the epidermis contain blood vessels?",
+   "answer": "Normal epidermis is avascular and obtains nutrients from vessels in underlying tissue."
+  },
+  {
+   "question": "Why is the epidermal–dermal junction ridged?",
+   "answer": "Interlocking ridges increase interface area and contribute to mechanical attachment; prominence varies by site."
+  },
+  {
+   "question": "Are skin mechanics identical in every direction?",
+   "answer": "No. Collagen organisation and mechanical properties vary with direction, anatomical site, age and other factors."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "skin-layers-detail",
+   "alt": "Simplified epidermis and dermis; the junction is drawn flat and thickness varies by site.",
+   "caption": "Simplified epidermis and dermis; the junction is drawn flat and thickness varies by site. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Epidermis",
+     "point": [
+      34,
+      44
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/skin-histology/papillary-and-reticular-dermis/#why-the-dermis-is-not-uniform"
+    },
+    {
+     "name": "Papillary dermis",
+     "point": [
+      34,
+      63
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/skin-histology/papillary-and-reticular-dermis/#papillary-dermis"
+    },
+    {
+     "name": "Reticular dermis",
+     "point": [
+      65,
+      72
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/skin-histology/papillary-and-reticular-dermis/#reticular-dermis"
+    },
+    {
+     "name": "Junction",
+     "point": [
+      65,
+      59
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/skin-histology/papillary-and-reticular-dermis/#why-the-junction-is-ridged"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -45,7 +125,7 @@ Where the ridging is lost — because the papillae have been flattened by sustai
 
 Below the papillary layer, the fibre pattern changes abruptly. Collagen appears as thick bundles running in many directions within the plane of the skin, interwoven with one another, with elastic fibres among them and comparatively few cells and vessels.
 
-StatPearls, in its account of connective tissue, describes dense irregular connective tissue as having collagen oriented in multiple directions, and sets out collagen's role in providing tensile strength. The reticular dermis is the textbook case. Skin is pulled in every direction in the plane of its surface, sometimes in several at once, so a tissue that resisted strongly in one direction only would be useless; the multidirectional weave resists equally whichever way the pull comes.
+The reticular dermis contains thick collagen bundles in multiple orientations, contributing tensile strength. Skin mechanics vary by direction, location, age and condition; the tissue is not equally resistant in every direction.
 
 Elastic fibres do something different. They do not resist stretch so much as restore shape after it, so that skin pulled out of position returns rather than remaining deformed. The proportion of elastic material varies with site and changes over a lifetime, and the recoil of skin reflects it.
 
@@ -61,7 +141,7 @@ In practice the distinction is made at low magnification, by fibre calibre and b
 - **Staining intensity.** The dense bundles of the reticular layer take up fibre stains more strongly, so the lower layer usually looks deeper in colour.
 - **Boundary.** The change is a gradient rather than a line; there is no membrane between the two.
 
-A stain directed specifically at collagen, rather than a general-purpose stain, separates the layers far more clearly, and it is also the preparation in which elastic material can be assessed, as the general principles of stain selection in [histological methods and staining](/histology/histological-methods/) would suggest.
+Collagen stains can help demonstrate collagen distribution. Elastic fibres require an appropriate elastic-fibre stain; interpretation depends on the preparation.
 
 ## Cells of the dermis, and what they imply
 

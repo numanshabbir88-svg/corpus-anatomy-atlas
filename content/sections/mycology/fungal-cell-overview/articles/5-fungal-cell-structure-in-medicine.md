@@ -6,8 +6,94 @@
  "description": "How fungal cell structure guides practice: KOH and special stains, antigen tests, wall and membrane drug targets, immune recognition and antifungal resistance.",
  "angle": "Clinical and biological significance",
  "objective": "Relate fungal cell structures to laboratory identification methods, antifungal drug targets and the way the immune system detects fungi.",
- "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "baron-structure", "cooper-membranes"]
+ "updated": "2026-12-09",
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "baron-structure",
+  "cooper-membranes",
+  "atsumycology-overview",
+  "shalin-pas-gms"
+ ],
+ "faqs": [
+  {
+   "question": "What does potassium hydroxide do in a direct preparation?",
+   "answer": "It clears much host keratin and debris, helping fungal elements become visible when present."
+  },
+  {
+   "question": "Are PAS and GMS specific for fungi?",
+   "answer": "No. Other tissue structures and some organisms can also stain, so morphology and additional tests matter."
+  },
+  {
+   "question": "What does serum beta-D-glucan testing indicate?",
+   "answer": "It can support assessment of some invasive fungal infections but does not identify a species and has important limitations."
+  },
+  {
+   "question": "What does galactomannan testing help assess?",
+   "answer": "It can support assessment for invasive aspergillosis, interpreted with clinical context and other results."
+  },
+  {
+   "question": "Why do antifungal targets differ from many antibacterial targets?",
+   "answer": "Fungal cells have eukaryotic organelles, characteristic wall components and membrane sterols that differ from common bacterial targets."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "fungal-cell-detail",
+   "alt": "Generic fungal cell; stains, diagnostic tests and drug actions are not depicted.",
+   "caption": "Generic fungal cell; stains, diagnostic tests and drug actions are not depicted. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cell wall",
+     "point": [
+      31,
+      50
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/mycology/fungal-cell-overview/fungal-cell-structure-in-medicine/#seeing-fungi-the-wall-makes-it-possible"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      42,
+      44
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/mycology/fungal-cell-overview/fungal-cell-structure-in-medicine/#identifying-fungi-by-their-structures"
+    },
+    {
+     "name": "Vacuole",
+     "point": [
+      57,
+      55
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/mycology/fungal-cell-overview/fungal-cell-structure-in-medicine/#how-the-immune-system-sees-fungi"
+    },
+    {
+     "name": "Membrane",
+     "point": [
+      68,
+      50
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/mycology/fungal-cell-overview/fungal-cell-structure-in-medicine/#drug-targets-revisited"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Structure as the basis of practice
@@ -28,7 +114,7 @@ Several standard stains work by binding wall carbohydrates:
 - **Grocott methenamine silver (GMS)** deposits silver on wall polysaccharides, outlining fungi in black and making even scanty organisms easy to find.
 - **Calcofluor white** binds chitin and cellulose and fluoresces under ultraviolet light, giving a rapid and sensitive screen.
 
-None of these stains host cells in the same way, because human cells have no chitin or glucan wall.
+These stains are not specific for fungi: PAS, for example, also highlights host glycogen, basement membranes and some mucins; silver stains can highlight other structures or organisms. Morphology, controls and complementary testing are important.
 
 ### India ink
 
@@ -40,10 +126,10 @@ Morphology remains central to identification. The laboratory records whether the
 
 ## Wall components as diagnostic markers
 
-Wall molecules released into the blood are used as tests:
+Wall-derived markers can support assessment of invasive fungal infection. Beta-D-glucan and galactomannan tests have limitations, including false-positive and false-negative results; interpretation requires clinical context and complementary tests.
 
 - **Beta-D-glucan** is a component of most fungal walls, and its detection in serum is used as a broad marker of invasive fungal infection, although it does not identify the species and is absent in some groups.
-- **Galactomannan**, a mannoprotein-associated polysaccharide of Aspergillus walls, is used specifically for invasive aspergillosis.
+- **Galactomannan**, a mannoprotein-associated polysaccharide of Aspergillus walls, can support the diagnosis of invasive aspergillosis, but is not perfectly specific.
 - **Cryptococcal capsular antigen** is detected directly in blood or cerebrospinal fluid and is both sensitive and specific.
 
 ## Drug targets, revisited
