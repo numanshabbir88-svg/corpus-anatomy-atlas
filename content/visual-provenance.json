@@ -488,5 +488,33 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "smooth-muscle-cell-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/smooth-muscle-tissue/smooth-muscle-cell-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "blood-film-overview-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/blood-and-formed-elements/blood-film-overview-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "granulocyte-types-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/blood-and-formed-elements/granulocyte-types-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "lymphocyte-monocyte-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/blood-and-formed-elements/lymphocyte-monocyte-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }

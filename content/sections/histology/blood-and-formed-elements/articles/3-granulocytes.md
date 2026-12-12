@@ -7,7 +7,90 @@
  "angle": "The granular white cells",
  "objective": "Distinguish the three granulocytes on a stained film and explain what their staining behaviour reports.",
  "updated": "2026-12-07",
- "sources": ["statpearls-staining", "seer-connective", "statpearls-connective"]
+ "sources": [
+  "statpearls-staining",
+  "seer-connective",
+  "statpearls-connective"
+ ],
+ "faqs": [
+  {
+   "question": "Which leukocytes are granulocytes?",
+   "answer": "Neutrophils, eosinophils and basophils are the major granulocyte types in peripheral blood."
+  },
+  {
+   "question": "How does a typical neutrophil appear?",
+   "answer": "It usually has a segmented nucleus and pale cytoplasm with fine granules."
+  },
+  {
+   "question": "What distinguishes an eosinophil on a film?",
+   "answer": "It often has a bilobed nucleus and prominent orange-red cytoplasmic granules."
+  },
+  {
+   "question": "What distinguishes a basophil?",
+   "answer": "It has coarse dark blue-purple granules that may obscure its nucleus."
+  },
+  {
+   "question": "Can staining appearance alone diagnose a disease?",
+   "answer": "No. Morphology must be interpreted with the blood count, specimen quality and clinical context."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "granulocyte-types-detail",
+   "alt": "Schematic neutrophil, eosinophil and basophil showing typical granules.",
+   "caption": "Conceptual granulocyte appearances, left to right. Staining and nuclear shape vary, and real films need interpretation in context. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Neutrophil",
+     "point": [
+      29,
+      50
+     ],
+     "label": [
+      12,
+      20
+     ],
+     "href": "/histology/blood-and-formed-elements/granulocytes/#neutrophils"
+    },
+    {
+     "name": "Eosinophil",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      50,
+      18
+     ],
+     "href": "/histology/blood-and-formed-elements/granulocytes/#eosinophils"
+    },
+    {
+     "name": "Basophil",
+     "point": [
+      71,
+      50
+     ],
+     "label": [
+      88,
+      20
+     ],
+     "href": "/histology/blood-and-formed-elements/granulocytes/#basophils"
+    },
+    {
+     "name": "Eosinophil granules",
+     "point": [
+      53,
+      44.7
+     ],
+     "label": [
+      87,
+      65
+     ],
+     "href": "/histology/blood-and-formed-elements/granulocytes/#eosinophils"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Named after the behaviour of dyes

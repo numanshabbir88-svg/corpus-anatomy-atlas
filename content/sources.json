@@ -697,5 +697,35 @@
   "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2021.651763/full",
   "verified": "2026-12-09",
   "use": "cite"
+ },
+ "rembold-smooth-muscle": {
+  "title": "Stull JT, Gallagher PJ, Herring BP, Kamm KE. Vascular Smooth Muscle Contractile Elements: Cellular Regulation. Hypertension. 1991;17:723–732",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2836766/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "cardiac-regeneration-strategies": {
+  "title": "Tzahor E, Poss KD. Cardiac regeneration strategies: Staying young at heart. Science. 2017;356:1035–1039",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5614484/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "muscle-stem-sources": {
+  "title": "Salemi S, Prange JA, Baumgartner V, Mohr-Haralampieva D, Eberli D. Adult stem cell sources for skeletal and smooth muscle tissue engineering. Stem Cell Res Ther. 2022;13:156",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8996587/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "platelet-mrna-translation": {
+  "title": "Mills EW, Green R, Ingolia NT. Slowed decay of mRNAs enhances platelet specific translation. Blood. 2017;129:e38–e48",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409447/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "wright-giemsa-method": {
+  "title": "How to do a Wright-Giemsa Stain. Hardy Diagnostics",
+  "url": "https://hardydiagnostics.com/blog/how-to-do-a-wright-giemsa-stain",
+  "verified": "2026-12-09",
+  "use": "cite"
  }
 }

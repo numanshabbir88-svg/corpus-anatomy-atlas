@@ -7,7 +7,90 @@
  "angle": "The non-granular white cells",
  "objective": "Recognise lymphocytes and monocytes and explain why both do most of their work outside the bloodstream.",
  "updated": "2026-12-07",
- "sources": ["seer-lymph-nodes", "statpearls-connective", "seer-connective"]
+ "sources": [
+  "seer-lymph-nodes",
+  "statpearls-connective",
+  "seer-connective"
+ ],
+ "faqs": [
+  {
+   "question": "What is a typical small lymphocyte like?",
+   "answer": "It usually has a dense round nucleus with a narrow rim of cytoplasm."
+  },
+  {
+   "question": "What is a typical monocyte like?",
+   "answer": "It is often larger, with more grey-blue cytoplasm and a folded or indented nucleus."
+  },
+  {
+   "question": "Are lymphocyte subsets distinguishable by routine morphology alone?",
+   "answer": "Generally not reliably; additional markers such as those measured by flow cytometry may be needed."
+  },
+  {
+   "question": "Can monocytes become tissue macrophages?",
+   "answer": "Yes. Some monocytes differentiate into macrophages or other myeloid cells in tissues, depending on context."
+  },
+  {
+   "question": "Do all resident macrophages originate from adult blood monocytes?",
+   "answer": "No. Some tissue-resident populations have embryonic origins and can maintain themselves locally."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "lymphocyte-monocyte-detail",
+   "alt": "Schematic small lymphocyte and monocyte with typical nuclear shapes.",
+   "caption": "Conceptual small lymphocyte and monocyte; appearance and size overlap among real cells. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Lymphocyte",
+     "point": [
+      35.8,
+      50
+     ],
+     "label": [
+      12,
+      20
+     ],
+     "href": "/histology/blood-and-formed-elements/lymphocytes-and-monocytes/#the-lymphocyte"
+    },
+    {
+     "name": "Lymphocyte nucleus",
+     "point": [
+      35,
+      47
+     ],
+     "label": [
+      12,
+      65
+     ],
+     "href": "/histology/blood-and-formed-elements/lymphocytes-and-monocytes/#the-lymphocyte"
+    },
+    {
+     "name": "Monocyte",
+     "point": [
+      64,
+      50
+     ],
+     "label": [
+      88,
+      20
+     ],
+     "href": "/histology/blood-and-formed-elements/lymphocytes-and-monocytes/#the-monocyte"
+    },
+    {
+     "name": "Monocyte nucleus",
+     "point": [
+      63.3,
+      45
+     ],
+     "label": [
+      88,
+      65
+     ],
+     "href": "/histology/blood-and-formed-elements/lymphocytes-and-monocytes/#distinguishing-the-two-on-a-film"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Two cells without specific granules
@@ -22,11 +105,11 @@ Beyond those shared negatives they have little in common. One is the smallest wh
 
 The appearance is that of a cell in which very little is going on: a densely packed nucleus and minimal cytoplasm indicate a cell that is not currently synthesising much. That reading is accurate. A resting lymphocyte is waiting, and the cells that have been activated look quite different, being larger with more cytoplasm and a less condensed nucleus, as befits a cell that has begun to divide and to manufacture.
 
-**Role.** Lymphocytes are the cells of specific immune responses: responses directed at a particular target, and capable of being remembered. Several functionally distinct kinds exist, and they cannot be told apart by their appearance on an ordinary film, which is one of the clearest cases in histology of function outrunning morphology. Distinguishing them requires methods that detect their surface molecules, which belong with the labelling techniques described in [histological methods](/histology/histological-methods/).
+**Role.** B and T lymphocytes contribute to antigen-specific adaptive immune responses and memory; natural killer cells are lymphocytes with important innate immune functions. Several functionally distinct kinds exist, and they cannot be told apart by their appearance on an ordinary film, which is one of the clearest cases in histology of function outrunning morphology. Distinguishing them requires methods that detect their surface molecules, which belong with the labelling techniques described in [histological methods](/histology/histological-methods/).
 
 **Where they live.** Lymphocytes are unusual among white cells in that they circulate repeatedly rather than once. They pass from the blood into lymphoid tissues and back again, and the SEER Training module on lymph nodes describes those nodes as structures through which lymph is filtered and in which lymphocytes are found in quantity. A lymphocyte seen on a film is therefore in transit through a circuit it may travel many times, unlike a neutrophil, which leaves the blood once and does not return.
 
-They are also the only leucocyte whose numbers in the blood seriously understate their importance, because the great majority of them are in lymphoid tissue at any moment.
+Many lymphocytes reside in tissues, so blood counts alone do not describe their full distribution.
 
 ## The monocyte
 
@@ -34,7 +117,7 @@ They are also the only leucocyte whose numbers in the blood seriously understate
 
 Size plus an indented nucleus plus abundant greyish cytoplasm is a reliable combination. The commonest difficulty is distinguishing a monocyte from a large lymphocyte, and the deciding features are the shape of the nucleus and the proportion of the cell that is cytoplasm.
 
-**Role.** The monocyte in the blood is a cell in transit. Its working life begins when it leaves the circulation and enters a tissue, where it becomes a **macrophage**: a large, long-lived, actively phagocytic cell. Macrophages engulf and digest bacteria, dead cells and debris, and they also present material from what they have engulfed to lymphocytes, which links the general phagocytic response to the specific immune response.
+**Role.** The monocyte in the blood is a cell in transit. Monocytes have immune functions in blood and, depending on context, can differentiate after entering tissue into **macrophages** or other myeloid cells. Macrophages engulf and digest bacteria, dead cells and debris, and they also present material from what they have engulfed to lymphocytes, which links the general phagocytic response to the specific immune response.
 
 Macrophages are encountered in nearly every connective tissue, where StatPearls describes them among the resident cell population, and the resident phagocytes of several organs are cells of this family bearing local names. The connective tissue setting in which they work is described in [connective tissue proper](/histology/connective-tissue-proper/).
 
@@ -42,7 +125,7 @@ Macrophages are encountered in nearly every connective tissue, where StatPearls 
 
 ## Why both cells work outside the blood
 
-Neither agranulocyte does its job in the bloodstream, and the reason is the same for both: the work is in the tissues.
+Lymphocytes and monocytes have important functions in tissues and can also act within the circulation.
 
 Material to be engulfed is in the tissues, so a phagocyte must go there. Antigen is encountered at surfaces and in tissues, and the organised structures in which lymphocytes meet it, respond and multiply are the lymphoid tissues, not the circulation. Blood provides mobility, and mobility is only useful if the cell leaves at the right place.
 
@@ -52,10 +135,10 @@ This is the general situation for all white cells, and it has one practical cons
 
 Four observations separate lymphocytes from monocytes.
 
-1. **Size relative to red cells.** A small lymphocyte is comparable to a red cell or a little larger; a monocyte is several times a red cell's diameter.
-2. **Proportion of nucleus to cytoplasm.** Nearly all nucleus means lymphocyte; a generous cytoplasm means monocyte.
-3. **Nuclear shape.** Round means lymphocyte; indented or horseshoe-shaped means monocyte.
-4. **Nuclear density.** Densely stained and uniform means lymphocyte; paler and more open means monocyte.
+1. **Size relative to red cells.** A small lymphocyte is comparable to a red cell or a little larger; a monocyte is usually larger, although cell sizes overlap.
+2. **Proportion of nucleus to cytoplasm.** A small lymphocyte often has a high nuclear-to-cytoplasmic ratio; a monocyte often has more cytoplasm.
+3. **Nuclear shape.** A round nucleus favours a small lymphocyte; an indented or folded nucleus can favour a monocyte.
+4. **Nuclear density.** Dense chromatin favours a small lymphocyte; more open chromatin may favour a monocyte.
 
 Red cells remain the most convenient scale in every field, for the reasons given in [the erythrocyte: a cell stripped for carriage](/histology/blood-and-formed-elements/the-erythrocyte/), and comparing an unknown cell with its neighbours is usually quicker and more reliable than judging its absolute size.
 
@@ -63,4 +146,4 @@ Red cells remain the most convenient scale in every field, for the reasons given
 
 Both are produced in the marrow, but their subsequent development differs in an instructive way.
 
-Monocytes are released into the blood and mature into macrophages after reaching a tissue, so maturation happens at the destination. Lymphocytes undergo part of their development elsewhere, in lymphoid tissue, and the population in the blood includes cells at different stages of their lives and of their encounters with antigen. The cell that circulates is therefore not a finished product in either case, which is unusual among the formed elements: a red cell or a neutrophil in the blood is as developed as it will ever be, whereas an agranulocyte is on its way to becoming something.
+Monocytes can differentiate into macrophages or other myeloid cells in tissues. Many tissue macrophages also arise from embryonic precursors and may persist locally. Lymphocytes undergo part of their development elsewhere, in lymphoid tissue, and the population in the blood includes cells at different stages of their lives and of their encounters with antigen. Circulating cells may change their activity and differentiation in response to signals.

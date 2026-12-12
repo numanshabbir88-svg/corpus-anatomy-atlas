@@ -14,6 +14,85 @@
  ],
  "visuals": [
   "smooth-muscle-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What shape is a smooth muscle cell?",
+   "answer": "A typical smooth muscle cell is spindle-shaped, with tapering ends and one central nucleus."
+  },
+  {
+   "question": "Why do many profiles lack a visible nucleus?",
+   "answer": "A thin section may pass through a tapered part of the cell and miss its nucleus."
+  },
+  {
+   "question": "Why does smooth muscle lack striations?",
+   "answer": "Its contractile filaments are not organised into aligned sarcomeres."
+  },
+  {
+   "question": "What are dense bodies?",
+   "answer": "Dense bodies are intracellular anchoring sites for the contractile and intermediate filament networks."
+  },
+  {
+   "question": "Where is smooth muscle found?",
+   "answer": "It is found in the walls of many hollow organs and vessels, among other locations."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "smooth-muscle-cell-detail",
+   "alt": "Schematic spindle-shaped smooth muscle cell showing nucleus and simplified internal filaments.",
+   "caption": "Conceptual smooth muscle cell; dense bodies and filaments are simplified and not visible individually in routine light microscopy. Not a micrograph or to scale. The diagram does not show a tissue sheet or nerve supply.",
+   "hotspots": [
+    {
+     "name": "Cell outline",
+     "point": [
+      30,
+      54
+     ],
+     "label": [
+      12,
+      20
+     ],
+     "href": "/histology/smooth-muscle-tissue/the-smooth-muscle-cell/#a-modest-cell"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      50,
+      49
+     ],
+     "label": [
+      12,
+      48
+     ],
+     "href": "/histology/smooth-muscle-tissue/the-smooth-muscle-cell/#what-is-inside-the-cell"
+    },
+    {
+     "name": "Dense body",
+     "point": [
+      60,
+      54
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/smooth-muscle-tissue/the-smooth-muscle-cell/#what-is-inside-the-cell"
+    },
+    {
+     "name": "Filaments",
+     "point": [
+      63,
+      44
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/smooth-muscle-tissue/the-smooth-muscle-cell/#around-the-cell"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -63,7 +142,7 @@ The pattern is consistent: wherever striated muscle has an elaborate structure, 
 
 Each smooth muscle cell is surrounded by a thin layer of material it secretes itself, and by fine fibres of the kind found in the connective tissues described in [connective tissue proper](/histology/connective-tissue-proper/). This is more than packing: the force a cell generates is transmitted to this surrounding material and so to the neighbouring cells and to the sheet as a whole.
 
-Smooth muscle cells therefore do something no striated muscle cell does. They produce their own extracellular material, which gives them a secretory role in addition to a contractile one, and this is one of the reasons the cells of a vessel wall are involved in the structure of the wall itself rather than merely sitting in it.
+Smooth muscle cells contribute to their own extracellular environment. They produce their own extracellular material, which gives them a secretory role in addition to a contractile one, and this is one of the reasons the cells of a vessel wall are involved in the structure of the wall itself rather than merely sitting in it.
 
 ## Recognising smooth muscle
 

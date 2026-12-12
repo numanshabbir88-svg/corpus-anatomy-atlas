@@ -7,7 +7,90 @@
  "angle": "Control and coordination",
  "objective": "Describe the several routes by which smooth muscle activity is controlled and how activity spreads between its cells.",
  "updated": "2026-12-07",
- "sources": ["seer-muscle-types", "seer-digestive-structure", "seer-vessels"]
+ "sources": [
+  "seer-muscle-types",
+  "seer-digestive-structure",
+  "seer-vessels"
+ ],
+ "faqs": [
+  {
+   "question": "What controls smooth muscle?",
+   "answer": "Depending on the tissue, autonomic nerves, hormones, local mediators and stretch can influence its activity."
+  },
+  {
+   "question": "What are autonomic varicosities?",
+   "answer": "They are swellings along autonomic nerve fibres that can release transmitter near smooth muscle cells."
+  },
+  {
+   "question": "What do gap junctions do?",
+   "answer": "They allow ions and small molecules to pass between neighbouring cells, supporting electrical coupling in many smooth muscles."
+  },
+  {
+   "question": "Are all smooth muscles coupled to the same degree?",
+   "answer": "No. Coupling and innervation vary by tissue and physiological role."
+  },
+  {
+   "question": "Can some smooth muscles be active without a command from the brain?",
+   "answer": "Yes. Local pacemaker and enteric mechanisms contribute to activity in some tissues, although external nerves can modify it."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "smooth-muscle-cell-detail",
+   "alt": "Schematic spindle-shaped smooth muscle cell showing nucleus and simplified internal filaments.",
+   "caption": "Conceptual smooth muscle cell; dense bodies and filaments are simplified and not visible individually in routine light microscopy. Not a micrograph or to scale. The diagram does not show a tissue sheet or nerve supply.",
+   "hotspots": [
+    {
+     "name": "Cell outline",
+     "point": [
+      30,
+      54
+     ],
+     "label": [
+      12,
+      20
+     ],
+     "href": "/histology/smooth-muscle-tissue/how-smooth-muscle-is-controlled/#not-one-master-but-several"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      50,
+      49
+     ],
+     "label": [
+      12,
+      48
+     ],
+     "href": "/histology/smooth-muscle-tissue/how-smooth-muscle-is-controlled/#gap-junctions-spreading-the-response"
+    },
+    {
+     "name": "Dense body",
+     "point": [
+      60,
+      54
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/smooth-muscle-tissue/how-smooth-muscle-is-controlled/#why-the-cell-responds-to-its-surroundings"
+    },
+    {
+     "name": "Filaments",
+     "point": [
+      63,
+      44
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/smooth-muscle-tissue/how-smooth-muscle-is-controlled/#innervation-without-a-junction-on-every-cell"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Not one master but several
@@ -42,11 +125,11 @@ The arrangement is economical. A tissue that works slowly, in sheets, and that d
 
 ## Gap junctions: spreading the response
 
-Neighbouring smooth muscle cells are connected by **gap junctions**: channels bridging both cell membranes and linking the cytoplasm of one cell to that of the next.
+In many smooth muscles, neighbouring cells are connected by **gap junctions**: channels bridging both cell membranes and linking the cytoplasm of one cell to that of the next.
 
 The effect is the same as in [cardiac muscle tissue](/histology/cardiac-muscle-tissue/), where these junctions within the intercalated disc make the heart behave as a single unit. In smooth muscle they allow activity to spread from cell to cell through a sheet, so that a stimulus reaching a few cells produces a response in many.
 
-This is what makes the diffuse innervation workable. A small number of cells receive the signal directly, and the rest are recruited through their connections, so a whole sheet contracts although most of its cells were never reached by a nerve.
+In well-coupled smooth muscle, a signal reaching some cells can spread to neighbours. The extent of coupling and direct innervation varies by tissue.
 
 The extent of this coupling differs between sites, and that difference is the basis of a traditional and useful division.
 
@@ -64,7 +147,7 @@ Contraction in all muscle is triggered by calcium, but in smooth muscle a large 
 
 The cell is also small, so its surface is large relative to its volume and nothing within it is far from the membrane. A signal arriving at the surface affects the whole cell without needing a system of inward tubules of the kind striated muscle requires, as noted in [the smooth muscle cell](/histology/smooth-muscle-tissue/the-smooth-muscle-cell/).
 
-The response is slow by the standards of striated muscle, because entry across the membrane and diffusion through the cytoplasm take time. For a tissue whose work is measured in seconds rather than milliseconds, this is no disadvantage.
+Smooth muscle responses are generally slower than those of striated muscle, reflecting signalling and contractile kinetics as well as calcium handling. For a tissue whose work is measured in seconds rather than milliseconds, this is no disadvantage.
 
 ## The nerve plexus of the gut
 
@@ -80,9 +163,9 @@ Nerves arriving from outside modify this local control rather than replacing it,
 
 Collected in one place, the contrast is instructive.
 
-**Skeletal muscle** is entirely dependent on nerves, with one junction per fibre, and grades its force by recruiting more fibres. Nothing else influences it directly.
+**Skeletal muscle** normally receives motor-nerve input at neuromuscular junctions and grades force through motor-unit recruitment and firing rate. Its performance is also affected by metabolic and other conditions.
 
-**Cardiac muscle** generates its own rhythm, is electrically coupled throughout, and uses nerves and hormones only to modify rate and force.
+**Cardiac muscle** includes pacemaker cells and is electrically coupled within functional pathways; nerves, hormones and local conditions modify cardiac activity.
 
 **Smooth muscle** is influenced by nerves, hormones, stretch and local conditions together, is coupled to a variable degree, and in some sites generates its own slow rhythm.
 

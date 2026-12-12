@@ -7,24 +7,105 @@
  "angle": "Growth, renewal and regeneration",
  "objective": "Explain why smooth muscle regenerates better than the other two muscle types and how its sheets enlarge.",
  "updated": "2026-12-07",
- "sources": ["seer-muscle-tissue", "statpearls-connective", "seer-genital-tract"]
+ "sources": [
+  "seer-muscle-tissue",
+  "statpearls-connective",
+  "seer-genital-tract",
+  "cardiac-regeneration-strategies",
+  "muscle-stem-sources"
+ ],
+ "faqs": [
+  {
+   "question": "What is smooth muscle hypertrophy?",
+   "answer": "Hypertrophy is an increase in the size of existing smooth muscle cells."
+  },
+  {
+   "question": "What is hyperplasia?",
+   "answer": "Hyperplasia is an increase in cell number through proliferation."
+  },
+  {
+   "question": "How does the uterine muscle change during pregnancy?",
+   "answer": "The myometrium enlarges through substantial cell growth and changes in cell number and extracellular matrix."
+  },
+  {
+   "question": "Can smooth muscle repair after injury?",
+   "answer": "Some smooth muscle cells can proliferate, but repair varies by tissue and injury and may include fibrosis."
+  },
+  {
+   "question": "How does skeletal muscle regeneration differ?",
+   "answer": "Skeletal muscle relies importantly on satellite cells that proliferate and contribute to repair of muscle fibres."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "smooth-muscle-cell-detail",
+   "alt": "Schematic spindle-shaped smooth muscle cell showing nucleus and simplified internal filaments.",
+   "caption": "Conceptual smooth muscle cell; dense bodies and filaments are simplified and not visible individually in routine light microscopy. Not a micrograph or to scale. The diagram does not show a tissue sheet or nerve supply.",
+   "hotspots": [
+    {
+     "name": "Cell outline",
+     "point": [
+      30,
+      54
+     ],
+     "label": [
+      12,
+      20
+     ],
+     "href": "/histology/smooth-muscle-tissue/smooth-muscle-growth-and-repair/#smooth-muscle-and-cell-division"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      50,
+      49
+     ],
+     "label": [
+      12,
+      48
+     ],
+     "href": "/histology/smooth-muscle-tissue/smooth-muscle-growth-and-repair/#two-routes-to-a-larger-muscle-mass"
+    },
+    {
+     "name": "Dense body",
+     "point": [
+      60,
+      54
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/smooth-muscle-tissue/smooth-muscle-growth-and-repair/#where-new-smooth-muscle-comes-from-besides-division"
+    },
+    {
+     "name": "Filaments",
+     "point": [
+      63,
+      44
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/smooth-muscle-tissue/smooth-muscle-growth-and-repair/#repair-with-muscle-not-only-with-scar"
+    }
+   ]
+  }
+ ]
 }
 ---
-## The ability the other two gave up
+## Smooth muscle and cell division
 
-Of the three muscle types, only smooth muscle keeps a capacity that most tissues in the body take for granted: its cells can **divide**.
+Smooth muscle cells retain a capacity to change phenotype and proliferate in some settings. The extent of that response differs by tissue, stimulus and injury.
 
-The other two cannot, and in each case the reason is structural. A skeletal muscle fibre is a single enormous cell formed by the fusion of many, packed with sarcomeres in strict register, and it cannot be partitioned; it depends instead on a reserve of satellite cells, as described in [skeletal muscle tissue](/histology/skeletal-muscle-tissue/). A cardiac muscle cell has the same sarcomeric commitment together with the junctional complexity the heart requires, and it has no reserve population at all, which is why heart muscle is replaced by scar, as set out in [cardiac muscle tissue](/histology/cardiac-muscle-tissue/).
-
-A smooth muscle cell has neither handicap. It is small, it has a single nucleus, and its contractile filaments are arranged as a web anchored into dense bodies rather than as sarcomeres that must be rebuilt in register, which is the arrangement explained in [why smooth muscle has no striations](/histology/smooth-muscle-tissue/why-smooth-muscle-has-no-striations/). Such a cell can divide much as a fibroblast can, and resume contracting afterwards.
-
-The consequence runs through everything else in this article: smooth muscle can grow by making more cells, and it can repair itself with muscle rather than only with fibrous tissue.
+Mature skeletal muscle fibres do not normally divide; satellite cells are important for their repair. Adult mammalian cardiomyocyte turnover is very low, and regeneration after major injury is limited, as reviewed in cardiac regeneration research. Smooth muscle proliferation does not guarantee restoration of normal structure or function.
 
 ## Two routes to a larger muscle mass
 
 A sheet of smooth muscle that must do more work has both routes open to it, and it commonly uses both at once.
 
-**Individual cells enlarge.** A cell adds contractile material and extracellular material, increasing its size and the force it can generate. This is the only route available to striated muscle.
+**Individual cells enlarge.** A cell adds contractile material and extracellular material, increasing its size and the force it can generate. Skeletal muscle also grows through satellite-cell contributions to fibres.
 
 **The number of cells increases.** Existing cells divide, so the sheet gains cells rather than merely thicker ones.
 
@@ -40,7 +121,7 @@ Three features combine.
 
 **The cells enlarge substantially**, increasing both their length and their bulk.
 
-**The cells increase in number**, which a striated muscle could not do.
+**Cell number can increase**, particularly during the early stages of uterine growth.
 
 **Each cell can shorten by a large proportion of its length**, because its filaments are not limited by the overlap of a sarcomere. This is what allows a greatly stretched wall to contract effectively; a sarcomeric tissue stretched to the same degree would have pulled its filaments too far apart to generate useful force.
 
@@ -48,9 +129,9 @@ The wall also returns towards its former state afterwards, with cells reducing i
 
 ## Repair with muscle, not only with scar
 
-When smooth muscle is damaged, the surviving cells near the injury can divide and produce new muscle cells, so a defect may be filled with functioning tissue. This is the most favourable repair capacity of any muscle, and it is worth stating what makes the difference.
+When smooth muscle is damaged, the surviving cells near the injury can divide and produce new muscle cells, so a defect may be filled with functioning tissue. The degree of regeneration and fibrosis depends on the tissue and the injury.
 
-Repair of a specialised tissue requires a cell able to divide, a blood supply to support the work, and a framework to guide the new material into place. Smooth muscle has all three. Its own cells divide, so no reserve population is needed; the connective tissue between the cells carries capillaries throughout the sheet; and the extracellular material surrounding each cell, much of which the muscle cells secrete themselves, provides the scaffold.
+Repair of a specialised tissue requires a cell able to divide, a blood supply to support the work, and a framework to guide the new material into place. Smooth muscle has all three. Its own cells may proliferate, while other cell populations can also contribute in some settings; the connective tissue between the cells carries capillaries throughout the sheet; and the extracellular material surrounding each cell, much of which the muscle cells secrete themselves, provides the scaffold.
 
 The outcome is not unconditional. Where damage is extensive and the connective tissue framework and vessels are destroyed with the muscle, fibrous repair still predominates, and the result is a scar of the kind StatPearls describes among the functions of connective tissue: strong in tension, but not contractile. The principle established in bone, [cartilage](/histology/cartilage/) and heart muscle holds here too — the capacity to repair depends on whether the framework and the blood supply have survived, not on the importance of the tissue.
 
@@ -76,8 +157,4 @@ Both directions are useful to keep in mind when reading a section. The thickness
 
 ## Why smooth muscle ended up the most adaptable
 
-Collecting the argument, the capacity for growth and repair is not a privilege granted to smooth muscle but a consequence of its simplicity.
-
-The features that make the tissue slow — a small cell, one nucleus, no sarcomeres in register, no fusion into long fibres, no elaborate junction with a nerve — are precisely the features that leave it able to divide. Striated muscle bought speed and force with an organisation so specific that it cannot easily be rebuilt, while smooth muscle kept an arrangement loose enough to be remade.
-
-That is a trade worth recognising wherever it appears in histology. A highly ordered, highly specialised cell usually pays for its performance with the loss of the ability to replace itself, and the tissues that retain that ability are generally the ones that asked less of their cells in the first place.
+Smooth muscle retains useful plasticity: its cells can alter their contractile and synthetic behaviour, and some can proliferate. These properties support adaptation, but the amount and quality of repair depend on context and should not be inferred from cell shape alone.
