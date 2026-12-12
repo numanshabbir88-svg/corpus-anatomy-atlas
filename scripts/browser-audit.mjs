@@ -132,6 +132,19 @@ const epitheliumGlandArticles = [
   ['/histology/glands-and-glandular-epithelium/modes-of-secretion/', 5, '#the-question-the-classification-answers'],
   ['/histology/glands-and-glandular-epithelium/serous-and-mucous-cells/', 4, '#why-serous-cells-look-the-way-they-do'],
 ];
+const digestiveRespiratoryArticles = [
+  ['/histology/digestive-tract-histology/the-four-tunics/', 4, '#naming-the-four-tunics-in-order'],
+  ['/histology/digestive-tract-histology/oesophagus-and-stomach-junction/', 4, '#the-oesophageal-wall'],
+  ['/histology/digestive-tract-histology/gastric-mucosa-pits-and-glands/', 4, '#surface-pits-and-glands'],
+  ['/histology/digestive-tract-histology/small-intestinal-mucosa/', 4, '#villus-and-crypt-are-not-the-same-thing'],
+  ['/histology/digestive-tract-histology/colon-and-identifying-the-region/', 4, '#what-the-colon-is-for-structurally'],
+  ['/histology/respiratory-tract-histology/respiratory-epithelium/', 4, '#the-cells-present-and-what-each-contributes'],
+  ['/histology/respiratory-tract-histology/trachea-and-bronchial-wall/', 4, '#the-layers-from-the-lumen-outward'],
+  ['/histology/respiratory-tract-histology/bronchioles/', 4, '#a-definition-by-absence'],
+  ['/histology/respiratory-tract-histology/the-alveolar-wall/', 4, '#the-free-cells'],
+  ['/histology/respiratory-tract-histology/naming-the-airway-level/', 4, '#the-sequence-cheapest-observation-first'],
+];
+pages.push(...digestiveRespiratoryArticles.map(([path]) => path));
 pages.push(...epitheliumGlandArticles.map(([path]) => path));
 pages.push(...smoothBloodArticles.map(([path]) => path));
 pages.push(...boneFatArticles.map(([path]) => path));
@@ -226,6 +239,7 @@ try {
       ...boneFatArticles,
       ...smoothBloodArticles,
       ...epitheliumGlandArticles,
+      ...digestiveRespiratoryArticles,
       ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
       ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
       ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
@@ -233,7 +247,7 @@ try {
       ['/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', 6, '#the-peptide-stem'],
     ]) {
       await probe.goto(base + path, { waitUntil: 'load' });
-      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles, ...boneFatArticles, ...smoothBloodArticles, ...epitheliumGlandArticles].some(([articlePath]) => articlePath === path) &&
+      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles, ...boneFatArticles, ...smoothBloodArticles, ...epitheliumGlandArticles, ...digestiveRespiratoryArticles].some(([articlePath]) => articlePath === path) &&
           (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5))
         errors.push(`Article FAQ count ${path} @${width}`);
       const plate = probe.locator('.visual-plate').first();

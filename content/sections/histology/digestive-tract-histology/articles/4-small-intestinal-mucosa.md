@@ -6,8 +6,93 @@
  "description": "How the small intestinal mucosa multiplies its surface: folds, villi and microvilli, with the cells of the villus and of the crypt.",
  "angle": "Surface amplification and absorption",
  "objective": "Explain the three orders of surface amplification and identify the cell types of villus and crypt.",
- "updated": "2026-12-07",
- "sources": ["seer-intestine", "statpearls-epithelial", "seer-epithelial"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-intestine",
+  "statpearls-epithelial",
+  "seer-epithelial",
+  "anderson-tight-junction",
+  "tanaka-colonic-paneth"
+ ],
+ "faqs": [
+  {
+   "question": "How do villi and crypts differ?",
+   "answer": "Villi project into the lumen; crypts are epithelial invaginations between villi that contain proliferative and secretory cells."
+  },
+  {
+   "question": "What is the brush border?",
+   "answer": "It is the light-microscopic appearance of densely packed microvilli on the apical surface of absorptive cells."
+  },
+  {
+   "question": "What is a lacteal?",
+   "answer": "It is a lymphatic vessel in a villus core that carries absorbed dietary lipid packaged into chylomicrons."
+  },
+  {
+   "question": "Do tight junctions prevent all transport between cells?",
+   "answer": "No. They regulate selective paracellular movement, which varies with junction composition."
+  },
+  {
+   "question": "What structures help recognise the duodenum?",
+   "answer": "Submucosal Brunner glands are a useful clue, interpreted with the villous mucosa and the orientation of the section."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "intestinal-villi-crypts-detail",
+   "alt": "Small intestinal villi and crypts with supporting tissue.",
+   "caption": "Small intestinal villi and crypts with supporting tissue. Conceptual illustration, not a micrograph or to scale; features and proportions vary by specimen.",
+   "hotspots": [
+    {
+     "name": "Villus",
+     "point": [
+      29,
+      43
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/digestive-tract-histology/small-intestinal-mucosa/#villus-and-crypt-are-not-the-same-thing"
+    },
+    {
+     "name": "Crypt",
+     "point": [
+      37.5,
+      62
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/digestive-tract-histology/small-intestinal-mucosa/#cells-of-the-crypt"
+    },
+    {
+     "name": "Lamina propria",
+     "point": [
+      46,
+      50
+     ],
+     "label": [
+      88,
+      20
+     ],
+     "href": "/histology/digestive-tract-histology/small-intestinal-mucosa/#the-lamina-propria-of-a-villus"
+    },
+    {
+     "name": "Muscularis mucosae",
+     "point": [
+      52,
+      75
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/digestive-tract-histology/small-intestinal-mucosa/#a-surface-problem-solved-three-times-over"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A surface problem, solved three times over
@@ -34,7 +119,7 @@ Because sections are rarely perfectly oriented, villi are often cut across and a
 
 ## Cells of the villus surface
 
-**Absorptive cells** are tall columnar cells with a striated apical border, a basally placed nucleus and tight junctions sealing the spaces between them. The seal matters: it ensures that material absorbed from the lumen passes through the cells, where transporters determine what crosses, rather than leaking between them. This is the directional transport described in [epithelial tissue](/histology/epithelial-tissue/), and the small intestine is where it is most developed.
+**Absorptive cells** are tall columnar cells with a striated apical border and basally placed nuclei. Tight junctions regulate movement between cells, but they do not eliminate it: ions, water and other solutes may cross selectively by paracellular as well as transcellular routes. Permeability depends on junction composition, as reviewed by Anderson and Van Itallie.
 
 **Goblet cells** are scattered among them, shaped like a goblet with a narrow base and an expanded apex filled with mucus. Their number increases progressively along the length of the small intestine, so the proportion of goblet cells is a clue to how far along the tract a section was taken.
 
@@ -42,9 +127,9 @@ Because sections are rarely perfectly oriented, villi are often cut across and a
 
 ## Cells of the crypt
 
-**Dividing cells** occupy most of the crypt wall and are the source of every other cell type in the mucosa. Mitotic figures are readily found here and essentially nowhere else in the epithelium.
+**Dividing epithelial cells** are concentrated in the crypts, where stem and progenitor populations give rise to the intestinal epithelial lineages. The lamina propria contains other cell types that do not arise from these epithelial progenitors.
 
-**Antimicrobial secretory cells** sit at the base of the crypt in the small intestine. They are large, with conspicuous granules in the apical cytoplasm that take up acidic dyes strongly, so they appear as a ring of bright cells at the bottom of each crypt. Their presence identifies the small intestine, because they are a feature of this region and not of the colon.
+**Paneth cells** typically lie near the base of small-intestinal crypts and contain conspicuous eosinophilic apical granules with antimicrobial products. They can also occur in the normal proximal colon, so their presence alone does not establish the region.
 
 **Goblet cells** occur here too, becoming more frequent further along the tract.
 

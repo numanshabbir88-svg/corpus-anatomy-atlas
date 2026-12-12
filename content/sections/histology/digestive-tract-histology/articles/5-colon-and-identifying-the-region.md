@@ -6,8 +6,92 @@
  "description": "The colon at tissue level, the nerve networks in the gut wall, and a decision sequence for assigning an unlabelled gut section to a region.",
  "angle": "Comparison and regional diagnosis",
  "objective": "Describe the colonic mucosa and the enteric plexuses, and assign an unlabelled gut section to its region.",
- "updated": "2026-12-07",
- "sources": ["seer-intestine", "seer-digestive-structure", "seer-nervous-tissue"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-intestine",
+  "seer-digestive-structure",
+  "seer-nervous-tissue",
+  "tanaka-colonic-paneth"
+ ],
+ "faqs": [
+  {
+   "question": "What is a typical colonic mucosa?",
+   "answer": "It has a relatively flat surface without villi, numerous straight crypts and abundant goblet cells."
+  },
+  {
+   "question": "Do Paneth cells never occur in normal colon?",
+   "answer": "No. They can occur in the proximal colon, so their presence alone does not identify the small intestine."
+  },
+  {
+   "question": "Where is the submucosal plexus?",
+   "answer": "It lies within the submucosa and participates in local regulation of secretion and blood flow."
+  },
+  {
+   "question": "Where is the myenteric plexus?",
+   "answer": "It lies between the muscle layers of the muscularis externa and contributes to control of motility."
+  },
+  {
+   "question": "Can one feature identify every gut section?",
+   "answer": "No. Use the epithelial lining, mucosal architecture, wall structures, orientation and clinical context together."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "colonic-crypts-detail",
+   "alt": "Flat colonic mucosa with straight crypts.",
+   "caption": "Flat colonic mucosa with straight crypts. Conceptual illustration, not a micrograph or to scale; features and proportions vary by specimen.",
+   "hotspots": [
+    {
+     "name": "Surface",
+     "point": [
+      31,
+      34
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/digestive-tract-histology/colon-and-identifying-the-region/#what-the-colon-is-for-structurally"
+    },
+    {
+     "name": "Crypt",
+     "point": [
+      38.7,
+      52
+     ],
+     "label": [
+      12,
+      55
+     ],
+     "href": "/histology/digestive-tract-histology/colon-and-identifying-the-region/#what-the-colon-is-for-structurally"
+    },
+    {
+     "name": "Lamina propria",
+     "point": [
+      54,
+      54
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/digestive-tract-histology/colon-and-identifying-the-region/#what-the-colon-is-for-structurally"
+    },
+    {
+     "name": "Muscularis mucosae",
+     "point": [
+      60,
+      75
+     ],
+     "label": [
+      88,
+      55
+     ],
+     "href": "/histology/digestive-tract-histology/colon-and-identifying-the-region/#a-decision-sequence-for-an-unlabelled-section"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## What the colon is for, structurally
@@ -16,13 +100,13 @@ The colon recovers water and electrolytes from material that has already had its
 
 The mucosa reflects this precisely. The SEER account of the small and large intestine assigns water absorption to the large intestine, and the colonic mucosa is what water absorption plus lubrication looks like when built into tissue.
 
-**No villi.** The surface is flat. Villi exist to multiply surface area for nutrient absorption, and that job has already been done, so the colon does not pay the cost of maintaining them. A flat mucosal surface in a section of gut is the single most useful indicator of the colon.
+**No villi.** Normal colonic mucosa lacks villi and has a relatively flat surface. This is a useful clue alongside closely packed straight crypts and abundant goblet cells, but a single poorly oriented section may not establish the region.
 
 **Deep straight crypts.** The glands run straight down from the flat surface to the muscularis mucosae, packed closely and all of much the same length, giving the mucosa a regular test-tube-rack appearance on a well-oriented section.
 
 **Many goblet cells.** Goblet cells crowd both the surface and the crypts, far more numerous than in the small intestine. On a section they appear as pale, often empty-looking spaces among the stained cells, because routine processing washes out the mucus.
 
-**No antimicrobial secretory cells at the crypt base in most of the colon.** Their absence, combined with the absence of villi, separates colon from small intestine even in a poorly oriented section.
+**Paneth cells** are normally uncommon in much of the colon but can occur in the proximal colon. Their presence or absence alone is not a reliable way to distinguish colon from small intestine.
 
 ## Lymphoid tissue in the gut wall
 
@@ -58,10 +142,10 @@ The following order resolves most sections, and it is deliberately arranged so t
 
 **5. For a gastric mucosa, what is the ratio of pit to gland, and which cells dominate?** Shallow pits with long glands containing many conspicuous acid-producing cells indicate one region of the stomach; deep pits with shorter, more mucous glands indicate another.
 
-**6. Check the muscularis externa.** Skeletal muscle means upper oesophagus. Three orientations rather than two mean stomach. An outer layer gathered into separate bands rather than forming a continuous sheet means colon.
+**6. Check the muscularis externa.** Skeletal muscle can support an upper oesophageal identification in the right context. An additional oblique muscle layer can support stomach, and outer longitudinal bands can support colon; section plane and sampling limit the reliability of these features.
 
 **7. Check the outer covering.** A free surface with a single layer of flat cells means the tube hung within a cavity; connective tissue blending with the surroundings means it was fixed to the body wall.
 
 ## Why this works
 
-The sequence works because the plan of the wall is conserved and only the mucosa varies substantially, as set out in [the four tunics of the digestive tube](/histology/digestive-tract-histology/the-four-tunics/). The SEER description of the tract as a single continuous tube is not merely anatomical convenience; it reflects a wall built once and then adjusted, and the adjustments are concentrated where the contents are met. A reader who understands why each adjustment was made does not need to memorise the list, because each feature can be derived from what the region has to do.
+The general wall plan is shared, but mucosa, submucosal glands, muscle arrangement and outer covering all vary by region. Use multiple features and the section orientation together; no short decision sequence identifies every specimen with certainty.

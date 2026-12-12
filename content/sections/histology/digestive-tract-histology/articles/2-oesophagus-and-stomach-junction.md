@@ -6,13 +6,96 @@
  "description": "Oesophageal histology at tissue level and the abrupt epithelial change at the stomach, with the muscle transition along the same tube.",
  "angle": "Transition and regional change",
  "objective": "Describe the oesophageal wall, locate the epithelial junction with the stomach and explain why the change is abrupt.",
- "updated": "2026-12-07",
- "sources": ["seer-oesophagus", "statpearls-epithelial", "seer-epithelial"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-oesophagus",
+  "statpearls-epithelial",
+  "seer-epithelial"
+ ],
+ "faqs": [
+  {
+   "question": "What lines the normal oesophagus?",
+   "answer": "In humans it is predominantly non-keratinised stratified squamous epithelium."
+  },
+  {
+   "question": "What change occurs at the oesophagogastric junction?",
+   "answer": "The squamous oesophageal lining normally meets the columnar gastric lining, often at a relatively sharp transition."
+  },
+  {
+   "question": "Where are oesophageal glands found?",
+   "answer": "Mucous glands occur in the submucosa, with ducts passing towards the surface; glands may not be visible in every section."
+  },
+  {
+   "question": "How does oesophageal muscle vary along its length?",
+   "answer": "The upper part is predominantly skeletal muscle, the lower part smooth muscle, with a mixed region between."
+  },
+  {
+   "question": "What is the main purpose of the oesophageal lining?",
+   "answer": "It provides mechanical protection as swallowed material passes towards the stomach."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "digestive-wall-layers-detail",
+   "alt": "Generic digestive wall layers; the oesophageal junction and its specific lining are not shown.",
+   "caption": "Generic digestive wall layers; the oesophageal junction and its specific lining are not shown. Conceptual illustration, not a micrograph or to scale; features and proportions vary by specimen.",
+   "hotspots": [
+    {
+     "name": "Mucosa",
+     "point": [
+      48,
+      39
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/digestive-tract-histology/oesophagus-and-stomach-junction/#the-oesophageal-wall"
+    },
+    {
+     "name": "Submucosa",
+     "point": [
+      48,
+      53
+     ],
+     "label": [
+      12,
+      53
+     ],
+     "href": "/histology/digestive-tract-histology/oesophagus-and-stomach-junction/#the-oesophageal-wall"
+    },
+    {
+     "name": "Muscularis externa",
+     "point": [
+      60,
+      67
+     ],
+     "label": [
+      88,
+      20
+     ],
+     "href": "/histology/digestive-tract-histology/oesophagus-and-stomach-junction/#the-oesophageal-wall"
+    },
+    {
+     "name": "Outer covering",
+     "point": [
+      59,
+      76
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/digestive-tract-histology/oesophagus-and-stomach-junction/#why-the-outer-covering-changes-too"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A conduit, not an absorptive surface
 
-The oesophagus does one thing: it moves swallowed material from the pharynx to the stomach. It absorbs nothing. Its histology follows from that, and from the fact that the material passing through it is unprocessed, variable in temperature and often abrasive.
+The oesophagus primarily moves swallowed material from the pharynx to the stomach. It is not a major absorptive organ. Its lining also protects against abrasion by swallowed material.
 
 The lining is therefore a stratified squamous epithelium, the same class of epithelium that covers the outside of the body, and for the same reason. StatPearls, in its account of epithelial cells, places stratified squamous epithelium where mechanical protection is required, and the oesophagus is the clearest internal example. Unlike the epidermis, however, the oesophageal lining remains moist, so its surface cells retain their nuclei instead of becoming dead keratin plates.
 
@@ -26,7 +109,7 @@ The four-tunic plan set out in [the four tunics of the digestive tube](/histolog
 
 **The submucosa** contains glands. This is unusual; in most of the tract glands are confined to the mucosa. These glands produce mucus, their ducts cross the full thickness of the epithelium to reach the surface, and their presence in the submucosa is one of the identifying features of the region. A section showing glands in the submucosa, beneath a stratified squamous lining, is oesophagus.
 
-**The muscularis externa changes composition along the tube.** At the upper end the muscle is skeletal, at the lower end it is smooth, and in between the two are mixed. Finding skeletal muscle fibres, with their cross striations and multiple peripheral nuclei, in the wall of a tube lined by stratified squamous epithelium places the section in the upper oesophagus with no further evidence needed.
+**The muscularis externa changes composition along the tube.** In humans the upper portion is predominantly skeletal muscle, the lower portion smooth muscle, and the intervening region mixed. Skeletal muscle together with a squamous lining can suggest the upper oesophagus, but neither feature alone establishes the site.
 
 The reason for the mixture is functional rather than developmental accident. The start of swallowing is voluntary and must be fast; the remainder is involuntary and must be slow and sustained. A single tube therefore carries both kinds of muscle, graded along its length.
 
@@ -42,9 +125,9 @@ At the lower end the lining changes, and the change is one of the sharpest trans
 
 Two questions follow naturally, and both have structural answers.
 
-**Why so abrupt?** Because the two epithelia are maintained by separate populations of dividing cells, each renewing its own territory. There is no mechanism for producing a graded mixture, so the boundary is wherever the two populations meet.
+**Why so abrupt?** The normal squamocolumnar junction is often sharply defined, but its development and maintenance involve several cell populations and signalling pathways. A sharp border should not be taken as proof of one simple mechanism.
 
-**Why there?** Because the demands change there. Above the junction the lining meets swallowed material and needs mechanical protection; below it the lining meets the gastric contents and needs to secrete, and to protect itself chemically rather than mechanically. A simple columnar epithelium can secrete; a stratified squamous epithelium cannot do so usefully, because its surface cells are being shed continuously.
+**Why there?** The two surfaces encounter different conditions: the oesophageal lining provides mechanical protection, while gastric surface cells secrete mucus and contribute to chemical protection. These functional associations do not mean that squamous epithelia are incapable of secretion.
 
 The SEER account of the pharynx and oesophagus treats the tube as the passage leading to the stomach, and the junction is where that passage ends and the processing begins.
 

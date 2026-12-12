@@ -6,8 +6,92 @@
  "description": "The gastric mucosa in section: surface pits, the long glands beneath them, the cell types within a gland and the mucus layer above.",
  "angle": "Regional mucosa in detail",
  "objective": "Identify gastric pits and glands on a section and name the cell populations along the length of a gland.",
- "updated": "2026-12-07",
- "sources": ["seer-stomach", "statpearls-epithelial", "seer-epithelial"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-stomach",
+  "statpearls-epithelial",
+  "seer-epithelial",
+  "gastric-lineages"
+ ],
+ "faqs": [
+  {
+   "question": "What is a gastric pit?",
+   "answer": "It is a surface invagination into which one or more gastric glands open."
+  },
+  {
+   "question": "How do gastric glands vary by region?",
+   "answer": "Corpus glands typically have prominent parietal and chief cells, whereas antral glands are generally more mucous, with deeper pits."
+  },
+  {
+   "question": "What do parietal cells secrete?",
+   "answer": "They secrete acid and intrinsic factor; their abundance and distribution vary across the stomach."
+  },
+  {
+   "question": "What do chief cells produce?",
+   "answer": "Chief cells in the gastric corpus produce pepsinogen, a precursor of the digestive enzyme pepsin."
+  },
+  {
+   "question": "Where are gastric progenitor cells found?",
+   "answer": "A major proliferative compartment in the corpus is the isthmus; other progenitor populations exist and vary with region and condition."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gastric-pits-glands-detail",
+   "alt": "Gastric mucosa with pits and underlying glands.",
+   "caption": "Gastric mucosa with pits and underlying glands. Conceptual illustration, not a micrograph or to scale; features and proportions vary by specimen.",
+   "hotspots": [
+    {
+     "name": "Surface",
+     "point": [
+      33,
+      33
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/digestive-tract-histology/gastric-mucosa-pits-and-glands/#surface-pits-and-glands"
+    },
+    {
+     "name": "Pit",
+     "point": [
+      41,
+      40
+     ],
+     "label": [
+      12,
+      50
+     ],
+     "href": "/histology/digestive-tract-histology/gastric-mucosa-pits-and-glands/#surface-pits-and-glands"
+    },
+    {
+     "name": "Gland",
+     "point": [
+      59,
+      56
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/digestive-tract-histology/gastric-mucosa-pits-and-glands/#cells-along-the-length-of-a-gland"
+    },
+    {
+     "name": "Muscularis mucosae",
+     "point": [
+      60,
+      75
+     ],
+     "label": [
+      88,
+      55
+     ],
+     "href": "/histology/digestive-tract-histology/gastric-mucosa-pits-and-glands/#the-mucosa-as-a-whole-on-a-section"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A mucosa with two incompatible jobs
@@ -30,11 +114,11 @@ The ratio of pit depth to gland length varies between regions of the stomach and
 
 ## Cells along the length of a gland
 
-Reading a gastric gland means reading it from top to bottom, because the populations are arranged in order.
+Gastric glands differ between the corpus and antrum. The distribution below describes the typical corpus rather than every region of the stomach.
 
 **Mucous cells** line the pit and the neck of the gland. They are pale, with the nucleus pushed towards the base of the cell by accumulated product, and routine processing washes much of that product out, so the upper part of the cell often looks empty.
 
-**Dividing cells** occupy a short zone at the junction of pit and gland. This is the only part of the mucosa where division occurs, and from here cells move in both directions: upward to replace the surface, and downward to replace the gland. Replacement of the surface is rapid, which matters, because the surface is the layer that takes the chemical punishment.
+**Dividing cells** are prominent in the isthmus of corpus glands and supply cells that move towards both the surface and the gland. Proliferation and progenitor populations also occur in other gastric compartments, and their contributions vary by region and condition.
 
 **Acid-producing cells** occupy the upper and middle part of the gland. They are large, roughly triangular or rounded, and their cytoplasm takes up acidic dyes strongly, so they appear as conspicuous pink or red cells among paler neighbours. The reason for that staining behaviour is instructive: these cells are packed with mitochondria, because moving hydrogen ions against an enormous concentration gradient requires a great deal of energy, and mitochondria are protein-rich. A cell whose appearance is dominated by its energy supply is a cell doing expensive work.
 

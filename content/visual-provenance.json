@@ -537,5 +537,61 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "digestive-wall-layers-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/digestive-tract-histology/digestive-wall-layers-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "gastric-pits-glands-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/digestive-tract-histology/gastric-pits-glands-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "intestinal-villi-crypts-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/digestive-tract-histology/intestinal-villi-crypts-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "colonic-crypts-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/digestive-tract-histology/colonic-crypts-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "respiratory-epithelium-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/respiratory-tract-histology/respiratory-epithelium-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "large-airway-wall-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/respiratory-tract-histology/large-airway-wall-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "bronchiole-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/respiratory-tract-histology/bronchiole-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "alveolar-septum-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/respiratory-tract-histology/alveolar-septum-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }

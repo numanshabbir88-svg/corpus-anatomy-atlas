@@ -6,8 +6,92 @@
  "description": "The alveolar septum at tissue level: type I and type II cells, the fused basement membrane, the capillary network and the free macrophages.",
  "angle": "Gas exchange surface",
  "objective": "Describe the layers crossed by a gas molecule between air and blood and explain the roles of the two alveolar cell types.",
- "updated": "2026-12-07",
- "sources": ["seer-bronchi", "statpearls-epithelial", "seer-ventilation"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-bronchi",
+  "statpearls-epithelial",
+  "seer-ventilation",
+  "alveolar-repair"
+ ],
+ "faqs": [
+  {
+   "question": "What does a type I alveolar cell do?",
+   "answer": "Its thin, broad cytoplasm covers most of the alveolar surface and forms part of the gas-exchange barrier."
+  },
+  {
+   "question": "What do type II alveolar cells produce?",
+   "answer": "They produce pulmonary surfactant, which reduces surface tension in the fluid lining alveoli."
+  },
+  {
+   "question": "How is the alveolar epithelium repaired?",
+   "answer": "Type II cells can self-renew and differentiate into type I cells; contributions can vary with the injury and experimental context."
+  },
+  {
+   "question": "What is the blood–air barrier?",
+   "answer": "At its thinnest it includes alveolar epithelium, closely apposed basement membranes and capillary endothelium, together with the surface lining film."
+  },
+  {
+   "question": "What do alveolar macrophages do?",
+   "answer": "They ingest particles and microbes in air spaces and contribute to pulmonary defence and clearance."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "alveolar-septum-detail",
+   "alt": "Simplified alveolar septum with type II cell, capillary and macrophage.",
+   "caption": "Simplified alveolar septum with type II cell, capillary and macrophage. Conceptual illustration, not a micrograph or to scale; features and proportions vary by specimen.",
+   "hotspots": [
+    {
+     "name": "Macrophage",
+     "point": [
+      32,
+      34
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/respiratory-tract-histology/the-alveolar-wall/#the-free-cells"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      39,
+      51
+     ],
+     "label": [
+      12,
+      55
+     ],
+     "href": "/histology/respiratory-tract-histology/the-alveolar-wall/#what-a-septum-contains"
+    },
+    {
+     "name": "Type II cell",
+     "point": [
+      57,
+      46
+     ],
+     "label": [
+      88,
+      20
+     ],
+     "href": "/histology/respiratory-tract-histology/the-alveolar-wall/#the-two-epithelial-cells"
+    },
+    {
+     "name": "Type I cell",
+     "point": [
+      39,
+      46
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/respiratory-tract-histology/the-alveolar-wall/#the-two-epithelial-cells"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The requirement that sets everything else
@@ -30,13 +114,13 @@ The elastic fibres deserve a note. They are what allows the lung to recoil after
 
 ## The two epithelial cells
 
-**Type I cells** cover most of the alveolar surface. Each is extraordinarily thin and extraordinarily broad, spread out over a wide area with only a small thickening where the nucleus sits. They cannot divide. On a section they are almost invisible: the septum appears as a thin line, and the cells that make up its surface are at the limit of what light microscopy can show, so their existence is usually inferred from the nuclei that bulge slightly from the septal surface.
+**Type I cells** cover most of the alveolar surface. Each is very thin and broad, with a small thickening around the nucleus. They are hard to distinguish in routine sections. Type II cells are an important source of replacement type I cells, although type I cell plasticity has been reported in some experimental contexts.
 
 **Type II cells** are rounded and bulge into the air space, usually sitting in the corners where septa meet. Their cytoplasm is more abundant and they contain granules holding the material they secrete.
 
 The contrast between the two is a standard source of confusion and resolves immediately once it is stated as two separate counts. Type I cells are fewer in number but cover the great majority of the surface. Type II cells are more numerous but, being compact, cover only a small fraction of it. Both statements are true at once, and which one sounds surprising depends on which quantity is being counted.
 
-The type II cell has two jobs. It produces the substance that lowers surface tension in the fluid film lining the alveolus, and it serves as the reserve population from which type I cells are replaced after injury, since type I cells cannot divide themselves. StatPearls, in its account of epithelial cells, notes that epithelia maintain themselves by division, and here the dividing cell and the working cell are different cells.
+Type II cells produce pulmonary surfactant, which lowers surface tension. They can also self-renew and differentiate into type I cells during repair; the contribution of different cell populations varies with the context.
 
 ## Why surface tension matters structurally
 
@@ -60,7 +144,7 @@ Thickening of that line, by accumulation of fluid or fibrous tissue in the inter
 
 ## The free cells
 
-Macrophages lie within the air spaces, resting on the surface rather than embedded in the septum, and move over it. They take up inhaled particles that have evaded the clearance mechanisms of the conducting airways described in [bronchioles: where cartilage runs out](/histology/respiratory-tract-histology/bronchioles/), and they are the only line of removal available at this level, since there are no cilia and no mucus here.
+Alveolar macrophages move over the air-space surface and ingest inhaled particles that escape conducting-airway clearance, described in [bronchioles: where cartilage runs out](/histology/respiratory-tract-histology/bronchioles/). They are important, but not the only component of alveolar defence or particle removal.
 
 Their appearance on a section is distinctive: a rounded cell with abundant cytoplasm lying free in a space, often containing visible ingested material. Finding such cells is normal, and the character of what they contain is informative, since particles that have been inhaled accumulate within them and remain visible.
 

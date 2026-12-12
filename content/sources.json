@@ -745,5 +745,41 @@
   "url": "https://pubmed.ncbi.nlm.nih.gov/10980670/",
   "verified": "2026-12-09",
   "use": "cite"
+ },
+ "gastric-lineages": {
+  "title": "Willet SG, Mills JC. Stomach Organ and Cell Lineage Differentiation: From Embryogenesis to Adult Homeostasis. Cell Mol Gastroenterol Hepatol. 2016;2:546–559",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5025260/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "airway-mucus-brush": {
+  "title": "Hall-Stoodley L, McCoy KS. Biofilm aggregates and the host airway-microbial interface. Front Cell Infect Microbiol. 2022;12:969326",
+  "url": "https://www.frontiersin.org/journals/cellular-and-infection-microbiology/articles/10.3389/fcimb.2022.969326/full",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "human-small-airway-mucin": {
+  "title": "Hill DB, Button B, Rubinstein M, Boucher RC. Physiology and pathophysiology of human airway mucus. Physiol Rev. 2022;102:1757–1836",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9665957/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "respiratory-histology-guide": {
+  "title": "Histology: respiratory system",
+  "url": "https://pressbooks.pub/rbtallitsch/chapter/chapter-10-respiratory-system/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "alveolar-repair": {
+  "title": "Yamagata A, Weng A. Regenerative and repair roles of alveolar epithelial cells following lung injury",
+  "url": "https://journals.physiology.org/doi/full/10.1152/ajplung.00421.2025",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "tanaka-colonic-paneth": {
+  "title": "Tanaka M et al. Spatial distribution and histogenesis of colorectal Paneth cell metaplasia in idiopathic inflammatory bowel disease. J Gastroenterol Hepatol. 2001;16:1353–1359",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/11851832/",
+  "verified": "2026-12-09",
+  "use": "cite"
  }
 }

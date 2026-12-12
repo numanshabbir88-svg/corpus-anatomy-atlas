@@ -6,8 +6,93 @@
  "description": "What defines a bronchiole at tissue level: no cartilage, no glands, a proportionally thick muscle coat and club cells in the lining.",
  "angle": "Small airway structure",
  "objective": "Define a bronchiole histologically and explain how a small airway is held open without cartilage.",
- "updated": "2026-12-07",
- "sources": ["seer-bronchi", "statpearls-epithelial", "seer-epithelial"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-bronchi",
+  "statpearls-epithelial",
+  "seer-epithelial",
+  "human-small-airway-mucin",
+  "respiratory-histology-guide"
+ ],
+ "faqs": [
+  {
+   "question": "How is a bronchiole distinguished from a bronchus?",
+   "answer": "Bronchioles lack cartilage and submucosal glands in their walls, but a single section may not show every feature of a bronchus."
+  },
+  {
+   "question": "What are club cells?",
+   "answer": "They are non-ciliated secretory airway cells that contribute to protection and can act as progenitors in repair."
+  },
+  {
+   "question": "Is mucus absent from all bronchioles?",
+   "answer": "No. Mucus and mucociliary clearance extend into small airways, with regional differences in cell types and mucin production."
+  },
+  {
+   "question": "What is a terminal bronchiole?",
+   "answer": "It is the final conducting bronchiole before respiratory bronchioles; classifying a single profile can be difficult."
+  },
+  {
+   "question": "What identifies a respiratory bronchiole?",
+   "answer": "Alveoli open from portions of its wall, interrupting the bronchiolar epithelium; tissue context is important."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "bronchiole-detail",
+   "alt": "Simplified bronchiole in surrounding lung tissue.",
+   "caption": "Simplified bronchiole in surrounding lung tissue. Conceptual illustration, not a micrograph or to scale; features and proportions vary by specimen.",
+   "hotspots": [
+    {
+     "name": "Airway lumen",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/respiratory-tract-histology/bronchioles/#a-definition-by-absence"
+    },
+    {
+     "name": "Epithelium",
+     "point": [
+      38,
+      50
+     ],
+     "label": [
+      12,
+      55
+     ],
+     "href": "/histology/respiratory-tract-histology/bronchioles/#the-lining-and-the-club-cell"
+    },
+    {
+     "name": "Muscle",
+     "point": [
+      66,
+      50
+     ],
+     "label": [
+      88,
+      20
+     ],
+     "href": "/histology/respiratory-tract-histology/bronchioles/#a-relatively-thick-muscle-coat"
+    },
+    {
+     "name": "Surrounding lung",
+     "point": [
+      71,
+      32
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/respiratory-tract-histology/bronchioles/#held-open-from-the-outside"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A definition by absence
@@ -38,22 +123,22 @@ The muscle also explains why the small airways are the site at which airflow res
 
 ## The lining, and the club cell
 
-The epithelium changes along the bronchiolar tree. In the larger bronchioles it is a simple ciliated columnar epithelium; further along it becomes simple ciliated cuboidal; in the smallest conducting bronchioles cilia become sparse.
+The epithelium changes along the bronchiolar tree. Larger bronchioles may retain pseudostratified ciliated epithelium; more distally the lining becomes lower and generally simple columnar to cuboidal, with regional variation.
 
-Mucus-producing cells become scarcer and then disappear, and a different secretory cell takes their place. These cells, commonly called club cells, are rounded or dome-shaped, lack cilia, and contain granules in their apical cytoplasm. They are the characteristic non-ciliated cell of the bronchiolar lining, and they do several things.
+Goblet cells generally become less frequent towards the distal airways, while club cells are prominent among the non-ciliated bronchiolar cells. Club cells are often dome-shaped and contain apical secretory granules.
 
-They produce a watery secretion rather than viscous mucus, which suits an airway too narrow to tolerate a thick mucus blanket; mucus in a bronchiole would obstruct it. They contribute material that detoxifies inhaled substances. And they act as a reserve population able to divide and replace lost lining cells, which matters because the bronchiolar epithelium has no basal cell population of the kind found in the large airways.
+Club cells contribute secretory and protective products, participate in xenobiotic metabolism, and can serve as progenitors in airway repair. Human small-airway club cells can express the mucin MUC5B; their products and distribution vary along the airway.
 
 StatPearls notes in its account of epithelial cells that these tissues are among the most mitotically active in the body, and in the bronchiole that activity is concentrated in a cell that also has secretory and metabolic work to do.
 
-## Why there is no mucus here
+## Mucus and clearance in small airways
 
-It is worth asking directly why the airway abandons mucus clearance at this level, given how useful it is higher up.
+Mucociliary clearance extends into small airways, though mucus-producing cell populations and clearance properties vary by airway level.
 
-The mucociliary apparatus works by moving a sheet of viscous material along a surface, and that requires a lumen wide enough for the sheet not to occlude it and a ciliated surface large enough to shift it. In a tube of small diameter, a layer of mucus thick enough to be effective would occupy a substantial share of the cross-section, and the surface area available to move it is small. A thin watery secretion is the better choice, and particles that reach this far are dealt with by the free cells in the air spaces instead, as described in [the alveolar wall and the blood-air barrier](/histology/respiratory-tract-histology/the-alveolar-wall/).
+Mucus is not absent from all bronchioles. Human studies have identified MUC5B-producing club cells in small airways. Particles that reach the gas-exchange region may also be handled by alveolar macrophages, as described in [the alveolar wall and the blood-air barrier](/histology/respiratory-tract-histology/the-alveolar-wall/).
 
 ## The transition to gas exchange
 
 The conducting bronchioles give way to respiratory bronchioles, in which alveoli open directly off the wall. These are transitional in the fullest sense: part of the wall is still a conducting tube with a cuboidal lining and a little muscle, and part of it is already gas exchange surface.
 
-On a section a respiratory bronchiole appears as a small channel whose wall is interrupted at intervals by openings into air spaces, so the lining is discontinuous. Finding a tube whose wall is partly lining and partly open is unambiguous evidence of this level, and it marks the end of the conducting system. Beyond it the wall has nothing left but the septa discussed in the following article, and the strategy for assigning any given profile to a level is set out in [naming the airway level from a section](/histology/respiratory-tract-histology/naming-the-airway-level/).
+A respiratory bronchiole has openings into alveoli interrupting its bronchiolar wall; alveolar epithelium continues around the openings. A single section can be difficult to classify, and serial sections or surrounding anatomy may be needed to distinguish it from other distal airways. Alveolar ducts lie further along the pathway.
