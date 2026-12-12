@@ -15,6 +15,85 @@
  "visuals": [
   "adipose-tissue-ai",
   "connective-tissue-ai"
+ ],
+ "faqs": [
+  {
+   "question": "How is adipose tissue organised?",
+   "answer": "Adipocytes are supported by extracellular matrix and organised into groups with connective tissue, vessels and nerves."
+  },
+  {
+   "question": "What surrounds individual adipocytes?",
+   "answer": "A fine extracellular support network including reticular fibres surrounds adipocytes."
+  },
+  {
+   "question": "What are adipose tissue septa?",
+   "answer": "They are connective-tissue partitions that can divide fat into lobules and carry vessels and nerves."
+  },
+  {
+   "question": "Why does adipose tissue have capillaries?",
+   "answer": "Capillaries support exchange of oxygen, nutrients and metabolites with the tissue."
+  },
+  {
+   "question": "Are all adipose depots functionally identical?",
+   "answer": "No. Depots differ in location, cellular composition and relative storage, signalling and mechanical roles."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "adipocyte-types-detail",
+   "alt": "Conceptual white and brown adipocytes with lipid droplets and a nearby capillary.",
+   "caption": "Conceptual comparison of white and brown adipocytes in life; they are not necessarily adjacent. Lipid is often extracted in routine sections. Mitochondria are not individually shown; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "White adipocyte",
+     "point": [
+      25.8,
+      52
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/adipose-tissue/organisation-and-blood-supply/#fat-has-an-architecture"
+    },
+    {
+     "name": "Peripheral nucleus",
+     "point": [
+      27,
+      47.8
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/adipose-tissue/organisation-and-blood-supply/#what-to-look-for-on-a-section"
+    },
+    {
+     "name": "Lipid droplet",
+     "point": [
+      40,
+      49
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/adipose-tissue/organisation-and-blood-supply/#fat-has-an-architecture"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      53,
+      75.8
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/adipose-tissue/organisation-and-blood-supply/#why-the-blood-supply-is-so-generous"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -26,7 +105,7 @@ Three levels of organisation are worth distinguishing: the fibre network around 
 
 ## The fibre network around each cell
 
-Each adipocyte is supported by a fine basket of **reticular fibres**, the delicate collagen network that the SEER Training module on connective tissue associates with support of cells in several tissues. The network does the mechanical work that the cell cannot do for itself. An adipocyte is a thin-walled bag of lipid with very little cytoplasm and no internal skeleton to speak of; left unsupported, a mass of such cells would deform freely. The reticular network holds each one in place and transmits load between neighbours.
+Each adipocyte is supported by a fine basket of **reticular fibres**, the delicate collagen network that the SEER Training module on connective tissue associates with support of cells in several tissues. The network does the mechanical work that the cell cannot do for itself. An adipocyte has a thin cytoplasmic rim around its lipid store and an organised cytoskeleton. The surrounding extracellular network also contributes support. The reticular network holds each one in place and transmits load between neighbours.
 
 This also explains the polygonal outlines seen in sections of well-packed adipose tissue. The cells are spheres in isolation, but pressed together within a supporting network they flatten against each other, so each takes on a many-sided outline. Where the tissue is loosely packed, the cells remain rounder.
 

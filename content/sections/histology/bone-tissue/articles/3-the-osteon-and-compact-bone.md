@@ -7,7 +7,90 @@
  "angle": "The structural unit of compact bone",
  "objective": "Describe the osteon and explain why the diffusion limit in mineralised matrix dictates its size and arrangement.",
  "updated": "2026-12-07",
- "sources": ["seer-bone-tissue", "statpearls-bones", "seer-bone-classes"]
+ "sources": [
+  "seer-bone-tissue",
+  "statpearls-bones",
+  "seer-bone-classes"
+ ],
+ "faqs": [
+  {
+   "question": "What is an osteon?",
+   "answer": "An osteon is a roughly cylindrical unit of compact bone with concentric lamellae around a central canal."
+  },
+  {
+   "question": "What is in a central canal?",
+   "answer": "A central canal contains small blood vessels and connective tissue and may contain nerve fibres."
+  },
+  {
+   "question": "What are osteocyte lacunae?",
+   "answer": "They are small spaces in bone matrix that house osteocytes."
+  },
+  {
+   "question": "What do canaliculi connect?",
+   "answer": "Canaliculi form a fine network between lacunae and toward vascular surfaces, allowing exchange and cell communication."
+  },
+  {
+   "question": "What are interstitial lamellae?",
+   "answer": "They are lamellar fragments between osteons, often remnants of earlier bone remodelling."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "compact-bone-osteon-detail",
+   "alt": "Schematic osteon showing a central canal, concentric lamellae and osteocyte lacunae.",
+   "caption": "Schematic compact-bone osteon in cross section. Lacunae and canaliculi are simplified; other bone cell types are not shown. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Central canal",
+     "point": [
+      50,
+      48.9
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/bone-tissue/the-osteon-and-compact-bone/#what-an-osteon-is"
+    },
+    {
+     "name": "Lamella",
+     "point": [
+      50,
+      24
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/bone-tissue/the-osteon-and-compact-bone/#what-an-osteon-is"
+    },
+    {
+     "name": "Osteocyte lacuna",
+     "point": [
+      61.7,
+      42.2
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/bone-tissue/the-osteon-and-compact-bone/#what-an-osteon-is"
+    },
+    {
+     "name": "Canaliculi",
+     "point": [
+      63,
+      43
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/bone-tissue/the-osteon-and-compact-bone/#the-canalicular-network"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The problem the osteon solves
@@ -22,7 +105,7 @@ The **osteon** is that organisation. Compact bone is not a solid mass with vesse
 
 An osteon is a cylinder of bone a fraction of a millimetre across, running for the most part along the length of the bone. Its parts are few.
 
-**A central canal** lies on the axis, containing a small artery, a vein and a nerve, with a little connective tissue around them.
+**A central canal** lies on the axis, containing small vessels and connective tissue and sometimes nerve fibres; its contents vary.
 
 **Concentric lamellae** of mineralised matrix surround the canal, arranged like the rings visible on the cut end of a tree trunk. Within one lamella the collagen runs in a single direction, and that direction changes from lamella to lamella, the laminated arrangement described in [the bone matrix: collagen and mineral](/histology/bone-tissue/the-bone-matrix/).
 
@@ -38,7 +121,7 @@ The canaliculi deserve attention, because they are what makes the whole scheme w
 
 Each osteocyte extends slender processes into these channels, and the processes of adjacent cells meet within them. The result is a continuous network running from the central canal out through the lamellae, with fluid in the channels around the cell processes. Material passing from the vessel in the canal into that fluid can reach cells several lamellae away, in a relay from one lacuna to the next.
 
-Two consequences follow. The network must be continuous: a break in it isolates the cells beyond the break, which then die. And the network sets the maximum radius of the osteon, because a relay of this kind becomes ineffective beyond a certain distance.
+The lacunocanalicular network supports communication and transport between cells and vascular surfaces; its architecture and local supply contribute to the limits of osteon size.
 
 On a ground section of undecalcified bone, the canaliculi are strikingly visible as fine lines radiating from each lacuna, and this appearance is one of the most distinctive sights in histology. On a decalcified, routinely stained section they are much less obvious.
 

@@ -5,9 +5,93 @@
  "h1": "Spongy Bone: A Lattice of Trabeculae, and the Marrow Between Them",
  "description": "Cancellous bone is a lattice of struts aligned with the loads a bone carries, giving stiffness for little material, with marrow filling the spaces between.",
  "angle": "Cancellous architecture and the marrow space",
- "objective": "Explain why spongy bone needs no osteons and how its trabecular pattern relates to the loads on the bone.",
+ "objective": "Describe trabecular bone architecture, marrow spaces and the relationship of structure to loading.",
  "updated": "2026-12-07",
- "sources": ["seer-bone-tissue", "statpearls-bones", "seer-bone-classes"]
+ "sources": [
+  "seer-bone-tissue",
+  "statpearls-bones",
+  "seer-bone-classes",
+  "lozupone-trabecular-osteons"
+ ],
+ "faqs": [
+  {
+   "question": "What is spongy bone?",
+   "answer": "Spongy or cancellous bone consists of a network of trabeculae with marrow-filled spaces between them."
+  },
+  {
+   "question": "What are trabeculae?",
+   "answer": "They are interconnected plates and struts of bone within cancellous tissue."
+  },
+  {
+   "question": "Is marrow found between trabeculae?",
+   "answer": "Yes. The spaces contain marrow, whose haematopoietic and fatty components vary by site and age."
+  },
+  {
+   "question": "Do trabeculae always lack osteons?",
+   "answer": "No. Thin trabeculae often lack complete osteons, but canals and osteons can occur in thicker trabeculae."
+  },
+  {
+   "question": "How do compact and spongy bone differ?",
+   "answer": "They differ mainly in architecture and porosity; both can contain lamellar bone and osteocytes."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "trabecular-bone-detail",
+   "alt": "Schematic trabeculae with lacunae and marrow spaces.",
+   "caption": "Conceptual trabecular bone and marrow spaces. Cell and tissue proportions are simplified; bone growth zones and marrow cell types are not individually depicted. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Trabecula",
+     "point": [
+      35,
+      32
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/bone-tissue/spongy-bone-and-marrow/#two-arrangements-of-one-material"
+    },
+    {
+     "name": "Lacuna",
+     "point": [
+      34.2,
+      31.7
+     ],
+     "label": [
+      13,
+      48
+     ],
+     "href": "/histology/bone-tissue/spongy-bone-and-marrow/#blood-supply-in-trabecular-bone"
+    },
+    {
+     "name": "Marrow space",
+     "point": [
+      65,
+      53
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/bone-tissue/spongy-bone-and-marrow/#the-marrow-in-the-spaces"
+    },
+    {
+     "name": "Bone matrix",
+     "point": [
+      62.5,
+      33.3
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/bone-tissue/spongy-bone-and-marrow/#two-arrangements-of-one-material"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Two arrangements of one material
@@ -20,13 +104,13 @@ Bone tissue occurs in two arrangements, and the difference between them is geome
 
 Both arrangements are found in nearly every bone, with the compact tissue forming the outer shell and the spongy tissue occupying the interior.
 
-## Why spongy bone needs no osteons
+## Blood supply in trabecular bone
 
 The osteon exists to bring a blood supply within reach of osteocytes buried in impermeable matrix. A trabecula is thin, and its osteocytes lie close to its surface, which is bathed in the marrow filling the spaces around it. Material can reach them through a short canalicular relay from that surface.
 
-Spongy bone therefore has no osteons and needs none. Its lamellae run parallel to the surfaces of the trabecula rather than concentrically around a canal, and the osteocytes lie between them, connected by canaliculi to the endosteal surface.
+Thin trabeculae commonly lack complete osteons; some thicker trabeculae contain canals and osteons, as described by Lozupone. Trabecular lamellae often run approximately parallel to the surface, and the osteocytes lie between them, connected by canaliculi to the endosteal surface.
 
-This has a diagnostic use. Lamellar bone with no canals and no concentric ring systems, in thin plates with soft tissue between them, is spongy bone; dense bone with ring systems around canals is compact.
+This has a diagnostic use. Thin bony plates with soft tissue between them suggest trabecular bone, whereas closely packed osteons are characteristic of much compact bone.
 
 The thickness of a trabecula is constrained by the same reasoning that constrains the radius of an osteon: a trabecula much thicker than the canalicular relay can serve would have dead tissue in its core. Trabecular thickness is therefore not arbitrary, and trabeculae that thicken substantially acquire canals of their own.
 

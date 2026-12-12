@@ -7,7 +7,90 @@
  "angle": "Formation, growth and turnover",
  "objective": "Distinguish the two routes of ossification and explain why bone continues to be remodelled after growth stops.",
  "updated": "2026-12-07",
- "sources": ["seer-bone-growth", "seer-bone-tissue", "statpearls-bones"]
+ "sources": [
+  "seer-bone-growth",
+  "seer-bone-tissue",
+  "statpearls-bones"
+ ],
+ "faqs": [
+  {
+   "question": "What is intramembranous ossification?",
+   "answer": "It is bone formation directly within embryonic connective tissue without a preceding cartilage model at that site."
+  },
+  {
+   "question": "What is endochondral ossification?",
+   "answer": "It is formation of bone in association with the progressive replacement of a cartilage model."
+  },
+  {
+   "question": "How do long bones grow in length?",
+   "answer": "Growth-plate cartilage expands and is progressively replaced by bone until the growth plate closes."
+  },
+  {
+   "question": "How does woven bone differ from lamellar bone?",
+   "answer": "Woven bone has less organised collagen and is often formed rapidly; lamellar bone has an organised layered matrix."
+  },
+  {
+   "question": "What is bone remodelling?",
+   "answer": "It is coordinated resorption and formation that renews and changes bone tissue over time."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "trabecular-bone-detail",
+   "alt": "Schematic trabeculae with lacunae and marrow spaces.",
+   "caption": "Conceptual trabecular bone and marrow spaces. Cell and tissue proportions are simplified; bone growth zones and marrow cell types are not individually depicted. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Trabecula",
+     "point": [
+      35,
+      32
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/bone-tissue/ossification-and-remodelling/#two-routes-to-the-first-bone"
+    },
+    {
+     "name": "Lacuna",
+     "point": [
+      34.2,
+      31.7
+     ],
+     "label": [
+      13,
+      48
+     ],
+     "href": "/histology/bone-tissue/ossification-and-remodelling/#remodelling-never-stops"
+    },
+    {
+     "name": "Marrow space",
+     "point": [
+      65,
+      53
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/bone-tissue/ossification-and-remodelling/#how-a-long-bone-lengthens"
+    },
+    {
+     "name": "Bone matrix",
+     "point": [
+      62.5,
+      33.3
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/bone-tissue/ossification-and-remodelling/#woven-bone-and-lamellar-bone"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Bone is always deposited on a surface
@@ -64,8 +147,8 @@ Where removal exceeds formation over a long period, bone is lost, and the loss i
 
 ## Why bone heals and cartilage does not
 
-The comparison is instructive because the two tissues are so closely related. Bone repairs well, and cartilage does not, for reasons that follow entirely from structure.
+The comparison is instructive because the two tissues are related. Bone often repairs more effectively than adult articular cartilage, although outcomes depend on injury and multiple biological factors.
 
 Bone bleeds when it breaks, so the ordinary sequence of clot, inflammation and vascular repair tissue begins at once. It has a reserve of cells able to divide, in the periosteum and endosteum, positioned exactly where new bone will be needed. It is vascular throughout, so cells and materials can reach the site. And it already possesses the machinery for removing and replacing matrix, which it uses continuously anyway.
 
-Cartilage has none of these. The contrast is the clearest demonstration that a tissue's capacity to repair is not an intrinsic virtue but a consequence of its blood supply and its cell population.
+Articular cartilage lacks a direct blood supply and has limited intrinsic repair capacity. The contrast is the clearest demonstration that a tissue's capacity to repair is not an intrinsic virtue but a consequence of its blood supply and its cell population.

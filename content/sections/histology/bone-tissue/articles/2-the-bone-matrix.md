@@ -7,7 +7,90 @@
  "angle": "Matrix composition and material properties",
  "objective": "Explain how the organic and inorganic components of bone matrix combine to give properties neither has alone.",
  "updated": "2026-12-07",
- "sources": ["statpearls-bones", "seer-bone-tissue", "statpearls-connective"]
+ "sources": [
+  "statpearls-bones",
+  "seer-bone-tissue",
+  "statpearls-connective"
+ ],
+ "faqs": [
+  {
+   "question": "What are the main components of bone matrix?",
+   "answer": "Bone matrix contains an organic component rich in type I collagen and a mineral component largely composed of calcium phosphate."
+  },
+  {
+   "question": "What does collagen contribute to bone?",
+   "answer": "Collagen contributes to tensile behaviour and toughness of the composite tissue."
+  },
+  {
+   "question": "What does bone mineral contribute?",
+   "answer": "Mineral contributes stiffness and resistance to compression."
+  },
+  {
+   "question": "What is lamellar bone?",
+   "answer": "It is bone whose matrix is organised into layers called lamellae."
+  },
+  {
+   "question": "Why is bone often decalcified before routine sectioning?",
+   "answer": "Removing mineral softens bone so it can be cut and stained; undecalcified methods preserve different information."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "compact-bone-osteon-detail",
+   "alt": "Schematic osteon showing a central canal, concentric lamellae and osteocyte lacunae.",
+   "caption": "Schematic compact-bone osteon in cross section. Lacunae and canaliculi are simplified; other bone cell types are not shown. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Lamella",
+     "point": [
+      50,
+      24
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/bone-tissue/the-bone-matrix/#lamellae-the-geometry-of-the-collagen"
+    },
+    {
+     "name": "Bone matrix",
+     "point": [
+      52,
+      30
+     ],
+     "label": [
+      13,
+      48
+     ],
+     "href": "/histology/bone-tissue/the-bone-matrix/#a-composite-not-a-mixture"
+    },
+    {
+     "name": "Central canal",
+     "point": [
+      50,
+      48.9
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/bone-tissue/the-bone-matrix/#why-the-matrix-complicates-preparation"
+    },
+    {
+     "name": "Lacuna",
+     "point": [
+      61.7,
+      42.2
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/bone-tissue/the-bone-matrix/#why-the-matrix-complicates-preparation"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A composite, not a mixture

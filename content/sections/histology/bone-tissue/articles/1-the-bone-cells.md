@@ -7,7 +7,90 @@
  "angle": "The cells and their lineages",
  "objective": "Identify the four bone cell types, state what each does, and explain why osteoclasts come from a different lineage.",
  "updated": "2026-12-07",
- "sources": ["seer-bone-tissue", "statpearls-bones", "statpearls-connective"]
+ "sources": [
+  "seer-bone-tissue",
+  "statpearls-bones",
+  "statpearls-connective"
+ ],
+ "faqs": [
+  {
+   "question": "Which cells are involved in bone formation and resorption?",
+   "answer": "Osteoblasts form bone matrix, osteocytes maintain and signal within it, and osteoclasts resorb bone; osteoprogenitors give rise to osteoblast-lineage cells."
+  },
+  {
+   "question": "What is osteoid?",
+   "answer": "Osteoid is newly deposited organic bone matrix that has not yet mineralised."
+  },
+  {
+   "question": "What is an osteocyte lacuna?",
+   "answer": "It is the small space in bone matrix containing an osteocyte."
+  },
+  {
+   "question": "What are canaliculi?",
+   "answer": "They are fine channels in bone matrix through which osteocyte processes and surrounding fluid connect the lacunar network."
+  },
+  {
+   "question": "How do osteoclasts remove bone?",
+   "answer": "They create a resorptive compartment against the bone surface, dissolve mineral and degrade organic matrix."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "compact-bone-osteon-detail",
+   "alt": "Schematic osteon showing a central canal, concentric lamellae and osteocyte lacunae.",
+   "caption": "Schematic compact-bone osteon in cross section. Lacunae and canaliculi are simplified; other bone cell types are not shown. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Osteocyte lacuna",
+     "point": [
+      61.7,
+      42.2
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/bone-tissue/the-bone-cells/#osteocytes-the-buried-maintainers"
+    },
+    {
+     "name": "Canaliculi",
+     "point": [
+      63,
+      43
+     ],
+     "label": [
+      13,
+      47
+     ],
+     "href": "/histology/bone-tissue/the-bone-cells/#osteocytes-the-buried-maintainers"
+    },
+    {
+     "name": "Central canal",
+     "point": [
+      50,
+      48.9
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/bone-tissue/the-bone-cells/#osteocytes-the-buried-maintainers"
+    },
+    {
+     "name": "Bone matrix",
+     "point": [
+      52,
+      30
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/bone-tissue/the-bone-cells/#osteoblasts-the-builders"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Four cells, two lineages
@@ -28,9 +111,9 @@ Their survival into adult life is the reason bone can repair itself so much more
 
 An **osteoblast** secretes the organic matrix of bone and then brings about its mineralisation. Osteoblasts work as a sheet, lying side by side on the surface where bone is being laid down, so a surface of active bone formation is covered by a continuous layer of plump cells.
 
-Their appearance is that of any cell exporting protein in quantity: a large cell with abundant rough endoplasmic reticulum and a prominent Golgi apparatus, with the nucleus displaced away from the secreting surface. StatPearls, in its account of bone, describes the osteoblast as the matrix-producing cell, and what it produces is initially unmineralised: a layer of organic matrix, chiefly collagen, which the cell subsequently causes mineral to be deposited in. A thin band of this not-yet-mineralised matrix lies between an active osteoblast layer and the mineralised bone beneath it, and its presence is the sign that formation is going on.
+Their appearance is that of any cell exporting protein in quantity: a large cell with abundant rough endoplasmic reticulum and a prominent Golgi apparatus, with the nucleus displaced away from the secreting surface. StatPearls, in its account of bone, describes the osteoblast as the matrix-producing cell, and what it produces is initially unmineralised: a layer of organic matrix, chiefly collagen, which the cell subsequently causes mineral to be deposited in. A thin band of this not-yet-mineralised matrix, called osteoid, lies between an active osteoblast layer and the mineralised bone beneath it, and its presence is the sign that formation is going on.
 
-An osteoblast has two possible fates. It may remain on the surface and eventually become quiescent, flattening into a lining cell. Or it may be overtaken by the matrix it is producing and become enclosed in it.
+An osteoblast has several possible fates. Some undergo cell death; others persist in the ways described below. It may remain on the surface and eventually become quiescent, flattening into a lining cell. Or it may be overtaken by the matrix it is producing and become enclosed in it.
 
 ## Osteocytes: the buried maintainers
 
@@ -62,6 +145,6 @@ A bone surface can usually be classified at a glance, and this is one of the mor
 
 **Flat, inconspicuous cells** covering the surface mean the surface is quiescent.
 
-**Cells in lacunae within the matrix**, connected by canaliculi, are osteocytes, and their presence distinguishes living bone from matrix whose cells have died.
+**Cells in lacunae within the matrix**, connected by canaliculi, are osteocytes, and their appearance should be interpreted with preparation and other evidence when assessing tissue viability.
 
 The matrix those cells make and unmake is the subject of [the bone matrix: collagen and mineral](/histology/bone-tissue/the-bone-matrix/).

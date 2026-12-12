@@ -467,5 +467,26 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "compact-bone-osteon-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/bone-tissue/compact-bone-osteon-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "trabecular-bone-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/bone-tissue/trabecular-bone-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "adipocyte-types-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/adipose-tissue/adipocyte-types-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }

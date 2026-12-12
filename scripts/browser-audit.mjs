@@ -96,6 +96,19 @@ const matrixArticles = [
   ['/histology/cartilage/how-cartilage-grows/', 4, '#interstitial-growth'],
   ['/histology/cartilage/why-cartilage-heals-poorly/', 4, '#three-structural-reasons'],
 ];
+const boneFatArticles = [
+  ['/histology/bone-tissue/the-bone-cells/', 4, '#osteocytes-the-buried-maintainers'],
+  ['/histology/bone-tissue/the-bone-matrix/', 4, '#lamellae-the-geometry-of-the-collagen'],
+  ['/histology/bone-tissue/the-osteon-and-compact-bone/', 4, '#what-an-osteon-is'],
+  ['/histology/bone-tissue/spongy-bone-and-marrow/', 4, '#two-arrangements-of-one-material'],
+  ['/histology/bone-tissue/ossification-and-remodelling/', 4, '#two-routes-to-the-first-bone'],
+  ['/histology/adipose-tissue/the-white-adipocyte/', 4, '#a-cell-reduced-to-a-container'],
+  ['/histology/adipose-tissue/brown-adipose-tissue/', 4, '#a-second-kind-of-fat'],
+  ['/histology/adipose-tissue/organisation-and-blood-supply/', 4, '#fat-has-an-architecture'],
+  ['/histology/adipose-tissue/what-adipose-tissue-does/', 4, '#four-roles-one-material'],
+  ['/histology/adipose-tissue/adipose-tissue-in-sections/', 4, '#the-most-instructive-artefact-in-histology'],
+];
+pages.push(...boneFatArticles.map(([path]) => path));
 pages.push(...matrixArticles.map(([path]) => path));
 pages.push(...muscleArticles.map(([path]) => path));
 pages.push(...neuroArticles.map(([path]) => path));
@@ -184,6 +197,7 @@ try {
       ...neuroArticles,
       ...muscleArticles,
       ...matrixArticles,
+      ...boneFatArticles,
       ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
       ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
       ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
@@ -191,7 +205,7 @@ try {
       ['/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', 6, '#the-peptide-stem'],
     ]) {
       await probe.goto(base + path, { waitUntil: 'load' });
-      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles].some(([articlePath]) => articlePath === path) &&
+      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles, ...boneFatArticles].some(([articlePath]) => articlePath === path) &&
           (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5))
         errors.push(`Article FAQ count ${path} @${width}`);
       const plate = probe.locator('.visual-plate').first();

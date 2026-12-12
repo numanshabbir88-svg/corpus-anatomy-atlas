@@ -7,7 +7,91 @@
  "angle": "The thermogenic variety of fat",
  "objective": "Contrast the multilocular brown adipocyte with the white adipocyte and explain how its structure suits heat production.",
  "updated": "2026-12-07",
- "sources": ["seer-connective", "statpearls-connective", "seer-functions"]
+ "sources": [
+  "seer-connective",
+  "statpearls-connective",
+  "seer-functions",
+  "shinde-brown-fat"
+ ],
+ "faqs": [
+  {
+   "question": "What is brown adipose tissue?",
+   "answer": "It is adipose tissue specialised for heat production, containing brown adipocytes rich in mitochondria."
+  },
+  {
+   "question": "What does multilocular mean in a brown adipocyte?",
+   "answer": "It means that the cell contains multiple lipid droplets rather than one dominant droplet."
+  },
+  {
+   "question": "How does UCP1 contribute to heat production?",
+   "answer": "UCP1 in the mitochondrial inner membrane allows proton flow that uncouples respiration from ATP synthesis and releases energy as heat."
+  },
+  {
+   "question": "Is brown fat found in adults?",
+   "answer": "Yes. Brown or brown-like adipose tissue can be present in adults, with distribution and activity varying between individuals."
+  },
+  {
+   "question": "Does droplet number alone prove a cell is a brown adipocyte?",
+   "answer": "No. Immature white adipocytes and other cells may also be multilocular; context and additional markers help identification."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "adipocyte-types-detail",
+   "alt": "Conceptual white and brown adipocytes with lipid droplets and a nearby capillary.",
+   "caption": "Conceptual comparison of white and brown adipocytes in life; they are not necessarily adjacent. Lipid is often extracted in routine sections. Mitochondria are not individually shown; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Brown adipocyte",
+     "point": [
+      56.7,
+      46.1
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/adipose-tissue/brown-adipose-tissue/#a-second-kind-of-fat"
+    },
+    {
+     "name": "Brown droplets",
+     "point": [
+      60,
+      42
+     ],
+     "label": [
+      13,
+      50
+     ],
+     "href": "/histology/adipose-tissue/brown-adipose-tissue/#multilocular-and-why-that-matters"
+    },
+    {
+     "name": "White adipocyte",
+     "point": [
+      25.8,
+      52
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/adipose-tissue/brown-adipose-tissue/#telling-the-two-apart-on-a-section"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      53,
+      75.8
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/adipose-tissue/brown-adipose-tissue/#supply-vessels-and-nerves"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A second kind of fat
@@ -18,7 +102,7 @@ The SEER Training module on body functions places the regulation of body tempera
 
 ## Multilocular, and why that matters
 
-The brown adipocyte is **multilocular**: its lipid is divided among many small droplets rather than gathered into one. Because no single droplet is large, the nucleus is not displaced. It stays round and roughly central, which is the quickest way to tell the cell apart from the unilocular cell described in [the white adipocyte](/histology/adipose-tissue/the-white-adipocyte/).
+The brown adipocyte is **multilocular**: its lipid is divided among many small droplets rather than gathered into one. Its nucleus is often round and relatively central, which is the quickest way to tell the cell apart from the unilocular cell described in [the white adipocyte](/histology/adipose-tissue/the-white-adipocyte/).
 
 The division of the lipid is the functional point. Breaking down triglyceride happens at the surface of a droplet, so the rate at which a cell can mobilise its store depends on how much droplet surface it has. Dividing a given volume of lipid among many small droplets multiplies that surface several times over. A cell that must release its store quickly is therefore built exactly this way, and a cell that must simply hold a store is not.
 
@@ -28,7 +112,7 @@ The second distinguishing feature is mitochondrial. Brown adipocytes contain mit
 
 Those mitochondria are the reason for the name. Their iron-containing respiratory pigments give the tissue a colour visible to the naked eye, so that brown fat looks tan or deep brown where white fat looks pale yellow. The colour is not a staining property but the tissue's own.
 
-They are also the reason for the function. In an ordinary cell, oxidation of fuel in the mitochondrion is coupled to the capture of energy in a chemical form that the cell can spend elsewhere. In brown adipose tissue that coupling is deliberately loosened, so oxidation proceeds without the energy being captured, and what would otherwise have been conserved is released as heat. The tissue, in other words, is designed to be inefficient, and the inefficiency is the product.
+They are also the reason for the function. In an ordinary cell, oxidation of fuel in the mitochondrion is coupled to the capture of energy in a chemical form that the cell can spend elsewhere. In brown adipose tissue, uncoupling protein 1 (UCP1) in the inner mitochondrial membrane allows protons to flow without driving ATP synthase, releasing energy as heat. Other thermogenic mechanisms also contribute, as reviewed by Shinde and colleagues. The tissue, in other words, is designed to be inefficient, and the inefficiency is the product.
 
 Two structural requirements follow, and both are met. The tissue needs a very large fuel supply relative to its mass, which the multilocular droplets and the surrounding white fat provide. And it needs a way to distribute the heat, which the blood supply provides.
 
@@ -36,7 +120,7 @@ Two structural requirements follow, and both are met. The tissue needs a very la
 
 Brown adipose tissue is more richly vascularised than white, and the reason is not only nutritional. Blood flowing through the tissue is warmed and carries that warmth to the rest of the body, so the capillary bed is the distribution system for the product. A thermogenic tissue without a generous blood supply would simply overheat itself and warm nothing else.
 
-The tissue is also well supplied with nerve endings, and it is these that switch thermogenesis on. Brown fat does not generate heat continuously; it does so when called upon, and the call arrives along nerves. This dependence on innervation is one of the clearest distinctions between the two kinds of fat, and it is consistent with the general principle that a tissue under moment-to-moment control is a tissue with nerves running into it. The connective tissue framework that carries both the vessels and the nerves is described in [how adipose tissue is organised and supplied](/histology/adipose-tissue/organisation-and-blood-supply/).
+The tissue is also well supplied with nerve endings, and it is these that switch thermogenesis on. Sympathetic innervation is an important regulator of brown-fat thermogenesis, including the response to cold. Both brown and white adipose tissues are innervated; and it is consistent with the general principle that a tissue under moment-to-moment control is a tissue with nerves running into it. The connective tissue framework that carries both the vessels and the nerves is described in [how adipose tissue is organised and supplied](/histology/adipose-tissue/organisation-and-blood-supply/).
 
 ## Distribution and age
 
@@ -46,7 +130,7 @@ In adults the amount is smaller and the distribution different, and both vary co
 
 ## Telling the two apart on a section
 
-Four features separate brown from white adipose tissue, and the first two are usually enough.
+Several features can suggest brown rather than white adipose tissue, but none alone is definitive.
 
 **Droplet number.** Many small droplets per cell rather than one large one, giving a cell with a foamy or granular look instead of a single empty space.
 
