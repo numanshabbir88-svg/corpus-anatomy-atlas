@@ -7,7 +7,90 @@
  "angle": "Cell types",
  "objective": "Identify the resident and visiting cells of connective tissue and state the role of each.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "statpearls-staining", "statpearls-epithelial"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-staining",
+  "statpearls-epithelial"
+ ],
+ "faqs": [
+  {
+   "question": "What do fibroblasts do in connective tissue?",
+   "answer": "Fibroblasts produce and remodel extracellular matrix components, including collagen and ground-substance molecules."
+  },
+  {
+   "question": "What is the role of connective tissue macrophages?",
+   "answer": "They can engulf debris and microorganisms, present antigens and release signals involved in immune responses and repair."
+  },
+  {
+   "question": "What do mast cells contain?",
+   "answer": "Mast-cell granules contain mediators including histamine, which can contribute to inflammatory and allergic responses."
+  },
+  {
+   "question": "What is a plasma cell?",
+   "answer": "A plasma cell is an antibody-producing cell derived from the B-cell lineage."
+  },
+  {
+   "question": "Can connective tissue cells always be identified by routine staining alone?",
+   "answer": "No. Several cell types have overlapping appearances, and specific stains or other methods may be needed."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "connective-tissue-matrix-detail",
+   "alt": "Schematic fibroblast, collagen, elastic fibre and capillary in connective tissue.",
+   "caption": "Conceptual connective tissue components, not a particular tissue section or to scale. The diagram does not show all resident or immune cell types.",
+   "hotspots": [
+    {
+     "name": "Fibroblast",
+     "point": [
+      30,
+      53.3
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/connective-tissue-proper/cells-of-connective-tissue/#the-fibroblast"
+    },
+    {
+     "name": "Cell nucleus",
+     "point": [
+      33.6,
+      53.3
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/connective-tissue-proper/cells-of-connective-tissue/#the-fibroblast"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      62,
+      59.1
+     ],
+     "label": [
+      87,
+      25
+     ],
+     "href": "/histology/connective-tissue-proper/cells-of-connective-tissue/#mast-cells"
+    },
+    {
+     "name": "Collagen",
+     "point": [
+      58,
+      37.5
+     ],
+     "label": [
+      87,
+      55
+     ],
+     "href": "/histology/connective-tissue-proper/cells-of-connective-tissue/#the-fibroblast"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A population, not a single cell type
@@ -34,7 +117,7 @@ During repair some fibroblasts acquire contractile filaments and become **myofib
 
 ## Macrophages
 
-Macrophages are resident phagocytes derived from blood monocytes. They engulf debris, dead cells and micro-organisms, and they present fragments of what they have engulfed to lymphocytes, linking the immediate response to the adaptive immune system. They also release signals that recruit other cells and that stimulate fibroblasts during repair.
+Macrophages are tissue phagocytes. Depending on the tissue and circumstances, resident populations can have embryonic origins or be replenished by circulating monocytes. They engulf debris, dead cells and micro-organisms, and they present fragments of what they have engulfed to lymphocytes, linking the immediate response to the adaptive immune system. They also release signals that recruit other cells and that stimulate fibroblasts during repair.
 
 They are hard to identify with certainty in a routine section unless they contain visible material, and they take different names in different organs, reflecting the same cell adapted to its site.
 
@@ -60,7 +143,7 @@ Because the mixture differs with the cause and duration of a process, reading wh
 
 ## Adipocytes
 
-Adipocytes store lipid. A single adipocyte is filled by one large droplet that pushes the nucleus and the thin rim of cytoplasm to the edge. In routine sections the lipid has been dissolved out during processing, so the cell appears as an empty outline, an artefact explained in [fixation, processing and sectioning](/histology/histological-methods/fixation-processing-and-sectioning/). Scattered adipocytes are normal in loose connective tissue; when they dominate, the tissue is adipose tissue.
+Adipocytes store lipid. A typical white adipocyte contains one large droplet that pushes the nucleus and the thin rim of cytoplasm to the edge. In routine sections the lipid has been dissolved out during processing, so the cell appears as an empty outline, an artefact explained in [fixation, processing and sectioning](/histology/histological-methods/fixation-processing-and-sectioning/). Scattered adipocytes are normal in loose connective tissue; when they dominate, the tissue is adipose tissue.
 
 ## Why the mix matters
 

@@ -7,7 +7,90 @@
  "angle": "Clinical significance",
  "objective": "Explain why defects in a single matrix component produce multi-system disease, and relate each clinical feature to the tissue affected.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "statpearls-staining", "statpearls-epithelial"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-staining",
+  "statpearls-epithelial"
+ ],
+ "faqs": [
+  {
+   "question": "Why can connective tissue disorders affect several organs?",
+   "answer": "A matrix component may be used in multiple tissues, so a defect can have effects in more than one organ system."
+  },
+  {
+   "question": "How can vitamin C deficiency affect connective tissue?",
+   "answer": "Vitamin C is needed for normal collagen modification, so deficiency can impair wound healing and contribute to tissue fragility."
+  },
+  {
+   "question": "What is the role of fibrillin in elastic tissues?",
+   "answer": "Fibrillin-rich microfibrils form part of the scaffold associated with elastic fibres; defects can affect several tissues."
+  },
+  {
+   "question": "How can histology help assess fibrosis?",
+   "answer": "Stains such as trichrome can highlight collagen distribution in tissue, interpreted alongside other findings."
+  },
+  {
+   "question": "Are all connective tissue disorders inherited?",
+   "answer": "No. They include inherited structural disorders as well as acquired and immune-mediated conditions."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "connective-tissue-matrix-detail",
+   "alt": "Schematic fibroblast, collagen, elastic fibre and capillary in connective tissue.",
+   "caption": "Conceptual connective tissue components, not a particular tissue section or to scale. The diagram does not show all resident or immune cell types.",
+   "hotspots": [
+    {
+     "name": "Collagen",
+     "point": [
+      58,
+      37.5
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/connective-tissue-proper/connective-tissue-disorders/#faults-in-collagen"
+    },
+    {
+     "name": "Fibroblast",
+     "point": [
+      30,
+      53.3
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/connective-tissue-proper/connective-tissue-disorders/#what-histology-contributes"
+    },
+    {
+     "name": "Elastic fibre",
+     "point": [
+      65,
+      47
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/connective-tissue-proper/connective-tissue-disorders/#faults-in-elastic-fibres"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      62,
+      59.1
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/connective-tissue-proper/connective-tissue-disorders/#immune-mediated-disease"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## One molecule, many organs
@@ -44,7 +127,7 @@ A separate group is often grouped under the same heading. In these conditions th
 
 Several of the methods described in [special stains and immunohistochemistry](/histology/histological-methods/special-stains-and-immunohistochemistry/) are used in this area.
 
-- **Trichrome stains** quantify how much collagen is present, which is how fibrosis is assessed in biopsies of liver, lung and kidney.
+- **Trichrome stains** highlight collagen and can support assessment of its distribution, which is how fibrosis is assessed in biopsies of liver, lung and kidney.
 - **Elastic stains** show whether elastic laminae in an arterial wall are intact or fragmented.
 - **Immunofluorescence** demonstrates immune deposits in tissues such as kidney and skin, which is central to diagnosing several immune-mediated diseases.
 - **Electron microscopy** shows collagen fibril diameter and shape, which is altered in some inherited disorders.

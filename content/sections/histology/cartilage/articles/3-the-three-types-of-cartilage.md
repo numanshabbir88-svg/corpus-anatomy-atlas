@@ -7,7 +7,90 @@
  "angle": "Comparing the types",
  "objective": "Distinguish the three types of cartilage on a section and explain why each type suits its locations.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "statpearls-bones", "statpearls-staining"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-bones",
+  "statpearls-staining"
+ ],
+ "faqs": [
+  {
+   "question": "What are the three main cartilage types?",
+   "answer": "Hyaline cartilage, elastic cartilage and fibrocartilage are distinguished by their matrix and fibre composition."
+  },
+  {
+   "question": "Where is hyaline cartilage found?",
+   "answer": "Examples include many airway cartilages and articular surfaces, although their surface coverings differ."
+  },
+  {
+   "question": "What distinguishes elastic cartilage?",
+   "answer": "It contains elastic fibres as well as cartilage matrix, contributing to flexibility and recoil."
+  },
+  {
+   "question": "What distinguishes fibrocartilage?",
+   "answer": "Fibrocartilage contains prominent collagen bundles, including type I collagen, with chondrocytes in lacunae."
+  },
+  {
+   "question": "Is a perichondrium present around all cartilage?",
+   "answer": "No. Articular cartilage and fibrocartilage generally lack a perichondrium."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "hyaline-cartilage-detail",
+   "alt": "Schematic hyaline cartilage showing perichondrium, matrix and chondrocytes in lacunae.",
+   "caption": "Schematic non-articular hyaline cartilage; articular cartilage and fibrocartilage generally lack a perichondrium. Structure and proportions are simplified, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Chondrocyte",
+     "point": [
+      35,
+      41.1
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/cartilage/the-three-types-of-cartilage/#one-tissue-three-fibre-arrangements"
+    },
+    {
+     "name": "Lacuna",
+     "point": [
+      32,
+      39
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/cartilage/the-three-types-of-cartilage/#hyaline-cartilage"
+    },
+    {
+     "name": "Perichondrium",
+     "point": [
+      60,
+      27.8
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/cartilage/the-three-types-of-cartilage/#hyaline-cartilage"
+    },
+    {
+     "name": "Matrix",
+     "point": [
+      60,
+      62
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/cartilage/the-three-types-of-cartilage/#hyaline-cartilage"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## One tissue, three fibre arrangements

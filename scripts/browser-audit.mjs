@@ -84,6 +84,19 @@ const muscleArticles = [
   ['/histology/cardiac-muscle-tissue/why-cardiac-muscle-cannot-rest/', 4, '#a-tissue-with-no-off-duty-hours'],
   ['/histology/cardiac-muscle-tissue/why-heart-muscle-does-not-regenerate/', 4, '#what-the-healed-region-looks-like'],
 ];
+const matrixArticles = [
+  ['/histology/connective-tissue-proper/cells-of-connective-tissue/', 4, '#the-fibroblast'],
+  ['/histology/connective-tissue-proper/fibres-and-ground-substance/', 4, '#collagen'],
+  ['/histology/connective-tissue-proper/loose-and-dense-connective-tissue/', 4, '#dense-regular-connective-tissue'],
+  ['/histology/connective-tissue-proper/connective-tissue-in-repair/', 4, '#stage-2-granulation-tissue'],
+  ['/histology/connective-tissue-proper/connective-tissue-disorders/', 4, '#faults-in-collagen'],
+  ['/histology/cartilage/chondrocytes-and-lacunae/', 5, '#chondroblast-and-chondrocyte'],
+  ['/histology/cartilage/cartilage-matrix-and-proteoglycans/', 4, '#the-material-that-does-the-work'],
+  ['/histology/cartilage/the-three-types-of-cartilage/', 4, '#one-tissue-three-fibre-arrangements'],
+  ['/histology/cartilage/how-cartilage-grows/', 4, '#interstitial-growth'],
+  ['/histology/cartilage/why-cartilage-heals-poorly/', 4, '#three-structural-reasons'],
+];
+pages.push(...matrixArticles.map(([path]) => path));
 pages.push(...muscleArticles.map(([path]) => path));
 pages.push(...neuroArticles.map(([path]) => path));
 pages.push(...gramArticles.map(([path]) => path));
@@ -170,6 +183,7 @@ try {
       ...membraneArticles,
       ...neuroArticles,
       ...muscleArticles,
+      ...matrixArticles,
       ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
       ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
       ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
@@ -177,7 +191,7 @@ try {
       ['/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', 6, '#the-peptide-stem'],
     ]) {
       await probe.goto(base + path, { waitUntil: 'load' });
-      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles].some(([articlePath]) => articlePath === path) &&
+      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles].some(([articlePath]) => articlePath === path) &&
           (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5))
         errors.push(`Article FAQ count ${path} @${width}`);
       const plate = probe.locator('.visual-plate').first();

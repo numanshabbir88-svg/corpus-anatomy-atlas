@@ -7,7 +7,90 @@
  "angle": "Comparing the forms",
  "objective": "Distinguish the three forms of connective tissue proper on a section and explain why each suits its location.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "statpearls-staining", "statpearls-epithelial"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-staining",
+  "statpearls-epithelial"
+ ],
+ "faqs": [
+  {
+   "question": "How does loose connective tissue differ from dense connective tissue?",
+   "answer": "Loose tissue generally has more ground substance and a less densely packed fibre network; dense tissue has more prominent fibre bundles."
+  },
+  {
+   "question": "What characterises dense regular connective tissue?",
+   "answer": "Its collagen bundles are predominantly parallel, helping it resist tension along a preferred direction."
+  },
+  {
+   "question": "Where is dense irregular connective tissue found?",
+   "answer": "Examples include the dermis and many organ capsules, where collagen bundles have varied orientations."
+  },
+  {
+   "question": "Where can loose connective tissue be found?",
+   "answer": "It occurs in many locations, including beneath epithelia and around vessels and nerves."
+  },
+  {
+   "question": "Why is fibre orientation useful in histology?",
+   "answer": "The arrangement of collagen bundles helps distinguish tissue patterns and suggests how they handle mechanical forces."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "connective-tissue-matrix-detail",
+   "alt": "Schematic fibroblast, collagen, elastic fibre and capillary in connective tissue.",
+   "caption": "Conceptual connective tissue components, not a particular tissue section or to scale. The diagram does not show all resident or immune cell types.",
+   "hotspots": [
+    {
+     "name": "Collagen",
+     "point": [
+      58,
+      37.5
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/connective-tissue-proper/loose-and-dense-connective-tissue/#dense-regular-connective-tissue"
+    },
+    {
+     "name": "Fibroblast",
+     "point": [
+      30,
+      53.3
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/connective-tissue-proper/loose-and-dense-connective-tissue/#loose-areolar-connective-tissue"
+    },
+    {
+     "name": "Elastic fibre",
+     "point": [
+      65,
+      47
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/connective-tissue-proper/loose-and-dense-connective-tissue/#elastic-connective-tissue"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      62,
+      59.1
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/connective-tissue-proper/loose-and-dense-connective-tissue/#loose-areolar-connective-tissue"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## One family, three arrangements

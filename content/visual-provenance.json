@@ -453,5 +453,19 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "connective-tissue-matrix-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/connective-tissue-proper/connective-tissue-matrix-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "hyaline-cartilage-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/cartilage/hyaline-cartilage-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }
