@@ -7,7 +7,90 @@
  "angle": "Repair and remodelling",
  "objective": "Describe the stages of connective tissue repair and explain why scar tissue differs from the tissue it replaces.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "statpearls-epithelial", "statpearls-staining"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-epithelial",
+  "statpearls-staining"
+ ],
+ "faqs": [
+  {
+   "question": "What is granulation tissue?",
+   "answer": "It is repair tissue containing new small vessels, fibroblasts, inflammatory cells and extracellular matrix."
+  },
+  {
+   "question": "What do fibroblasts do during wound healing?",
+   "answer": "They produce extracellular matrix, including collagen; some acquire a contractile myofibroblast phenotype."
+  },
+  {
+   "question": "What is wound remodelling?",
+   "answer": "It is the continuing reorganisation of matrix and cells as healing progresses and scar properties change."
+  },
+  {
+   "question": "What is the difference between regeneration and scarring?",
+   "answer": "Regeneration replaces tissue with similar functional tissue, whereas scar formation deposits connective tissue that does not fully reproduce the original structure."
+  },
+  {
+   "question": "How do first and second intention healing differ?",
+   "answer": "Closely apposed wound edges generally heal with less tissue fill than larger open defects, which often need more granulation tissue and contraction."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "connective-tissue-matrix-detail",
+   "alt": "Schematic fibroblast, collagen, elastic fibre and capillary in connective tissue.",
+   "caption": "Conceptual connective tissue components, not a particular tissue section or to scale. The diagram does not show all resident or immune cell types.",
+   "hotspots": [
+    {
+     "name": "Fibroblast",
+     "point": [
+      30,
+      53.3
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/connective-tissue-proper/connective-tissue-in-repair/#stage-2-granulation-tissue"
+    },
+    {
+     "name": "Cell nucleus",
+     "point": [
+      33.6,
+      53.3
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/connective-tissue-proper/connective-tissue-in-repair/#stage-2-granulation-tissue"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      62,
+      59.1
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/connective-tissue-proper/connective-tissue-in-repair/#stage-2-granulation-tissue"
+    },
+    {
+     "name": "Collagen",
+     "point": [
+      58,
+      37.5
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/connective-tissue-proper/connective-tissue-in-repair/#stage-3-matrix-deposition"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Repair is a connective tissue process
@@ -46,7 +129,7 @@ The result is a pale, relatively avascular, collagen-rich scar. Remodelling impr
 
 ## Why epithelial wounds differ
 
-A superficial wound that damages only epithelium heals without a scar, because the epithelium regenerates across an intact basement membrane. Scar forms when damage extends into the connective tissue beneath. This is the practical reason the depth of a burn or an abrasion matters so much, and it follows from the boundary described in [the basement membrane](/histology/epithelial-tissue/the-basement-membrane/).
+A superficial epithelial wound with its supporting structures intact can heal by regeneration with little or no scar. Deeper damage involving connective tissue is more likely to leave a scar, although outcomes vary. This is the practical reason the depth of a burn or an abrasion matters so much, and it follows from the boundary described in [the basement membrane](/histology/epithelial-tissue/the-basement-membrane/).
 
 ## Regeneration versus repair
 
@@ -69,7 +152,7 @@ This explains why a heart attack leaves a fibrous scar that does not contract, w
 
 ## Healing by first and second intention
 
-Surgeons distinguish two patterns, and the difference is a matter of how much connective tissue must be made. A clean incision with apposed edges heals by **first intention**: the gap is small, little granulation tissue is needed, and the scar is narrow. A wound with separated edges or lost tissue heals by **second intention**: a large volume of granulation tissue fills the defect, contraction plays a much larger part, and the resulting scar is broader. Nothing about the biology differs between them; only the quantity of repair tissue required.
+Surgeons distinguish two patterns, and the difference is a matter of how much connective tissue must be made. A clean incision with apposed edges heals by **first intention**: the gap is small, little granulation tissue is needed, and the scar is narrow. A wound with separated edges or lost tissue heals by **second intention**: a large volume of granulation tissue fills the defect, contraction plays a much larger part, and the resulting scar is broader. Both use overlapping repair processes, but the degree of tissue loss, inflammation and wound contraction can differ.
 
 ## Summary
 

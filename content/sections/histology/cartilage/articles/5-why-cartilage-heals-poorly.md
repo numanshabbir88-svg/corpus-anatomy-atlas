@@ -7,14 +7,98 @@
  "angle": "Repair and clinical significance",
  "objective": "Explain from first principles why cartilage repair fails and what the histological consequences are in a joint.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "statpearls-bones", "statpearls-staining"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-bones",
+  "statpearls-staining",
+  "ismail-cartilage-regeneration"
+ ],
+ "faqs": [
+  {
+   "question": "Why does adult articular cartilage heal poorly?",
+   "answer": "It is avascular, its chondrocytes are embedded in matrix, and its intrinsic repair response is limited."
+  },
+  {
+   "question": "How does a deep cartilage defect differ from a superficial one?",
+   "answer": "A defect reaching subchondral bone can access marrow-derived cells and bleeding, while a defect confined to cartilage has a more limited intrinsic response."
+  },
+  {
+   "question": "What tissue may fill a defect that reaches subchondral bone?",
+   "answer": "Repair tissue often contains fibrocartilage and may differ in composition and organisation from the original hyaline cartilage."
+  },
+  {
+   "question": "Does every cartilage injury heal in the same way?",
+   "answer": "No. Outcome varies with defect depth, site, size, the surrounding tissues and any treatment."
+  },
+  {
+   "question": "What do cartilage matrix stains show?",
+   "answer": "Selected stains help assess matrix components such as glycosaminoglycans, but results require interpretation alongside other findings."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "hyaline-cartilage-detail",
+   "alt": "Schematic hyaline cartilage showing perichondrium, matrix and chondrocytes in lacunae.",
+   "caption": "Schematic non-articular hyaline cartilage; articular cartilage and fibrocartilage generally lack a perichondrium. Structure and proportions are simplified, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Chondrocyte",
+     "point": [
+      35,
+      41.1
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/cartilage/why-cartilage-heals-poorly/#three-structural-reasons"
+    },
+    {
+     "name": "Lacuna",
+     "point": [
+      32,
+      39
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/cartilage/why-cartilage-heals-poorly/#three-structural-reasons"
+    },
+    {
+     "name": "Perichondrium",
+     "point": [
+      60,
+      27.8
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/cartilage/why-cartilage-heals-poorly/#why-joints-are-where-this-is-felt-most"
+    },
+    {
+     "name": "Matrix",
+     "point": [
+      60,
+      62
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/cartilage/why-cartilage-heals-poorly/#three-structural-reasons"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Three structural reasons
 
 The poor healing of cartilage is not a mysterious property. It follows from three features of the tissue, each of which removes one of the requirements of normal repair described in [connective tissue in repair](/histology/connective-tissue-proper/connective-tissue-in-repair/).
 
-**There are no blood vessels.** Normal repair begins with bleeding, clot formation and the arrival of neutrophils and macrophages from the circulation, then proceeds through granulation tissue with its new capillaries. An injury confined to cartilage cannot start that sequence, because there is nothing to bleed and no route for inflammatory cells.
+**There are no blood vessels.** Normal repair begins with bleeding, clot formation and the arrival of neutrophils and macrophages from the circulation, then proceeds through granulation tissue with its new capillaries. An injury confined to avascular cartilage does not directly access its own vascular repair response; surrounding joint tissues can nevertheless participate in inflammation.
 
 **The cells are few and cannot move.** Chondrocytes are sparse compared with the cells of most tissues, and each is enclosed in matrix. A chondrocyte beside a defect cannot migrate into it, so even a modest gap cannot be colonised.
 
@@ -28,7 +112,7 @@ The depth of an injury changes what happens, and the dividing line is the subcho
 
 A **superficial defect**, confined to the cartilage, is largely isolated from any repair mechanism. Chondrocytes at the margins may become more active and the matrix immediately around the defect may change, but the defect is generally not filled.
 
-A **deep defect** that penetrates into the subchondral bone opens the marrow, and with it a blood supply and mesenchymal cells. Repair then does occur, but what fills the defect is **fibrocartilage** rather than hyaline cartilage.
+A **deep defect** that penetrates into the subchondral bone opens the marrow, and with it a blood supply and mesenchymal cells. A repair response can occur, often producing tissue with a fibrocartilaginous component rather than fully restoring the original hyaline cartilage.
 
 That distinction underlies several surgical approaches that deliberately penetrate subchondral bone to allow a repair response.
 
@@ -44,7 +128,7 @@ The joint therefore functions, but less well, and the repaired area remains a we
 
 Where cartilage is lost faster than it is maintained, the histological changes follow a recognisable order:
 
-1. Proteoglycan is lost from the matrix, which stains less intensely and holds less water.
+1. Matrix composition and staining change; water content may increase in early osteoarthritis despite proteoglycan changes.
 2. The surface becomes irregular, then develops vertical splits.
 3. Chondrocytes in the remaining tissue cluster, an attempted and unsuccessful repair response.
 4. Cartilage thins until bone is exposed, after which the subchondral bone thickens and remodels.
@@ -53,7 +137,7 @@ Weaker matrix staining is therefore an early and useful indicator, which is one 
 
 ## Why joints are where this is felt most
 
-Articular cartilage combines every disadvantage. It has no perichondrium, so appositional growth is impossible. It is nourished entirely from joint fluid, so its nutrient supply is the most tenuous in the body. It is loaded repeatedly throughout life. And it has no neighbouring source of cells except the bone beneath it, which is sealed off by a calcified layer.
+Articular cartilage combines every disadvantage. It has no perichondrium, so appositional growth is impossible. Its nutrient supply depends substantially on diffusion from the joint environment. It is loaded repeatedly throughout life. And it has no neighbouring source of cells except the bone beneath it, which is sealed off by a calcified layer.
 
 Cartilage elsewhere is less exposed. The costal cartilages and the tracheal rings carry load but are not rubbed, retain a perichondrium and are not expected to present a frictionless surface. This is why cartilage pathology is, in practice, mostly joint pathology.
 
@@ -73,4 +157,4 @@ Because fibrocartilage repair is unsatisfactory, several approaches aim at produ
 
 ## The reasoning to retain
 
-Cartilage heals poorly because repair requires blood vessels, mobile cells and dividing cells, and cartilage has none of the three. Every clinical consequence — the persistence of defects, the fibrocartilage substitute, the surgical strategies that deliberately breach bone — follows from that single structural fact.
+Adult articular cartilage heals poorly in part because it is avascular and its cells are embedded in matrix, with limited intrinsic repair capacity. Every clinical consequence — the persistence of defects, the fibrocartilage substitute, the surgical strategies that deliberately breach bone — follows from that single structural fact.

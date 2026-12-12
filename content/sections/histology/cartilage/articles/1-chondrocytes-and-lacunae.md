@@ -7,7 +7,102 @@
  "angle": "The cells",
  "objective": "Identify chondroblasts, chondrocytes, lacunae and isogenous groups, and explain what each tells you about the tissue.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "statpearls-staining", "statpearls-bones"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-staining",
+  "statpearls-bones"
+ ],
+ "faqs": [
+  {
+   "question": "What is a chondrocyte?",
+   "answer": "A chondrocyte is a cartilage cell that produces and maintains components of the cartilage extracellular matrix."
+  },
+  {
+   "question": "What is a cartilage lacuna?",
+   "answer": "A lacuna is the space in the cartilage matrix occupied by a chondrocyte."
+  },
+  {
+   "question": "What is an isogenous group?",
+   "answer": "It is a cluster of chondrocytes derived from cell division, commonly seen within cartilage matrix."
+  },
+  {
+   "question": "Why can chondrocytes appear shrunken in sections?",
+   "answer": "Fixation and processing can shrink cells away from the surrounding lacunar wall."
+  },
+  {
+   "question": "How are chondrocytes nourished in avascular cartilage?",
+   "answer": "Nutrients reach them by diffusion through matrix, from sources that depend on the cartilage location."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "hyaline-cartilage-detail",
+   "alt": "Schematic hyaline cartilage showing perichondrium, matrix and chondrocytes in lacunae.",
+   "caption": "Schematic non-articular hyaline cartilage; articular cartilage and fibrocartilage generally lack a perichondrium. Structure and proportions are simplified, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Chondrocyte",
+     "point": [
+      35,
+      41.1
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/cartilage/chondrocytes-and-lacunae/#chondroblast-and-chondrocyte"
+    },
+    {
+     "name": "Lacuna",
+     "point": [
+      32,
+      39
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/cartilage/chondrocytes-and-lacunae/#a-cell-walled-in-by-its-own-product"
+    },
+    {
+     "name": "Perichondrium",
+     "point": [
+      60,
+      27.8
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/cartilage/chondrocytes-and-lacunae/#chondroblast-and-chondrocyte"
+    },
+    {
+     "name": "Isogenous group",
+     "point": [
+      48.3,
+      42.5
+     ],
+     "label": [
+      87,
+      45
+     ],
+     "href": "/histology/cartilage/chondrocytes-and-lacunae/#isogenous-groups"
+    },
+    {
+     "name": "Matrix",
+     "point": [
+      60,
+      62
+     ],
+     "label": [
+      87,
+      70
+     ],
+     "href": "/histology/cartilage/chondrocytes-and-lacunae/#the-cell-s-environment"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A cell walled in by its own product
@@ -32,7 +127,7 @@ When a chondrocyte divides, its daughter cells cannot separate, because matrix s
 
 Two things follow:
 
-- An isogenous group is positive evidence of **interstitial growth**, in which the tissue expands from within rather than only at its surface.
+- An isogenous group reflects cell division and is associated with **interstitial growth**, although cell clusters may also occur in disease or repair responses.
 - Isogenous groups are more conspicuous in young, growing cartilage than in mature cartilage, where cell division is rare.
 
 In the growth plate of a long bone, this arrangement becomes extreme: chondrocytes divide repeatedly and are held in columns, which is the mechanism by which the bone lengthens.
@@ -49,7 +144,7 @@ The familiar textbook appearance of a small cell sitting loosely in a large empt
 
 During fixation and dehydration the chondrocyte shrinks away from the lacuna wall, leaving a clear halo that is wider than it would be in life. In some sections the cell is lost from the lacuna altogether, leaving an apparently empty space. These are examples of the shrinkage artefacts described in [artefacts and pitfalls](/histology/histological-methods/artefacts-and-pitfalls/).
 
-This matters practically. The size of the gap around a chondrocyte should not be read as a biological finding, and an empty lacuna in a routine section is usually a processing effect rather than evidence of cell death.
+This matters practically. The size of the gap around a chondrocyte should not be read as a biological finding, and an empty lacuna alone cannot reliably distinguish processing artefact from cell loss.
 
 ## How chondrocytes are studied
 
@@ -57,7 +152,7 @@ Several approaches give different kinds of information about these cells, and kn
 
 **Routine sections** show position, shape, grouping and lacunar outline, which is enough for identification but says nothing about activity.
 
-**Stains for the matrix** report indirectly on the cell, because the intensity of staining in the territorial matrix reflects how much proteoglycan that chondrocyte has recently produced and maintained.
+**Stains for the matrix** report indirectly on tissue composition, because matrix staining can suggest the distribution of particular components, but it does not by itself measure how much one cell recently produced.
 
 **Immunohistochemistry** identifies which collagen type and which matrix proteins a cell is making, which is how chondrocytes are distinguished from the fibroblast-like cells that appear in repair tissue. The method is described in [special stains and immunohistochemistry](/histology/histological-methods/special-stains-and-immunohistochemistry/).
 
@@ -70,7 +165,7 @@ Taken together these explain why a statement about chondrocyte activity needs to
 A short sequence works on any cartilage section.
 
 1. **Are there cells in clear spaces within a firm, homogeneous matrix?** That combination means cartilage.
-2. **Are some cells flattened near a surface and rounder deeper in?** That identifies the surface and the presence of a perichondrium.
+2. **Are some cells flattened near a surface and rounder deeper in?** That can help orient a section, but does not by itself establish that perichondrium is present.
 3. **Are cells grouped in twos and fours?** Isogenous groups indicate growth from within.
 4. **How densely are cells distributed?** Cells are sparse in cartilage compared with most tissues, which is one reason repair is slow.
 

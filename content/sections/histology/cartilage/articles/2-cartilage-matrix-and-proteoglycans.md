@@ -7,7 +7,91 @@
  "angle": "The matrix",
  "objective": "Explain how the composition of cartilage matrix produces its mechanical properties and its staining behaviour.",
  "updated": "2026-12-07",
- "sources": ["statpearls-connective", "statpearls-staining", "statpearls-bones"]
+ "sources": [
+  "statpearls-connective",
+  "statpearls-staining",
+  "statpearls-bones",
+  "ismail-cartilage-regeneration"
+ ],
+ "faqs": [
+  {
+   "question": "What gives cartilage resistance to compression?",
+   "answer": "Its hydrated proteoglycan-rich matrix and collagen network together contribute to resistance to compression."
+  },
+  {
+   "question": "What is the main fibrillar collagen in hyaline cartilage?",
+   "answer": "Type II collagen is a major fibrillar collagen in hyaline cartilage."
+  },
+  {
+   "question": "What are cartilage proteoglycans?",
+   "answer": "They are core proteins bearing glycosaminoglycan chains; large aggregates help attract and retain water in the matrix."
+  },
+  {
+   "question": "What is territorial cartilage matrix?",
+   "answer": "It is matrix around chondrocytes or cell groups that often stains more intensely than matrix farther away."
+  },
+  {
+   "question": "Can cartilage water content change in disease?",
+   "answer": "Yes. The relationship between water, proteoglycans and collagen changes with tissue state; water content may increase in early osteoarthritis."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "hyaline-cartilage-detail",
+   "alt": "Schematic hyaline cartilage showing perichondrium, matrix and chondrocytes in lacunae.",
+   "caption": "Schematic non-articular hyaline cartilage; articular cartilage and fibrocartilage generally lack a perichondrium. Structure and proportions are simplified, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Chondrocyte",
+     "point": [
+      35,
+      41.1
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/cartilage/cartilage-matrix-and-proteoglycans/#the-material-that-does-the-work"
+    },
+    {
+     "name": "Lacuna",
+     "point": [
+      32,
+      39
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/cartilage/cartilage-matrix-and-proteoglycans/#territorial-and-interterritorial-matrix"
+    },
+    {
+     "name": "Perichondrium",
+     "point": [
+      60,
+      27.8
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/cartilage/cartilage-matrix-and-proteoglycans/#why-the-matrix-limits-the-thickness-of-cartilage"
+    },
+    {
+     "name": "Matrix",
+     "point": [
+      60,
+      62
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/cartilage/cartilage-matrix-and-proteoglycans/#proteoglycans-and-water"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The material that does the work
@@ -58,7 +142,7 @@ Where proteoglycan is lost, as happens in degenerating cartilage, staining becom
 
 Because the matrix is dense and avascular, everything a chondrocyte needs must diffuse through it. That sets a practical ceiling on how thick cartilage can be, usually a few millimetres, with the deepest cells furthest from any supply.
 
-Two consequences are worth noting. Articular cartilage is thin, and its deepest cells live in the most marginal conditions, which is one reason degeneration often begins in the deeper layers before the surface is visibly affected. And where a mass of cartilage does become too thick, as happens in the calcification zone of the growth plate, the chondrocytes die, which is exactly the event that allows the cartilage to be replaced by bone.
+Two consequences are worth noting. Articular cartilage has distinct zones, and the pattern of degeneration varies with the condition and stage. And where a mass of cartilage does become too thick, as happens in the calcification zone of the growth plate, the chondrocytes die, which is exactly the event that allows the cartilage to be replaced by bone.
 
 The matrix is therefore both the reason cartilage works and the reason it cannot be built in bulk.
 
@@ -66,4 +150,4 @@ The matrix is therefore both the reason cartilage works and the reason it cannot
 
 Chondrocytes continually replace matrix components, and the balance between synthesis and degradation determines whether cartilage is maintained. Enzymes that degrade proteoglycan and collagen are produced in the tissue and their activity is normally restrained.
 
-When the balance shifts towards degradation, proteoglycan is lost first, the matrix holds less water, and its ability to resist compression falls. Because chondrocytes are few, avascular and poor at mounting a repair response, that loss is difficult to reverse — the starting point for the clinical problems covered in [why cartilage heals poorly](/histology/cartilage/why-cartilage-heals-poorly/).
+In degeneration, altered proteoglycan and collagen organisation changes water handling and mechanical properties. Water content can increase in early osteoarthritis, as reviewed by Ismail and colleagues. Because chondrocytes are few, avascular and poor at mounting a repair response, that loss is difficult to reverse — the starting point for the clinical problems covered in [why cartilage heals poorly](/histology/cartilage/why-cartilage-heals-poorly/).

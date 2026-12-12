@@ -7,7 +7,90 @@
  "angle": "Growth",
  "objective": "Explain the two mechanisms of cartilage growth and relate them to the zones of the epiphyseal growth plate.",
  "updated": "2026-12-07",
- "sources": ["statpearls-bones", "statpearls-connective", "statpearls-staining"]
+ "sources": [
+  "statpearls-bones",
+  "statpearls-connective",
+  "statpearls-staining"
+ ],
+ "faqs": [
+  {
+   "question": "What is interstitial cartilage growth?",
+   "answer": "It is expansion from within cartilage as chondrocytes divide and produce matrix."
+  },
+  {
+   "question": "What is appositional cartilage growth?",
+   "answer": "It is addition at the surface by cells associated with a cartilage’s perichondrium."
+  },
+  {
+   "question": "Why is appositional growth limited at an articular surface?",
+   "answer": "Articular cartilage lacks a perichondrium, the source involved in classical appositional growth."
+  },
+  {
+   "question": "What happens in the growth plate proliferative zone?",
+   "answer": "Chondrocytes divide and form columns as part of the process supporting longitudinal bone growth."
+  },
+  {
+   "question": "What happens after growth-plate cartilage calcifies?",
+   "answer": "Blood vessels and bone-forming cells enter, and bone is deposited on remnants of calcified cartilage during endochondral ossification."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "hyaline-cartilage-detail",
+   "alt": "Schematic hyaline cartilage showing perichondrium, matrix and chondrocytes in lacunae.",
+   "caption": "Schematic non-articular hyaline cartilage; articular cartilage and fibrocartilage generally lack a perichondrium. Structure and proportions are simplified, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Chondrocyte",
+     "point": [
+      35,
+      41.1
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/cartilage/how-cartilage-grows/#interstitial-growth"
+    },
+    {
+     "name": "Isogenous group",
+     "point": [
+      48.3,
+      42.5
+     ],
+     "label": [
+      13,
+      50
+     ],
+     "href": "/histology/cartilage/how-cartilage-grows/#interstitial-growth"
+    },
+    {
+     "name": "Perichondrium",
+     "point": [
+      60,
+      27.8
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/cartilage/how-cartilage-grows/#appositional-growth"
+    },
+    {
+     "name": "Matrix",
+     "point": [
+      60,
+      62
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/cartilage/how-cartilage-grows/#two-routes-one-tissue"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Two routes, one tissue
@@ -28,7 +111,7 @@ Interstitial growth predominates in young cartilage, where the matrix is less ri
 
 In **appositional growth**, new cartilage is added at the surface. Cells in the inner layer of the perichondrium differentiate into chondroblasts, secrete matrix, become enclosed by it and so become chondrocytes, while the perichondrium is displaced outwards and retains a population of precursors.
 
-Two points follow. Appositional growth increases the girth of a cartilage rather than its length. And because it depends on the perichondrium, it cannot occur where there is no perichondrium — on articular surfaces and in fibrocartilage.
+Two points follow. Appositional growth adds matrix at a surface and can change a cartilage’s dimensions according to where deposition occurs. And because it depends on the perichondrium, it cannot occur where there is no perichondrium — on articular surfaces and in fibrocartilage.
 
 The same two mechanisms working together explain how a fetal cartilage model of a bone can both lengthen and thicken.
 
