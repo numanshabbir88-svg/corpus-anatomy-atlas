@@ -7,14 +7,134 @@
  "angle": "The contractile unit and the banding",
  "objective": "Explain how the arrangement of filaments in a sarcomere produces visible banding and how shortening occurs.",
  "updated": "2026-12-07",
- "sources": ["seer-muscle-tissue", "seer-muscle-structure", "statpearls-staining"]
+ "sources": [
+  "seer-muscle-tissue",
+  "seer-muscle-structure",
+  "statpearls-staining",
+  "openstax-muscle-contraction"
+ ],
+ "faqs": [
+  {
+   "question": "What is a sarcomere?",
+   "answer": "A sarcomere is the segment of a myofibril between two adjacent Z discs."
+  },
+  {
+   "question": "What causes skeletal muscle striations?",
+   "answer": "Aligned sarcomeres create alternating bands associated with the arrangement of thick and thin filaments."
+  },
+  {
+   "question": "What is the difference between the A band and I band?",
+   "answer": "The A band spans the length of the thick filaments, while the I band contains thin filaments without thick-filament overlap."
+  },
+  {
+   "question": "What happens to sarcomere bands during shortening?",
+   "answer": "The I band and H zone generally narrow while the A band remains approximately the same width as the filaments slide past each other."
+  },
+  {
+   "question": "Do actin and myosin filaments shorten during contraction?",
+   "answer": "No. In the sliding-filament model, their overlap changes while the individual filament lengths remain approximately constant."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "sarcomere-filaments",
+   "alt": "Schematic sarcomere with Z discs, thin and thick filaments, bands and central M line.",
+   "caption": "Schematic sarcomere at one length. Only halves of the I bands are shown; the H zone varies with filament overlap. Colours are explanatory, not staining; not to scale.",
+   "hotspots": [
+    {
+     "name": "Z disc",
+     "point": [
+      25,
+      40
+     ],
+     "label": [
+      13,
+      15
+     ],
+     "href": "/histology/skeletal-muscle-tissue/sarcomeres-and-striations/#the-sarcomere"
+    },
+    {
+     "name": "Thin filament",
+     "point": [
+      37,
+      41.1
+     ],
+     "label": [
+      13,
+      35
+     ],
+     "href": "/histology/skeletal-muscle-tissue/sarcomeres-and-striations/#the-sarcomere"
+    },
+    {
+     "name": "I band",
+     "point": [
+      30,
+      59
+     ],
+     "label": [
+      13,
+      60
+     ],
+     "href": "/histology/skeletal-muscle-tissue/sarcomeres-and-striations/#how-the-bands-follow-from-that-arrangement"
+    },
+    {
+     "name": "A band",
+     "point": [
+      62,
+      36
+     ],
+     "label": [
+      87,
+      15
+     ],
+     "href": "/histology/skeletal-muscle-tissue/sarcomeres-and-striations/#how-the-bands-follow-from-that-arrangement"
+    },
+    {
+     "name": "Thick filament",
+     "point": [
+      60,
+      51.7
+     ],
+     "label": [
+      87,
+      35
+     ],
+     "href": "/histology/skeletal-muscle-tissue/sarcomeres-and-striations/#the-sarcomere"
+    },
+    {
+     "name": "H zone",
+     "point": [
+      48,
+      38
+     ],
+     "label": [
+      87,
+      55
+     ],
+     "href": "/histology/skeletal-muscle-tissue/sarcomeres-and-striations/#how-the-bands-follow-from-that-arrangement"
+    },
+    {
+     "name": "M line",
+     "point": [
+      50,
+      63
+     ],
+     "label": [
+      87,
+      75
+     ],
+     "href": "/histology/skeletal-muscle-tissue/sarcomeres-and-striations/#how-the-bands-follow-from-that-arrangement"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Striations are a consequence, not a structure
 
-The first thing to understand about cross striations is that nobody built them. There is no banded structure in a muscle fibre. The bands appear because the contractile machinery is arranged in repeating units, and because those units are aligned with each other so exactly that the corresponding parts of millions of them lie at the same level across the whole width of the fibre.
+Cross striations reflect the banded organisation of the contractile machinery. Sarcomeres repeat along myofibrils, and their corresponding bands align across much of the fibre.
 
-Wherever the units contain more protein, the tissue stains more strongly and looks darker; wherever they contain less, it looks paler. Since the units line up, the darker and paler regions form continuous transverse bands. StatPearls, in its account of staining, notes that staining intensity reflects the amount and chemistry of the material present, and that is all a striation is: a difference in the amount of protein, made visible by alignment.
+The A and I bands reflect the distribution and overlap of thick and thin filaments; staining and imaging method also affect their appearance. Their alignment makes the pattern visible across the fibre.
 
 This has a practical corollary. Anything that destroys the alignment destroys the striations without removing any of the contractile material, which is why striations are less distinct in obliquely cut or poorly prepared sections, and why the arrangement found in [smooth muscle tissue](/histology/smooth-muscle-tissue/) produces no striations at all despite containing the same kinds of filament.
 
@@ -38,7 +158,7 @@ The **A band** is the region occupied by thick filaments. It is the darker band,
 
 The **I band** is the region containing thin filaments only, and it spans the Z line, so each I band is shared between two adjacent sarcomeres. It is the paler band, because it holds less protein.
 
-Within the A band there is a narrower zone in which the thin filaments do not reach, and that zone is a little paler than the rest of the A band; the Z line itself appears as a distinct dark transverse line in the middle of each I band.
+At a suitable sarcomere length, the central **H zone** contains thick filaments without thin-filament overlap. Its centre contains the **M line**. The Z line lies in the middle of each I band. The H zone narrows as overlap increases.
 
 A useful habit is to read the bands as a map of filament content rather than memorising the letters. Given the layout, the pattern of light and dark follows; given the pattern, the layout can be reconstructed.
 

@@ -7,16 +7,123 @@
  "angle": "Innervation and control",
  "objective": "Define the motor unit, describe the neuromuscular junction, and explain how muscle force is graded.",
  "updated": "2026-12-07",
- "sources": ["seer-nerve-tissue", "seer-muscle-types", "seer-muscle-tissue"]
+ "sources": [
+  "seer-nerve-tissue",
+  "seer-muscle-types",
+  "seer-muscle-tissue"
+ ],
+ "faqs": [
+  {
+   "question": "What is a motor unit?",
+   "answer": "A motor unit is one motor neuron and all the skeletal muscle fibres it innervates."
+  },
+  {
+   "question": "What is the neuromuscular junction?",
+   "answer": "It is a specialised synapse where a motor neuron communicates with a skeletal muscle fibre."
+  },
+  {
+   "question": "Which transmitter acts at the skeletal neuromuscular junction?",
+   "answer": "The motor nerve terminal releases acetylcholine, which binds receptors on the muscle membrane."
+  },
+  {
+   "question": "What is the synaptic cleft?",
+   "answer": "It is the narrow extracellular space between the nerve terminal and the muscle membrane."
+  },
+  {
+   "question": "Why do motor units vary in size?",
+   "answer": "Small units allow finer increments of force, while larger units can activate more fibres per motor neuron."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "neuromuscular-junction-detail",
+   "alt": "Schematic motor nerve terminal with vesicles facing a folded muscle membrane across a synaptic cleft.",
+   "caption": "Schematic neuromuscular junction. The vesicles and junctional folds are simplified; receptors and molecular details are not shown. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Motor axon",
+     "point": [
+      50,
+      28
+     ],
+     "label": [
+      13,
+      18
+     ],
+     "href": "/histology/skeletal-muscle-tissue/motor-units-and-the-neuromuscular-junction/#the-neuromuscular-junction"
+    },
+    {
+     "name": "Nerve terminal",
+     "point": [
+      45,
+      48
+     ],
+     "label": [
+      13,
+      40
+     ],
+     "href": "/histology/skeletal-muscle-tissue/motor-units-and-the-neuromuscular-junction/#the-neuromuscular-junction"
+    },
+    {
+     "name": "Vesicle",
+     "point": [
+      49.2,
+      50.4
+     ],
+     "label": [
+      13,
+      62
+     ],
+     "href": "/histology/skeletal-muscle-tissue/motor-units-and-the-neuromuscular-junction/#the-neuromuscular-junction"
+    },
+    {
+     "name": "Synaptic cleft",
+     "point": [
+      50,
+      58.5
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/skeletal-muscle-tissue/motor-units-and-the-neuromuscular-junction/#the-neuromuscular-junction"
+    },
+    {
+     "name": "Junctional fold",
+     "point": [
+      65.4,
+      64
+     ],
+     "label": [
+      87,
+      42
+     ],
+     "href": "/histology/skeletal-muscle-tissue/motor-units-and-the-neuromuscular-junction/#the-neuromuscular-junction"
+    },
+    {
+     "name": "Muscle fibre",
+     "point": [
+      65,
+      72
+     ],
+     "label": [
+      87,
+      64
+     ],
+     "href": "/histology/skeletal-muscle-tissue/motor-units-and-the-neuromuscular-junction/#the-neuromuscular-junction"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Skeletal muscle does nothing by itself
 
-The SEER Training module on muscle types describes skeletal muscle as voluntary, and the word carries a structural claim as well as a behavioural one. A skeletal muscle fibre does not contract spontaneously. It has no rhythm of its own, and it will not act unless an instruction reaches it along a nerve.
+The SEER Training module on muscle types describes skeletal muscle as voluntary, and the word carries a structural claim as well as a behavioural one. Skeletal muscle fibres are normally activated by motor neurons rather than by an intrinsic pacemaker; direct electrical stimulation and abnormal spontaneous activity are possible.
 
-This dependence is absolute, and it separates skeletal muscle sharply from the other two muscle types. [Cardiac muscle tissue](/histology/cardiac-muscle-tissue/) contracts rhythmically without any nerve supply at all, nerves serving only to modify a rhythm the tissue generates itself. Much [smooth muscle tissue](/histology/smooth-muscle-tissue/) likewise has considerable independence.
+Normal voluntary activation depends on motor innervation, although skeletal fibres can also be activated experimentally or spontaneously under certain abnormal conditions. This differs from the other muscle types. [Cardiac muscle tissue](/histology/cardiac-muscle-tissue/) contracts rhythmically without any nerve supply at all, nerves serving only to modify a rhythm the tissue generates itself. Much [smooth muscle tissue](/histology/smooth-muscle-tissue/) likewise has considerable independence.
 
-A skeletal muscle fibre that loses its nerve supply is therefore not merely idle; it is useless, and it shrinks.
+A skeletal muscle fibre that loses its nerve supply generally atrophies and loses normal voluntary control.
 
 ## The motor unit
 
@@ -32,13 +139,13 @@ Two consequences matter.
 
 ## How force is graded
 
-Since the fibres of a motor unit act together and in full, a muscle cannot grade its force by having individual fibres contract partially. It grades force in two other ways.
+A motor neuron normally activates its motor-unit fibres together, but fibre force depends on factors including stimulation frequency and length. Whole-muscle force can be graded in two major ways.
 
 **By recruiting more units.** Weak effort activates few motor units; stronger effort activates more. Units are generally brought in in a consistent order, with those producing smaller forces activated first, so that force rises smoothly as effort increases.
 
 **By the frequency of stimulation.** A single instruction produces a brief twitch. Instructions arriving in quick succession produce contractions that run into one another and sum, so that the fibre develops more force than a single twitch delivers and holds it.
 
-Together these give a smooth, continuously adjustable output from a tissue whose individual elements work in an all-or-nothing fashion, which is an elegant solution worth appreciating.
+Together, motor-unit recruitment and firing frequency help produce a graded whole-muscle output.
 
 ## The neuromuscular junction
 
@@ -46,7 +153,7 @@ The point where a nerve ending meets a muscle fibre is a specialised structure, 
 
 **The nerve ending expands** where it meets the fibre, giving a larger area of contact.
 
-**It does not touch the fibre.** A narrow gap separates the nerve ending from the sarcolemma, and the signal crosses it chemically: the nerve ending releases a substance that acts on receptors in the muscle membrane, which then generates the electrical change that leads to contraction.
+**It does not touch the fibre.** A narrow gap separates the nerve ending from the sarcolemma, and the signal crosses it chemically: the nerve ending releases acetylcholine, which acts on receptors in the muscle membrane, which then generates the electrical change that leads to contraction.
 
 **The muscle membrane beneath the ending is deeply folded.** This increases the membrane area facing the nerve ending, and therefore the number of receptors positioned to receive the signal.
 
@@ -60,7 +167,7 @@ A simpler design can be imagined, in which the nerve is continuous with the musc
 
 **It is a one-way valve**, so activity in a muscle cannot send signals back into the nervous system along motor pathways.
 
-**It amplifies.** A single nerve fibre carries a small electrical event, while a muscle fibre is vast by comparison. The junction converts the small nerve signal into a large change in the muscle membrane, which a direct electrical connection could not do.
+**It has a safety margin.** Acetylcholine release normally generates an end-plate potential sufficient to initiate a muscle action potential.
 
 **It can be modulated**, and it is also the point at which the whole system is most vulnerable. Substances that interfere with release of the signal, with the receptors, or with the removal of the transmitter after it has acted, all affect muscle function, and the junction is consequently of considerable practical importance. The histological point is simply that a chemical relay is a controllable step in a way that a wire is not.
 

@@ -15,6 +15,109 @@
  "visuals": [
   "cardiac-muscle-ai",
   "skeletal-muscle-ai"
+ ],
+ "faqs": [
+  {
+   "question": "How can cardiac muscle be recognised in a section?",
+   "answer": "Cardiac muscle consists of striated cells, often branched, with usually central nuclei and intercalated discs between cells."
+  },
+  {
+   "question": "Where is the nucleus of a cardiac muscle cell?",
+   "answer": "It is usually centrally located; some cardiac muscle cells contain two nuclei."
+  },
+  {
+   "question": "Is cardiac muscle striated?",
+   "answer": "Yes. Its myofibrils contain aligned sarcomeres that produce cross striations."
+  },
+  {
+   "question": "What connects neighbouring cardiac muscle cells?",
+   "answer": "Intercalated discs contain junctional complexes that provide mechanical and electrical coupling."
+  },
+  {
+   "question": "Does cardiac muscle require a nerve impulse for every beat?",
+   "answer": "No. Specialised cardiac cells can initiate the rhythm; autonomic nerves modulate rate and other properties."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "cardiac-cells-detail",
+   "alt": "Schematic adjacent cardiac muscle cells showing nuclei, striations and an intercalated disc near a capillary.",
+   "caption": "Schematic adjacent cardiac cells with representative mitochondria and capillary. Junction components and cell branching are not individually shown; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cardiac cell",
+     "point": [
+      34,
+      38
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/cardiac-muscle-tissue/the-cardiac-muscle-cell/#short-and-branched"
+    },
+    {
+     "name": "Central nucleus",
+     "point": [
+      35.8,
+      46.7
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/histology/cardiac-muscle-tissue/the-cardiac-muscle-cell/#one-nucleus-in-the-middle"
+    },
+    {
+     "name": "Striations",
+     "point": [
+      29,
+      38
+     ],
+     "label": [
+      13,
+      64
+     ],
+     "href": "/histology/cardiac-muscle-tissue/the-cardiac-muscle-cell/#same-machinery-different-container"
+    },
+    {
+     "name": "Intercalated disc",
+     "point": [
+      50,
+      46
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/cardiac-muscle-tissue/the-cardiac-muscle-cell/#short-and-branched"
+    },
+    {
+     "name": "Mitochondrion",
+     "point": [
+      65,
+      45.5
+     ],
+     "label": [
+      87,
+      42
+     ],
+     "href": "/histology/cardiac-muscle-tissue/the-cardiac-muscle-cell/#packed-with-mitochondria"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      67,
+      69.6
+     ],
+     "label": [
+      87,
+      64
+     ],
+     "href": "/histology/cardiac-muscle-tissue/the-cardiac-muscle-cell/#packed-with-mitochondria"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -30,7 +133,7 @@ A skeletal muscle fibre is a single very long cell formed by fusion. A cardiac m
 
 The consequence is a **network** rather than a bundle. The cells run broadly in one direction, so the tissue has a clear grain and the force it produces has a direction, but the connections run sideways as well, so the tissue is continuous in three dimensions.
 
-This arrangement is what allows a signal arising anywhere to reach the whole of the muscle, which is the subject of [intercalated discs and the working syncytium](/histology/cardiac-muscle-tissue/intercalated-discs/). A set of parallel cables would require every cable to be stimulated separately, which is precisely the arrangement skeletal muscle uses and exactly what the heart must avoid.
+Electrical coupling within this network helps excitation spread through working myocardium, which is the subject of [intercalated discs and the working syncytium](/histology/cardiac-muscle-tissue/intercalated-discs/). A set of parallel cables would require every cable to be stimulated separately, which is precisely the arrangement skeletal muscle uses and exactly what the heart must avoid.
 
 Branching also distributes mechanical load. A chamber wall must tighten in several directions at once as it contracts, and a branching network of cells does that better than parallel fibres, which can only pull along one line.
 
@@ -38,11 +141,11 @@ Branching also distributes mechanical load. A chamber wall must tighten in sever
 
 A cardiac muscle cell has **one nucleus**, sometimes two, and the nucleus lies in the **centre** of the cell. The myofibrils diverge around it, so there is a small region of clear cytoplasm at each end of the nucleus where the contractile filaments have been pushed aside.
 
-This single feature is the most reliable way of distinguishing the two striated muscles on a section, and it is worth making a habit of checking it first:
+Nuclear position is a useful clue when distinguishing the two striated muscles, but it must be interpreted with other features and the clinical context:
 
-**Many nuclei, flattened against the cell edge** means skeletal muscle.
+**Many peripheral nuclei** suggest mature skeletal muscle.
 
-**One or two nuclei, in the centre of the cell** means cardiac muscle.
+**One or two central nuclei** suggest cardiac muscle, but central nuclei can also occur in regenerating or diseased skeletal muscle.
 
 The reason for the difference lies in how the cells were made. A skeletal fibre is the product of many cells fusing, retaining all their nuclei, and it is long enough to need them distributed along its length. A cardiac cell did not form by fusion and is short enough for one nucleus to serve it, so there is no reason for the nucleus to be anywhere but the middle.
 
@@ -54,7 +157,7 @@ This is a direct consequence of the tissue's duty. A skeletal muscle may work ha
 
 ## Not dependent on a nerve
 
-A skeletal muscle fibre will not contract unless a nerve ending tells it to. A cardiac muscle cell is different in kind: the tissue generates its own rhythm, and the nerves that reach the heart modify a beat that is already happening.
+Skeletal muscle fibres are normally activated by motor nerves, although direct stimulation and abnormal spontaneous activity are possible. A cardiac muscle cell is different in kind: the tissue generates its own rhythm, and the nerves that reach the heart modify a beat that is already happening.
 
 The SEER Training module on muscle types classes cardiac muscle as involuntary, and the structural basis for its independence is a population of modified cardiac cells that initiate and conduct the signal, described in [automaticity and the conducting system](/histology/cardiac-muscle-tissue/automaticity-and-conduction/).
 
@@ -62,10 +165,10 @@ For the ordinary working cell, the practical consequence is that it needs no ner
 
 ## Recognising cardiac muscle on a section
 
-Five features together are conclusive, and no single one of them is.
+Several features together can help identify cardiac muscle, interpreted in context.
 
 1. **Cross striations**, which establish that the tissue is striated muscle and rule out smooth muscle.
-2. **Central nuclei**, one or two per cell, which rule out skeletal muscle.
+2. **Central nuclei**, usually one or two per cell, although some skeletal muscle fibres can also have central nuclei.
 3. **Branching**, with cells joining side to side as well as end to end.
 4. **Intercalated discs**, appearing as heavy dark transverse lines crossing a cell, distinctly stronger than any striation. This is the most specific single feature of the tissue.
 5. **Abundant capillaries** in the delicate connective tissue between the cells.
@@ -76,4 +179,4 @@ Two cautions are worth carrying. The branching is often hard to see, because a t
 
 Collecting the features together, the design reads as a set of answers to the requirements of a pump that cannot stop.
 
-It must contract forcefully, so it is striated. It must contract as a whole, so its cells are joined into an electrically continuous network. It must not require external instruction for each beat, so it generates its own. It must never run short of energy, so it is dense with mitochondria and capillaries. And because its cells are short and separate rather than fused into long fibres, the junctions between them must do two jobs at once, holding the cells together mechanically while passing the signal between them.
+It must contract forcefully, so it is striated. Its chambers must contract in a coordinated sequence, supported by electrical coupling between cells. It must not require external instruction for each beat, so it generates its own. It must never run short of energy, so it is dense with mitochondria and capillaries. And because its cells are short and separate rather than fused into long fibres, the junctions between them must do two jobs at once, holding the cells together mechanically while passing the signal between them.

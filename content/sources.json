@@ -649,5 +649,29 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9367779/",
   "verified": "2026-12-09",
   "use": "cite"
+ },
+ "openstax-muscle-contraction": {
+  "title": "OpenStax. Anatomy and Physiology 2e. 10.3 Muscle Fiber Contraction and Relaxation",
+  "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-3-muscle-fiber-contraction-and-relaxation",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "sheikh-intercalated-disc": {
+  "title": "Sheikh F, Ross RS, Chen J. Cell-cell connection to cardiac disease. Trends Cardiovasc Med. 2009;19(6):182–190",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3601820/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "relaix-satellite-cells": {
+  "title": "Relaix F, Zammit PS. Satellite cells are essential for skeletal muscle regeneration. Development. 2012;139:2845–2856",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/22833472/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "statpearls-coronary-circulation": {
+  "title": "Goodwill A, Rehman S. Physiology, Coronary Circulation. StatPearls",
+  "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482413/",
+  "verified": "2026-12-09",
+  "use": "cite"
  }
 }

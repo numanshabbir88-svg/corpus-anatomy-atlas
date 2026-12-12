@@ -7,7 +7,90 @@
  "angle": "The fibre as a cell",
  "objective": "Explain why a skeletal muscle fibre is multinucleate and why its nuclei lie peripherally.",
  "updated": "2026-12-07",
- "sources": ["seer-muscle-structure", "seer-muscle-tissue", "seer-muscle-types"]
+ "sources": [
+  "seer-muscle-structure",
+  "seer-muscle-tissue",
+  "seer-muscle-types"
+ ],
+ "faqs": [
+  {
+   "question": "What is a skeletal muscle fibre?",
+   "answer": "It is a single long, multinucleated muscle cell containing contractile myofibrils."
+  },
+  {
+   "question": "Why does a skeletal muscle fibre contain many nuclei?",
+   "answer": "During development, myoblasts fuse to form a multinucleated fibre; the nuclei support protein production across its large volume."
+  },
+  {
+   "question": "Where are skeletal muscle fibre nuclei usually found?",
+   "answer": "In mature fibres they are usually near the cell periphery, beneath the sarcolemma."
+  },
+  {
+   "question": "What is the sarcolemma?",
+   "answer": "The sarcolemma is the muscle fibre’s plasma membrane. Its transverse tubules carry electrical excitation into the fibre."
+  },
+  {
+   "question": "What do myofibrils contain?",
+   "answer": "Myofibrils contain repeating sarcomeres, whose thick and thin filaments produce the striated pattern."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "skeletal-muscle-cross-section",
+   "alt": "Schematic skeletal muscle cross section with fascicles, muscle fibres, peripheral nuclei and connective tissue layers.",
+   "caption": "Schematic cross section with only selected fibres and nuclei shown. Layers and cell proportions are simplified; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Muscle fibre",
+     "point": [
+      34.8,
+      42.2
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/skeletal-muscle-tissue/the-muscle-fibre/#the-word-fibre-is-a-trap"
+    },
+    {
+     "name": "Peripheral nucleus",
+     "point": [
+      33.3,
+      41
+     ],
+     "label": [
+      13,
+      43
+     ],
+     "href": "/histology/skeletal-muscle-tissue/the-muscle-fibre/#why-the-nuclei-are-at-the-edge"
+    },
+    {
+     "name": "Fascicle",
+     "point": [
+      47,
+      55
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/skeletal-muscle-tissue/the-muscle-fibre/#what-the-fibre-looks-like-on-a-section"
+    },
+    {
+     "name": "Endomysium",
+     "point": [
+      37.5,
+      45.2
+     ],
+     "label": [
+      87,
+      45
+     ],
+     "href": "/histology/skeletal-muscle-tissue/the-muscle-fibre/#what-the-fibre-looks-like-on-a-section"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The word "fibre" is a trap
@@ -50,7 +133,7 @@ The **myofibrils** are the contractile bundles themselves, running the length of
 
 ## What the fibre looks like on a section
 
-Four features identify skeletal muscle, and together they are conclusive.
+Four features can help identify skeletal muscle, interpreted together with the site and preparation.
 
 1. **Long, parallel, cylindrical cells** of fairly uniform diameter, running in the same direction, with no branching between them.
 2. **Cross striations** running transversely across each fibre, best seen along the fibre's length.
@@ -63,4 +146,4 @@ Three cautions save trouble. A fibre cut obliquely looks wider and its striation
 
 The diameter of muscle fibres varies between muscles and between individuals, and it changes with use. Fibres enlarge when a muscle is worked and shrink when it is not, because the amount of contractile material within each fibre is adjusted to demand.
 
-Two points follow. Fibre diameter in a section is a report on the recent history of the muscle rather than a fixed characteristic. And the number of fibres is a much less variable quantity than their size: a muscle that has grown has, for the most part, larger fibres rather than more of them, which again reflects the fact that an existing fibre cannot readily be divided into two.
+Two points follow. Fibre diameter in a section is a report on the recent history of the muscle rather than a fixed characteristic. And the number of fibres is a much less variable quantity than their size: a muscle that has grown has, for the most part, larger fibres rather than more of them, although fibre number and size can be influenced by development, health and experimental conditions.

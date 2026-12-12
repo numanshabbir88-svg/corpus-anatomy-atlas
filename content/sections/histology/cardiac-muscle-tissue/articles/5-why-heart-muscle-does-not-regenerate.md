@@ -7,7 +7,90 @@
  "angle": "Repair, scarring and its consequences",
  "objective": "Explain why cardiac muscle cannot regenerate and what the resulting fibrous replacement costs the heart.",
  "updated": "2026-12-07",
- "sources": ["seer-muscle-tissue", "statpearls-connective", "seer-heart-physiology"]
+ "sources": [
+  "seer-muscle-tissue",
+  "statpearls-connective",
+  "seer-heart-physiology"
+ ],
+ "faqs": [
+  {
+   "question": "Can adult heart muscle regenerate after a major injury?",
+   "answer": "Adult human cardiac muscle has limited regenerative capacity and generally cannot replace substantial lost myocardium."
+  },
+  {
+   "question": "What replaces much of the myocardium lost after an infarction?",
+   "answer": "A collagen-rich fibrous scar forms as the injury heals, although the extent and pattern vary."
+  },
+  {
+   "question": "Does myocardial scar contract like heart muscle?",
+   "answer": "No. Fibrous scar is not contractile myocardium and changes the mechanics of the affected region."
+  },
+  {
+   "question": "How can scar affect cardiac electrical activity?",
+   "answer": "Scar can disrupt or redirect conduction through surviving muscle and may contribute to abnormal rhythms."
+  },
+  {
+   "question": "How do surviving cardiac muscle cells respond to loss of tissue?",
+   "answer": "They can enlarge as part of remodelling; the effects vary and compensation may be incomplete."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "cardiac-scar-concept",
+   "alt": "Conceptual collagen-rich scar between surviving cardiac muscle cells.",
+   "caption": "Conceptual fibrotic scar between surviving cardiomyocytes after injury. Injury and scar pattern vary; not a stained section or to scale.",
+   "hotspots": [
+    {
+     "name": "Surviving cell",
+     "point": [
+      34,
+      39
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/cardiac-muscle-tissue/why-heart-muscle-does-not-regenerate/#what-the-healed-region-looks-like"
+    },
+    {
+     "name": "Cell nucleus",
+     "point": [
+      33.7,
+      47.2
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/cardiac-muscle-tissue/why-heart-muscle-does-not-regenerate/#what-the-healed-region-looks-like"
+    },
+    {
+     "name": "Fibrotic scar",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/cardiac-muscle-tissue/why-heart-muscle-does-not-regenerate/#what-fills-the-gap"
+    },
+    {
+     "name": "Collagen",
+     "point": [
+      50,
+      43
+     ],
+     "label": [
+      87,
+      45
+     ],
+     "href": "/histology/cardiac-muscle-tissue/why-heart-muscle-does-not-regenerate/#what-fills-the-gap"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Two things the tissue lacks
@@ -16,7 +99,7 @@ Repair of a specialised tissue requires at least one of two things: cells that c
 
 **The cells barely divide.** Adult cardiac muscle cells do not multiply at a rate that could rebuild a lost region. Whether they divide at all, and how much, has been the subject of considerable investigation, and the safe statement is the one that matters structurally: whatever capacity exists is far too small to replace tissue lost in any substantial injury.
 
-**There is no reserve population.** Skeletal muscle keeps satellite cells tucked against every fibre, able to divide and to form new muscle, which is why it regenerates as well as it does when its framework survives. Cardiac muscle has no comparable reserve.
+**There is no comparable skeletal-muscle satellite-cell system.** Skeletal muscle satellite cells can divide and contribute to repair; adult cardiac muscle does not have a comparable population capable of restoring a large region of lost myocardium.
 
 The tissue therefore responds to the loss of muscle in the only way available to it, which is the way any tissue responds when its own cells cannot rebuild: the gap is filled with ordinary fibrous connective tissue.
 
@@ -30,7 +113,7 @@ What it cannot do is everything the muscle was doing.
 
 **It does not contract.** The region contributes nothing to the force of the beat, so the heart's output from that part of the wall is permanently lost.
 
-**It does not conduct.** Cardiac muscle conducts its signal from cell to cell through the gap junctions described in [intercalated discs and the working syncytium](/histology/cardiac-muscle-tissue/intercalated-discs/), and fibrous tissue has no such junctions. The scar is therefore an electrical obstacle in what was a continuous network.
+**It alters conduction.** Fibrotic tissue and surviving muscle within or around a scar can slow or redirect electrical propagation, creating a heterogeneous substrate for abnormal rhythms.
 
 **It is not compliant in the same way.** A patch of scar behaves differently from muscle during both contraction and filling, so the mechanics of the whole chamber are affected, not only the region itself.
 
@@ -46,7 +129,7 @@ This is a structural prediction rather than a clinical claim: a network whose co
 
 The heart is not without a response to losing muscle. The surviving cells can enlarge, adding contractile material and increasing their diameter, and the wall of the affected chamber may thicken.
 
-This is the same mechanism by which skeletal muscle grows: existing cells get bigger because new ones cannot readily be made. It does recover some of the lost force.
+This is the same mechanism by which skeletal muscle grows: existing cells get bigger because new ones cannot readily be made. It can partly compensate for lost function, but the effect varies and may be insufficient.
 
 It has limits that follow from the same features of the tissue discussed in [why cardiac muscle cannot rest](/histology/cardiac-muscle-tissue/why-cardiac-muscle-cannot-rest/). A larger cell needs more oxygen, and the capillary supply does not necessarily increase in proportion, so enlarged cells may be less well served than the cells they replaced in function. The diffusion distance from a capillary to the centre of a cell increases as the cell thickens, which is precisely the constraint that limits the thickness of any tissue dependent on diffusion from a vessel.
 
@@ -58,9 +141,9 @@ Setting the three muscle types side by side makes the determinants of repair cle
 
 [Skeletal muscle tissue](/histology/skeletal-muscle-tissue/) regenerates reasonably well when its framework survives, because it keeps a reserve of cells able to divide and fuse, and because the surviving sheath acts as a scaffold that guides the new material into place.
 
-[Smooth muscle tissue](/histology/smooth-muscle-tissue/) regenerates best of the three, because its cells retain the ability to divide. Its cells are simpler and not locked into a sarcomeric arrangement that must be rebuilt in register.
+[Smooth muscle tissue](/histology/smooth-muscle-tissue/) can retain proliferative capacity, but repair varies by tissue and injury; a universal ranking of regenerative ability would be misleading.
 
-Cardiac muscle regenerates worst, because its cells have the elaborate sarcomeric organisation of skeletal muscle and the junctional complexity the heart requires, with no reserve population to rebuild either.
+Adult cardiac muscle has limited regenerative capacity after substantial injury, and several cellular and tissue factors contribute to this limitation.
 
 The pattern is consistent: capacity to repair tracks the presence of a dividing cell population, not the importance of the tissue. The tissues one would most wish to be able to repair themselves, such as heart muscle and [cartilage](/histology/cartilage/), are often precisely those that cannot.
 
