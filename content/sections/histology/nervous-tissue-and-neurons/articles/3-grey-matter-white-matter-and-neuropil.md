@@ -88,7 +88,7 @@
      ],
      "label": [
       13,
-      18
+      80
      ],
      "href": "/histology/nervous-tissue-and-neurons/grey-matter-white-matter-and-neuropil/#two-textures-one-tissue"
     }
