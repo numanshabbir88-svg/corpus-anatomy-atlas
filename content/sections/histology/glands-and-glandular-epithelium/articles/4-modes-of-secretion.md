@@ -6,8 +6,103 @@
  "description": "Three ways a gland cell parts with its product: by exocytosis alone, wrapped in a rim of apical cytoplasm, or by dying and becoming the secretion itself.",
  "angle": "Mechanism of release",
  "objective": "Distinguish merocrine, apocrine and holocrine release and explain what each costs the gland in cell replacement.",
- "updated": "2026-12-07",
- "sources": ["seer-epithelial", "statpearls-epithelial", "statpearls-staining"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-epithelial",
+  "statpearls-epithelial",
+  "statpearls-staining"
+ ],
+ "faqs": [
+  {
+   "question": "What is merocrine secretion?",
+   "answer": "It is release by exocytosis, with secretory vesicles fusing with the cell membrane."
+  },
+  {
+   "question": "What is holocrine secretion?",
+   "answer": "It is release in which secretory cells disintegrate and become part of the product, as in sebaceous glands."
+  },
+  {
+   "question": "What is apocrine secretion?",
+   "answer": "It describes release involving a portion of apical cytoplasm and membrane; usage and mechanisms vary by tissue."
+  },
+  {
+   "question": "Does a gland use only one mode of secretion?",
+   "answer": "Not necessarily. Mammary gland protein and lipid components are released by different mechanisms."
+  },
+  {
+   "question": "Why is cell renewal needed in a holocrine gland?",
+   "answer": "Cells lost during secretion must be replaced by proliferation and differentiation of precursor cells."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gland-routes-detail",
+   "alt": "Schematic exocrine secretory unit and duct alongside separate endocrine cells and a capillary.",
+   "caption": "Conceptual comparison of exocrine and endocrine routes, not two connected structures. Developmental stages, secretion mechanisms and duct branching are not depicted. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Surface",
+     "point": [
+      34,
+      29
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/modes-of-secretion/#the-question-the-classification-answers"
+    },
+    {
+     "name": "Duct",
+     "point": [
+      31,
+      41
+     ],
+     "label": [
+      12,
+      50
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/modes-of-secretion/#merocrine-release-the-cell-keeps-everything"
+    },
+    {
+     "name": "Secretory unit",
+     "point": [
+      27.5,
+      60
+     ],
+     "label": [
+      48,
+      76
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/modes-of-secretion/#merocrine-release-the-cell-keeps-everything"
+    },
+    {
+     "name": "Endocrine cells",
+     "point": [
+      67,
+      52
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/modes-of-secretion/#a-caution-about-the-names"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      67,
+      68.8
+     ],
+     "label": [
+      88,
+      55
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/modes-of-secretion/#a-caution-about-the-names"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The question the classification answers
@@ -47,7 +142,7 @@ That gradient is the diagnostic appearance, and it exists because the mode of se
 Ranking the three by the cell replacement they demand puts the whole classification in order.
 
 - **Merocrine**: no cell lost. Replacement is needed only to make good normal wear.
-- **Apocrine**: part of a cell lost per discharge. The cell must rebuild its apical cytoplasm, so the metabolic cost per unit of product is higher.
+- **Apocrine**: part of a cell lost per discharge. The cell may need to replace shed apical material; the energetic cost depends on the tissue and product.
 - **Holocrine**: a whole cell lost per discharge. Continuous division is obligatory, and the gland's appearance is dominated by the maturation sequence.
 
 Cells that secrete this way must come from a dividing population, which is one reason glands keep a reserve of cells able to divide, a point taken up in [how glands develop from a surface epithelium](/histology/glands-and-glandular-epithelium/how-glands-develop/).

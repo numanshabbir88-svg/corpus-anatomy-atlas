@@ -6,8 +6,92 @@
  "description": "Protein-secreting serous cells and mucin-secreting mucous cells look different for sound chemical reasons, and mixed glands combine both in one secretory unit.",
  "angle": "Secretory cell types and their appearance",
  "objective": "Distinguish serous from mucous secretory cells on a section and explain the staining behaviour behind the difference.",
- "updated": "2026-12-07",
- "sources": ["statpearls-staining", "seer-epithelial", "statpearls-epithelial"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-staining",
+  "seer-epithelial",
+  "statpearls-epithelial",
+  "yamashina-demilunes"
+ ],
+ "faqs": [
+  {
+   "question": "What do serous secretory cells typically produce?",
+   "answer": "They typically contribute protein-rich watery secretions, often containing enzymes or other proteins."
+  },
+  {
+   "question": "What do mucous cells secrete?",
+   "answer": "They secrete mucins, which hydrate to form mucus."
+  },
+  {
+   "question": "How do serous and mucous cells often look in routine sections?",
+   "answer": "Serous cells often appear darker and granular; mucous cells often look pale with basally displaced nuclei."
+  },
+  {
+   "question": "What is a serous demilune?",
+   "answer": "It is a crescent of serous cells seen around a mucous unit in some conventional sections; preparation can affect its appearance."
+  },
+  {
+   "question": "Is morphology alone always enough to identify a secretion?",
+   "answer": "No. Fixation, staining and tissue context matter, and special stains or other methods may help."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "serous-mucous-cells-detail",
+   "alt": "Conceptual serous and mucous secretory cells, showing granules and typical nucleus positions.",
+   "caption": "Conceptual comparison of serous and mucous secretory cells; staining, organisation and size vary with the specimen. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Serous cell",
+     "point": [
+      32.5,
+      47
+     ],
+     "label": [
+      12,
+      18
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/serous-and-mucous-cells/#why-serous-cells-look-the-way-they-do"
+    },
+    {
+     "name": "Serous granules",
+     "point": [
+      32,
+      43
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/serous-and-mucous-cells/#why-serous-cells-look-the-way-they-do"
+    },
+    {
+     "name": "Mucous cell",
+     "point": [
+      65,
+      47
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/serous-and-mucous-cells/#why-mucous-cells-look-the-way-they-do"
+    },
+    {
+     "name": "Basal nucleus",
+     "point": [
+      65,
+      62
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/serous-and-mucous-cells/#why-mucous-cells-look-the-way-they-do"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Two kinds of product, two appearances
@@ -24,7 +108,7 @@ A serous cell is a protein factory, and it is built like one.
 
 Its basal cytoplasm is packed with rough endoplasmic reticulum, where the protein is synthesised, and the abundance of ribosomal RNA there makes that part of the cell stain strongly with basic dyes. StatPearls, in its account of staining, explains that basic dyes bind acidic components of the cell, and nucleic acid is the most abundant acidic material in a cell crowded with ribosomes. The basal cytoplasm of a serous cell is therefore described as basophilic.
 
-Its apical cytoplasm is filled with secretory granules holding the finished protein. These are discrete, rounded and often strongly stained, and because they are protein they are well preserved by routine fixation.
+Its apical cytoplasm is filled with secretory granules holding the finished protein. These may appear as discrete stained granules, although preservation and visibility vary with preparation.
 
 The nucleus is round and sits more or less centrally or basally, and the cell outline is roughly pyramidal, narrow at the apex where it meets the lumen and broader at the base.
 
@@ -44,7 +128,7 @@ The goblet cells of the intestinal and respiratory linings are single mucous cel
 
 ## Mixed glands and demilunes
 
-Many glands contain both cell types, and in mixed glands the two may be arranged in a particular way. A mucous tubule may be capped at its blind end by a crescent of serous cells, which in traditional sections appears as a half-moon applied to the end of the tubule and is named accordingly. The appearance is affected by how the tissue was prepared, which is a useful reminder that the shape of a structure in a section is a product of both biology and method, as discussed in the chapter on [histological methods](/histology/histological-methods/).
+Many glands contain both cell types, and in mixed glands the two may be arranged in a particular way. A mucous tubule may be capped at its blind end by a crescent of serous cells, which in traditional sections appears as a half-moon applied to the end of the tubule and is named accordingly. The appearance is affected by how the tissue was prepared. Yamashina and colleagues found that conventional fixation produced the crescent arrangement in rat sublingual glands, while rapidly frozen preparations showed serous cells sharing the lumen. This finding should not be uncritically generalised to every gland or species; it is a useful reminder that the shape of a structure in a section is a product of both biology and method, as discussed in the chapter on [histological methods](/histology/histological-methods/).
 
 Mixed glands make functional sense. A secretion that must both lubricate and act chemically needs both components, and producing them in one gland, in one unit, mixes them at source.
 
@@ -60,7 +144,7 @@ The two therefore protect in different ways, and the surfaces that need both hav
 
 ## Reading a gland by its cells
 
-Three observations settle the cell type on any section.
+Several observations can suggest the cell type, but none is conclusive in isolation.
 
 **Look at the apical cytoplasm.** Granular and darkly stained means serous; pale, frothy or empty means mucous.
 
