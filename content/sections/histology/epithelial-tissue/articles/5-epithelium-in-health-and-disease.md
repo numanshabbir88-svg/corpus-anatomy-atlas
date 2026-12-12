@@ -6,15 +6,98 @@
  "description": "Why epithelium matters clinically: continuous renewal, barrier failure, metaplasia and dysplasia, carcinoma, and why most cancers are epithelial.",
  "angle": "Clinical significance",
  "objective": "Explain how epithelial renewal and adaptation relate to metaplasia, dysplasia and carcinoma, and why epithelia are the commonest site of cancer.",
- "updated": "2026-12-07",
- "sources": ["statpearls-epithelial", "statpearls-staining", "statpearls-connective"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-epithelial",
+  "statpearls-staining",
+  "statpearls-connective"
+ ],
+ "faqs": [
+  {
+   "question": "Why do many epithelia renew?",
+   "answer": "Cells lost through normal turnover or injury are replaced by proliferation and differentiation of epithelial progenitors."
+  },
+  {
+   "question": "What is metaplasia?",
+   "answer": "It is a change from one differentiated cell type to another in a tissue, often in response to persistent stress."
+  },
+  {
+   "question": "What is dysplasia?",
+   "answer": "Dysplasia describes disordered epithelial growth and maturation with cytological abnormalities; its significance depends on the site and grade."
+  },
+  {
+   "question": "Is metaplasia automatically cancer?",
+   "answer": "No. Metaplasia is not itself cancer, although some types are associated with increased cancer risk."
+  },
+  {
+   "question": "What distinguishes invasive carcinoma from carcinoma in situ?",
+   "answer": "Invasive carcinoma has crossed the relevant basement membrane into underlying tissue; carcinoma in situ remains confined to the epithelium."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "columnar-epithelium-detail",
+   "alt": "Schematic simple columnar epithelial cells above a basal lamina, with apical microvilli.",
+   "caption": "Conceptual simple columnar epithelium with apical microvilli and a simplified junction region. Other epithelial types and disease changes are not depicted. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Apical microvilli",
+     "point": [
+      50,
+      31
+     ],
+     "label": [
+      15,
+      17
+     ],
+     "href": "/histology/epithelial-tissue/epithelium-in-health-and-disease/#continuous-renewal"
+    },
+    {
+     "name": "Columnar cell",
+     "point": [
+      54,
+      45
+     ],
+     "label": [
+      15,
+      48
+     ],
+     "href": "/histology/epithelial-tissue/epithelium-in-health-and-disease/#continuous-renewal"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      68.8,
+      55.5
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/epithelial-tissue/epithelium-in-health-and-disease/#dysplasia"
+    },
+    {
+     "name": "Basal lamina",
+     "point": [
+      55,
+      66.7
+     ],
+     "label": [
+      87,
+      54
+     ],
+     "href": "/histology/epithelial-tissue/epithelium-in-health-and-disease/#carcinoma"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The tissue most exposed to the world
 
 Epithelium occupies every boundary: the skin, the airway, the gut lining, the urinary tract, the ducts of every gland. That position means it meets physical wear, chemicals, micro-organisms and radiation more than any other tissue, and it explains most of what happens to epithelium clinically.
 
-Two consequences follow from exposure. Epithelium must renew itself constantly, and it must adapt when conditions change. Both are useful in health and both carry risk.
+Two consequences follow from exposure. Many epithelia renew throughout life and can adapt when conditions change; turnover rates vary by tissue. Both are useful in health and both carry risk.
 
 ## Continuous renewal
 

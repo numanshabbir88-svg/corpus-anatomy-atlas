@@ -516,5 +516,26 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "columnar-epithelium-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/epithelial-tissue/columnar-epithelium-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "gland-routes-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/glands-and-glandular-epithelium/gland-routes-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "serous-mucous-cells-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/glands-and-glandular-epithelium/serous-mucous-cells-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }

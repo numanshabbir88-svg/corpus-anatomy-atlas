@@ -727,5 +727,23 @@
   "url": "https://hardydiagnostics.com/blog/how-to-do-a-wright-giemsa-stain",
   "verified": "2026-12-09",
   "use": "cite"
+ },
+ "anderson-tight-junction": {
+  "title": "Anderson JM, Van Itallie CM. Physiology and Function of the Tight Junction. Cold Spring Harb Perspect Biol. 2009;1:a002584",
+  "url": "https://cshperspectives.cshlp.org/content/1/2/a002584.full",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "xing-adrenal-development": {
+  "title": "Xing Y, Lerario A, Rainey W, Hammer GD. Development of Adrenal Cortex Zonation. Endocrinol Metab Clin North Am. 2015;44:243–274",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4486052/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "yamashina-demilunes": {
+  "title": "Yamashina S, Tamaki H, Katsumata O. Fine structure of the exocrine cells of rat sublingual gland revealed by rapid freezing and freeze substitution. Eur J Morphol. 2000;38:213–218",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/10980670/",
+  "verified": "2026-12-09",
+  "use": "cite"
  }
 }

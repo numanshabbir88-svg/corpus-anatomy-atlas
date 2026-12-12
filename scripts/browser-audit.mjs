@@ -120,6 +120,19 @@ const smoothBloodArticles = [
   ['/histology/blood-and-formed-elements/lymphocytes-and-monocytes/', 4, '#the-lymphocyte'],
   ['/histology/blood-and-formed-elements/platelets-and-the-blood-film/', 4, '#why-blood-is-examined-as-a-film'],
 ];
+const epitheliumGlandArticles = [
+  ['/histology/epithelial-tissue/classifying-epithelia/', 4, '#the-simple-epithelia'],
+  ['/histology/epithelial-tissue/junctions-and-epithelial-polarity/', 4, '#polarity'],
+  ['/histology/epithelial-tissue/the-basement-membrane/', 4, '#what-it-does'],
+  ['/histology/epithelial-tissue/surface-specialisations-and-glands/', 4, '#microvilli'],
+  ['/histology/epithelial-tissue/epithelium-in-health-and-disease/', 4, '#continuous-renewal'],
+  ['/histology/glands-and-glandular-epithelium/exocrine-and-endocrine-glands/', 5, '#what-a-duct-makes-possible'],
+  ['/histology/glands-and-glandular-epithelium/how-glands-develop/', 5, '#the-common-beginning'],
+  ['/histology/glands-and-glandular-epithelium/ducts-and-secretory-units/', 5, '#two-independent-observations'],
+  ['/histology/glands-and-glandular-epithelium/modes-of-secretion/', 5, '#the-question-the-classification-answers'],
+  ['/histology/glands-and-glandular-epithelium/serous-and-mucous-cells/', 4, '#why-serous-cells-look-the-way-they-do'],
+];
+pages.push(...epitheliumGlandArticles.map(([path]) => path));
 pages.push(...smoothBloodArticles.map(([path]) => path));
 pages.push(...boneFatArticles.map(([path]) => path));
 pages.push(...matrixArticles.map(([path]) => path));
@@ -212,6 +225,7 @@ try {
       ...matrixArticles,
       ...boneFatArticles,
       ...smoothBloodArticles,
+      ...epitheliumGlandArticles,
       ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
       ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
       ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
@@ -219,7 +233,7 @@ try {
       ['/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', 6, '#the-peptide-stem'],
     ]) {
       await probe.goto(base + path, { waitUntil: 'load' });
-      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles, ...boneFatArticles, ...smoothBloodArticles].some(([articlePath]) => articlePath === path) &&
+      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles, ...boneFatArticles, ...smoothBloodArticles, ...epitheliumGlandArticles].some(([articlePath]) => articlePath === path) &&
           (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5))
         errors.push(`Article FAQ count ${path} @${width}`);
       const plate = probe.locator('.visual-plate').first();

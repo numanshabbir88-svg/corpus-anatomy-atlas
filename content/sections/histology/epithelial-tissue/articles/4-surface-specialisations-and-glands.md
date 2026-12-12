@@ -6,8 +6,92 @@
  "description": "Epithelial surface specialisations: microvilli, the brush border, cilia, stereocilia and keratin, plus how exocrine and endocrine glands form.",
  "angle": "Functional specialisations",
  "objective": "Identify epithelial surface specialisations and explain how glands develop from epithelial sheets and how they are classified.",
- "updated": "2026-12-07",
- "sources": ["statpearls-epithelial", "statpearls-staining", "cooper-membranes"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-epithelial",
+  "statpearls-staining",
+  "cooper-membranes",
+  "xing-adrenal-development"
+ ],
+ "faqs": [
+  {
+   "question": "What are microvilli?",
+   "answer": "Microvilli are small actin-supported projections that increase apical surface area, particularly in absorptive epithelia."
+  },
+  {
+   "question": "How do motile cilia differ from microvilli?",
+   "answer": "Motile cilia have a microtubule-based axoneme and move material along a surface; microvilli primarily increase area."
+  },
+  {
+   "question": "What is a brush border?",
+   "answer": "It is a light-microscopic appearance produced by densely packed apical microvilli in some epithelia."
+  },
+  {
+   "question": "What is a goblet cell?",
+   "answer": "It is a mucus-secreting epithelial cell that releases mucins onto the surface."
+  },
+  {
+   "question": "How do exocrine and endocrine secretion differ?",
+   "answer": "Exocrine products reach a surface or lumen; endocrine hormones are released into tissue fluid and usually enter blood."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "columnar-epithelium-detail",
+   "alt": "Schematic simple columnar epithelial cells above a basal lamina, with apical microvilli.",
+   "caption": "Conceptual simple columnar epithelium with apical microvilli and a simplified junction region. Other epithelial types and disease changes are not depicted. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Apical microvilli",
+     "point": [
+      50,
+      31
+     ],
+     "label": [
+      15,
+      17
+     ],
+     "href": "/histology/epithelial-tissue/surface-specialisations-and-glands/#microvilli"
+    },
+    {
+     "name": "Columnar cell",
+     "point": [
+      54,
+      45
+     ],
+     "label": [
+      15,
+      48
+     ],
+     "href": "/histology/epithelial-tissue/surface-specialisations-and-glands/#the-apical-surface-is-where-the-work-shows"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      68.8,
+      55.5
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/epithelial-tissue/surface-specialisations-and-glands/#the-apical-surface-is-where-the-work-shows"
+    },
+    {
+     "name": "Basal lamina",
+     "point": [
+      55,
+      66.7
+     ],
+     "label": [
+      87,
+      54
+     ],
+     "href": "/histology/epithelial-tissue/surface-specialisations-and-glands/#from-epithelium-to-gland"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The apical surface is where the work shows
@@ -38,11 +122,11 @@ Where the surface stays moist, as in the mouth and oesophagus, the same epitheli
 
 ## From epithelium to gland
 
-Glands are epithelial structures. During development an epithelial sheet grows downward into the connective tissue beneath and specialises in secretion. What happens to the connection with the surface determines the kind of gland.
+Many glands develop from epithelial structures that grow into underlying tissue and specialise in secretion. Endocrine organs have diverse developmental origins, including neural crest-derived cells in the adrenal medulla.
 
-**Exocrine glands** keep the connection as a duct and release their secretion onto a surface: sweat glands, salivary glands, the exocrine pancreas.
+**Exocrine glands** release products onto a surface or into a lumen; many use ducts, while goblet cells release directly. Examples include sweat and salivary glands and the exocrine pancreas.
 
-**Endocrine glands** lose the connection and release their products into the surrounding tissue fluid and blood: thyroid, adrenal, pituitary. Because they have no duct, they are typically rich in capillaries.
+**Endocrine tissues** release hormones into the surrounding tissue fluid and usually into blood: examples include thyroid, adrenal and pituitary tissues. Because they have no duct, they are typically rich in capillaries.
 
 ### Classifying exocrine glands
 

@@ -6,7 +6,7 @@
  "description": "Naming an exocrine gland takes two observations: whether its duct branches and whether its secretory units are tubes or sacs. Both are visible on a section.",
  "angle": "Architecture and classification by shape",
  "objective": "Classify a multicellular exocrine gland from the branching of its duct and the shape of its secretory units.",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "sources": [
   "seer-epithelial",
   "statpearls-epithelial",
@@ -14,6 +14,97 @@
  ],
  "visuals": [
   "exocrine-gland-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What makes an exocrine gland simple or compound?",
+   "answer": "The duct is unbranched in a simple gland and branched in a compound gland."
+  },
+  {
+   "question": "Can a simple gland have branched secretory units?",
+   "answer": "Yes. Simple refers to its unbranched duct, not necessarily to an unbranched secretory portion."
+  },
+  {
+   "question": "What is an acinus?",
+   "answer": "It is a rounded secretory endpiece whose cells surround a small lumen."
+  },
+  {
+   "question": "What do myoepithelial cells do?",
+   "answer": "In some glands they help expel secretions by contracting around secretory units or small ducts."
+  },
+  {
+   "question": "Do ducts only carry secretions?",
+   "answer": "No. Some duct cells modify the fluid, for example by transporting ions and water."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gland-routes-detail",
+   "alt": "Schematic exocrine secretory unit and duct alongside separate endocrine cells and a capillary.",
+   "caption": "Conceptual comparison of exocrine and endocrine routes, not two connected structures. Developmental stages, secretion mechanisms and duct branching are not depicted. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Surface",
+     "point": [
+      34,
+      29
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/ducts-and-secretory-units/#two-independent-observations"
+    },
+    {
+     "name": "Duct",
+     "point": [
+      31,
+      41
+     ],
+     "label": [
+      12,
+      50
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/ducts-and-secretory-units/#why-the-duct-question-is-the-structural-one"
+    },
+    {
+     "name": "Secretory unit",
+     "point": [
+      27.5,
+      60
+     ],
+     "label": [
+      48,
+      76
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/ducts-and-secretory-units/#why-the-shape-question-is-the-functional-one"
+    },
+    {
+     "name": "Endocrine cells",
+     "point": [
+      67,
+      52
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/ducts-and-secretory-units/#two-independent-observations"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      67,
+      68.8
+     ],
+     "label": [
+      88,
+      55
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/ducts-and-secretory-units/#ducts-that-change-the-secretion"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -49,9 +140,9 @@ Tubuloacinar glands, which include several of the large salivary glands, combine
 
 ## Myoepithelial cells and getting the secretion out
 
-Secretory cells can fill an acinus but cannot by themselves empty it. That task falls to **myoepithelial cells**, contractile cells that lie inside the basement membrane, between it and the secretory cells, with long processes wrapped around the unit like the fingers of a hand around a ball.
+In some glands **myoepithelial cells** assist the expulsion of secretions. These are contractile cells that lie inside the basement membrane, between it and the secretory cells, with long processes wrapped around the unit like the fingers of a hand around a ball.
 
-When they contract, they compress the acinus and force its contents into the duct. They are well developed in the salivary glands, in sweat glands and in the mammary gland, where expulsion of stored secretion against resistance is required. On a routine section they are inconspicuous, appearing as flattened nuclei at the periphery of a unit, and they are shown more convincingly by methods that label their contractile proteins, which belong to the family of techniques covered in [histological methods](/histology/histological-methods/).
+When they contract, they can compress secretory units or small ducts and help move contents into the duct system. Not all glands have myoepithelial cells. They are well developed in the salivary glands, in sweat glands and in the mammary gland, where expulsion of stored secretion against resistance is required. On a routine section they are inconspicuous, appearing as flattened nuclei at the periphery of a unit, and they are shown more convincingly by methods that label their contractile proteins, which belong to the family of techniques covered in [histological methods](/histology/histological-methods/).
 
 ## Ducts that change the secretion
 

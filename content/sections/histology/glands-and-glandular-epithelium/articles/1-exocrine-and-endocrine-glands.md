@@ -6,31 +6,123 @@
  "description": "The division that organises all glands: whether secretion travels down a duct to a surface or into the bloodstream, and what each route demands of the tissue.",
  "angle": "The exocrine and endocrine division",
  "objective": "Explain how the presence or absence of a duct determines the structure, quantity and reach of a gland's secretion.",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "sources": [
   "seer-epithelial",
   "seer-hormones",
-  "statpearls-epithelial"
+  "statpearls-epithelial",
+  "xing-adrenal-development"
  ],
  "visuals": [
   "exocrine-gland-ai",
   "epithelial-layer-ai"
+ ],
+ "faqs": [
+  {
+   "question": "How do exocrine glands release products?",
+   "answer": "They release products onto a surface or into a lumen, often through ducts; unicellular goblet cells release directly."
+  },
+  {
+   "question": "How do endocrine glands release hormones?",
+   "answer": "They release hormones into the surrounding tissue fluid, from which many enter nearby blood vessels."
+  },
+  {
+   "question": "Are all endocrine organs derived from a surface epithelial bud?",
+   "answer": "No. Endocrine tissues have varied developmental origins; adrenal medullary chromaffin cells arise from neural crest-derived cells."
+  },
+  {
+   "question": "Can an organ have both exocrine and endocrine components?",
+   "answer": "Yes. The pancreas has exocrine acini and ducts as well as hormone-secreting endocrine islets."
+  },
+  {
+   "question": "Why are endocrine tissues often richly vascularised?",
+   "answer": "A nearby capillary supply supports exchange and distribution of hormones released into tissue fluid."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "gland-routes-detail",
+   "alt": "Schematic exocrine secretory unit and duct alongside separate endocrine cells and a capillary.",
+   "caption": "Conceptual comparison of exocrine and endocrine routes, not two connected structures. Developmental stages, secretion mechanisms and duct branching are not depicted. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Surface",
+     "point": [
+      34,
+      29
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/exocrine-and-endocrine-glands/#what-a-duct-makes-possible"
+    },
+    {
+     "name": "Duct",
+     "point": [
+      31,
+      41
+     ],
+     "label": [
+      12,
+      50
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/exocrine-and-endocrine-glands/#what-a-duct-makes-possible"
+    },
+    {
+     "name": "Secretory unit",
+     "point": [
+      27.5,
+      60
+     ],
+     "label": [
+      48,
+      76
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/exocrine-and-endocrine-glands/#one-question-divides-every-gland"
+    },
+    {
+     "name": "Endocrine cells",
+     "point": [
+      67,
+      52
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/exocrine-and-endocrine-glands/#what-losing-the-duct-demands"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      67,
+      68.8
+     ],
+     "label": [
+      88,
+      55
+     ],
+     "href": "/histology/glands-and-glandular-epithelium/exocrine-and-endocrine-glands/#what-losing-the-duct-demands"
+    }
+   ]
+  }
  ]
 }
 ---
 ## One question divides every gland
 
-Glands are classified first by where the product goes, and the answer is settled by a single structural feature: whether the gland has kept a tube leading back to a surface.
+Glands can be classified by where their products are released: onto a surface or into a lumen for exocrine secretion, versus tissue fluid and usually blood for endocrine secretion.
 
-**Exocrine glands** keep that tube. Their secretion travels down a duct and is delivered onto an epithelial surface or into the lumen of a hollow organ: onto the skin, into the mouth, into the stomach or intestine, into the airway.
+**Exocrine glands** deliver products onto an epithelial surface or into an organ lumen. Multicellular glands commonly use ducts; unicellular goblet cells release directly onto the surface.
 
-**Endocrine glands** have lost it. Their secretory cells sit in connective tissue with no outlet, so the only route available is release into the surrounding tissue fluid and from there into capillaries. The SEER Training module on hormones describes these products as chemical messengers carried in the blood to target cells elsewhere in the body.
+**Endocrine tissues** have no duct carrying their hormones to a surface. Their secretory cells sit in connective tissue with no outlet, so the only route available is release into the surrounding tissue fluid and from there into capillaries. The SEER Training module on hormones describes these products as chemical messengers carried in the blood to target cells elsewhere in the body.
 
 Everything else about the two kinds of gland can be reasoned out from that difference, which is the most useful thing about the distinction.
 
 ## What a duct makes possible
 
-A duct allows a gland to be generous. Secretion that leaves the body, or leaves into the gut lumen, does not have to be metered precisely, and it can be produced in volumes measured in millilitres rather than micrograms. The duct also localises the effect: a digestive enzyme delivered into the duodenum acts there and nowhere else.
+A duct directs secretion to a particular surface or lumen. Both the amount and composition of exocrine products are regulated according to the gland and its function.
 
 That freedom shows in the construction of exocrine glands. They can afford to be large, because bulk output is the point. Many are substantial organs with a connective tissue capsule, septa dividing them into lobes and lobules, and a branching duct tree that collects from hundreds of secretory units. The arrangement of those units and ducts is the subject of [ducts and secretory units of glands](/histology/glands-and-glandular-epithelium/ducts-and-secretory-units/).
 
@@ -38,7 +130,7 @@ A duct also allows the secretion to be modified after it is made. Duct lining ce
 
 ## What losing the duct demands
 
-An endocrine gland cannot be generous, because its product enters the general circulation and reaches every tissue. Specificity has to come from the target rather than from the delivery, which is why hormones act only on cells carrying the matching receptor. Quantities are correspondingly tiny, and control has to be tight, which is why endocrine glands sit inside feedback loops.
+Endocrine hormones can reach distant targets through blood. Their effects depend on factors including hormone concentration, delivery and target-cell receptors, and many endocrine pathways are regulated by feedback.
 
 Three structural consequences follow, and all three are visible.
 
@@ -46,11 +138,11 @@ Three structural consequences follow, and all three are visible.
 
 **The cells are arranged for contact with vessels, not for drainage.** Instead of acini emptying into ducts, endocrine tissue is built as cords, clumps or islands of cells threaded by capillaries, or as follicles that store product in a central cavity.
 
-**There is no duct to find.** On a section, searching for a duct and failing is itself informative. A richly vascular mass of secretory-looking cells with no duct anywhere is endocrine tissue.
+**There is no duct to find.** On a section, searching for a duct and failing is itself informative. A richly vascular group of secretory cells without an identified duct may suggest endocrine tissue, but context and additional methods are needed for identification.
 
 ## Why glandular epithelium is still epithelium
 
-Both kinds of gland retain the defining features of the parent tissue described in [epithelial tissue](/histology/epithelial-tissue/). StatPearls notes that epithelial cells rest on a basement membrane and are bound to their neighbours, and glandular cells are no exception: they sit on a basement membrane, they are joined by junctional complexes, and they are avascular, depending on the connective tissue beneath them for nutrients and oxygen.
+Many glands have epithelial organisation as described in [epithelial tissue](/histology/epithelial-tissue/), but endocrine tissues have diverse origins. For example, adrenal medullary chromaffin cells arise from neural crest-derived precursors, as reviewed by Xing and colleagues. Epithelial gland cells typically have specialised junctions and a basal lamina, and depend on nearby vessels in the supporting tissue for nutrients and oxygen.
 
 The basement membrane matters particularly in endocrine tissue, because it stands between the secretory cell and the capillary that will carry its product away. A hormone must cross it, which is one reason endocrine cells crowd against vessels rather than merely lying near them.
 

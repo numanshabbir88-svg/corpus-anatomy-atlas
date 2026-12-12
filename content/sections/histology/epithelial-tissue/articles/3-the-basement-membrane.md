@@ -6,8 +6,91 @@
  "description": "The basement membrane explained: basal lamina and reticular layer, collagen IV and laminin, and its roles in anchoring, filtration and repair.",
  "angle": "A structure at the tissue boundary",
  "objective": "Describe the composition and layers of the basement membrane and explain its roles in support, filtration, repair and cancer staging.",
- "updated": "2026-12-07",
- "sources": ["statpearls-epithelial", "statpearls-connective", "statpearls-staining"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-epithelial",
+  "statpearls-connective",
+  "statpearls-staining"
+ ],
+ "faqs": [
+  {
+   "question": "What is the basement membrane?",
+   "answer": "It is a specialised extracellular matrix at the base of epithelia and around several other cell types."
+  },
+  {
+   "question": "What is the basal lamina?",
+   "answer": "It is a specialised thin extracellular matrix layer containing networks such as laminin and type IV collagen."
+  },
+  {
+   "question": "How can basement membranes be demonstrated?",
+   "answer": "They may be highlighted by methods such as periodic acid–Schiff staining; the best method depends on the tissue and question."
+  },
+  {
+   "question": "What roles do basement membranes have?",
+   "answer": "Depending on location, they contribute to support, cell signalling, organisation and selective filtration."
+  },
+  {
+   "question": "Why is the basement membrane important in carcinoma?",
+   "answer": "In many epithelia, invasion through this boundary into the underlying tissue distinguishes invasive carcinoma from carcinoma in situ."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "columnar-epithelium-detail",
+   "alt": "Schematic simple columnar epithelial cells above a basal lamina, with apical microvilli.",
+   "caption": "Conceptual simple columnar epithelium with apical microvilli and a simplified junction region. Other epithelial types and disease changes are not depicted. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Apical microvilli",
+     "point": [
+      50,
+      31
+     ],
+     "label": [
+      15,
+      17
+     ],
+     "href": "/histology/epithelial-tissue/the-basement-membrane/#what-it-does"
+    },
+    {
+     "name": "Columnar cell",
+     "point": [
+      54,
+      45
+     ],
+     "label": [
+      15,
+      48
+     ],
+     "href": "/histology/epithelial-tissue/the-basement-membrane/#a-thin-layer-that-decides-a-great-deal"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      68.8,
+      55.5
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/epithelial-tissue/the-basement-membrane/#a-thin-layer-that-decides-a-great-deal"
+    },
+    {
+     "name": "Basal lamina",
+     "point": [
+      55,
+      66.7
+     ],
+     "label": [
+      87,
+      54
+     ],
+     "href": "/histology/epithelial-tissue/the-basement-membrane/#what-it-is-made-of"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A thin layer that decides a great deal
@@ -20,11 +103,11 @@ StatPearls describes the basal lamina as separating epithelial cells from connec
 
 Light microscopy shows a single line; electron microscopy resolves more.
 
-The **basal lamina** is the layer made by the epithelial cells themselves. It is itself divided into a clear zone immediately beneath the cells and a denser zone below that.
+The **basal lamina** is a specialised extracellular layer produced by epithelial cells, often with contributions from neighbouring cells. It is itself divided into a clear zone immediately beneath the cells and a denser zone below that.
 
 The **reticular lamina** lies beneath, made by the connective tissue cells, and consists of reticular fibres that blend into the matrix below.
 
-The term **basement membrane** usually refers to both together as seen by light microscopy, while **basal lamina** refers strictly to the epithelial part. The name is a historical one: it is not a membrane in the sense of a lipid bilayer, but a sheet of extracellular matrix.
+The term **basement membrane** often refers to the specialised matrix seen by light microscopy, including basal and reticular components where present. **Basal lamina** refers to the specialised layer adjacent to the cells; composition and organisation vary by site. The name is a historical one: it is not a membrane in the sense of a lipid bilayer, but a sheet of extracellular matrix.
 
 ## What it is made of
 
@@ -45,7 +128,7 @@ The epithelium is bound to it by hemidesmosomes and other adhesion receptors, so
 
 ### Selective filtration
 
-Because epithelium is avascular, everything it needs crosses this layer from vessels below. The negatively charged proteoglycan mesh restricts the passage of large and charged molecules.
+Covering epithelia are generally avascular, so nutrients reach them by diffusion from nearby vessels. Basement membranes contribute to selective exchange, with the mechanism depending on the tissue.
 
 In the kidney this filtering role is the organ's main function rather than a supporting one. The glomerular basement membrane, unusually thick and formed from contributions by two cell layers, is a principal component of the filtration barrier, and diseases that alter it cause protein to appear in the urine.
 
@@ -57,9 +140,9 @@ After injury, an intact basement membrane acts as a scaffold along which epithel
 
 Most basement membranes are very thin, well under a micrometre, which is why they appear as a single fine line or are invisible in routine sections. A few are much thicker and correspondingly visible: the glomerular basement membrane of the kidney and the basement membrane beneath the tracheal epithelium are the standard examples. Thickening elsewhere is often pathological, and measuring it is part of the assessment of some kidney and lung diseases.
 
-## Where it is absent
+## Beyond epithelial sheets
 
-Noting where there is no basement membrane sharpens the concept. Connective tissue cells, muscle cells and neurons are not arranged on one in the same way, although muscle fibres and Schwann cells have their own external lamina. In normal tissue, the presence of a basement membrane beneath a sheet of cells is itself evidence that the sheet is epithelial.
+Basal laminae also surround individual cells outside typical epithelial sheets, including muscle fibres, Schwann cells and adipocytes. Endothelial cells lining vessels are also supported by a basal lamina; the tissue context is essential when interpreting a section.
 
 ## The diagnostic boundary
 
