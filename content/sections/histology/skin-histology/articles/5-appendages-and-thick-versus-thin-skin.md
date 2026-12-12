@@ -6,21 +6,101 @@
  "description": "How follicles, sebaceous lobules and sweat gland coils appear when cut at random angles, and the features that separate thick from thin skin.",
  "angle": "Recognising profiles and regions",
  "objective": "Interpret the epithelial profiles scattered through the dermis and decide whether a section is thick or thin skin.",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "sources": [
   "seer-epithelial",
   "statpearls-connective",
-  "seer-membranes"
+  "seer-membranes",
+  "dermnet-epidermis"
  ],
  "visuals": [
   "skin-histology-ai",
   "adipose-tissue-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is a hair follicle?",
+   "answer": "It is an epithelial structure associated with hair production and surrounded by connective tissue."
+  },
+  {
+   "question": "How is sebum released?",
+   "answer": "Sebaceous glands use holocrine secretion: mature secretory cells disintegrate and contribute to the product."
+  },
+  {
+   "question": "What is an eccrine sweat gland?",
+   "answer": "It is a coiled tubular gland whose duct generally opens onto the skin surface."
+  },
+  {
+   "question": "What is thick skin?",
+   "answer": "Histologically it has a thick epidermis with a prominent cornified layer and occurs on palms and soles."
+  },
+  {
+   "question": "Does thick skin contain hair follicles?",
+   "answer": "Normal palmar and plantar thick skin lacks hair follicles and associated sebaceous glands."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "skin-appendages-detail",
+   "alt": "Conceptual follicle, sebaceous lobules and coiled gland; duct connections and proportions are simplified.",
+   "caption": "Conceptual follicle, sebaceous lobules and coiled gland; duct connections and proportions are simplified. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Hair follicle",
+     "point": [
+      41,
+      55
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/skin-histology/appendages-and-thick-versus-thin-skin/#the-hair-follicle"
+    },
+    {
+     "name": "Hair shaft",
+     "point": [
+      42,
+      39
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/skin-histology/appendages-and-thick-versus-thin-skin/#the-hair-follicle"
+    },
+    {
+     "name": "Sebaceous gland",
+     "point": [
+      47,
+      47
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/skin-histology/appendages-and-thick-versus-thin-skin/#the-sebaceous-gland"
+    },
+    {
+     "name": "Sweat gland",
+     "point": [
+      65,
+      62
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/skin-histology/appendages-and-thick-versus-thin-skin/#the-sweat-gland"
+    }
+   ]
+  }
  ]
 }
 ---
 ## Everything in the dermis began as epidermis
 
-The structures embedded in the dermis are not separate organs. Each is a downgrowth of the surface epithelium that sank into the connective tissue during development and then specialised. That origin explains three things that would otherwise have to be memorised: their walls are epithelial, they are surrounded by connective tissue rather than embedded in epithelium, and each retains a connection to the surface, because a gland with no outlet is useless.
+Many skin appendages develop as epidermal epithelial buds that grow into the dermis. Hair follicles, sebaceous glands and sweat glands have different mature arrangements and connections, so the profile and context matter.
 
 It also explains why the connective tissue described in [dermis: papillary and reticular grades](/histology/skin-histology/papillary-and-reticular-dermis/) is dotted with epithelial structures on a section. The SEER account of epithelial tissue groups together the covering and lining epithelia and the glands derived from them, and skin shows both arrangements in the same field.
 
@@ -39,7 +119,7 @@ Four questions settle most profiles.
 
 A follicle is a tube of epithelium running obliquely down into the dermis and expanding at its deep end into a bulb, into which a small knot of connective tissue projects from below. The hair itself is built at the bulb and is pushed outward along the tube.
 
-In section the follicle wall shows several concentric layers of cells, which is the feature that distinguishes it from any duct: a duct has a thin wall, a follicle has a thick one. Cut transversely, a follicle is a target of concentric rings, often with the hair shaft visible in the middle as a structure that takes up stain differently from everything around it. Cut obliquely, which is the common case, it is an elongated oval with the same concentric construction.
+A follicle often has several concentric epithelial sheaths and may contain a hair shaft. Oblique sectioning and the follicle’s growth phase alter its appearance, so wall thickness alone does not distinguish every follicle from a duct.
 
 A small band of smooth muscle runs from the follicle wall obliquely upward to the papillary dermis. In section it appears as a short strip of smooth muscle in the dermis near a follicle, and because smooth muscle is otherwise scarce in skin, finding such a strip is a strong clue that a follicle is nearby even if the follicle itself is not in the plane of section.
 

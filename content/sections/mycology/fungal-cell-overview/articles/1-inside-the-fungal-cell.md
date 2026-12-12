@@ -6,8 +6,92 @@
  "description": "A tour of fungal cell organization: nucleus and chromosomes, mitochondria, endoplasmic reticulum and Golgi, vacuoles, cytoskeleton and the Spitzenkörper.",
  "angle": "Structural organization",
  "objective": "Identify the organelles of a fungal cell, describe what each does, and explain how the secretory pathway supports wall growth at the hyphal tip.",
- "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "cooper-membranes"]
+ "updated": "2026-12-09",
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "cooper-membranes",
+  "atsumycology-overview"
+ ],
+ "faqs": [
+  {
+   "question": "What surrounds the fungal plasma membrane?",
+   "answer": "Most fungi have a cell wall outside the membrane, with composition that varies across groups."
+  },
+  {
+   "question": "What is the fungal nuclear envelope?",
+   "answer": "It is a membrane boundary enclosing the nucleus; nuclear division varies among fungal groups."
+  },
+  {
+   "question": "What do fungal vacuoles do?",
+   "answer": "They contribute to storage, pH and ion regulation, and degradation of cellular material."
+  },
+  {
+   "question": "What is the Spitzenkörper?",
+   "answer": "It is a vesicle-rich organisation centre associated with tip growth in many filamentous fungi, but it is not universal."
+  },
+  {
+   "question": "Do all fungi have identical organelles?",
+   "answer": "No. Organisation and organelle prominence vary by species, growth form and life stage."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "fungal-cell-detail",
+   "alt": "Generic fungal cell; organelle arrangement varies and the hyphal tip is not shown.",
+   "caption": "Generic fungal cell; organelle arrangement varies and the hyphal tip is not shown. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cell wall",
+     "point": [
+      31,
+      50
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/mycology/fungal-cell-overview/inside-the-fungal-cell/#a-eukaryotic-cell-with-a-wall"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      42,
+      44
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/mycology/fungal-cell-overview/inside-the-fungal-cell/#the-nucleus"
+    },
+    {
+     "name": "Mitochondrion",
+     "point": [
+      42,
+      61
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/mycology/fungal-cell-overview/inside-the-fungal-cell/#mitochondria"
+    },
+    {
+     "name": "Membrane",
+     "point": [
+      68,
+      50
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/mycology/fungal-cell-overview/inside-the-fungal-cell/#the-secretory-pathway"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A eukaryotic cell with a wall
@@ -44,7 +128,7 @@ Vesicles from the Golgi carry both secreted enzymes and wall components to the p
 
 ## The Spitzenkörper and tip growth
 
-In filamentous fungi, growth is concentrated at the hyphal tip, and the secretory system is focused there. Just behind the apex sits the **Spitzenkörper**, a dense accumulation of vesicles, cytoskeletal elements and associated proteins. It acts as a supply centre, receiving vesicles from behind and distributing them to the growing apex.
+In many filamentous fungi, growth is concentrated at the hyphal tip, and the secretory system is focused there. In many species just behind the apex sits the **Spitzenkörper**, a dense accumulation of vesicles, cytoskeletal elements and associated proteins. It acts as a supply centre, receiving vesicles from behind and distributing them to the growing apex.
 
 The position of the Spitzenkörper determines the direction of growth: when it shifts to one side, the hypha turns. This structure has no equivalent in yeast cells growing by budding, and it is one reason hyphae can extend rapidly in a straight line.
 
@@ -64,4 +148,4 @@ Microtubules and actin filaments organize the cell. Microtubules run along hypha
 
 ## Summary
 
-A fungal cell has a nucleus that usually divides by closed mitosis, mitochondria for respiration, a prominent secretory pathway serving both external digestion and wall construction, large vacuoles, and a cytoskeleton that organizes transport and growth. In hyphae, the Spitzenkörper focuses this machinery at the growing tip. The membrane that encloses it all is examined in [the fungal membrane and ergosterol](/mycology/fungal-cell-overview/fungal-membrane-and-ergosterol/).
+Many fungal cells have nuclei, mitochondria, secretory organelles and vacuoles, although these vary across taxa and life stages. Many filamentous fungi organise tip-directed vesicle traffic in a Spitzenkörper, but it is not universal. The membrane is discussed in [the fungal membrane and ergosterol](/mycology/fungal-cell-overview/fungal-membrane-and-ergosterol/).

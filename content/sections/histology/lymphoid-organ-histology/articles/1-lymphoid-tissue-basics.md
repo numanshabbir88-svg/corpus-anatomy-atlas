@@ -2,19 +2,103 @@
 {
  "slug": "lymphoid-tissue-basics",
  "title": "Lymphoid Tissue: Framework and Follicles",
- "h1": "The Reticular Framework and the Follicle: The Two Ideas Behind Every Lymphoid Organ",
+ "h1": "Lymphoid Tissue: Frameworks and Follicles",
  "description": "The invisible fibre mesh that supports lymphoid tissue, the difference between diffuse and nodular arrangements, and what a germinal centre shows.",
  "angle": "Shared components",
  "objective": "Describe the reticular framework and distinguish diffuse from nodular lymphoid tissue on a section.",
- "updated": "2026-12-07",
- "sources": ["statpearls-connective", "seer-lymph-nodes", "statpearls-staining"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-connective",
+  "seer-lymph-nodes",
+  "statpearls-staining",
+  "columbia-thymus-histology"
+ ],
+ "faqs": [
+  {
+   "question": "What supports cells in many lymph nodes and spleens?",
+   "answer": "A stromal network with reticular fibres supports and organises their lymphoid cells."
+  },
+  {
+   "question": "Does the thymus have the same main framework?",
+   "answer": "No. Thymic epithelial cells form a major supporting network within its parenchyma."
+  },
+  {
+   "question": "What is a lymphoid follicle?",
+   "answer": "It is an organised lymphoid aggregate, commonly enriched in B cells in secondary lymphoid tissues."
+  },
+  {
+   "question": "What is a germinal centre?",
+   "answer": "It is a region in an activated follicle where B cells proliferate and undergo selection and differentiation."
+  },
+  {
+   "question": "Does every lymphoid organ filter the same fluid?",
+   "answer": "No. Lymph nodes sample lymph, the spleen samples blood, and mucosal lymphoid tissue encounters antigens at surfaces."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "lymph-node-detail",
+   "alt": "Lymph-node example; the thymus has a different major framework and is not pictured.",
+   "caption": "Lymph-node example; the thymus has a different major framework and is not pictured. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Capsule",
+     "point": [
+      30,
+      34
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/lymphoid-organ-histology/lymphoid-tissue-basics/#why-the-framework-cannot-be-seen-with-a-routine-stain"
+    },
+    {
+     "name": "Follicle",
+     "point": [
+      34,
+      38
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/lymphoid-organ-histology/lymphoid-tissue-basics/#diffuse-and-nodular-arrangements"
+    },
+    {
+     "name": "Medulla",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/lymphoid-organ-histology/lymphoid-tissue-basics/#the-germinal-centre"
+    },
+    {
+     "name": "Hilum",
+     "point": [
+      73,
+      50
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/lymphoid-organ-histology/lymphoid-tissue-basics/#why-filters-need-slow-flow"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A tissue with almost no matrix
 
 Most connective tissues are recognised by what lies between their cells. Lymphoid tissue is recognised by the near absence of it: the cells are so densely packed that the extracellular component is reduced to a fine mesh threaded between them, and on a general-purpose section that mesh is effectively invisible.
 
-This creates the first difficulty. A field of lymphoid tissue looks like a crowd of small dark nuclei with nothing holding them in place, which raises the obvious question of what does hold them in place. The answer is a three-dimensional network of very fine fibres with cells applied along their length, and it is there in every lymphoid organ, carrying the whole structure.
+In lymph nodes and spleen, a fine reticular fibre and stromal-cell network supports a dense population of lymphocytes. The thymus differs: thymic epithelial cells form its major parenchymal framework.
 
 StatPearls, in its account of connective tissue, sets out the fibre types and the arrangements they produce, and the reticular arrangement is the one in which fine branching fibres form a supporting net rather than bundles that resist tension in a particular direction. A net is what is needed here, because the cells it supports must be free to move through it.
 
@@ -30,11 +114,11 @@ This is one of the clearest cases of the general point StatPearls makes about st
 
 A distinction worth keeping clear is between the cells that belong to the framework and the cells that merely occupy it.
 
-The framework cells are fixed. They lie along the fibres, extend processes over them, and in places form a continuous surface where a channel runs through the tissue. They do not leave the organ.
+Stromal cells form and maintain specialised tissue compartments. Their properties and ability to remodel vary by site and physiological state.
 
 The occupying cells are free. Lymphocytes in very large numbers, together with other cell types, sit in the spaces of the mesh. They arrive from the circulation, move through the tissue, and leave again. A lymphoid organ is therefore not a fixed population of cells but a space through which a population is continuously passing, and the proportions of cell types in it change with what is happening elsewhere in the body.
 
-That mobility is the reason lymphoid tissue can enlarge rapidly. The framework does not have to be rebuilt; it simply becomes more crowded.
+Lymphoid tissue can enlarge through cell recruitment and proliferation, accompanied by changes in the supporting stroma.
 
 ## Diffuse and nodular arrangements
 
@@ -56,7 +140,7 @@ An active follicle contains dividing cells at its centre. A dividing cell is lar
 
 Three observations follow directly from this, and they are worth separating from any account of what the cells are doing.
 
-**Pale means dividing.** A pale area within a dark lymphoid field indicates proliferation, wherever it occurs.
+**A pale centre can suggest a germinal centre.** Other processes can also produce pale areas, so architecture and cellular details matter.
 
 **A rim means displacement.** A dark compressed rim around a pale centre indicates that the centre has expanded into tissue that was already there.
 
@@ -64,7 +148,7 @@ Three observations follow directly from this, and they are worth separating from
 
 ## Why filters need slow flow
 
-Every lymphoid organ apart from the thymus is a filter, and filtering imposes a structural requirement that is easy to overlook: the fluid being filtered must move slowly and must be in contact with a large surface.
+Lymph nodes sample lymph and the spleen samples blood; mucosal lymphoid tissues sample antigens at body surfaces. These structures are organised differently and do not all filter fluid in the same way.
 
 This is why lymphoid organs contain wide, irregular, branching channels rather than narrow regular ones. A wide channel carries fluid more slowly than a narrow one for the same total flow, and a branching irregular channel lined by framework cells presents far more contact surface than a smooth tube. The SEER account of lymph nodes describes them as filtering the lymph that passes through them, and the slow, tortuous route through the tissue is the structural means by which that filtering is achieved.
 

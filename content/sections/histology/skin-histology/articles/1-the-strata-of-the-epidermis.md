@@ -6,8 +6,92 @@
  "description": "Each epidermal stratum described as a stage rather than a cell type, with the features that identify it and the reason the order never varies.",
  "angle": "Layer-by-layer identification",
  "objective": "Name each epidermal stratum on a section and state the feature that distinguishes it from the band above and below.",
- "updated": "2026-12-07",
- "sources": ["statpearls-epithelial", "seer-epithelial", "statpearls-staining"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-epithelial",
+  "seer-epithelial",
+  "statpearls-staining",
+  "dermnet-epidermis"
+ ],
+ "faqs": [
+  {
+   "question": "Which epidermal layer is deepest?",
+   "answer": "The stratum basale lies next to the basement membrane at the epidermal–dermal junction."
+  },
+  {
+   "question": "What gives the stratum spinosum its prickly appearance?",
+   "answer": "Cell shrinkage during processing accentuates connections between neighbouring keratinocytes at desmosomes."
+  },
+  {
+   "question": "What are keratohyalin granules?",
+   "answer": "They are granules in differentiating keratinocytes associated with aggregation of keratin filaments."
+  },
+  {
+   "question": "Where is the stratum lucidum most evident?",
+   "answer": "It is a distinct pale layer in thick skin such as palms and soles."
+  },
+  {
+   "question": "What is the stratum corneum made of?",
+   "answer": "It consists of flattened cornified cells and intercellular material that contribute to the skin barrier."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "skin-layers-detail",
+   "alt": "Simplified epidermal strata and dermis; lucidum is not shown.",
+   "caption": "Simplified epidermal strata and dermis; lucidum is not shown. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Corneum",
+     "point": [
+      36,
+      35
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/skin-histology/the-strata-of-the-epidermis/#stratum-corneum"
+    },
+    {
+     "name": "Granulosum",
+     "point": [
+      36,
+      42
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/skin-histology/the-strata-of-the-epidermis/#stratum-granulosum"
+    },
+    {
+     "name": "Spinosum",
+     "point": [
+      64,
+      49
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/skin-histology/the-strata-of-the-epidermis/#stratum-spinosum"
+    },
+    {
+     "name": "Basale",
+     "point": [
+      64,
+      56
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/skin-histology/the-strata-of-the-epidermis/#stratum-basale"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## One cell type, five appearances
@@ -20,9 +104,9 @@ Reading the layers correctly means reading them as a sequence in time as well as
 
 A single row of cuboidal to low columnar cells rests directly on the basement membrane. Three features identify it.
 
-The nuclei are relatively large and the cytoplasm is strongly basophilic, because these are the only cells in the epidermis still synthesising at a high rate. Mitotic figures can be found here and nowhere else in the epithelium. And the cells are attached downwards to the basement membrane as well as sideways to each other, which is what keeps the whole epithelium anchored.
+Basal keratinocytes have relatively large nuclei and often basophilic cytoplasm. Proliferation is concentrated in the basal layer, though mitoses may also occur in lower suprabasal cells.
 
-Because this is the only dividing layer, it is also the layer whose loss matters. An injury that removes the epidermis but leaves the basal cells of the appendage walls intact can be re-epithelialised from those walls; an injury that removes them all cannot be re-covered from within.
+Basal and appendage-associated progenitors contribute to epidermal renewal and repair. The ability to re-epithelialise depends on the depth and extent of injury and the surviving epithelial structures.
 
 ## Stratum spinosum
 
@@ -52,4 +136,4 @@ Its thickness is the most variable feature of the whole epidermis. On the palm o
 
 The sequence is fixed by the avascularity of epithelium. The SEER account of epithelial tissue notes that epithelium is supplied by diffusion from the tissue beneath, and that single constraint produces the entire architecture.
 
-Division has to occur where the supply is best, which is the base. New cells must displace older ones outward, so age increases with distance from the base. Cells far from the supply cannot be maintained, so they must either die uselessly or die usefully; the epidermis arranges for them to die usefully, by having them fill with structural protein and seal their intercellular spaces first. A dead, keratin-filled, lipid-sealed outer layer is therefore not a weakness of the design but its purpose, and the layering is the record of how it is produced. That production line is the subject of [keratinocyte differentiation and the barrier](/histology/skin-histology/keratinocyte-differentiation/).
+Proliferation is concentrated near the base, while differentiating keratinocytes move outward and form the cornified barrier. This is a regulated differentiation programme, not simply a consequence of cells losing access to nutrients.

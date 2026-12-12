@@ -6,8 +6,92 @@
  "description": "The cell biology behind the epidermal strata: keratin filament assembly, lipid release into the intercellular space and programmed loss of nuclei.",
  "angle": "Cell biology of differentiation",
  "objective": "Trace the sequence of changes inside a keratinocyte as it moves outward and identify where the permeability barrier is formed.",
- "updated": "2026-12-07",
- "sources": ["statpearls-epithelial", "seer-cell-structure", "seer-epithelial"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-epithelial",
+  "seer-cell-structure",
+  "seer-epithelial",
+  "dermnet-epidermis"
+ ],
+ "faqs": [
+  {
+   "question": "Where does epidermal renewal begin?",
+   "answer": "Proliferating keratinocytes are concentrated in the basal compartment, with additional potential in some lower suprabasal cells."
+  },
+  {
+   "question": "What connects keratin filaments between cells?",
+   "answer": "Desmosomes link neighbouring cells and anchor intracellular intermediate-filament networks."
+  },
+  {
+   "question": "What role do lamellar bodies have?",
+   "answer": "They deliver lipid and other material that contribute to organisation of the outer epidermal barrier."
+  },
+  {
+   "question": "What is cornification?",
+   "answer": "It is the regulated differentiation process that produces the flattened cells of the stratum corneum."
+  },
+  {
+   "question": "What is desquamation?",
+   "answer": "It is the shedding of superficial corneocytes as their intercellular attachments are broken down."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "skin-layers-detail",
+   "alt": "Simplified skin strata; cellular and molecular changes are not resolved.",
+   "caption": "Simplified skin strata; cellular and molecular changes are not resolved. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Corneum",
+     "point": [
+      36,
+      35
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/skin-histology/keratinocyte-differentiation/#stage-five-controlled-self-destruction"
+    },
+    {
+     "name": "Granulosum",
+     "point": [
+      36,
+      42
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/skin-histology/keratinocyte-differentiation/#stage-three-aggregating-the-filaments"
+    },
+    {
+     "name": "Spinosum",
+     "point": [
+      64,
+      49
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/skin-histology/keratinocyte-differentiation/#stage-two-building-the-keratin-scaffold"
+    },
+    {
+     "name": "Basale",
+     "point": [
+      64,
+      56
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/skin-histology/keratinocyte-differentiation/#stage-one-committed-division-at-the-base"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A production line with a useful end product
@@ -20,7 +104,7 @@ What makes this worth examining in detail is that each visible feature of each b
 
 A basal keratinocyte can do one of two things after dividing: remain in the basal row, or leave it and begin to differentiate. The balance between the two determines the thickness of the epithelium, and it is adjustable, which is why sustained friction thickens skin.
 
-A cell that stays is anchored both downwards to the basement membrane and laterally to its neighbours. A cell that leaves must release its downward attachments, and the loss of that anchorage is itself part of the signal to differentiate. From that point the cell will never divide again.
+Basal keratinocytes attach to the basement membrane and neighbouring cells. As they differentiate they move suprabasally and alter their adhesion and gene expression; some lower suprabasal cells can retain proliferative capacity.
 
 The basal cytoplasm is strongly basophilic because it is rich in ribosomes, reflecting the high rate of protein synthesis described in general terms in the SEER account of cell structure, where the ribosome is the site at which protein is assembled.
 
@@ -42,9 +126,9 @@ The flattening is not incidental. A flattened cell presents a much larger area t
 
 A second kind of granule in the same layer contains lipid, and these granules fuse with the cell membrane and discharge their contents into the narrow spaces between the cells. The lipid spreads into sheets that fill those spaces.
 
-This is the step that creates the permeability barrier, and its location is frequently misunderstood. The barrier is not the dead outer layer as such; it is the lipid in the gaps between the cells of that layer, laid down one stage earlier. The structure is often summarised as bricks and mortar, with the keratin-filled plates as the bricks and the intercellular lipid as the mortar, and the mortar does the sealing.
+Intercellular lipid in the stratum corneum is an important component of the permeability barrier. Cornified cell envelopes, junctions and other factors also contribute; the familiar bricks-and-mortar model is a useful simplification.
 
-Two consequences follow. Water loss through skin is controlled by a lipid layer, so anything that removes lipid raises water loss. And substances that dissolve in lipid cross skin far more readily than substances that do not, which is a general fact about the epidermis rather than a property of any particular compound.
+Loss of barrier lipids can increase water loss. Skin permeability to a substance depends on its molecular size, solubility, concentration and the condition of the barrier, not lipid solubility alone.
 
 ## Stage five: controlled self-destruction
 

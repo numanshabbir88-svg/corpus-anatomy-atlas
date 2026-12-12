@@ -6,13 +6,98 @@
  "description": "The fungal plasma membrane and its sterol: what ergosterol is, how it is made, how azoles and polyenes target it, and why resistance develops.",
  "angle": "Molecular organization",
  "objective": "Describe the composition of the fungal plasma membrane, explain the role of ergosterol, and relate both to the action of antifungal drugs.",
- "updated": "2026-12-07",
- "sources": ["cooper-membranes", "alberts-bilayer", "gow-fungal-wall", "mcginnis-mycology"]
+ "updated": "2026-12-09",
+ "sources": [
+  "cooper-membranes",
+  "alberts-bilayer",
+  "gow-fungal-wall",
+  "mcginnis-mycology",
+  "atsumycology-overview"
+ ],
+ "faqs": [
+  {
+   "question": "What is ergosterol?",
+   "answer": "It is a sterol found in the plasma membranes of many fungi and contributes to membrane properties."
+  },
+  {
+   "question": "How do azoles act?",
+   "answer": "They inhibit fungal sterol synthesis, principally by targeting lanosterol 14-alpha-demethylase."
+  },
+  {
+   "question": "How do polyenes act?",
+   "answer": "They bind fungal membrane sterols, especially ergosterol, and disrupt membrane function."
+  },
+  {
+   "question": "Do echinocandins target ergosterol?",
+   "answer": "No. They inhibit beta-1,3-glucan synthesis in the cell wall of susceptible fungi."
+  },
+  {
+   "question": "Are all fungi susceptible to every antifungal?",
+   "answer": "No. Intrinsic and acquired resistance vary by species and drug."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "fungal-cell-detail",
+   "alt": "Generic fungal cell; sterols, their synthesis and drug mechanisms are not resolved.",
+   "caption": "Generic fungal cell; sterols, their synthesis and drug mechanisms are not resolved. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cell wall",
+     "point": [
+      31,
+      50
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/mycology/fungal-cell-overview/fungal-membrane-and-ergosterol/#the-membrane-itself"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      42,
+      44
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/mycology/fungal-cell-overview/fungal-membrane-and-ergosterol/#the-membrane-itself"
+    },
+    {
+     "name": "Vacuole",
+     "point": [
+      57,
+      55
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/mycology/fungal-cell-overview/fungal-membrane-and-ergosterol/#sterols-in-membranes"
+    },
+    {
+     "name": "Membrane",
+     "point": [
+      68,
+      50
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/mycology/fungal-cell-overview/fungal-membrane-and-ergosterol/#how-ergosterol-is-made"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## One molecule that defines antifungal therapy
 
-Most of what makes fungal infections treatable comes down to a single difference in membrane chemistry. Fungal membranes contain **ergosterol**; human membranes contain **cholesterol**. The two molecules are similar but not identical, and nearly every major class of antifungal drug exploits the difference. This article explains the membrane, the molecule and the consequences, continuing from [inside the fungal cell](/mycology/fungal-cell-overview/inside-the-fungal-cell/).
+Many clinically used antifungals exploit differences between fungi and human cells. Azoles and polyenes act on ergosterol or its synthesis, while echinocandins target fungal cell-wall glucan synthesis. Drug activity and toxicity vary with the agent and organism.
 
 ## The membrane itself
 
@@ -29,7 +114,7 @@ Its proteins include:
 
 Sterols are rigid, roughly flat molecules that insert among the fatty acid tails of a bilayer. They regulate fluidity, strengthen the membrane and influence how proteins behave within it. Cooper notes that in animal plasma membranes cholesterol and glycolipids together account for a substantial fraction of membrane lipid.
 
-Different kingdoms use different sterols. Animals use cholesterol, fungi use ergosterol, and plants use phytosterols. Most bacteria make no sterols at all, which is why antifungal drugs targeting ergosterol have no antibacterial activity.
+Animals commonly use cholesterol and many fungi use ergosterol; plant membranes contain several phytosterols. Most bacteria do not synthesise sterols, though exceptions exist. Drug activity is not determined by sterol content alone.
 
 ### What is distinctive about ergosterol
 
@@ -59,7 +144,7 @@ The selectivity of this class follows from the sterol difference rather than fro
 
 ### A drug that does not target the membrane
 
-Echinocandins are often discussed alongside these drugs but act elsewhere: they inhibit the synthesis of beta-1,3-glucan in the [cell wall](/mycology/fungal-cell-wall/). Because human cells have no wall, this target is absent from the host entirely, giving echinocandins a favourable safety profile.
+Echinocandins inhibit beta-1,3-glucan synthesis in the [fungal cell wall](/mycology/fungal-cell-wall/) of susceptible fungi and are generally well tolerated, but adverse effects, resistance and clinically important gaps in activity still occur.
 
 ## Resistance
 

@@ -6,8 +6,91 @@
  "description": "The chemistry of H and E staining: basic and acidic dyes, basophilia and eosinophilia, why nuclei stain blue and cytoplasm pink, and how to read the colours.",
  "angle": "Stain chemistry",
  "objective": "Explain how basic and acidic dyes bind tissue components and interpret basophilic and eosinophilic staining correctly.",
- "updated": "2026-12-07",
- "sources": ["statpearls-staining", "statpearls-epithelial", "cooper-membranes"]
+ "updated": "2026-12-09",
+ "sources": [
+  "statpearls-staining",
+  "statpearls-epithelial",
+  "cooper-membranes"
+ ],
+ "faqs": [
+  {
+   "question": "What does hematoxylin typically highlight?",
+   "answer": "The hematoxylin–mordant complex commonly stains nuclei blue to purple and also highlights other basophilic material."
+  },
+  {
+   "question": "What does eosin typically stain?",
+   "answer": "Eosin colours many protein-rich components, including cytoplasm and collagen, pink to red."
+  },
+  {
+   "question": "What does basophilic mean?",
+   "answer": "It describes tissue components that bind basic dyes or behave similarly in a staining method."
+  },
+  {
+   "question": "Does a colour alone identify a tissue?",
+   "answer": "No. Staining is interpreted with architecture, cell shape, preparation and other findings."
+  },
+  {
+   "question": "Why is ribosome-rich cytoplasm often blue?",
+   "answer": "Ribosomal RNA contributes negative charges that can bind basic staining complexes."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "stained-tissue-detail",
+   "alt": "Illustrative H&E-like colours; staining and tissue structure vary.",
+   "caption": "Illustrative H&E-like colours; staining and tissue structure vary. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Nucleus",
+     "point": [
+      36,
+      49
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/histological-methods/how-hematoxylin-and-eosin-work/#what-hematoxylin-stains-and-why"
+    },
+    {
+     "name": "Cytoplasm",
+     "point": [
+      31,
+      40
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/histological-methods/how-hematoxylin-and-eosin-work/#what-eosin-stains-and-why"
+    },
+    {
+     "name": "Nucleolus",
+     "point": [
+      63,
+      49
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/histological-methods/how-hematoxylin-and-eosin-work/#reading-the-two-colours-together"
+    },
+    {
+     "name": "Extracellular material",
+     "point": [
+      52,
+      62
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/histological-methods/how-hematoxylin-and-eosin-work/#what-the-colours-do-not-tell-you"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Why staining is necessary at all

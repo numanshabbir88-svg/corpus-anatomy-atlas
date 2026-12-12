@@ -6,8 +6,92 @@
  "description": "Why the spleen looks nothing like a lymph node: nodules around arterioles, blood-filled cords and sinusoids, and the removal of worn red cells.",
  "angle": "Blood filtration architecture",
  "objective": "Distinguish red from white pulp on a section and relate the splenic arrangement to the filtration of blood.",
- "updated": "2026-12-07",
- "sources": ["seer-spleen", "statpearls-connective", "seer-lymph-nodes"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-spleen",
+  "statpearls-connective",
+  "seer-lymph-nodes",
+  "steiniger-splenic-microcirculation"
+ ],
+ "faqs": [
+  {
+   "question": "What does the spleen filter?",
+   "answer": "The spleen samples blood, rather than lymph entering through afferent lymphatic vessels."
+  },
+  {
+   "question": "What is white pulp?",
+   "answer": "White pulp is lymphoid tissue associated with arterial branches, including periarterial T-cell regions and B-cell follicles."
+  },
+  {
+   "question": "What is red pulp?",
+   "answer": "Red pulp contains splenic cords and sinusoids involved in blood-cell surveillance and clearance."
+  },
+  {
+   "question": "How can the spleen remove less deformable red cells?",
+   "answer": "In the open pathway, cells traverse cord spaces and enter sinusoids through narrow slits; retained cells can be removed by macrophages."
+  },
+  {
+   "question": "Does white pulp always show a central arteriole in a section?",
+   "answer": "No. Its visibility depends on the plane of section and the particular profile examined."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "spleen-pulp-detail",
+   "alt": "Simplified splenic pulp; vessel and sinus pathways are not fully shown.",
+   "caption": "Simplified splenic pulp; vessel and sinus pathways are not fully shown. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "White pulp",
+     "point": [
+      36,
+      41
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/lymphoid-organ-histology/spleen-red-and-white-pulp/#white-pulp"
+    },
+    {
+     "name": "Arteriole",
+     "point": [
+      33,
+      41
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/histology/lymphoid-organ-histology/spleen-red-and-white-pulp/#white-pulp"
+    },
+    {
+     "name": "White pulp (second)",
+     "point": [
+      57,
+      55
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/lymphoid-organ-histology/spleen-red-and-white-pulp/#white-pulp"
+    },
+    {
+     "name": "Red pulp",
+     "point": [
+      73,
+      41
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/lymphoid-organ-histology/spleen-red-and-white-pulp/#red-pulp"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A different problem, a different layout
@@ -38,13 +122,13 @@ The red pulp is everything else, and it is where the filtration of blood happens
 
 It consists of two interdigitating components. **Cords** are tissue: a loose framework of fine fibres and framework cells, with free cells among them, including large numbers of macrophages. **Sinusoids** are wide, thin-walled vascular channels running through and between the cords.
 
-The crucial structural fact is how blood gets from one to the other. In most organs blood passes from arteriole to capillary to venule within a continuous endothelial tube and never leaves it. In the red pulp of the spleen, blood from the terminal arterial branches is discharged into the cords, outside any vessel, and must then find its way into a sinusoid in order to continue. That means every red cell has to pass through tissue packed with macrophages, and has to squeeze through the narrow gaps between the cells lining a sinusoid in order to get back into the circulation.
+In the open circulation, red-pulp capillaries discharge blood into splenic cords; cells then pass through slits into sinusoids. Human studies support an important open pathway, although the extent of other pathways and species differences have been debated.
 
 ## Why that arrangement removes worn red cells
 
 This is the clearest example in the body of a filter built on mechanical selection rather than on recognition.
 
-A healthy red cell is extremely deformable and can pass through a gap far narrower than its own diameter. A red cell that has aged loses that deformability. When all the blood passing through a region must squeeze through narrow slits, the cells that cannot deform are held back, and they are held back precisely where the macrophages are most numerous.
+A healthy red cell is deformable enough to pass through narrow interendothelial slits. Less deformable cells may be retained in the cords, where macrophages can remove them.
 
 No specific detection of age is required; the geometry does the sorting. This is why the spleen is described as removing worn red cells, and it is why the structure of the red pulp — blood outside vessels, in tissue full of macrophages, with narrow re-entry points — is as it is.
 
@@ -67,4 +151,4 @@ Setting the two side by side makes each clearer, and the comparison is the subst
 - **A vessel inside each lymphoid aggregate:** absent in a node, present in the spleen.
 - **Background between aggregates:** cellular lymphoid tissue in a node; blood-filled cords and sinusoids in the spleen.
 
-The one-way peripheral-to-central flow of the node, described in [lymph node architecture on a section](/histology/lymphoid-organ-histology/lymph-node-architecture/), has no counterpart here, and that absence is the root of every difference in the list.
+The node filters lymph through a sinus system, while the spleen samples blood through its vascular and red-pulp compartments. These different arrangements aid identification, as described in [lymph node architecture](/histology/lymphoid-organ-histology/lymph-node-architecture/).

@@ -6,8 +6,92 @@
  "description": "How fungi grow and reproduce: yeast budding, hyphal tip extension, septate and non-septate hyphae, asexual and sexual spores, and thermal dimorphism.",
  "angle": "Growth and reproduction",
  "objective": "Describe fungal growth forms and modes of reproduction, and explain what dimorphism means and why it matters in infection.",
- "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "baron-structure"]
+ "updated": "2026-12-09",
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "baron-structure",
+  "atsumycology-overview"
+ ],
+ "faqs": [
+  {
+   "question": "How do yeasts reproduce?",
+   "answer": "Many reproduce by budding; some reproduce by fission, and some have sexual cycles."
+  },
+  {
+   "question": "What is a hypha?",
+   "answer": "It is a filamentous fungal structure that typically extends at its tip."
+  },
+  {
+   "question": "What is a mycelium?",
+   "answer": "It is an interconnected or aggregated mass of fungal hyphae."
+  },
+  {
+   "question": "What are conidia?",
+   "answer": "They are asexual spores formed externally by conidiogenous cells in many fungi."
+  },
+  {
+   "question": "What does fungal dimorphism mean?",
+   "answer": "It describes the ability of some fungi to adopt distinct growth forms under different conditions; tissue forms differ by species."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "fungal-growth-detail",
+   "alt": "Conceptual budding yeast and septate hypha; other growth and reproductive forms are not depicted.",
+   "caption": "Conceptual budding yeast and septate hypha; other growth and reproductive forms are not depicted. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Yeast",
+     "point": [
+      29,
+      48
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/mycology/fungal-cell-overview/how-fungi-grow-and-reproduce/#yeast-growth"
+    },
+    {
+     "name": "Bud",
+     "point": [
+      37,
+      42
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/mycology/fungal-cell-overview/how-fungi-grow-and-reproduce/#yeast-growth"
+    },
+    {
+     "name": "Septum",
+     "point": [
+      58,
+      54
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/mycology/fungal-cell-overview/how-fungi-grow-and-reproduce/#hyphal-growth"
+    },
+    {
+     "name": "Hypha",
+     "point": [
+      72,
+      54
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/mycology/fungal-cell-overview/how-fungi-grow-and-reproduce/#hyphal-growth"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Two ways of being a fungus
@@ -16,7 +100,7 @@ Almost everything in descriptive mycology follows from a single distinction: a f
 
 ## Yeast growth
 
-A yeast is a single cell that reproduces asexually by **budding**. A small outgrowth forms on the parent cell, the nucleus divides, one nucleus moves into the bud, and the bud is sealed off and separates. The scar left behind can often be seen on the parent, and counting bud scars is one way of estimating a cell's age.
+A yeast is a predominantly unicellular growth form. Many yeasts reproduce by budding: a daughter grows from the parent and separates after nuclear division. Bud scars can be useful in studying replicative age in suitable species.
 
 Some yeasts divide instead by **fission**, splitting into two equal cells, as in Schizosaccharomyces.
 
@@ -24,7 +108,7 @@ When buds fail to separate completely, chains of elongated cells form, called **
 
 ## Hyphal growth
 
-A **hypha** is a tubular filament that extends at its tip. McGinnis and Tyring describe hyphae as growing by apical extension. All the machinery for growth concentrates at the apex: vesicles carrying wall material and enzymes arrive through the Spitzenkörper and fuse with the membrane there, so the tube lengthens at the front while older regions stay the same.
+A **hypha** is a filament that generally extends at its tip. Vesicles supply material and enzymes for growth; in many fungi a Spitzenkörper helps organise this delivery, but its prominence varies between organisms.
 
 Branches form behind the tip, and the resulting network of hyphae is a **mycelium**. On a culture plate or on bread, a visible mould colony is a mycelium.
 
@@ -34,9 +118,11 @@ Hyphae may be divided by cross-walls, called **septa**, into compartments. Septa
 
 **Non-septate** (coenocytic) hyphae have no regular cross-walls. The whole filament is one continuous cytoplasm containing many nuclei. The Mucorales, which cause mucormycosis, have broad, sparsely septate hyphae, and this appearance in tissue is an important diagnostic clue.
 
+Aseptate and sparsely septate are not interchangeable descriptions. Septa may form in otherwise coenocytic hyphae, especially with age or damage, and fungal appearance in tissue may differ from that seen in culture.
+
 ### Why filaments are useful
 
-Tip growth lets a fungus explore and penetrate solid material. A hypha can push into wood, soil or tissue and secrete enzymes at the advancing front, digesting its way forward. A single-celled yeast cannot do this, which is part of why filamentous growth is associated with tissue invasion.
+Tip growth can help fungi explore or penetrate material and deliver enzymes locally. Yeast forms can also invade tissue or disseminate, so morphology alone does not determine pathogenic potential.
 
 ## Asexual reproduction
 
@@ -58,7 +144,7 @@ Because the sexual and asexual states of one species can look entirely different
 
 Several important pathogens are **dimorphic**, growing as moulds in the environment and as yeasts in tissue. The switch is usually driven by temperature: filamentous at around 25 degrees Celsius, yeast-like at 37 degrees Celsius. Blastomyces dermatitidis, Histoplasma capsulatum and Coccidioides immitis are described in these terms, although Coccidioides forms spherules in tissue rather than ordinary yeast cells.
 
-Dimorphism matters practically. The infectious form in the environment is usually a spore from the mould phase, while the form seen in a patient's tissue is the yeast or spherule, so laboratory identification depends on the temperature at which the organism is grown.
+For some thermally dimorphic pathogens the environmental infectious form is a mould propagule, while tissue contains yeast-like cells or spherules depending on the species. Identification depends on context and appropriate laboratory safety procedures.
 
 ## Summary
 

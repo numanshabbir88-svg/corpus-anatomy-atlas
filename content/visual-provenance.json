@@ -593,5 +593,89 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "histology-workflow-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/histological-methods/histology-workflow-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "stained-tissue-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/histological-methods/stained-tissue-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "microscope-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/histological-methods/microscope-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "section-artefact-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/histological-methods/section-artefact-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "lymph-node-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/lymphoid-organ-histology/lymph-node-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "spleen-pulp-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/lymphoid-organ-histology/spleen-pulp-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "thymus-lobules-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/lymphoid-organ-histology/thymus-lobules-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "skin-layers-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/skin-histology/skin-layers-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "epidermal-cells-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/skin-histology/epidermal-cells-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "skin-appendages-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/skin-histology/skin-appendages-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "fungal-cell-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/mycology/fungal-cell-overview/fungal-cell-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "fungal-growth-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/mycology/fungal-cell-overview/fungal-growth-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }

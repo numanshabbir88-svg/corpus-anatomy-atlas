@@ -6,13 +6,98 @@
  "description": "How fungal cells differ from bacteria, plants and human cells: nucleus, ribosomes, wall chemistry, membrane sterols, and what this means for treatment.",
  "angle": "Differences across groups",
  "objective": "Contrast fungal cells with bacterial, plant and human cells, and explain why the comparison determines which drugs work against fungi.",
- "updated": "2026-12-07",
- "sources": ["mcginnis-mycology", "gow-fungal-wall", "baron-structure", "cooper-membranes"]
+ "updated": "2026-12-09",
+ "sources": [
+  "mcginnis-mycology",
+  "gow-fungal-wall",
+  "baron-structure",
+  "cooper-membranes",
+  "atsumycology-overview"
+ ],
+ "faqs": [
+  {
+   "question": "How do fungal and bacterial cells differ?",
+   "answer": "Fungi are eukaryotes with nuclei; bacteria lack a membrane-bound nucleus and have different cell organisation."
+  },
+  {
+   "question": "What is commonly found in fungal walls?",
+   "answer": "Many fungal walls contain glucans, chitin and mannoproteins, with composition varying by organism."
+  },
+  {
+   "question": "What is the main structural polymer of many bacterial walls?",
+   "answer": "Peptidoglycan forms the wall of many bacteria, though wall structure and presence vary."
+  },
+  {
+   "question": "Do human cells have fungal cell walls?",
+   "answer": "No. Human cells lack a fungal-type cell wall, providing a selective target for some antifungals."
+  },
+  {
+   "question": "Does one drug treat all fungal infections?",
+   "answer": "No. The organism, site, susceptibility and patient factors affect treatment selection."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "fungal-cell-detail",
+   "alt": "Generic fungal cell only; bacterial, plant and human cells are not depicted.",
+   "caption": "Generic fungal cell only; bacterial, plant and human cells are not depicted. Conceptual illustration, not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cell wall",
+     "point": [
+      31,
+      50
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/mycology/fungal-cell-overview/fungi-compared-with-bacteria-and-human-cells/#fungi-versus-human-cells"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      42,
+      44
+     ],
+     "label": [
+      12,
+      57
+     ],
+     "href": "/mycology/fungal-cell-overview/fungi-compared-with-bacteria-and-human-cells/#fungi-versus-bacteria"
+    },
+    {
+     "name": "Vacuole",
+     "point": [
+      57,
+      55
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/mycology/fungal-cell-overview/fungi-compared-with-bacteria-and-human-cells/#fungi-versus-human-cells"
+    },
+    {
+     "name": "Membrane",
+     "point": [
+      68,
+      50
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/mycology/fungal-cell-overview/fungi-compared-with-bacteria-and-human-cells/#fungi-versus-bacteria"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Why this comparison matters more than most
 
-Confusing fungi with bacteria is one of the most consequential errors in microbiology, because it leads directly to the wrong treatment. Antibacterial drugs have no effect on fungi, and antifungal drugs have no effect on bacteria. The reason lies in the structural differences set out below, building on the [chapter overview](/mycology/fungal-cell-overview/).
+Fungal and bacterial infections often require different treatments because their cells have different structures and drug targets. Activity is drug- and organism-specific; categorical claims that every antibacterial is inactive against every fungus or vice versa are unsafe.
 
 ## Fungi versus bacteria
 
@@ -26,11 +111,11 @@ Fungi have 80S ribosomes, like human cells. Bacteria have 70S ribosomes. This is
 
 ### Wall chemistry
 
-Both have walls, but they are chemically unrelated. Bacterial walls are built from peptidoglycan; fungal walls from chitin, glucans and mannoproteins. Peptidoglycan-targeting drugs, including the penicillins and cephalosporins, have no fungal target, and lysozyme does not attack fungal walls.
+Many bacteria possess peptidoglycan-containing walls; fungal walls commonly contain glucans, chitin and mannoproteins. Wall composition and even wall presence vary across organisms. Beta-lactams target bacterial peptidoglycan synthesis rather than fungal wall synthesis.
 
 ### Membrane sterols
 
-Bacterial membranes generally contain no sterols. Fungal membranes contain ergosterol. Azoles and polyenes therefore act on fungi and not on bacteria.
+Bacterial membranes generally lack sterols, whereas ergosterol is common in fungal membranes. Azoles and polyenes target fungal sterol pathways or membrane sterols, but activity and selectivity depend on the drug and organism.
 
 ### Size and organization
 
@@ -67,7 +152,7 @@ On molecular evidence, fungi are more closely related to animals than to plants.
 
 ## Fungi versus protozoa and algae
 
-Protozoa are eukaryotes without walls that generally ingest food particles; algae photosynthesize. Fungi are distinguished from both by having a wall and by absorptive nutrition. Some organisms once grouped with fungi, such as the oomycetes that include plant pathogens like Phytophthora, are now known to be unrelated, and their walls contain cellulose rather than chitin.
+Protozoa and algae are diverse eukaryotic groupings with varied structures and nutrition; neither can be separated from fungi by one wall or feeding criterion in every case. Oomycetes, including Phytophthora, are fungus-like organisms in a different lineage.
 
 ## A table in words
 
@@ -77,9 +162,13 @@ Protozoa are eukaryotes without walls that generally ingest food particles; alga
 - **Membrane sterol:** ergosterol in fungi; cholesterol in humans; phytosterols in plants; usually none in bacteria.
 - **Nutrition:** absorptive in fungi; varied in bacteria; photosynthetic in plants.
 
+## Interpreting exceptions
+
+The group descriptions above are starting points, not absolute diagnostic rules. Some bacteria lack a conventional wall, fungal wall composition changes between species and growth conditions, and drug susceptibility cannot be predicted from a diagram alone. Laboratory identification and susceptibility testing may be important when a serious infection or resistance is suspected.
+
 ## Why the distinction is tested so often
 
-The clinical consequence is simple and important: a patient with a fungal infection will not improve on antibacterial antibiotics, and prolonged antibacterial therapy can even encourage fungal overgrowth by removing competing bacteria. Recognizing a fungal infection and choosing a drug that targets the wall or ergosterol is the practical pay-off of this comparison.
+Treatment depends on the identified or suspected pathogen, infection site and susceptibility. Many standard antibacterial agents do not treat fungal infections; prolonged antibacterial exposure can increase the risk of some fungal infections.
 
 ## Summary
 

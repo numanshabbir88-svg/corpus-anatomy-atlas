@@ -144,6 +144,29 @@ const digestiveRespiratoryArticles = [
   ['/histology/respiratory-tract-histology/the-alveolar-wall/', 4, '#the-free-cells'],
   ['/histology/respiratory-tract-histology/naming-the-airway-level/', 4, '#the-sequence-cheapest-observation-first'],
 ];
+const histologyMycologyArticles = [
+  ['/histology/histological-methods/fixation-processing-and-sectioning/', 4, '#fixation'],
+  ['/histology/histological-methods/how-hematoxylin-and-eosin-work/', 4, '#what-hematoxylin-stains-and-why'],
+  ['/histology/histological-methods/special-stains-and-immunohistochemistry/', 4, '#immunohistochemistry'],
+  ['/histology/histological-methods/microscopes-used-in-histology/', 4, '#the-bright-field-light-microscope'],
+  ['/histology/histological-methods/artefacts-and-pitfalls/', 4, '#every-slide-is-a-processed-object'],
+  ['/histology/lymphoid-organ-histology/lymphoid-tissue-basics/', 4, '#why-the-framework-cannot-be-seen-with-a-routine-stain'],
+  ['/histology/lymphoid-organ-histology/lymph-node-architecture/', 4, '#the-route-stage-by-stage'],
+  ['/histology/lymphoid-organ-histology/spleen-red-and-white-pulp/', 4, '#white-pulp'],
+  ['/histology/lymphoid-organ-histology/thymus-cortex-and-medulla/', 4, '#lobules-cortex-and-medulla'],
+  ['/histology/lymphoid-organ-histology/telling-lymphoid-organs-apart/', 4, '#the-decision-sequence'],
+  ['/histology/skin-histology/the-strata-of-the-epidermis/', 4, '#stratum-corneum'],
+  ['/histology/skin-histology/keratinocyte-differentiation/', 4, '#stage-five-controlled-self-destruction'],
+  ['/histology/skin-histology/papillary-and-reticular-dermis/', 4, '#why-the-dermis-is-not-uniform'],
+  ['/histology/skin-histology/melanocytes-and-other-epidermal-cells/', 4, '#melanocytes'],
+  ['/histology/skin-histology/appendages-and-thick-versus-thin-skin/', 4, '#the-hair-follicle'],
+  ['/mycology/fungal-cell-overview/inside-the-fungal-cell/', 4, '#a-eukaryotic-cell-with-a-wall'],
+  ['/mycology/fungal-cell-overview/fungal-membrane-and-ergosterol/', 4, '#the-membrane-itself'],
+  ['/mycology/fungal-cell-overview/fungi-compared-with-bacteria-and-human-cells/', 4, '#fungi-versus-human-cells'],
+  ['/mycology/fungal-cell-overview/how-fungi-grow-and-reproduce/', 4, '#yeast-growth'],
+  ['/mycology/fungal-cell-overview/fungal-cell-structure-in-medicine/', 4, '#seeing-fungi-the-wall-makes-it-possible'],
+];
+pages.push(...histologyMycologyArticles.map(([path]) => path));
 pages.push(...digestiveRespiratoryArticles.map(([path]) => path));
 pages.push(...epitheliumGlandArticles.map(([path]) => path));
 pages.push(...smoothBloodArticles.map(([path]) => path));
@@ -240,6 +263,7 @@ try {
       ...smoothBloodArticles,
       ...epitheliumGlandArticles,
       ...digestiveRespiratoryArticles,
+      ...histologyMycologyArticles,
       ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
       ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
       ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
@@ -247,7 +271,7 @@ try {
       ['/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', 6, '#the-peptide-stem'],
     ]) {
       await probe.goto(base + path, { waitUntil: 'load' });
-      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles, ...boneFatArticles, ...smoothBloodArticles, ...epitheliumGlandArticles, ...digestiveRespiratoryArticles].some(([articlePath]) => articlePath === path) &&
+      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles, ...boneFatArticles, ...smoothBloodArticles, ...epitheliumGlandArticles, ...digestiveRespiratoryArticles, ...histologyMycologyArticles].some(([articlePath]) => articlePath === path) &&
           (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5))
         errors.push(`Article FAQ count ${path} @${width}`);
       const plate = probe.locator('.visual-plate').first();
