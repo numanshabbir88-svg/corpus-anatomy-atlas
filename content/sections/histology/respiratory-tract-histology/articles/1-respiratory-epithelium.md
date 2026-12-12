@@ -6,23 +6,103 @@
  "description": "The pseudostratified ciliated epithelium of the airway, its cell populations, and how the two-layer mucus blanket is moved by ciliary beating.",
  "angle": "Epithelial structure and clearance",
  "objective": "Describe the cell types of respiratory epithelium and explain how the mucociliary apparatus removes inhaled material.",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "sources": [
   "statpearls-epithelial",
   "seer-larynx",
-  "seer-epithelial"
+  "seer-epithelial",
+  "airway-mucus-brush"
  ],
  "visuals": [
   "respiratory-epithelium-ai",
   "epithelial-layer-ai"
+ ],
+ "faqs": [
+  {
+   "question": "Why is respiratory epithelium called pseudostratified?",
+   "answer": "Nuclei lie at different heights, but all cells contact the basal lamina; not all reach the lumen."
+  },
+  {
+   "question": "Do basal cells reach the airway lumen?",
+   "answer": "Generally no. They contact the basal lamina and contribute to epithelial renewal."
+  },
+  {
+   "question": "What do airway cilia do?",
+   "answer": "Coordinated motile cilia help move mucus and trapped material towards the pharynx."
+  },
+  {
+   "question": "Is the periciliary layer just water?",
+   "answer": "No. It is a highly hydrated layer containing tethered mucins and other macromolecules."
+  },
+  {
+   "question": "Does airway epithelium look identical throughout the lung?",
+   "answer": "No. Cell types and epithelial height change along the conducting airways, especially towards smaller airways."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "respiratory-epithelium-detail",
+   "alt": "Pseudostratified airway epithelial cells with cilia and a basal cell.",
+   "caption": "Pseudostratified airway epithelial cells with cilia and a basal cell. Conceptual illustration, not a micrograph or to scale; features and proportions vary by specimen.",
+   "hotspots": [
+    {
+     "name": "Cilia",
+     "point": [
+      34,
+      32
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/respiratory-tract-histology/respiratory-epithelium/#the-cells-present-and-what-each-contributes"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      40,
+      52
+     ],
+     "label": [
+      12,
+      55
+     ],
+     "href": "/histology/respiratory-tract-histology/respiratory-epithelium/#the-epithelium-that-looks-layered-and-is-not"
+    },
+    {
+     "name": "Basal cell",
+     "point": [
+      50,
+      64
+     ],
+     "label": [
+      88,
+      20
+     ],
+     "href": "/histology/respiratory-tract-histology/respiratory-epithelium/#the-cells-present-and-what-each-contributes"
+    },
+    {
+     "name": "Basal lamina",
+     "point": [
+      57,
+      68
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/respiratory-tract-histology/respiratory-epithelium/#the-epithelium-that-looks-layered-and-is-not"
+    }
+   ]
+  }
  ]
 }
 ---
 ## The epithelium that looks layered and is not
 
-The lining of the conducting airways is a pseudostratified ciliated columnar epithelium, and the first thing to settle is what the name means. Every cell in it reaches the basement membrane, so it is a single layer; the nuclei sit at different heights because the cells are of different heights, which makes the layer look stratified at first glance. StatPearls, in its account of epithelial cells, describes pseudostratified epithelium in exactly these terms, and the airway is its principal location.
+Much of the larger conducting airway has pseudostratified ciliated columnar epithelium. Every cell contacts the basal lamina, but not all reach the lumen. Nuclei at different heights give the appearance of multiple layers. The lining changes towards smaller airways.
 
-The distinction matters for more than terminology. In a genuinely stratified epithelium the deep cells are shielded from the lumen by the cells above them. Here, every cell faces the lumen, so every cell is exposed to inhaled air, and the lining has to protect itself cell by cell rather than by sacrificing a surface layer as the epidermis does.
+The distinction matters for more than terminology. The basal cells contact the basal lamina but do not reach the airway surface; ciliated and secretory cells contribute to the luminal surface.
 
 ## The cells present, and what each contributes
 
@@ -42,9 +122,9 @@ The proportions are not fixed. As airway diameter falls, ciliated cells become s
 
 The clearance mechanism depends on a detail of the fluid lining the epithelium that cannot be seen on a section but explains what can.
 
-Immediately against the cell surfaces, among the cilia, lies a watery layer of low viscosity. Floating on top of it lies a layer of mucus, which is far more viscous and sticky. Inhaled particles land on the upper layer and adhere to it; the cilia beat within the lower layer, where they are not impeded, and their tips engage the underside of the mucus on the forward stroke only.
+The periciliary layer around the cilia is highly hydrated but is not simply water: tethered mucins and other macromolecules form a gel-like brush. Above it, a mucus layer traps inhaled particles and is transported by coordinated ciliary beating.
 
-Both layers are necessary, and the common error is to imagine cilia beating inside mucus. They could not: the viscosity would stop them. The watery layer is the medium they work in, and its depth has to be matched to the length of the cilia, which is why anything that dries the airway surface impairs clearance even when the cilia themselves are intact.
+Hydration and the organisation of these layers help cilia move mucus. Changes in the depth or composition of the periciliary layer or mucus can impair clearance even when cilia are present.
 
 The net effect is that the mucus sheet, with whatever has stuck to it, is moved steadily towards the pharynx, from where it is swallowed. The SEER account of the larynx and trachea treats these as the conducting passages leading to the bronchial tree, and the same escalator runs along the whole of that route.
 
@@ -52,7 +132,7 @@ The net effect is that the mucus sheet, with whatever has stuck to it, is moved 
 
 A sheet can only be moved in one direction if the cilia along the whole surface beat the same way, which requires that each cell knows which way is forward. The cilia on a single cell are oriented in parallel, and the orientation is coordinated between neighbouring cells, so the whole epithelium acts as one surface rather than as a field of independently stirring cells.
 
-The beat itself is asymmetric. On the effective stroke the cilium is held straight and sweeps through the mucus layer; on the recovery stroke it bends and returns close to the cell surface, within the watery layer, where it meets much less resistance. Without that asymmetry the sheet would simply be pushed back and forth.
+The beat itself is asymmetric. On the effective stroke the cilium is held straight and sweeps through the mucus layer; on the recovery stroke it bends and returns close to the cell surface, within the hydrated periciliary layer, where it meets less resistance. Without that asymmetry the sheet would simply be pushed back and forth.
 
 ## Changes along the tract, and at the start of it
 
@@ -66,6 +146,6 @@ Where the airway is subject to friction — at the vocal folds, for instance —
 
 ## What goes wrong when the apparatus fails, structurally
 
-The system has three parts — the cilia, the watery layer and the mucus — and failure of any one disables it. Cilia that cannot beat normally leave the mucus unmoved. A watery layer of the wrong depth or composition leaves the cilia unable to work even if they are normal. Mucus that is too viscous cannot be engaged by the ciliary tips.
+The system depends on cilia, the hydrated periciliary layer and mucus. Abnormal ciliary movement, dehydration or altered mucus properties can impair clearance.
 
 The structural consequence is the same in each case: material that should be removed stays in the airway. Viewing the mucociliary apparatus as three interdependent components, rather than as cilia alone, is the useful way to think about it, and it also explains why the epithelium devotes so many of its cells to maintaining the fluid rather than to moving it.

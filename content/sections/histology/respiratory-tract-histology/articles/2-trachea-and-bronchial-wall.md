@@ -6,7 +6,7 @@
  "description": "The layers of the tracheal and bronchial wall, why the cartilage rings are incomplete, and how cartilage becomes plates as airways divide.",
  "angle": "Large airway wall construction",
  "objective": "Describe the layers of a large airway wall and explain the mechanical purpose of each.",
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "sources": [
   "seer-larynx",
   "seer-bronchi",
@@ -14,6 +14,85 @@
  ],
  "visuals": [
   "respiratory-epithelium-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What supports the tracheal wall?",
+   "answer": "C-shaped hyaline cartilage rings help maintain its lumen; trachealis muscle bridges their posterior gaps."
+  },
+  {
+   "question": "How does bronchial cartilage differ from tracheal cartilage?",
+   "answer": "In intrapulmonary bronchi cartilage occurs as plates rather than the typical tracheal C-shaped rings."
+  },
+  {
+   "question": "Where are large-airway glands?",
+   "answer": "Seromucous glands lie in the submucosa and communicate with the airway surface through ducts."
+  },
+  {
+   "question": "Where is trachealis muscle?",
+   "answer": "It spans the posterior gap between the ends of tracheal cartilage rings."
+  },
+  {
+   "question": "Does missing cartilage on one section prove an airway is a bronchiole?",
+   "answer": "No. A section can miss cartilage in a bronchus, so multiple features and surrounding tissue should be considered."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "large-airway-wall-detail",
+   "alt": "Simplified large airway wall showing epithelium, gland and cartilage.",
+   "caption": "Simplified large airway wall showing epithelium, gland and cartilage. Conceptual illustration, not a micrograph or to scale; features and proportions vary by specimen.",
+   "hotspots": [
+    {
+     "name": "Epithelium",
+     "point": [
+      34,
+      37
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/respiratory-tract-histology/trachea-and-bronchial-wall/#the-layers-from-the-lumen-outward"
+    },
+    {
+     "name": "Submucosal gland",
+     "point": [
+      39,
+      51
+     ],
+     "label": [
+      12,
+      55
+     ],
+     "href": "/histology/respiratory-tract-histology/trachea-and-bronchial-wall/#glands-and-where-they-stop"
+    },
+    {
+     "name": "Cartilage",
+     "point": [
+      63,
+      64
+     ],
+     "label": [
+      88,
+      20
+     ],
+     "href": "/histology/respiratory-tract-histology/trachea-and-bronchial-wall/#from-rings-to-plates"
+    },
+    {
+     "name": "Adventitia",
+     "point": [
+      65,
+      74
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/respiratory-tract-histology/trachea-and-bronchial-wall/#the-layers-from-the-lumen-outward"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -29,7 +108,7 @@ The SEER account of the larynx and trachea treats the trachea as the main conduc
 
 **Lamina propria.** Loose connective tissue with elastic fibres, capillaries, and scattered defence cells, including a persistent population of lymphocytes and nodules of lymphoid tissue. The elastic content allows the wall to recoil after being deformed.
 
-**Smooth muscle.** A band of muscle lies at the outer limit of the lamina propria. In the trachea it is concentrated where the cartilage ring is incomplete; in the bronchi it forms a complete band inside the cartilage.
+**Smooth muscle.** In the trachea, trachealis muscle bridges the posterior gaps of the cartilage rings rather than forming a continuous band at the outer limit of the lamina propria. In intrapulmonary bronchi, smooth muscle forms a more continuous layer internal to the cartilage.
 
 **Submucosa with glands.** Mucus and serous glands sit here, and their ducts cross the lamina propria and the epithelium to reach the surface. These glands supply most of the mucus of the large airway; the surface mucus cells supply the rest.
 
@@ -61,7 +140,7 @@ Plate size and number decrease with each generation of branching until the carti
 
 The choice of stiffening material is worth a moment, because it is a clear example of a tissue selected for a specific combination of properties.
 
-Dense collagen resists being pulled but buckles when compressed, so a tube stiffened with collagen alone would collapse under external pressure. Bone resists compression well but is rigid, heavy, requires its own blood supply and cannot be deformed at all; a branching tree of bony tubes in a structure that changes volume with every breath would be unworkable.
+Dense collagen resists being pulled but buckles when compressed, so a tube stiffened with collagen alone would collapse under external pressure. Bone resists compression well but is rigid, heavy, requires its own blood supply and is comparatively rigid; a branching tree of bony tubes in a structure that changes volume with every breath would be unworkable.
 
 Cartilage resists compression, springs back when deformed, is light, and survives without its own vessels, taking its supply by diffusion from the surrounding tissue. StatPearls, in its account of connective tissue, groups cartilage among the supporting tissues, and its particular virtue here is that it combines stiffness with resilience in a tissue thin enough to form the wall of a tube.
 
@@ -69,4 +148,4 @@ Cartilage resists compression, springs back when deformed, is light, and survive
 
 Submucosal glands are a feature of the larger airways only. Their presence requires a submucosa in which to sit and a duct system to cross the lining, both of which are features of a thick wall.
 
-Because cartilage and glands disappear at the same step, either one serves as evidence of level, and a section can be assigned without having to find both. The absence of both, in a tube that is still lined by ciliated epithelium and has a prominent muscle layer, is the standard appearance of a bronchiole, and recognising that appearance is the subject of [naming the airway level from a section](/histology/respiratory-tract-histology/naming-the-airway-level/).
+Cartilage or submucosal glands in an airway wall supports identification as a bronchus or larger airway. Neither may be visible in a particular section, even when present elsewhere in the wall; use other features and tissue context. A small airway without either structure can suggest a bronchiole, as discussed in [naming the airway level from a section](/histology/respiratory-tract-histology/naming-the-airway-level/).

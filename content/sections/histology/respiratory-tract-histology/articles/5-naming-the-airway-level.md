@@ -6,8 +6,92 @@
  "description": "A practical order of observations for assigning an airway profile to a level, with the traps created by oblique cuts and shrinkage artefact.",
  "angle": "Practical identification",
  "objective": "Assign any airway profile in a lung section to its level and recognise the artefacts that mislead.",
- "updated": "2026-12-07",
- "sources": ["seer-bronchi", "statpearls-staining", "seer-epithelial"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-bronchi",
+  "statpearls-staining",
+  "seer-epithelial",
+  "respiratory-histology-guide"
+ ],
+ "faqs": [
+  {
+   "question": "Does absent cartilage in one section prove a bronchiole?",
+   "answer": "No. The cut may miss cartilage or glands in a bronchus; assess the wall and surrounding tissue together."
+  },
+  {
+   "question": "How can an airway be distinguished from a vessel?",
+   "answer": "Airways generally have a recognisable epithelial lining; vessels have endothelial lining and may contain blood, but context and preparation matter."
+  },
+  {
+   "question": "What distinguishes a respiratory bronchiole?",
+   "answer": "Alveoli open from its wall, interrupting the bronchiolar lining; alveolar surfaces remain lined by epithelium."
+  },
+  {
+   "question": "Are there conducting passages beyond respiratory bronchioles?",
+   "answer": "Respiratory bronchioles lead to alveolar ducts and sacs in the gas-exchange region."
+  },
+  {
+   "question": "Why does section plane matter?",
+   "answer": "Oblique, tangential or incomplete sections can distort a profile or miss diagnostic structures, so a single appearance may be ambiguous."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "bronchiole-detail",
+   "alt": "Simplified bronchiole in surrounding lung tissue; bronchi and vessels are not depicted.",
+   "caption": "Simplified bronchiole in surrounding lung tissue; bronchi and vessels are not depicted. Conceptual illustration, not a micrograph or to scale; features and proportions vary by specimen.",
+   "hotspots": [
+    {
+     "name": "Airway lumen",
+     "point": [
+      50,
+      50
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/respiratory-tract-histology/naming-the-airway-level/#the-sequence-cheapest-observation-first"
+    },
+    {
+     "name": "Epithelium",
+     "point": [
+      38,
+      50
+     ],
+     "label": [
+      12,
+      55
+     ],
+     "href": "/histology/respiratory-tract-histology/naming-the-airway-level/#telling-an-airway-from-a-vessel"
+    },
+    {
+     "name": "Muscle",
+     "point": [
+      66,
+      50
+     ],
+     "label": [
+      88,
+      20
+     ],
+     "href": "/histology/respiratory-tract-histology/naming-the-airway-level/#the-sequence-cheapest-observation-first"
+    },
+    {
+     "name": "Surrounding lung",
+     "point": [
+      71,
+      32
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/respiratory-tract-histology/naming-the-airway-level/#traps-created-by-the-plane-of-section"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The question is never about the slide
@@ -22,13 +106,13 @@ That reframing removes most of the difficulty. A slide containing a bronchus, th
 
 **2. If there is cartilage, is it a continuous arc or separate plates?** A continuous arc, with a correspondingly tall epithelium and a very thick wall, indicates the trachea or a main bronchus. Separate plates around the circumference indicate a bronchus.
 
-**3. Are there glands beneath the lining?** Glands accompany cartilage, so their presence confirms a large airway and their absence confirms a small one. Either observation is sufficient on its own, which is useful when the plane of section has missed the cartilage.
+**3. Are there glands beneath the lining?** Submucosal glands support identification as a larger airway. Their absence in one section is not conclusive: the section may have missed glands or cartilage.
 
-**4. If there is no cartilage and no gland, is the lining ciliated and is there a definite muscle coat?** Yes to both indicates a bronchiole. The muscle coat is proportionally conspicuous, and the lumen is often folded.
+**4. If there is no cartilage and no gland, is the lining ciliated and is there a definite muscle coat?** A folded small airway with muscle and an appropriate lining suggests a bronchiole, but use the surrounding tissue and sampling context as well.
 
-**5. Is the wall interrupted by openings into air spaces?** A tube whose lining is present along part of its circumference and absent along the rest, where alveoli open directly off it, is a respiratory bronchiole.
+**5. Is the wall interrupted by openings into air spaces?** Alveoli opening from an airway suggest a respiratory bronchiole. Bronchiolar epithelium is interrupted at these openings, but the alveolar surfaces retain their own lining.
 
-**6. Are there only thin septa with capillaries?** That is the alveolar region, and no tube is present at all.
+**6. Are there thin septa with capillaries?** These indicate gas-exchange tissue. Alveolar ducts are also passages in this region, with alveoli opening along their walls.
 
 ## Telling an airway from a vessel
 
@@ -40,7 +124,7 @@ Four features separate them.
 
 **Lining.** An airway is lined by a recognisable epithelium with an apical surface, often ciliated. A vessel is lined by a single layer of extremely flat cells whose nuclei bulge slightly into the lumen and which has no apical specialisation.
 
-**Wall layers.** An airway of conducting size has an epithelium, a lamina propria, muscle, and in large airways cartilage and glands. An artery has a thick, elastic-rich, circumferentially arranged muscular wall with no epithelium and no cartilage.
+**Wall layers.** An airway of conducting size has an epithelium, a lamina propria, muscle, and in large airways cartilage and glands. An artery has an endothelial lining and a wall with smooth muscle and elastic tissue, but no respiratory epithelium or cartilage.
 
 **Lumen outline.** A bronchiole typically has a folded or scalloped lumen because its muscle has contracted. An arteriole of similar size has a smoother, rounder outline, although its wall may also be thrown into folds.
 
@@ -70,6 +154,6 @@ Several appearances that look like findings are consequences of preparation, and
 
 ## Why the sequence works
 
-The order of observations mirrors the order in which features are lost along the tree. Cartilage and glands go together at one step; cilia and a definite lining go at another; the lining becomes discontinuous at a third; and beyond that nothing remains but septa. Because the losses are ordered, a single positive finding places a profile at or above a level, and a single absence places it at or below one, so two observations usually suffice.
+Airway features change along the branching tree, but their visibility depends on the section. Cartilage and glands support a larger airway; bronchiolar walls lack both, and respiratory bronchioles have alveolar openings. Alveolar ducts also form passages beyond them. Combine positive findings with the surrounding tissue and avoid assigning a level from one absent feature.
 
-This is the same reasoning used for the digestive tract in [colon, plexuses and naming the region](/histology/digestive-tract-histology/colon-and-identifying-the-region/), and it generalises: where a tube changes gradually along its length, the features that are gained and lost in a fixed order become a scale against which any section can be measured.
+This is the same cautious reasoning used for the digestive tract in [colon, plexuses and naming the region](/histology/digestive-tract-histology/colon-and-identifying-the-region/): multiple observations are more reliable than an isolated feature in a single section.

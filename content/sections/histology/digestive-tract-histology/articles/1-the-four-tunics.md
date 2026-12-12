@@ -6,8 +6,91 @@
  "description": "A repeatable method for reading gut sections: find the lumen, name the four tunics in order, then ask which features are regional.",
  "angle": "Method and wall plan",
  "objective": "Apply a fixed sequence to identify the four tunics of the digestive tube in any section.",
- "updated": "2026-12-07",
- "sources": ["seer-digestive-structure", "statpearls-connective", "seer-muscle-types"]
+ "updated": "2026-12-09",
+ "sources": [
+  "seer-digestive-structure",
+  "statpearls-connective",
+  "seer-muscle-types"
+ ],
+ "faqs": [
+  {
+   "question": "What are the four tunics of the digestive tube?",
+   "answer": "From the lumen outward they are mucosa, submucosa, muscularis externa and serosa or adventitia."
+  },
+  {
+   "question": "What makes up the mucosa?",
+   "answer": "The mucosa consists of epithelium, lamina propria and muscularis mucosae."
+  },
+  {
+   "question": "Where is the myenteric plexus?",
+   "answer": "It generally lies between the circular and longitudinal layers of the muscularis externa."
+  },
+  {
+   "question": "Can an oblique cut make both muscle layers look oblique?",
+   "answer": "Yes. Muscle appearance depends on the plane of section, so position and the larger wall profile help interpretation."
+  },
+  {
+   "question": "How do serosa and adventitia differ?",
+   "answer": "Serosa has a mesothelial surface over connective tissue; adventitia blends with surrounding tissue without a free mesothelial surface."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "digestive-wall-layers-detail",
+   "alt": "Simplified wall layers from mucosa to outer covering.",
+   "caption": "Simplified wall layers from mucosa to outer covering. Conceptual illustration, not a micrograph or to scale; features and proportions vary by specimen.",
+   "hotspots": [
+    {
+     "name": "Mucosa",
+     "point": [
+      48,
+      39
+     ],
+     "label": [
+      12,
+      17
+     ],
+     "href": "/histology/digestive-tract-histology/the-four-tunics/#naming-the-four-tunics-in-order"
+    },
+    {
+     "name": "Submucosa",
+     "point": [
+      48,
+      53
+     ],
+     "label": [
+      12,
+      53
+     ],
+     "href": "/histology/digestive-tract-histology/the-four-tunics/#naming-the-four-tunics-in-order"
+    },
+    {
+     "name": "Muscularis externa",
+     "point": [
+      60,
+      67
+     ],
+     "label": [
+      88,
+      20
+     ],
+     "href": "/histology/digestive-tract-histology/the-four-tunics/#reading-muscle-orientation-from-the-cut"
+    },
+    {
+     "name": "Outer covering",
+     "point": [
+      59,
+      76
+     ],
+     "label": [
+      88,
+      57
+     ],
+     "href": "/histology/digestive-tract-histology/the-four-tunics/#serosa-or-adventitia"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Start at the lumen, always
@@ -36,7 +119,7 @@ Once the lumen is located, the sequence outward is fixed.
 
 This is the part of gut histology most often found confusing, and it rests on one geometrical fact: a long thin cell cut across appears as a rounded profile with a single central nucleus, and the same cell cut along its length appears as an elongated spindle.
 
-Because the two muscle layers of the gut run at right angles to one another, any single plane of section cuts one of them across and the other lengthwise. So in the same field, one muscle layer is a sheet of small circles and its neighbour is a sheet of spindles. The boundary between those two appearances is the boundary between the layers, and it is visible even at low magnification.
+In an ideal longitudinal or transverse section, the circular and longitudinal muscle layers have contrasting profiles. Oblique sections may cut both layers obliquely, so identify them using their position and the overall orientation of the wall rather than expecting one always to appear as circles and the other as spindles.
 
 Which is which depends on the plane of section, and that is worth stating explicitly rather than memorising a picture. In a section cut along the length of the tube, the circular layer is cut across and appears as circles, while the longitudinal layer is cut lengthwise and appears as spindles. In a section cut across the tube the appearances are reversed. A student who has learned one picture without the reasoning will get the other one wrong.
 
