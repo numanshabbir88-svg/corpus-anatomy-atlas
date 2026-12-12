@@ -2,8 +2,8 @@
 {
  "slug": "sarcomeres-and-striations",
  "title": "Sarcomeres and the Cross Striations",
- "h1": "The Sarcomere: Why Skeletal Muscle Is Striped, and How the Stripes Shorten",
- "description": "Striations are not a structure but a consequence: millions of contractile units lined up so exactly that their bands coincide right across the fibre.",
+ "h1": "The Sarcomere: Striations and Muscle Shortening",
+ "description": "How aligned sarcomeres produce cross striations and how their thick and thin filaments slide during shortening.",
  "angle": "The contractile unit and the banding",
  "objective": "Explain how the arrangement of filaments in a sarcomere produces visible banding and how shortening occurs.",
  "updated": "2026-12-07",
@@ -130,7 +130,7 @@
  ]
 }
 ---
-## Striations are a consequence, not a structure
+## How aligned sarcomeres produce striations
 
 Cross striations reflect the banded organisation of the contractile machinery. Sarcomeres repeat along myofibrils, and their corresponding bands align across much of the fibre.
 

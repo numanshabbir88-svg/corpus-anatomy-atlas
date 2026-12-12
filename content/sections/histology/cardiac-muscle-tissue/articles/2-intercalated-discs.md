@@ -2,10 +2,10 @@
 {
  "slug": "intercalated-discs",
  "title": "Intercalated Discs and the Working Syncytium",
- "h1": "The Intercalated Disc: Two Kinds of Junction Doing Two Different Jobs",
- "description": "The junction between heart muscle cells both glues them together and wires them together, which is how a tissue of separate cells manages to contract as one.",
+ "h1": "The Intercalated Disc: Mechanical and Electrical Junctions",
+ "description": "How fascia adherens, desmosomal components and gap junctions connect cardiac muscle cells mechanically and electrically.",
  "angle": "Cell junctions and electrical continuity",
- "objective": "Explain the two components of the intercalated disc and why each is necessary for the heart to work.",
+ "objective": "Describe the major junctional complexes of the intercalated disc and their roles in cardiac muscle.",
  "updated": "2026-12-07",
  "sources": [
   "seer-heart-physiology",
@@ -112,7 +112,7 @@ The **intercalated disc** contains multiple junctional complexes that support bo
 
 On a stained longitudinal section, an intercalated disc appears as a **dark transverse line** crossing a cardiac muscle cell at right angles to its length. It is heavier and more sharply defined than any cross striation, and it is the single most specific feature of the tissue: finding one identifies cardiac muscle with more confidence than anything else, for the reasons set out in [the cardiac muscle cell](/histology/cardiac-muscle-tissue/the-cardiac-muscle-cell/).
 
-The line is not flat. The junction follows a stepped course, running transversely for a stretch, then turning to run along the cell for a stretch, then transversely again. The junction follows a stepped course. Different junctional components have characteristic distributions, but their organisation is more complex than a strict separation into two surfaces.
+The line is not flat. The junction follows a stepped course, running transversely for a stretch, then turning to run along the cell for a stretch, then transversely again. Different junctional components have characteristic distributions, but their organisation is more complex than a strict separation into two surfaces.
 
 ## The mechanical component
 
@@ -130,7 +130,7 @@ These channels permit electrical current to pass directly between coupled cells 
 
 The consequence is the central fact about heart muscle. Electrical coupling helps excitation spread through connected working myocardium. The term **functional syncytium** describes coordinated activity of separate cells, not a single cell or simultaneous activation of the entire heart. Atria and ventricles are normally activated in sequence. The SEER Training module on the physiology of the heart describes the heart's contraction as coordinated and arising from within the organ, and the gap junctions of the intercalated discs are the structural reason it can be.
 
-## Why the two jobs need two junctions
+## How junctional complexes share the work
 
 It is reasonable to ask why one kind of junction could not do both, and the answer illuminates both.
 
