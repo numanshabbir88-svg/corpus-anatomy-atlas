@@ -7,7 +7,78 @@
  "angle": "Immune and lining glia",
  "objective": "Describe the resting and activated appearance of microglia and recognise the ependymal layer and its modifications on a section.",
  "updated": "2026-12-07",
- "sources": ["seer-cns", "seer-nervous-tissue", "statpearls-epithelial"]
+ "sources": [
+  "seer-cns",
+  "seer-nervous-tissue",
+  "statpearls-epithelial"
+ ],
+ "faqs": [
+  {
+   "question": "What are microglia?",
+   "answer": "Microglia are resident immune cells of the central nervous system that survey tissue and participate in responses to injury and disease."
+  },
+  {
+   "question": "How can microglia change after injury?",
+   "answer": "They can alter their shape, gene expression and activities, including responses involved in clearing debris. Changes vary with context."
+  },
+  {
+   "question": "Where is the ependymal layer?",
+   "answer": "Ependymal cells line the brain ventricles and the central canal of the spinal cord."
+  },
+  {
+   "question": "What do ependymal cilia do?",
+   "answer": "Motile cilia on many ependymal cells contribute to movement of cerebrospinal fluid along cavity surfaces."
+  },
+  {
+   "question": "How does choroid plexus epithelium differ from ordinary ependyma?",
+   "answer": "Choroid plexus epithelial cells form a specialized barrier with tight junctions and participate in cerebrospinal fluid production."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "glial-cell-context",
+   "alt": "Schematic ependymal cells, astrocyte end-feet at a capillary, and a small branched microglial cell.",
+   "caption": "Schematic of selected glial relationships, not a stained section or micrograph. Cell proportions, distances and appearances are simplified and not to scale.",
+   "hotspots": [
+    {
+     "name": "Ependyma",
+     "point": [
+      41.7,
+      31.1
+     ],
+     "label": [
+      13,
+      17
+     ],
+     "href": "/histology/neuroglia/microglia-and-ependymal-cells/#the-ependymal-layer"
+    },
+    {
+     "name": "Cilia",
+     "point": [
+      41.7,
+      26.1
+     ],
+     "label": [
+      87,
+      17
+     ],
+     "href": "/histology/neuroglia/microglia-and-ependymal-cells/#cilia-and-what-they-are-for"
+    },
+    {
+     "name": "Microglia",
+     "point": [
+      30.5,
+      69.6
+     ],
+     "label": [
+      13,
+      65
+     ],
+     "href": "/histology/neuroglia/microglia-and-ependymal-cells/#microglia-at-rest"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Two cells that do not fit the pattern
@@ -22,7 +93,7 @@ In a routinely stained section almost none of this is visible. The processes are
 
 ## Microglia when activated
 
-Activation changes the cell beyond recognition, and the change is visible. The processes are withdrawn and thicken, the cell body enlarges and becomes rounded, and the cell acquires the capacity to move through the tissue and to engulf material. A fully activated microglial cell in a section looks like a plump cell with abundant cytoplasm, often containing ingested debris, and it is one of the few glial changes that a general-purpose stain shows unambiguously.
+Activation changes the cell beyond recognition, and the change is visible. The processes are withdrawn and thicken, the cell body enlarges and becomes rounded, and the cell can change its movement and phagocytic activity in response to local conditions. A fully activated microglial cell in a section looks like a plump cell with abundant cytoplasm, often containing ingested debris, but morphology alone does not reliably distinguish it from all other phagocytic cells.
 
 Two features of this reaction are worth noting as tissue biology rather than as pathology.
 
@@ -46,6 +117,6 @@ The cilia of the ependyma beat in a coordinated direction and contribute to movi
 
 ## The choroid plexus as a modified ependyma
 
-At particular sites the ependymal layer is thrown into folds over a core of richly vascular connective tissue, forming the structure in which the fluid of the cavities is produced. The cells there differ from ordinary ependymal cells in ways that match the task: they are cuboidal rather than columnar, they are joined by tight junctions so that fluid composition can be controlled rather than allowed to equilibrate, and their free surface is covered in microvilli rather than cilia, giving the large membrane area that active transport requires.
+At particular sites the ependymal layer is thrown into folds over a core of richly vascular connective tissue, forming the structure in which the fluid of the cavities is produced. The cells there differ from ordinary ependymal cells in ways that match the task: they are cuboidal rather than columnar, they are joined by tight junctions so that fluid composition can be controlled rather than allowed to equilibrate, and their free surface has abundant microvilli and can also bear cilia, giving the large membrane area that active transport requires.
 
 The functional point is the same one that governs the vascular barrier. Fluid in contact with nervous tissue cannot simply be a filtrate of plasma, so it is made by cells that decide its composition, and the histology of the plexus — sealed epithelium, enormous apical surface area, capillaries immediately beneath — is what that decision looks like when it is built into tissue.

@@ -15,6 +15,73 @@
  "visuals": [
   "astrocyte-model-ai",
   "multipolar-neuron-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is myelin?",
+   "answer": "Myelin is a multilayered membrane sheath made by glial cells around segments of certain axons."
+  },
+  {
+   "question": "Which cells make myelin in the central nervous system?",
+   "answer": "Oligodendrocytes make CNS myelin, and a single oligodendrocyte can contribute sheaths to multiple axon segments."
+  },
+  {
+   "question": "Which cells make myelin in peripheral nerves?",
+   "answer": "Schwann cells make peripheral myelin; one myelinating Schwann cell typically forms one internode on one axon."
+  },
+  {
+   "question": "What is an internode?",
+   "answer": "An internode is a myelinated segment of an axon between adjacent nodes of Ranvier."
+  },
+  {
+   "question": "Are unmyelinated peripheral axons associated with Schwann cells?",
+   "answer": "Yes. Non-myelinating Schwann cells can support groups of small axons without forming a compact myelin sheath around each one."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "neuron-anatomy-detail",
+   "alt": "Schematic multipolar neuron with dendrites, cell body, nucleus, nucleolus, Nissl substance, axon and myelin.",
+   "caption": "Schematic of one multipolar neuron. Shapes, myelin and proportions vary between neurons; not a stained section, micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Myelin",
+     "point": [
+      57.5,
+      44.5
+     ],
+     "label": [
+      13,
+      30
+     ],
+     "href": "/histology/neuroglia/myelinating-glia-and-the-sheath/#building-an-internode"
+    },
+    {
+     "name": "Axon",
+     "point": [
+      74,
+      47.7
+     ],
+     "label": [
+      87,
+      68
+     ],
+     "href": "/histology/neuroglia/myelinating-glia-and-the-sheath/#the-sheath-is-a-cell-wrapped"
+    },
+    {
+     "name": "Node",
+     "point": [
+      62.4,
+      47.7
+     ],
+     "label": [
+      87,
+      55
+     ],
+     "href": "/histology/neuroglia/myelinating-glia-and-the-sheath/#building-an-internode"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -54,8 +121,8 @@ The appearance of myelin in a section is almost entirely a consequence of how th
 
 Routine processing passes the tissue through organic solvents, which dissolve most of the lipid. What is left is the protein scaffold of the membranes plus the space the lipid occupied. A myelinated axon in cross section therefore appears as a dot of axoplasm inside a clear ring, with a thin stained rim at the outside; in longitudinal section the sheath appears as two pale parallel bands flanking the axon.
 
-Methods designed to retain the lipid give the opposite picture. The lipid is fixed in place and a dark compound deposited in it, so intact sheaths become black and the rest of the tissue stays pale. Such preparations are how the tracts of the central nervous system are mapped, and how loss of myelin is recognised: a region that should be dark and is instead pale indicates that sheaths have gone while the axons and the surrounding tissue remain.
+Methods designed to retain the lipid give the opposite picture. The lipid is fixed in place and a dark compound deposited in it, so intact sheaths become black and the rest of the tissue stays pale. Such preparations are how the tracts of the central nervous system are mapped, and how loss of myelin is recognised: a pale region can suggest reduced myelin staining, but additional methods are needed to assess axons and determine the cause.
 
 ## Why the sheath has to be remade, not repaired
 
-Because an internode is part of a living cell, loss of the cell means loss of the internode. Replacement requires a new glial cell to arrive, contact the bare axon and build a fresh wrap, which is slower and less complete than the original construction; remade internodes tend to be shorter and thinner than the ones they replace, so conduction along the repaired stretch does not return to its former speed. The distinction between the two reactions, demyelination and glial scarring, is taken up in [how glia react to injury on a section](/histology/neuroglia/glial-reactions-to-injury/).
+Because an internode is part of a living cell, loss of the cell means loss of the internode. Remyelination involves a myelinating glial cell forming a new sheath around the axon. New sheaths can be thinner and internodes shorter; the extent of repair and functional recovery varies. The distinction between the two reactions, demyelination and glial scarring, is taken up in [how glia react to injury on a section](/histology/neuroglia/glial-reactions-to-injury/).

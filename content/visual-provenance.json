@@ -383,5 +383,33 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "neuron-anatomy-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/nervous-tissue-and-neurons/neuron-anatomy-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "peripheral-nerve-cross-section": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/nervous-tissue-and-neurons/peripheral-nerve-cross-section.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "glial-cell-context": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/neuroglia/glial-cell-context.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "glial-injury-response": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/neuroglia/glial-injury-response.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }

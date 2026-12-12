@@ -7,7 +7,102 @@
  "angle": "Method and interpretation",
  "objective": "Match a question about nervous tissue to a class of staining method and anticipate what each method leaves invisible.",
  "updated": "2026-12-07",
- "sources": ["statpearls-staining", "seer-nervous-tissue", "seer-cell-structure"]
+ "sources": [
+  "statpearls-staining",
+  "seer-nervous-tissue",
+  "seer-cell-structure"
+ ],
+ "faqs": [
+  {
+   "question": "What does a Nissl stain highlight?",
+   "answer": "Basic dyes highlight nucleic-acid-rich material, including neuronal cell bodies and Nissl substance, as well as nuclei of other cells."
+  },
+  {
+   "question": "Why is metal impregnation useful for studying neuron shape?",
+   "answer": "It can stain a subset of cells and their processes, allowing individual branching patterns to be seen against a lighter background."
+  },
+  {
+   "question": "What can a myelin stain show?",
+   "answer": "A myelin-sensitive preparation can help map myelinated fibres and identify areas with altered staining; interpretation depends on the method and context."
+  },
+  {
+   "question": "Why are antibodies used in neurohistology?",
+   "answer": "Antibody labelling can show selected proteins and help identify cell populations or tissue components when interpreted with appropriate controls."
+  },
+  {
+   "question": "Can one stain show every feature of nervous tissue?",
+   "answer": "No. Different methods reveal different structures, so the method should be chosen for the question being asked."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "neuron-anatomy-detail",
+   "alt": "Schematic multipolar neuron with dendrites, cell body, nucleus, nucleolus, Nissl substance, axon and myelin.",
+   "caption": "Schematic of one multipolar neuron. Shapes, myelin and proportions vary between neurons; not a stained section, micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cell body",
+     "point": [
+      34,
+      49
+     ],
+     "label": [
+      13,
+      38
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/staining-nervous-tissue/#basic-dyes-cell-bodies-and-nothing-else"
+    },
+    {
+     "name": "Dendrites",
+     "point": [
+      30.3,
+      33.2
+     ],
+     "label": [
+      13,
+      17
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/staining-nervous-tissue/#metal-impregnation-a-few-complete-neurons"
+    },
+    {
+     "name": "Nissl substance",
+     "point": [
+      37.3,
+      52.2
+     ],
+     "label": [
+      13,
+      59
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/staining-nervous-tissue/#basic-dyes-cell-bodies-and-nothing-else"
+    },
+    {
+     "name": "Axon",
+     "point": [
+      74,
+      47.7
+     ],
+     "label": [
+      87,
+      68
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/staining-nervous-tissue/#metal-impregnation-a-few-complete-neurons"
+    },
+    {
+     "name": "Myelin",
+     "point": [
+      57.5,
+      44.5
+     ],
+     "label": [
+      13,
+      80
+     ],
+     "href": "/histology/nervous-tissue-and-neurons/staining-nervous-tissue/#lipid-sparing-methods-mapping-the-sheaths"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The problem that special methods solve
@@ -34,7 +129,7 @@ Their limitation is the mirror image of their strength. Because only a fraction 
 
 A third family of methods is designed around the lipid of the myelin sheaths. Ordinary processing dissolves most of that lipid; these methods instead fix it and then deposit a dark compound in it, so that intact sheaths become black and everything else stays pale.
 
-Such a section is a map of white matter. Tracts appear as dark bands whose course can be followed across the section, and grey matter appears as pale territory between them. Crucially, the method also shows where sheaths are missing. A region that should be dark and is instead pale indicates loss of myelin with the axons and the surrounding tissue otherwise intact, and that pattern is the histological signature of a demyelinating process, which is why these preparations remain in use.
+Such a section is a map of white matter. Tracts appear as dark bands whose course can be followed across the section, and grey matter appears as pale territory between them. Crucially, the method also shows where sheaths are missing. A pale region can indicate reduced myelin staining, but it does not by itself establish whether axons are intact or identify the cause. Interpretation requires other stains and tissue findings.
 
 ## Antibody-based methods: naming cell types
 

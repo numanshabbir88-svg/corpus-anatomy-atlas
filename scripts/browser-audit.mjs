@@ -60,6 +60,19 @@ const membraneArticles = [
   ['/bacteriology/transport-and-energy-generation/spending-the-gradient/', 5, '#making-atp'],
   ['/bacteriology/transport-and-energy-generation/getting-past-the-outer-membrane/', 5, '#the-periplasm-as-a-working-compartment'],
 ];
+const neuroArticles = [
+  ['/histology/nervous-tissue-and-neurons/reading-the-neuron-cell-body/', 6, '#three-features-that-identify-the-cell-body'],
+  ['/histology/nervous-tissue-and-neurons/dendrites-axons-and-neuron-shapes/', 4, '#two-kinds-of-process-built-for-opposite-jobs'],
+  ['/histology/nervous-tissue-and-neurons/grey-matter-white-matter-and-neuropil/', 4, '#two-textures-one-tissue'],
+  ['/histology/nervous-tissue-and-neurons/peripheral-nerve-in-cross-section/', 6, '#three-layers-three-jobs'],
+  ['/histology/nervous-tissue-and-neurons/staining-nervous-tissue/', 5, '#basic-dyes-cell-bodies-and-nothing-else'],
+  ['/histology/neuroglia/telling-the-glial-types-apart/', 4, '#the-nuclear-clues-and-how-far-they-go'],
+  ['/histology/neuroglia/astrocytes-and-the-neural-environment/', 3, '#a-cell-defined-by-what-it-touches'],
+  ['/histology/neuroglia/myelinating-glia-and-the-sheath/', 3, '#building-an-internode'],
+  ['/histology/neuroglia/microglia-and-ependymal-cells/', 3, '#the-ependymal-layer'],
+  ['/histology/neuroglia/glial-reactions-to-injury/', 4, '#reactive-astrocytes-and-the-glial-scar'],
+];
+pages.push(...neuroArticles.map(([path]) => path));
 pages.push(...gramArticles.map(([path]) => path));
 pages.push(...membraneArticles.map(([path]) => path));
 const errors = [], findings = [];
@@ -142,6 +155,7 @@ try {
     for (const [path, count, keyboardHash] of [
       ...gramArticles,
       ...membraneArticles,
+      ...neuroArticles,
       ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
       ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
       ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
@@ -149,7 +163,7 @@ try {
       ['/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', 6, '#the-peptide-stem'],
     ]) {
       await probe.goto(base + path, { waitUntil: 'load' });
-      if ([...gramArticles, ...membraneArticles].some(([articlePath]) => articlePath === path) &&
+      if ([...gramArticles, ...membraneArticles, ...neuroArticles].some(([articlePath]) => articlePath === path) &&
           (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5))
         errors.push(`Article FAQ count ${path} @${width}`);
       const plate = probe.locator('.visual-plate').first();

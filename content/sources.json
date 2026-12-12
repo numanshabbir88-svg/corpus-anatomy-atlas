@@ -643,5 +643,11 @@
   "url": "https://www.cdc.gov/clean-hands/about/index.html",
   "verified": "2026-12-09",
   "use": "cite"
+ },
+ "ayazi-cns-fibrotic-scar": {
+  "title": "Ayazi M, Zivkovic S, Hammel G, Stefanovic B, Ren Y. Fibrotic Scar in CNS Injuries: From the Cellular Origins of Fibroblasts to the Molecular Processes of Fibrotic Scar Formation. Cells. 2022;11(15):2371",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9367779/",
+  "verified": "2026-12-09",
+  "use": "cite"
  }
 }
