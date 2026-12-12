@@ -10,11 +10,91 @@
  "sources": [
   "seer-muscle-tissue",
   "seer-muscle-types",
-  "seer-vessels"
+  "seer-vessels",
+  "rembold-smooth-muscle"
  ],
  "visuals": [
   "smooth-muscle-ai",
   "skeletal-muscle-ai"
+ ],
+ "faqs": [
+  {
+   "question": "Why is smooth muscle not striated?",
+   "answer": "Its actin and myosin filaments are not arranged in the aligned repeating sarcomeres that produce cross-striations."
+  },
+  {
+   "question": "What anchors smooth muscle filaments?",
+   "answer": "Intracellular dense bodies and membrane-associated dense plaques help anchor the filament network."
+  },
+  {
+   "question": "How is contraction initiated?",
+   "answer": "A rise in intracellular calcium activates calmodulin and myosin light-chain kinase, promoting myosin phosphorylation and contraction."
+  },
+  {
+   "question": "Can smooth muscle sustain tension efficiently?",
+   "answer": "Yes. Many smooth muscles can maintain force for prolonged periods at relatively low energy cost."
+  },
+  {
+   "question": "Are dense bodies visible on a routine light-microscope section?",
+   "answer": "Individual dense bodies are generally below the resolution of routine light microscopy."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "smooth-muscle-cell-detail",
+   "alt": "Schematic spindle-shaped smooth muscle cell showing nucleus and simplified internal filaments.",
+   "caption": "Conceptual smooth muscle cell; dense bodies and filaments are simplified and not visible individually in routine light microscopy. Not a micrograph or to scale. The diagram does not show a tissue sheet or nerve supply.",
+   "hotspots": [
+    {
+     "name": "Cell outline",
+     "point": [
+      30,
+      54
+     ],
+     "label": [
+      12,
+      20
+     ],
+     "href": "/histology/smooth-muscle-tissue/why-smooth-muscle-has-no-striations/#the-same-proteins-arranged-differently"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      50,
+      49
+     ],
+     "label": [
+      12,
+      48
+     ],
+     "href": "/histology/smooth-muscle-tissue/why-smooth-muscle-has-no-striations/#dense-bodies-anchors-instead-of-z-lines"
+    },
+    {
+     "name": "Dense body",
+     "point": [
+      60,
+      54
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/smooth-muscle-tissue/why-smooth-muscle-has-no-striations/#dense-bodies-anchors-instead-of-z-lines"
+    },
+    {
+     "name": "Filaments",
+     "point": [
+      63,
+      44
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/smooth-muscle-tissue/why-smooth-muscle-has-no-striations/#how-contraction-is-triggered"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -40,7 +120,7 @@ The arrangement can be pictured as a three-dimensional web rather than a chain. 
 
 Giving up sarcomeres buys three things, and together they explain why this is the muscle of walls.
 
-**A very large range of shortening.** A sarcomere can shorten only until its filaments have fully overlapped, which limits how much a chain of them can shorten. A web of filaments between movable anchors has no such limit, so a smooth muscle cell can shorten by a far greater proportion of its resting length than a striated cell can. This is what the walls of hollow organs need: a bladder, a uterus or a stomach must change volume enormously, and no sarcomeric tissue could do it.
+**A very large range of shortening.** A sarcomere can shorten only until its filaments have fully overlapped, which limits how much a chain of them can shorten. A network of filaments between movable anchors supports a wide working range, though smooth muscle shortening is not unlimited. This is what the walls of hollow organs need: a bladder, a uterus or a stomach must change volume enormously, and no sarcomeric tissue could do it.
 
 **Cheap maintenance of tension.** Smooth muscle can hold a contraction for long periods at a low rate of energy consumption. The SEER Training module on blood vessels describes a muscular coat in the vessel wall, and holding a vessel at a particular bore for hours is exactly the kind of task this suits. A striated arrangement doing the same work would be far more expensive, which is why a tissue built for sustained tension has fewer mitochondria than one built for repeated bursts, in sharp contrast to [cardiac muscle tissue](/histology/cardiac-muscle-tissue/).
 
@@ -72,11 +152,11 @@ The same contractile proteins appear in all three. What differs is their arrange
 
 ## How contraction is triggered
 
-The trigger is calcium, as in all muscle, but the route differs in a way that matters for how the tissue is controlled.
+An increase in intracellular calcium promotes contraction. Calcium binds calmodulin, activating myosin light-chain kinase, which phosphorylates myosin and promotes cross-bridge cycling, as reviewed by Stull and colleagues.
 
 Striated muscle holds most of its calcium in an elaborate internal store and releases it in response to an electrical signal spreading along the surface membrane and inwards through tubular extensions of it. Smooth muscle has a less elaborate internal store, and much of the calcium involved in its contraction enters from outside the cell across the surface membrane.
 
-Two consequences follow. The cell is more directly sensitive to conditions outside it, which is one reason smooth muscle responds to hormones, to local chemical conditions and to stretch, as discussed in [how smooth muscle is controlled](/histology/smooth-muscle-tissue/how-smooth-muscle-is-controlled/). And the response is slower, because entry across the membrane and diffusion through the cytoplasm take longer than release from a store positioned beside the filaments.
+Two consequences follow. The cell is more directly sensitive to conditions outside it, which is one reason smooth muscle responds to hormones, to local chemical conditions and to stretch, as discussed in [how smooth muscle is controlled](/histology/smooth-muscle-tissue/how-smooth-muscle-is-controlled/). Smooth muscle responses are generally slower, reflecting several factors including signalling and the kinetics of myosin cross-bridge cycling. Calcium also comes from intracellular stores, with contributions varying by tissue and stimulus.
 
 ## What can and cannot be seen
 

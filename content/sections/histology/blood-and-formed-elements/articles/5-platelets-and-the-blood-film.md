@@ -7,7 +7,92 @@
  "angle": "Platelets and the practical examination of blood",
  "objective": "Describe platelets and explain why a spread film, rather than a section, is the right preparation for blood.",
  "updated": "2026-12-07",
- "sources": ["statpearls-staining", "seer-circulation", "seer-connective"]
+ "sources": [
+  "statpearls-staining",
+  "seer-circulation",
+  "seer-connective",
+  "platelet-mrna-translation",
+  "wright-giemsa-method"
+ ],
+ "faqs": [
+  {
+   "question": "Where do platelets come from?",
+   "answer": "Platelets are anucleate cytoplasmic fragments produced by megakaryocytes, chiefly in bone marrow."
+  },
+  {
+   "question": "What is the role of platelets in haemostasis?",
+   "answer": "They adhere and activate at sites of injury, aggregate and provide a surface that supports coagulation."
+  },
+  {
+   "question": "Can platelets make proteins?",
+   "answer": "Yes. Although they lack nuclei, platelets retain messenger RNA and ribosomes and can translate selected proteins."
+  },
+  {
+   "question": "Why is a thin area of a blood film examined?",
+   "answer": "A well-spread monolayer helps reveal individual cell shape and reduces overlap."
+  },
+  {
+   "question": "Does air-drying replace chemical fixation in every blood-film stain?",
+   "answer": "No. Many methods use methanol fixation, either separately or in a methanol-based stain."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "blood-film-overview-detail",
+   "alt": "Schematic blood film with red cells, a neutrophil, a lymphocyte and platelets.",
+   "caption": "Conceptual blood-film field with selected formed elements; cell proportions and relative sizes are not representative. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Erythrocyte",
+     "point": [
+      27,
+      37
+     ],
+     "label": [
+      12,
+      18
+     ],
+     "href": "/histology/blood-and-formed-elements/platelets-and-the-blood-film/#why-blood-is-examined-as-a-film"
+    },
+    {
+     "name": "Neutrophil",
+     "point": [
+      47,
+      36
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/blood-and-formed-elements/platelets-and-the-blood-film/#reading-a-film-in-order"
+    },
+    {
+     "name": "Lymphocyte",
+     "point": [
+      50,
+      67
+     ],
+     "label": [
+      88,
+      52
+     ],
+     "href": "/histology/blood-and-formed-elements/platelets-and-the-blood-film/#reading-a-film-in-order"
+    },
+    {
+     "name": "Platelet",
+     "point": [
+      39.6,
+      69.4
+     ],
+     "label": [
+      12,
+      52
+     ],
+     "href": "/histology/blood-and-formed-elements/platelets-and-the-blood-film/#recognising-platelets"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Platelets are not cells
@@ -16,7 +101,7 @@ The third class of formed element is the odd one. A platelet has no nucleus, and
 
 That origin explains the term "formed elements" in preference to "blood cells". Of the three classes, one consists of cells that have discarded their nuclei, one consists of complete cells, and one consists of fragments that were never separate cells at all.
 
-Despite having no nucleus, a platelet is not inert. It contains granules, it can change shape, it can adhere, and it responds to signals. It simply cannot divide or make new protein in any quantity, which limits its working life.
+Despite having no nucleus, a platelet is not inert. It contains granules, it can change shape, it can adhere, and it responds to signals. Although platelets cannot divide, they retain messenger RNA and ribosomes and can synthesize selected proteins, as reviewed in platelet translation studies.
 
 ## What platelets do
 
@@ -34,7 +119,7 @@ The whole scheme is a requirement of having a liquid matrix, as set out in [plas
 
 ## Recognising platelets
 
-On a stained film platelets appear as small bodies, considerably smaller than any red cell, with irregular outlines and no nucleus. They frequently appear in clumps, because they adhere to one another as readily on glass as they do in a vessel.
+On a stained film platelets appear as small bodies, considerably smaller than any red cell, with irregular outlines and no nucleus. They are generally scattered singly in a well-prepared monolayer; clumping can occur during collection or preparation.
 
 Two difficulties follow. They are small enough to be mistaken for debris or for staining precipitate, and clumping means they are unevenly distributed, so a judgement of their number from a single field is unreliable. Both are reasons why platelets are usually counted by other means, with the film used to confirm that what has been counted looks right.
 
@@ -54,7 +139,7 @@ The essentials are few, and each step has a reason.
 
 **Spread thinly and quickly**, so the cells lie in one layer and do not have time to aggregate. A film that is too thick has overlapping cells that cannot be examined individually.
 
-**Dry rather than fix in liquid first.** Air-drying fixes the cells to the glass in a flattened form, which is why cells on a film look larger and flatter than they are in suspension.
+**Air-dry and fix.** A freshly spread film is air-dried; many staining methods then use methanol fixation, either separately or as part of the stain.
 
 **Stain with a tuned combination of dyes.** The stains traditionally used on blood combine an acidic and a basic dye at a controlled pH, because the task is to distinguish granules whose differences are chemical. StatPearls, in its account of staining, sets out the underlying principle that each dye binds components of opposite charge, and the granulocyte categories described in [granulocytes: neutrophils, eosinophils and basophils](/histology/blood-and-formed-elements/granulocytes/) are the direct product of applying it.
 
@@ -64,7 +149,7 @@ Because the result depends on the dye combination and on the pH at which it is u
 
 A systematic approach takes three passes, and the order matters because each pass answers a different question.
 
-**First, the red cells.** Are they uniform in size and shape? Is the central pallor normal? Are there nucleated cells among them, which should not be present in circulating blood?
+**First, the red cells.** Are they uniform in size and shape? Is the central pallor normal? Are there nucleated red cells among them? These are generally absent from healthy adult peripheral blood, but may be normal in newborns or appear in particular conditions.
 
 **Second, the white cells.** Scan a wide area, because they are greatly outnumbered. Identify each by granules, nuclear shape and size relative to the red cells, and note whether the proportions look usual.
 

@@ -7,7 +7,90 @@
  "angle": "Arrangement in organ walls",
  "objective": "Explain how the layered arrangement of smooth muscle produces the movements of hollow organs and vessels.",
  "updated": "2026-12-07",
- "sources": ["seer-digestive-structure", "seer-intestine", "seer-vessels"]
+ "sources": [
+  "seer-digestive-structure",
+  "seer-intestine",
+  "seer-vessels"
+ ],
+ "faqs": [
+  {
+   "question": "How is smooth muscle arranged in the gut wall?",
+   "answer": "The muscularis externa commonly has an inner circular and an outer longitudinal layer, with regional exceptions."
+  },
+  {
+   "question": "What happens when a circular layer contracts?",
+   "answer": "Its contraction generally narrows the lumen of the organ."
+  },
+  {
+   "question": "What does a longitudinal layer do?",
+   "answer": "Its contraction generally shortens the segment of the organ."
+  },
+  {
+   "question": "Why do adjacent muscle layers look different in a section?",
+   "answer": "Cells cut longitudinally show elongated profiles, while cells cut across their long axes appear rounded or polygonal."
+  },
+  {
+   "question": "Is smooth muscle found only in the gut?",
+   "answer": "No. It also occurs in vessels, airways, the urinary tract and reproductive organs, among other sites."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "smooth-muscle-cell-detail",
+   "alt": "Schematic spindle-shaped smooth muscle cell showing nucleus and simplified internal filaments.",
+   "caption": "Conceptual smooth muscle cell; dense bodies and filaments are simplified and not visible individually in routine light microscopy. Not a micrograph or to scale. The diagram does not show a tissue sheet or nerve supply.",
+   "hotspots": [
+    {
+     "name": "Cell outline",
+     "point": [
+      30,
+      54
+     ],
+     "label": [
+      12,
+      20
+     ],
+     "href": "/histology/smooth-muscle-tissue/smooth-muscle-in-sheets-and-layers/#smooth-muscle-is-almost-never-solitary"
+    },
+    {
+     "name": "Nucleus",
+     "point": [
+      50,
+      49
+     ],
+     "label": [
+      12,
+      48
+     ],
+     "href": "/histology/smooth-muscle-tissue/smooth-muscle-in-sheets-and-layers/#reading-the-layers-on-a-section"
+    },
+    {
+     "name": "Dense body",
+     "point": [
+      60,
+      54
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/smooth-muscle-tissue/smooth-muscle-in-sheets-and-layers/#the-two-layers-and-what-each-does"
+    },
+    {
+     "name": "Filaments",
+     "point": [
+      63,
+      44
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/smooth-muscle-tissue/smooth-muscle-in-sheets-and-layers/#the-tissue-between-the-cells"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Smooth muscle is almost never solitary
@@ -22,7 +105,7 @@ In the digestive tract the standard arrangement is two layers.
 
 An **inner circular layer** has cells running around the circumference of the tube. When it contracts, the circumference is reduced, so the **lumen narrows**.
 
-An **outer longitudinal layer** has cells running along the length of the tube. When it contracts, the **segment shortens** and its lumen widens a little as the wall thickens.
+An **outer longitudinal layer** has cells running along the length of the tube. When it contracts, the **segment shortens**; changes in lumen calibre depend on the whole wall and its contents.
 
 Each layer does something the other cannot, and the combination gives the wall a repertoire rather than a single action.
 

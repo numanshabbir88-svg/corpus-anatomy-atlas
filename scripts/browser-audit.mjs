@@ -108,6 +108,19 @@ const boneFatArticles = [
   ['/histology/adipose-tissue/what-adipose-tissue-does/', 4, '#four-roles-one-material'],
   ['/histology/adipose-tissue/adipose-tissue-in-sections/', 4, '#the-most-instructive-artefact-in-histology'],
 ];
+const smoothBloodArticles = [
+  ['/histology/smooth-muscle-tissue/the-smooth-muscle-cell/', 4, '#a-modest-cell'],
+  ['/histology/smooth-muscle-tissue/why-smooth-muscle-has-no-striations/', 4, '#the-same-proteins-arranged-differently'],
+  ['/histology/smooth-muscle-tissue/smooth-muscle-in-sheets-and-layers/', 4, '#smooth-muscle-is-almost-never-solitary'],
+  ['/histology/smooth-muscle-tissue/how-smooth-muscle-is-controlled/', 4, '#not-one-master-but-several'],
+  ['/histology/smooth-muscle-tissue/smooth-muscle-growth-and-repair/', 4, '#smooth-muscle-and-cell-division'],
+  ['/histology/blood-and-formed-elements/plasma-and-the-formed-elements/', 4, '#the-formed-elements'],
+  ['/histology/blood-and-formed-elements/the-erythrocyte/', 4, '#the-biconcave-shape'],
+  ['/histology/blood-and-formed-elements/granulocytes/', 4, '#neutrophils'],
+  ['/histology/blood-and-formed-elements/lymphocytes-and-monocytes/', 4, '#the-lymphocyte'],
+  ['/histology/blood-and-formed-elements/platelets-and-the-blood-film/', 4, '#why-blood-is-examined-as-a-film'],
+];
+pages.push(...smoothBloodArticles.map(([path]) => path));
 pages.push(...boneFatArticles.map(([path]) => path));
 pages.push(...matrixArticles.map(([path]) => path));
 pages.push(...muscleArticles.map(([path]) => path));
@@ -198,6 +211,7 @@ try {
       ...muscleArticles,
       ...matrixArticles,
       ...boneFatArticles,
+      ...smoothBloodArticles,
       ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
       ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
       ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
@@ -205,7 +219,7 @@ try {
       ['/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', 6, '#the-peptide-stem'],
     ]) {
       await probe.goto(base + path, { waitUntil: 'load' });
-      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles, ...boneFatArticles].some(([articlePath]) => articlePath === path) &&
+      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles, ...matrixArticles, ...boneFatArticles, ...smoothBloodArticles].some(([articlePath]) => articlePath === path) &&
           (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5))
         errors.push(`Article FAQ count ${path} @${width}`);
       const plate = probe.locator('.visual-plate').first();

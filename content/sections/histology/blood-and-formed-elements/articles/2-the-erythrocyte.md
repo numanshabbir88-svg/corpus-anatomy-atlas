@@ -7,7 +7,90 @@
  "angle": "The red cell and its specialisation",
  "objective": "Explain how each feature of the mature erythrocyte follows from its single function of carrying gases.",
  "updated": "2026-12-07",
- "sources": ["seer-circulation", "seer-connective", "statpearls-staining"]
+ "sources": [
+  "seer-circulation",
+  "seer-connective",
+  "statpearls-staining"
+ ],
+ "faqs": [
+  {
+   "question": "What shape is a typical mature red blood cell?",
+   "answer": "A mature human erythrocyte is a flexible biconcave disc."
+  },
+  {
+   "question": "Why does a red cell show central pallor?",
+   "answer": "Its centre is thinner than its rim, so less haemoglobin overlies the central area in a film."
+  },
+  {
+   "question": "Does a mature human erythrocyte have a nucleus or mitochondria?",
+   "answer": "No. Mature human red cells lack a nucleus and mitochondria."
+  },
+  {
+   "question": "What does haemoglobin do?",
+   "answer": "It binds and transports oxygen and also contributes to carbon dioxide transport and buffering."
+  },
+  {
+   "question": "Where are aged red blood cells removed?",
+   "answer": "Macrophages in the spleen and other sites, including the liver, help remove aged or damaged red cells."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "blood-film-overview-detail",
+   "alt": "Schematic blood film with red cells, a neutrophil, a lymphocyte and platelets.",
+   "caption": "Conceptual blood-film field with selected formed elements; cell proportions and relative sizes are not representative. Not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Erythrocyte",
+     "point": [
+      27,
+      37
+     ],
+     "label": [
+      12,
+      18
+     ],
+     "href": "/histology/blood-and-formed-elements/the-erythrocyte/#the-biconcave-shape"
+    },
+    {
+     "name": "Neutrophil",
+     "point": [
+      47,
+      36
+     ],
+     "label": [
+      88,
+      18
+     ],
+     "href": "/histology/blood-and-formed-elements/the-erythrocyte/#haemoglobin-and-the-colour"
+    },
+    {
+     "name": "Lymphocyte",
+     "point": [
+      50,
+      67
+     ],
+     "label": [
+      88,
+      52
+     ],
+     "href": "/histology/blood-and-formed-elements/the-erythrocyte/#what-follows-from-having-no-nucleus"
+    },
+    {
+     "name": "Platelet",
+     "point": [
+      39.6,
+      69.4
+     ],
+     "label": [
+      12,
+      52
+     ],
+     "href": "/histology/blood-and-formed-elements/the-erythrocyte/#recognising-red-cells-and-what-their-appearance-says"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A cell that has given things up
@@ -22,7 +105,7 @@ The losses have consequences, and they are worth drawing out, because they expla
 
 **It cannot divide.** Every red cell in the circulation was produced in the marrow, and the population can only be maintained by continuous production there.
 
-**It cannot synthesise protein.** With no nucleus and no endoplasmic reticulum, it cannot make new enzymes or replace damaged ones, so as its existing proteins deteriorate it has no remedy.
+**It cannot synthesise protein.** With no nucleus or ribosomes, it cannot make new enzymes or replace damaged ones, so as its existing proteins deteriorate it has no remedy.
 
 **It therefore has a limited life.** Red cells wear out and are removed from the circulation, and because they are so numerous, their replacement is a large and continuous undertaking for the marrow described in [bone tissue](/histology/bone-tissue/).
 
