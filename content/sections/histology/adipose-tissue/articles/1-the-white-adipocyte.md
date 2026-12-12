@@ -10,10 +10,90 @@
  "sources": [
   "statpearls-connective",
   "seer-connective",
-  "statpearls-staining"
+  "statpearls-staining",
+  "reue-lipid-droplets"
  ],
  "visuals": [
   "adipose-tissue-ai"
+ ],
+ "faqs": [
+  {
+   "question": "What is a white adipocyte?",
+   "answer": "It is a fat cell that typically stores triglyceride in one large lipid droplet."
+  },
+  {
+   "question": "Why does a white adipocyte look empty on a routine section?",
+   "answer": "Routine processing extracts much of the stored lipid, leaving a clear space."
+  },
+  {
+   "question": "Where is the nucleus of a mature white adipocyte?",
+   "answer": "It is usually flattened near the cell periphery beside the large droplet."
+  },
+  {
+   "question": "Does an adipocyte lipid droplet have a surface layer?",
+   "answer": "Yes. A phospholipid monolayer and associated proteins surround the neutral-lipid core."
+  },
+  {
+   "question": "Is white adipose tissue only an energy store?",
+   "answer": "No. It also contributes to endocrine signalling, insulation and mechanical support, depending on the depot."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "adipocyte-types-detail",
+   "alt": "Conceptual white and brown adipocytes with lipid droplets and a nearby capillary.",
+   "caption": "Conceptual comparison of white and brown adipocytes in life; they are not necessarily adjacent. Lipid is often extracted in routine sections. Mitochondria are not individually shown; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "White adipocyte",
+     "point": [
+      25.8,
+      52
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/adipose-tissue/the-white-adipocyte/#a-cell-reduced-to-a-container"
+    },
+    {
+     "name": "Peripheral nucleus",
+     "point": [
+      27,
+      47.8
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/adipose-tissue/the-white-adipocyte/#the-consequences-of-one-large-droplet"
+    },
+    {
+     "name": "Lipid droplet",
+     "point": [
+      40,
+      49
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/adipose-tissue/the-white-adipocyte/#a-cell-reduced-to-a-container"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      53,
+      75.8
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/adipose-tissue/the-white-adipocyte/#the-cell-is-not-inert"
+    }
+   ]
+  }
  ]
 }
 ---
@@ -21,7 +101,7 @@
 
 Most cells are organised around what they do. The white adipocyte is organised around what it holds, and the result is a cell whose entire geometry has been dictated by a single large inclusion.
 
-That inclusion is a droplet of triglyceride. StatPearls, in its account of connective tissue, identifies the adipocyte as the cell specialised for storing fat, and in white adipose tissue it stores that fat as **one** droplet rather than many, which is what the term **unilocular** records. The droplet is not a vesicle: it has no membrane of its own, and it is not a secretory product awaiting release. It is bulk material, held in the middle of the cell.
+That inclusion is a droplet of triglyceride. StatPearls, in its account of connective tissue, identifies the adipocyte as the cell specialised for storing fat, and in white adipose tissue it stores that fat as **one** droplet rather than many, which is what the term **unilocular** records. Unlike a conventional bilayer-bound vesicle, a lipid droplet has a neutral-lipid core surrounded by a phospholipid monolayer and associated proteins, as Reue describes. It is a dynamic store, not simply inert bulk material.
 
 Everything else about the cell is what is left over once the droplet has taken its space.
 

@@ -7,7 +7,90 @@
  "angle": "Function",
  "objective": "Account for the four principal roles of adipose tissue and explain why lipid is the material chosen for each.",
  "updated": "2026-12-07",
- "sources": ["seer-functions", "statpearls-connective", "seer-connective"]
+ "sources": [
+  "seer-functions",
+  "statpearls-connective",
+  "seer-connective"
+ ],
+ "faqs": [
+  {
+   "question": "What are the main functions of adipose tissue?",
+   "answer": "Adipose tissue contributes to energy storage, endocrine signalling, insulation and mechanical support; roles vary by depot."
+  },
+  {
+   "question": "How does white fat store energy?",
+   "answer": "White adipocytes store energy largely as triglycerides in lipid droplets."
+  },
+  {
+   "question": "How can adipose tissue provide insulation?",
+   "answer": "Subcutaneous fat can reduce heat transfer through the body surface."
+  },
+  {
+   "question": "How does adipose tissue provide cushioning?",
+   "answer": "Fat pads help distribute forces and support structures at particular anatomical sites."
+  },
+  {
+   "question": "Why is adipose tissue considered an endocrine tissue?",
+   "answer": "Its cells release signalling molecules that can influence appetite, metabolism and other processes."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "adipocyte-types-detail",
+   "alt": "Conceptual white and brown adipocytes with lipid droplets and a nearby capillary.",
+   "caption": "Conceptual comparison of white and brown adipocytes in life; they are not necessarily adjacent. Lipid is often extracted in routine sections. Mitochondria are not individually shown; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "White adipocyte",
+     "point": [
+      25.8,
+      52
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/adipose-tissue/what-adipose-tissue-does/#four-roles-one-material"
+    },
+    {
+     "name": "Peripheral nucleus",
+     "point": [
+      27,
+      47.8
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/adipose-tissue/what-adipose-tissue-does/#four-roles-one-material"
+    },
+    {
+     "name": "Lipid droplet",
+     "point": [
+      40,
+      49
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/adipose-tissue/what-adipose-tissue-does/#storage-why-fat-and-not-sugar"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      53,
+      75.8
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/adipose-tissue/what-adipose-tissue-does/#signalling-an-endocrine-role"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Four roles, one material

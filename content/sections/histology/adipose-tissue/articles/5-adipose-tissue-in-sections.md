@@ -7,12 +7,95 @@
  "angle": "Preparation, artefact and identification",
  "objective": "Explain why routine sections of adipose tissue contain no lipid and which methods are needed to demonstrate it.",
  "updated": "2026-12-07",
- "sources": ["statpearls-staining", "statpearls-connective", "seer-connective"]
+ "sources": [
+  "statpearls-staining",
+  "statpearls-connective",
+  "seer-connective"
+ ],
+ "faqs": [
+  {
+   "question": "Why do adipocytes appear as clear spaces in routine sections?",
+   "answer": "Routine processing extracts much of the neutral lipid, leaving an apparent empty space in the cell."
+  },
+  {
+   "question": "Why are nuclei not visible in every adipocyte profile?",
+   "answer": "A thin section may pass through the cell without including its peripherally placed nucleus."
+  },
+  {
+   "question": "How can tissue lipid be demonstrated histologically?",
+   "answer": "Appropriately prepared frozen sections and lipid-soluble stains can help demonstrate lipid that routine processing would extract."
+  },
+  {
+   "question": "Can cell size be measured reliably from any routine section?",
+   "answer": "Processing and the plane of section affect profiles, so size estimates require an appropriate method and interpretation."
+  },
+  {
+   "question": "How does brown fat appear in a section?",
+   "answer": "Brown adipocytes often show multiple small lipid spaces and relatively abundant cytoplasm, but context and additional methods may be needed for identification."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "adipocyte-types-detail",
+   "alt": "Conceptual white and brown adipocytes with lipid droplets and a nearby capillary.",
+   "caption": "Conceptual comparison of white and brown adipocytes in life; they are not necessarily adjacent. Lipid is often extracted in routine sections. Mitochondria are not individually shown; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "White adipocyte",
+     "point": [
+      25.8,
+      52
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/adipose-tissue/adipose-tissue-in-sections/#the-most-instructive-artefact-in-histology"
+    },
+    {
+     "name": "Peripheral nucleus",
+     "point": [
+      27,
+      47.8
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/adipose-tissue/adipose-tissue-in-sections/#what-this-means-for-interpretation"
+    },
+    {
+     "name": "Lipid droplet",
+     "point": [
+      40,
+      49
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/adipose-tissue/adipose-tissue-in-sections/#showing-the-lipid-frozen-sections-and-lipid-soluble-dyes"
+    },
+    {
+     "name": "Brown adipocyte",
+     "point": [
+      56.7,
+      46.1
+     ],
+     "label": [
+      87,
+      50
+     ],
+     "href": "/histology/adipose-tissue/adipose-tissue-in-sections/#brown-fat-and-multilocular-cells"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The most instructive artefact in histology
 
-Adipose tissue is the tissue in which the gap between what is in the body and what appears on a slide is widest. In life, an adipocyte is almost entirely lipid. On a routine section, there is no lipid at all. Everything that made the cell what it was has been removed before the section was cut, and what remains is the outline of the container.
+Adipose tissue is the tissue in which the gap between what is in the body and what appears on a slide is widest. A mature white adipocyte often contains a large lipid droplet. Routine processing extracts much of the neutral lipid, leaving a clear space. Everything that made the cell what it was has been removed before the section was cut, and what remains is the outline of the container.
 
 Understanding why this happens, and what follows from it, teaches more about the limitations of histological preparation than any other single example. It belongs with the general account of preparation and its pitfalls given in [histological methods](/histology/histological-methods/).
 
@@ -40,7 +123,7 @@ Three practical consequences follow.
 
 If the lipid itself must be demonstrated, the preparation has to avoid the step that removes it. Two changes are needed.
 
-**Avoid solvents.** Tissue is frozen and sectioned frozen, so that it never passes through alcohol or a clearing agent and the lipid is never dissolved. This is the reason frozen sections are the standard approach to any question about fat.
+**Avoid solvents.** Tissue is frozen and sectioned frozen, which can avoid the solvents used in routine paraffin processing and preserve lipid for suitable stains. Method selection depends on the question and preparation.
 
 **Use a dye that will enter the lipid.** Ordinary histological dyes are water-soluble and bind to tissue components chemically. A lipid cannot be stained that way, because it offers nothing for such a dye to bind to. The method used instead relies on a dye that is itself more soluble in fat than in the medium carrying it, so that when the section is bathed in it the dye simply partitions into the droplets and colours them. StatPearls, in its account of staining, describes the general principle that a stain must have some affinity for the component it is to demonstrate, and for lipid that affinity is solubility rather than chemical binding.
 

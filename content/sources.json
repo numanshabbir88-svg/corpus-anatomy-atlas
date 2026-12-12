@@ -679,5 +679,23 @@
   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9727652/",
   "verified": "2026-12-09",
   "use": "cite"
+ },
+ "reue-lipid-droplets": {
+  "title": "Reue K. A thematic review series: Lipid droplet storage and metabolism: from yeast to man. J Lipid Res. 2011;52:1865–1868",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3196222/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "lozupone-trabecular-osteons": {
+  "title": "Lozupone E. The structure of the trabeculae of cancellous bone. 1. The calcaneus. Anat Anz. 1985;159:211–229",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/4096400/",
+  "verified": "2026-12-09",
+  "use": "cite"
+ },
+ "shinde-brown-fat": {
+  "title": "Shinde AB, Song A, Wang QA. Brown Adipose Tissue Heterogeneity, Energy Metabolism, and Beyond. Front Endocrinol. 2021;12:651763",
+  "url": "https://www.frontiersin.org/journals/endocrinology/articles/10.3389/fendo.2021.651763/full",
+  "verified": "2026-12-09",
+  "use": "cite"
  }
 }
