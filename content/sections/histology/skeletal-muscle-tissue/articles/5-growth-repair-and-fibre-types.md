@@ -7,7 +7,91 @@
  "angle": "Growth, regeneration and fibre variety",
  "objective": "Explain how skeletal muscle enlarges and repairs itself, and what distinguishes its fibre types.",
  "updated": "2026-12-07",
- "sources": ["seer-muscle-structure", "seer-muscle-tissue", "statpearls-connective"]
+ "sources": [
+  "seer-muscle-structure",
+  "seer-muscle-tissue",
+  "statpearls-connective",
+  "relaix-satellite-cells"
+ ],
+ "faqs": [
+  {
+   "question": "How does adult skeletal muscle usually grow with training?",
+   "answer": "Much of the increase in muscle size occurs through hypertrophy: existing fibres enlarge."
+  },
+  {
+   "question": "What are skeletal muscle satellite cells?",
+   "answer": "They are muscle stem cells located between a fibre’s sarcolemma and basal lamina that can contribute to growth and repair."
+  },
+  {
+   "question": "How do satellite cells contribute to muscle repair?",
+   "answer": "After injury they can proliferate and produce cells that fuse with damaged fibres or form new muscle fibres."
+  },
+  {
+   "question": "Can skeletal muscle repair every injury completely?",
+   "answer": "No. The extent of regeneration depends on factors including injury severity, the remaining scaffold, blood supply and reinnervation."
+  },
+  {
+   "question": "How do skeletal muscle fibre types differ?",
+   "answer": "Fibre types differ in contraction characteristics, metabolism and fatigue resistance; intermediate and mixed properties occur."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "skeletal-muscle-cross-section",
+   "alt": "Schematic skeletal muscle cross section with fascicles, muscle fibres, peripheral nuclei and connective tissue layers.",
+   "caption": "Schematic cross section with only selected fibres and nuclei shown. Layers and cell proportions are simplified; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Muscle fibre",
+     "point": [
+      34.8,
+      42.2
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/skeletal-muscle-tissue/growth-repair-and-fibre-types/#why-growth-is-a-problem-for-muscle"
+    },
+    {
+     "name": "Peripheral nucleus",
+     "point": [
+      33.3,
+      41
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/skeletal-muscle-tissue/growth-repair-and-fibre-types/#satellite-cells"
+    },
+    {
+     "name": "Endomysium",
+     "point": [
+      37.5,
+      45.2
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/skeletal-muscle-tissue/growth-repair-and-fibre-types/#repair-and-its-limits"
+    },
+    {
+     "name": "Fascicle",
+     "point": [
+      47,
+      55
+     ],
+     "label": [
+      87,
+      45
+     ],
+     "href": "/histology/skeletal-muscle-tissue/growth-repair-and-fibre-types/#fibre-types"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## Why growth is a problem for muscle
@@ -20,15 +104,15 @@ Muscle therefore grows by two other means.
 
 **Existing fibres enlarge.** A fibre adds contractile material, increasing its diameter and therefore the force it can generate. This is the main mechanism by which a worked muscle becomes stronger and larger, and it is reversible: a fibre that is not used loses contractile material and shrinks.
 
-**Reserve cells contribute nuclei.** A fibre that grows substantially needs more nuclei to maintain the additional cytoplasm, and these come from a population of reserve cells held against each fibre.
+**Reserve cells contribute nuclei.** Satellite cells can contribute additional nuclei to growing fibres, although their contribution varies with the conditions and extent of growth.
 
 ## Satellite cells
 
-Those reserve cells are the **satellite cells**. Each lies against a muscle fibre, inside the fibre's surrounding layer but outside the sarcolemma, so it is tucked between the cell membrane and the delicate endomysium described in [endomysium, perimysium and epimysium](/histology/skeletal-muscle-tissue/endomysium-perimysium-epimysium/).
+Those reserve cells are the **satellite cells**. Each lies between a muscle fibre’s sarcolemma and its basal lamina, next to the delicate endomysium described in [endomysium, perimysium and epimysium](/histology/skeletal-muscle-tissue/endomysium-perimysium-epimysium/).
 
 A satellite cell is small, with a single nucleus and little cytoplasm, and it is inconspicuous on a routine section; it is easily mistaken for a peripherally placed fibre nucleus, and distinguishing the two reliably requires methods that show the sarcolemma or label the cells specifically.
 
-Its importance is out of proportion to its appearance. A satellite cell can divide, which no muscle fibre can, and its daughters can fuse either with the existing fibre, adding nuclei to it, or with each other, forming a new fibre. The satellite cell population is therefore the only route by which muscle can produce new nuclei or new fibres at all, and it is the whole basis of regeneration.
+Its importance is out of proportion to its appearance. A satellite cell can divide, which no muscle fibre can, and its daughters can fuse either with the existing fibre, adding nuclei to it, or with each other, forming a new fibre. Satellite cells are a central source of myogenic cells in adult skeletal muscle regeneration, as reviewed by Relaix and Zammit.
 
 ## Repair, and its limits
 
@@ -58,7 +142,7 @@ The colour difference between muscles with different fibre proportions is visibl
 
 ## Why variety is worth having
 
-A single fibre type cannot be both fast and fatigue-resistant, because the two requirements call for different internal arrangements. Space inside a fibre is finite, and mitochondria compete with contractile filaments for it: a fibre crowded with mitochondria has less room for the machinery that generates force, and a fibre packed with filaments has less capacity to sustain them.
+Fibre properties vary across a spectrum: some fast fibres are relatively fatigue-resistant, and metabolic and contractile traits do not fall into just two categories. Space inside a fibre is finite, and mitochondria compete with contractile filaments for it: a fibre crowded with mitochondria has less room for the machinery that generates force, and a fibre packed with filaments has less capacity to sustain them.
 
 Having several fibre types, mixed in proportions suited to the muscle, resolves the conflict at the level of the organ rather than the cell. It also allows the nervous system to choose: because the fibres of one motor unit are all of the same type, recruiting different units calls on different capabilities. Low-level sustained activity draws on fatigue-resistant units, and maximal effort brings in the fast ones as well.
 

@@ -411,5 +411,47 @@
   "third_party_assets": "none",
   "ai_generated": false,
   "scientific_review": "pending expert review"
+ },
+ "skeletal-muscle-cross-section": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/skeletal-muscle-tissue/skeletal-muscle-cross-section.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "sarcomere-filaments": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/skeletal-muscle-tissue/sarcomere-filaments.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "neuromuscular-junction-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/skeletal-muscle-tissue/neuromuscular-junction-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "cardiac-cells-detail": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/cardiac-muscle-tissue/cardiac-cells-detail.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "cardiac-conduction-sequence": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/cardiac-muscle-tissue/cardiac-conduction-sequence.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
+ },
+ "cardiac-scar-concept": {
+  "method": "Original vector schematic, rasterized from content/sections/histology/cardiac-muscle-tissue/cardiac-scar-concept.svg",
+  "generated": "2026-12-09",
+  "third_party_assets": "none",
+  "ai_generated": false,
+  "scientific_review": "pending expert review"
  }
 }

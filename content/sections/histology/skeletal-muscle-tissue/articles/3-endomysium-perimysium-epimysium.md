@@ -7,7 +7,102 @@
  "angle": "Connective tissue framework and force transmission",
  "objective": "Describe the three connective tissue sheaths of skeletal muscle and explain their mechanical and supply roles.",
  "updated": "2026-12-07",
- "sources": ["seer-muscle-structure", "statpearls-connective", "seer-connective"]
+ "sources": [
+  "seer-muscle-structure",
+  "statpearls-connective",
+  "seer-connective"
+ ],
+ "faqs": [
+  {
+   "question": "What are the three connective tissue layers of skeletal muscle?",
+   "answer": "Endomysium surrounds individual fibres, perimysium surrounds fascicles, and epimysium surrounds the muscle."
+  },
+  {
+   "question": "What is a skeletal muscle fascicle?",
+   "answer": "A fascicle is a bundle of muscle fibres enclosed by perimysium."
+  },
+  {
+   "question": "Where are muscle capillaries located?",
+   "answer": "Capillaries run in the endomysium between muscle fibres, close to the cells they supply."
+  },
+  {
+   "question": "How do muscle sheaths contribute to force transmission?",
+   "answer": "Connective tissue around fibres and fascicles helps transmit force through the muscle and toward its attachments, including tendons."
+  },
+  {
+   "question": "How can muscle connective tissue be recognised in a section?",
+   "answer": "Endomysium appears between individual fibres; thicker perimysium separates groups of fibres into fascicles."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "skeletal-muscle-cross-section",
+   "alt": "Schematic skeletal muscle cross section with fascicles, muscle fibres, peripheral nuclei and connective tissue layers.",
+   "caption": "Schematic cross section with only selected fibres and nuclei shown. Layers and cell proportions are simplified; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Endomysium",
+     "point": [
+      37.5,
+      45.2
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/skeletal-muscle-tissue/endomysium-perimysium-epimysium/#three-layers-from-the-fibre-outwards"
+    },
+    {
+     "name": "Perimysium",
+     "point": [
+      39.5,
+      30.6
+     ],
+     "label": [
+      13,
+      42
+     ],
+     "href": "/histology/skeletal-muscle-tissue/endomysium-perimysium-epimysium/#three-layers-from-the-fibre-outwards"
+    },
+    {
+     "name": "Epimysium",
+     "point": [
+      50,
+      76
+     ],
+     "label": [
+      13,
+      65
+     ],
+     "href": "/histology/skeletal-muscle-tissue/endomysium-perimysium-epimysium/#three-layers-from-the-fibre-outwards"
+    },
+    {
+     "name": "Fascicle",
+     "point": [
+      46.4,
+      60
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/skeletal-muscle-tissue/endomysium-perimysium-epimysium/#three-layers-from-the-fibre-outwards"
+    },
+    {
+     "name": "Muscle fibre",
+     "point": [
+      60,
+      43
+     ],
+     "label": [
+      87,
+      45
+     ],
+     "href": "/histology/skeletal-muscle-tissue/endomysium-perimysium-epimysium/#three-layers-from-the-fibre-outwards"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## The problem a sheath solves

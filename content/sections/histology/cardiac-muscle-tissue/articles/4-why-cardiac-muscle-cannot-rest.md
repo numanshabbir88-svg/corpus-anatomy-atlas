@@ -7,12 +7,96 @@
  "angle": "Energy supply and oxygen dependence",
  "objective": "Relate the mitochondrial and capillary density of cardiac muscle to its continuous workload and its intolerance of ischaemia.",
  "updated": "2026-12-07",
- "sources": ["seer-heart-physiology", "seer-vessels", "seer-muscle-tissue"]
+ "sources": [
+  "seer-heart-physiology",
+  "seer-vessels",
+  "seer-muscle-tissue",
+  "statpearls-coronary-circulation"
+ ],
+ "faqs": [
+  {
+   "question": "Why are mitochondria abundant in cardiac muscle?",
+   "answer": "Cardiac muscle requires a continuous supply of ATP and relies heavily on aerobic metabolism."
+  },
+  {
+   "question": "How does the heart muscle receive oxygen?",
+   "answer": "The coronary circulation supplies the myocardium through vessels that branch into its capillary network."
+  },
+  {
+   "question": "When is left ventricular coronary perfusion greatest?",
+   "answer": "For the left ventricular myocardium, perfusion is predominantly diastolic because contraction compresses intramyocardial vessels; right ventricular flow differs."
+  },
+  {
+   "question": "Can cardiac muscle generate ATP without oxygen?",
+   "answer": "It has limited anaerobic capacity, but sustained function depends heavily on oxygen-dependent metabolism."
+  },
+  {
+   "question": "Why can prolonged interruption of coronary blood flow damage muscle?",
+   "answer": "A persistent mismatch between oxygen supply and demand impairs energy production and can lead to cell injury and death."
+  }
+ ],
+ "article_renders": [
+  {
+   "image": "cardiac-cells-detail",
+   "alt": "Schematic adjacent cardiac muscle cells showing nuclei, striations and an intercalated disc near a capillary.",
+   "caption": "Schematic adjacent cardiac cells with representative mitochondria and capillary. Junction components and cell branching are not individually shown; not a micrograph or to scale.",
+   "hotspots": [
+    {
+     "name": "Cardiac cell",
+     "point": [
+      34,
+      38
+     ],
+     "label": [
+      13,
+      20
+     ],
+     "href": "/histology/cardiac-muscle-tissue/why-cardiac-muscle-cannot-rest/#a-tissue-with-no-off-duty-hours"
+    },
+    {
+     "name": "Mitochondrion",
+     "point": [
+      65,
+      45.5
+     ],
+     "label": [
+      87,
+      20
+     ],
+     "href": "/histology/cardiac-muscle-tissue/why-cardiac-muscle-cannot-rest/#mitochondria-take-up-the-room"
+    },
+    {
+     "name": "Central nucleus",
+     "point": [
+      35.8,
+      46.7
+     ],
+     "label": [
+      13,
+      45
+     ],
+     "href": "/histology/cardiac-muscle-tissue/why-cardiac-muscle-cannot-rest/#what-to-look-for-on-a-section"
+    },
+    {
+     "name": "Capillary",
+     "point": [
+      67,
+      69.6
+     ],
+     "label": [
+      87,
+      45
+     ],
+     "href": "/histology/cardiac-muscle-tissue/why-cardiac-muscle-cannot-rest/#capillaries-everywhere"
+    }
+   ]
+  }
+ ]
 }
 ---
 ## A tissue with no off-duty hours
 
-Every other muscle in the body spends most of its time idle. Cardiac muscle does not. It contracts and relaxes continuously from before birth until death, and although there is a brief relaxation between each beat, there is never a period of hours or even minutes during which the tissue is not working.
+Cardiac muscle works continuously, with brief relaxation between beats. Many other muscles also support sustained activity, though their patterns vary. It contracts and relaxes continuously from before birth until death, and although there is a brief relaxation between each beat, there is never a period of hours or even minutes during which the tissue is not working.
 
 Everything about the internal construction of a cardiac muscle cell follows from that, and it accounts for the tissue's great strength and its single great weakness.
 
@@ -44,13 +128,13 @@ The decisive weakness of cardiac muscle is that it has very little ability to ge
 
 Skeletal muscle can work beyond its oxygen supply for a period, generating energy by pathways that do not require oxygen and accumulating products that are dealt with afterwards. This is why intense exertion can be sustained briefly and is followed by heavy breathing: the shortfall is repaid later.
 
-Cardiac muscle cannot do this to any useful extent, and the reason is structural as much as biochemical. Working without oxygen produces far less usable energy per unit of fuel, and a tissue that must deliver its full output continuously cannot operate at a fraction of its energy supply even temporarily. There is also no later in which to repay a shortfall, because the tissue never stops.
+Cardiac muscle has limited anaerobic capacity and relies heavily on aerobic metabolism. Anaerobic ATP production can temporarily contribute during reduced oxygen supply but cannot sustain normal function indefinitely.
 
 The consequence is immediate: cardiac muscle deprived of blood flow begins to fail within a short time and to die not long afterwards. Its intolerance of interruption is not a weakness of the cells but a necessary consequence of being a tissue optimised for uninterrupted work.
 
 ## The relaxation between beats matters
 
-One further structural point is easy to overlook. The heart's own blood supply is affected by its own contraction: vessels running within a contracting wall are compressed, so flow to the muscle is greatest during the relaxation between beats rather than during the squeeze.
+One further structural point is easy to overlook. The heart's own blood supply is affected by its own contraction: vessels within the contracting left ventricular wall are compressed, so left ventricular coronary perfusion is predominantly diastolic. Right ventricular flow has a different phasic pattern, as described by Goodwill and Rehman.
 
 This gives the relaxation phase a significance beyond simply allowing the chambers to refill with blood, which is the role the SEER account of cardiac physiology emphasises. The interval also supplies the muscle itself. A heart beating very fast spends proportionately less time relaxed, and the time available for supplying its own wall is correspondingly reduced, at exactly the moment when its demand is greatest.
 

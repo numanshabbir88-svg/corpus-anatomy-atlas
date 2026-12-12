@@ -72,6 +72,19 @@ const neuroArticles = [
   ['/histology/neuroglia/microglia-and-ependymal-cells/', 3, '#the-ependymal-layer'],
   ['/histology/neuroglia/glial-reactions-to-injury/', 4, '#reactive-astrocytes-and-the-glial-scar'],
 ];
+const muscleArticles = [
+  ['/histology/skeletal-muscle-tissue/the-muscle-fibre/', 4, '#the-word-fibre-is-a-trap'],
+  ['/histology/skeletal-muscle-tissue/sarcomeres-and-striations/', 7, '#the-sarcomere'],
+  ['/histology/skeletal-muscle-tissue/endomysium-perimysium-epimysium/', 5, '#three-layers-from-the-fibre-outwards'],
+  ['/histology/skeletal-muscle-tissue/motor-units-and-the-neuromuscular-junction/', 6, '#the-neuromuscular-junction'],
+  ['/histology/skeletal-muscle-tissue/growth-repair-and-fibre-types/', 4, '#why-growth-is-a-problem-for-muscle'],
+  ['/histology/cardiac-muscle-tissue/the-cardiac-muscle-cell/', 6, '#short-and-branched'],
+  ['/histology/cardiac-muscle-tissue/intercalated-discs/', 4, '#the-problem-of-being-made-of-separate-cells'],
+  ['/histology/cardiac-muscle-tissue/automaticity-and-conduction/', 5, '#the-pacemaker-and-the-route'],
+  ['/histology/cardiac-muscle-tissue/why-cardiac-muscle-cannot-rest/', 4, '#a-tissue-with-no-off-duty-hours'],
+  ['/histology/cardiac-muscle-tissue/why-heart-muscle-does-not-regenerate/', 4, '#what-the-healed-region-looks-like'],
+];
+pages.push(...muscleArticles.map(([path]) => path));
 pages.push(...neuroArticles.map(([path]) => path));
 pages.push(...gramArticles.map(([path]) => path));
 pages.push(...membraneArticles.map(([path]) => path));
@@ -156,6 +169,7 @@ try {
       ...gramArticles,
       ...membraneArticles,
       ...neuroArticles,
+      ...muscleArticles,
       ['/virology/bacteriophages/anatomy-of-a-tailed-phage/', 8, '#the-portal-vertex'],
       ['/virology/viral-envelope/how-virions-acquire-an-envelope/', 7, '#step-three-the-nucleocapsid-is-recruited'],
       ['/virology/viral-envelope/lipids-of-the-viral-envelope/', 7, '#amphipathic-molecules-and-spontaneous-assembly'],
@@ -163,7 +177,7 @@ try {
       ['/bacteriology/bacterial-cell-wall/peptidoglycan-building-blocks/', 6, '#the-peptide-stem'],
     ]) {
       await probe.goto(base + path, { waitUntil: 'load' });
-      if ([...gramArticles, ...membraneArticles, ...neuroArticles].some(([articlePath]) => articlePath === path) &&
+      if ([...gramArticles, ...membraneArticles, ...neuroArticles, ...muscleArticles].some(([articlePath]) => articlePath === path) &&
           (await probe.locator('.article-faq dt').count() !== 5 || await probe.locator('.article-faq dd').count() !== 5))
         errors.push(`Article FAQ count ${path} @${width}`);
       const plate = probe.locator('.visual-plate').first();
